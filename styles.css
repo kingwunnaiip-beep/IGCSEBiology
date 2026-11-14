@@ -1792,3 +1792,17 @@
     font-size: calc(13px * var(--quiz-scale, 1));
 }
 .question-navigator > nav { min-height: 6rem; }
+
+/* Drawing layer for Paper 2 and Paper 6 image panels. */
+.annotation-stage { position: relative; display: inline-block; max-width: 100%; line-height: 0; }
+.annotation-stage > a { display: block; line-height: 0; }
+.annotation-stage img { display: block; }
+.annotation-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; touch-action: none; }
+.annotation-canvas.is-active { pointer-events: auto; cursor: crosshair; }
+.annotation-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0 4px; line-height: 1.2; }
+.annotation-toolbar button { min-height: 34px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 7px; background: var(--white); color: var(--ink); font: inherit; cursor: pointer; }
+.annotation-toolbar button:hover, .annotation-toolbar button:focus-visible { border-color: var(--green); }
+.annotation-toolbar button:disabled { opacity: .45; cursor: default; }
+.annotation-toolbar .annotation-draw.is-active { background: var(--green); color: white; border-color: var(--green); }
+.annotation-status { color: var(--muted); font-size: .86em; }
+@media (max-width: 520px) { .annotation-toolbar { align-items: flex-start; } .annotation-status { flex-basis: 100%; } }

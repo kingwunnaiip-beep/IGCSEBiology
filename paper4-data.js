@@ -9572,5 +9572,2163 @@ window.paper4Papers = [
         ]
       }
     ]
+  },
+  {
+    "id": "0610-fm24-42",
+    "code": "0610/42/F/M/24",
+    "session": "February/March 2024",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_42.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_42.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Enzymes and lipase",
+        "chapterIds": [
+          5,
+          4,
+          7
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm24-42-1(a)(i)",
+            "label": "1(a)(i)",
+            "marks": 2,
+            "prompt": "Describe what is meant by the term catalyst.",
+            "markScheme": [
+              "Speeds up a chemical reaction without being changed or used up."
+            ],
+            "guidance": [
+              "Define both the rate increase and that the catalyst remains unchanged."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 2,
+            "images": [],
+            "chapterIds": [
+              5
+            ]
+          },
+          {
+            "id": "fm24-42-1(a)(ii)",
+            "label": "1(a)(ii)",
+            "marks": 2,
+            "prompt": "State the chemical elements found in all proteins.",
+            "markScheme": [
+              "Carbon, hydrogen, oxygen and nitrogen."
+            ],
+            "guidance": [
+              "List the elements common to proteins."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 2,
+            "images": [],
+            "chapterIds": [
+              4
+            ]
+          },
+          {
+            "id": "fm24-42-1(b)",
+            "label": "1(b)",
+            "marks": 6,
+            "prompt": "Describe and explain the effect of pH on lipase activity shown in Figure 1.1.",
+            "markScheme": [
+              "Activity rises to an optimum, then falls; extreme pH changes the active site and reduces enzyme-substrate complexes."
+            ],
+            "guidance": [
+              "Describe the curve and link pH to enzyme shape."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 3,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig1-1.png",
+                "label": "fig1-1",
+                "alt": "Lipase activity against pH graph.",
+                "caption": "fig1-1 · 0610/42/F/M/24, printed page 3. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              5
+            ]
+          },
+          {
+            "id": "fm24-42-1(c)(i)",
+            "label": "1(c)(i)",
+            "marks": 2,
+            "prompt": "Complete the word equation for lipase.",
+            "markScheme": [
+              "lipid / fat + water → fatty acids + glycerol."
+            ],
+            "guidance": [
+              "Name the substrate and both products."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 3,
+            "images": [],
+            "chapterIds": [
+              5,
+              7
+            ]
+          },
+          {
+            "id": "fm24-42-1(c)(ii)",
+            "label": "1(c)(ii)",
+            "marks": 3,
+            "prompt": "Explain how the body provides a suitable pH for lipase activity in the duodenum.",
+            "markScheme": [
+              "Bile is alkaline; it neutralises acidic chyme from the stomach; pancreatic alkaline secretions maintain suitable pH."
+            ],
+            "guidance": [
+              "Explain neutralisation and alkaline conditions."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 3,
+            "images": [],
+            "chapterIds": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Heart, respiration and oxygen debt",
+        "chapterIds": [
+          9,
+          11
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm24-42-2(a)(i)",
+            "label": "2(a)(i)",
+            "marks": 1,
+            "prompt": "Label the right ventricle on Figure 2.1.",
+            "markScheme": [
+              "Correct chamber label."
+            ],
+            "guidance": [
+              "Use the heart orientation in the supplied figure."
+            ],
+            "sourcePage": 5,
+            "markSchemePage": 4,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig2-1.png",
+                "label": "fig2-1",
+                "alt": "Cross-section of the human heart.",
+                "caption": "fig2-1 · 0610/42/F/M/24, printed page 5. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              9
+            ]
+          },
+          {
+            "id": "fm24-42-2(a)(ii)",
+            "label": "2(a)(ii)",
+            "marks": 2,
+            "prompt": "State the names of structures A and B.",
+            "markScheme": [
+              "Correct vessel/chamber names as shown in the figure."
+            ],
+            "guidance": [
+              "Follow the two label lines."
+            ],
+            "sourcePage": 5,
+            "markSchemePage": 4,
+            "images": [],
+            "chapterIds": [
+              9
+            ]
+          },
+          {
+            "id": "fm24-42-2(a)(iii)",
+            "label": "2(a)(iii)",
+            "marks": 2,
+            "prompt": "Complete the sentence about blood vessel C.",
+            "markScheme": [
+              "from the heart to the lungs / pulmonary artery, as shown."
+            ],
+            "guidance": [
+              "Use the vessel direction in Figure 2.1."
+            ],
+            "sourcePage": 5,
+            "markSchemePage": 4,
+            "images": [],
+            "chapterIds": [
+              9
+            ]
+          },
+          {
+            "id": "fm24-42-2(b)",
+            "label": "2(b)",
+            "marks": 3,
+            "prompt": "Explain how the incomplete heart structure may affect oxygen transport.",
+            "markScheme": [
+              "Mixing or inefficient separation of oxygenated and deoxygenated blood; less oxygen reaches tissues; reduced aerobic respiration."
+            ],
+            "guidance": [
+              "Link the defect to blood oxygen and tissue respiration."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig2-2.png",
+                "label": "fig2-2",
+                "alt": "Heart cross-section with incomplete structure.",
+                "caption": "fig2-2 · 0610/42/F/M/24, printed page 6. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              9,
+              11
+            ]
+          },
+          {
+            "id": "fm24-42-2(c)(i)",
+            "label": "2(c)(i)",
+            "marks": 4,
+            "prompt": "Describe the data for aerobic and anaerobic respiration during vigorous activity.",
+            "markScheme": [
+              "Stored energy is used initially; anaerobic contribution is high early; aerobic contribution increases with time; percentages change as shown."
+            ],
+            "guidance": [
+              "Describe trends and comparisons from the graph."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig2-3.png",
+                "label": "fig2-3",
+                "alt": "Aerobic and anaerobic respiration energy graph.",
+                "caption": "fig2-3 · 0610/42/F/M/24, printed page 7. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              11
+            ]
+          },
+          {
+            "id": "fm24-42-2(c)(ii)",
+            "label": "2(c)(ii)",
+            "marks": 2,
+            "prompt": "State the balanced chemical equation for aerobic respiration.",
+            "markScheme": [
+              "glucose + oxygen → carbon dioxide + water."
+            ],
+            "guidance": [
+              "Include the correct reactants and products."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 6,
+            "images": [],
+            "chapterIds": [
+              11
+            ]
+          },
+          {
+            "id": "fm24-42-2(c)(iii)",
+            "label": "2(c)(iii)",
+            "marks": 1,
+            "prompt": "Name the chemical that causes oxygen debt.",
+            "markScheme": [
+              "Lactic acid / lactate."
+            ],
+            "guidance": [
+              "Name the anaerobic respiration product."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 6,
+            "images": [],
+            "chapterIds": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Plant growth and roots",
+        "chapterIds": [
+          6,
+          8,
+          12
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm24-42-3(a)(i)",
+            "label": "3(a)(i)",
+            "marks": 1,
+            "prompt": "State the growth response shown by the shoot growing in darkness.",
+            "markScheme": [
+              "Negative geotropism / gravitropism."
+            ],
+            "guidance": [
+              "The shoot grows away from gravity."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 7,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig3-1.png",
+                "label": "fig3-1",
+                "alt": "Plant shoot and root growing in darkness.",
+                "caption": "fig3-1 · 0610/42/F/M/24, printed page 8. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              12
+            ]
+          },
+          {
+            "id": "fm24-42-3(a)(ii)",
+            "label": "3(a)(ii)",
+            "marks": 3,
+            "prompt": "Explain how the growth of the shoot is controlled.",
+            "markScheme": [
+              "Auxin is made in the shoot tip; it moves to the shaded/lower side; cells elongate more there, causing bending."
+            ],
+            "guidance": [
+              "Use auxin distribution and unequal elongation."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 7,
+            "images": [],
+            "chapterIds": [
+              12
+            ]
+          },
+          {
+            "id": "fm24-42-3(b)",
+            "label": "3(b)",
+            "marks": 2,
+            "prompt": "State two uses of water in a plant.",
+            "markScheme": [
+              "Photosynthesis; transport; maintaining turgor; cooling by transpiration."
+            ],
+            "guidance": [
+              "Give two distinct functions."
+            ],
+            "sourcePage": 9,
+            "markSchemePage": 7,
+            "images": [],
+            "chapterIds": [
+              6,
+              8
+            ]
+          },
+          {
+            "id": "fm24-42-3(c)",
+            "label": "3(c)",
+            "marks": 3,
+            "prompt": "Calculate the percentage increase in root length between 48 and 96 hours.",
+            "markScheme": [
+              "Use (length at96 − length at48) ÷ length at48 ×100; answer to two decimal places."
+            ],
+            "guidance": [
+              "Read both values accurately from Figure 3.2."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig3-2.png",
+                "label": "fig3-2",
+                "alt": "Root length graph.",
+                "caption": "fig3-2 · 0610/42/F/M/24, printed page 10. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Menstrual cycle hormones",
+        "chapterIds": [
+          15,
+          12
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm24-42-4(a)",
+            "label": "4(a)",
+            "marks": 2,
+            "prompt": "Identify hormones R and S from the graph.",
+            "markScheme": [
+              "Oestrogen and luteinising hormone, in the positions shown."
+            ],
+            "guidance": [
+              "Match each curve to its menstrual-cycle pattern."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig4-1.png",
+                "label": "fig4-1",
+                "alt": "Menstrual-cycle hormone graph.",
+                "caption": "fig4-1 · 0610/42/F/M/24, printed page 11. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              15
+            ]
+          },
+          {
+            "id": "fm24-42-4(b)",
+            "label": "4(b)",
+            "marks": 2,
+            "prompt": "State when ovulation and shedding of the uterine lining occur.",
+            "markScheme": [
+              "Ovulation near day14; shedding during days1–5."
+            ],
+            "guidance": [
+              "Read the cycle timing."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [],
+            "chapterIds": [
+              15
+            ]
+          },
+          {
+            "id": "fm24-42-4(c)",
+            "label": "4(c)",
+            "marks": 2,
+            "prompt": "Describe and explain progesterone concentration during pregnancy.",
+            "markScheme": [
+              "It remains high; it maintains the uterine lining and supports pregnancy."
+            ],
+            "guidance": [
+              "Link hormone concentration to its role."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 9,
+            "images": [],
+            "chapterIds": [
+              15
+            ]
+          },
+          {
+            "id": "fm24-42-4(d)",
+            "label": "4(d)",
+            "marks": 2,
+            "prompt": "State the sites producing progesterone during a menstrual cycle and during pregnancy.",
+            "markScheme": [
+              "Corpus luteum during the cycle; placenta during pregnancy."
+            ],
+            "guidance": [
+              "Name both sources."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 9,
+            "images": [],
+            "chapterIds": [
+              15
+            ]
+          },
+          {
+            "id": "fm24-42-4(e)",
+            "label": "4(e)",
+            "marks": 1,
+            "prompt": "Describe the role of FSH in the menstrual cycle.",
+            "markScheme": [
+              "Stimulates development of ovarian follicles / egg maturation."
+            ],
+            "guidance": [
+              "Give the ovarian action of FSH."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 9,
+            "images": [],
+            "chapterIds": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Flower reproduction and selection",
+        "chapterIds": [
+          14,
+          17
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm24-42-5(a)(i)",
+            "label": "5(a)(i)",
+            "marks": 2,
+            "prompt": "Give two visible features showing insect pollination.",
+            "markScheme": [
+              "Large colourful petals; scent; nectar; anthers/stigma positioned for insect contact."
+            ],
+            "guidance": [
+              "Use two features visible in the flower."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 9,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig5-1.png",
+                "label": "fig5-1",
+                "alt": "Monkey flower plant.",
+                "caption": "fig5-1 · 0610/42/F/M/24, printed page 13. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              14
+            ]
+          },
+          {
+            "id": "fm24-42-5(a)(ii)",
+            "label": "5(a)(ii)",
+            "marks": 4,
+            "prompt": "Describe advantages and disadvantages of sexual reproduction.",
+            "markScheme": [
+              "Variation and better adaptation; but requires two parents/pollination and is slower or energetically costly."
+            ],
+            "guidance": [
+              "Give balanced advantages and disadvantages."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": [],
+            "chapterIds": [
+              14,
+              17
+            ]
+          },
+          {
+            "id": "fm24-42-5(b)(i)",
+            "label": "5(b)(i)",
+            "marks": 2,
+            "prompt": "Calculate the mean leaf area for plants growing in North America.",
+            "markScheme": [
+              "(285+310+302+315+294) ÷5 = 301.2 cm², reported as301 cm²."
+            ],
+            "guidance": [
+              "Add the five values and divide by five."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-table5.png",
+                "label": "table5",
+                "alt": "Leaf-area data tables.",
+                "caption": "table5 · 0610/42/F/M/24, printed page 15. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              17
+            ]
+          },
+          {
+            "id": "fm24-42-5(b)(ii)",
+            "label": "5(b)(ii)",
+            "marks": 1,
+            "prompt": "State a conclusion from the two tables.",
+            "markScheme": [
+              "European plants have a larger mean leaf area than North American plants."
+            ],
+            "guidance": [
+              "Compare the two means."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 10,
+            "images": [],
+            "chapterIds": [
+              17
+            ]
+          },
+          {
+            "id": "fm24-42-5(b)(iii)",
+            "label": "5(b)(iii)",
+            "marks": 5,
+            "prompt": "Explain how larger leaf area could develop over time.",
+            "markScheme": [
+              "Mutation creates variation; larger leaves may give a selective advantage; those plants survive/reproduce more; alleles are inherited; frequency increases over generations."
+            ],
+            "guidance": [
+              "Use natural-selection steps."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 11,
+            "images": [],
+            "chapterIds": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Ocean carbon cycle and sustainable fishing",
+        "chapterIds": [
+          18,
+          19,
+          6
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm24-42-6(a)(i)",
+            "label": "6(a)(i)",
+            "marks": 2,
+            "prompt": "Explain how phytoplankton lower atmospheric carbon dioxide.",
+            "markScheme": [
+              "They photosynthesise; absorb carbon dioxide and convert it into organic compounds."
+            ],
+            "guidance": [
+              "Link chlorophyll to photosynthesis."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig6-1.png",
+                "label": "fig6-1",
+                "alt": "Ocean carbon-cycle diagram.",
+                "caption": "fig6-1 · 0610/42/F/M/24, printed page 17. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              6,
+              18
+            ]
+          },
+          {
+            "id": "fm24-42-6(a)(ii)",
+            "label": "6(a)(ii)",
+            "marks": 1,
+            "prompt": "Suggest the role of zooplankton.",
+            "markScheme": [
+              "Consumers / herbivores that feed on phytoplankton or faeces."
+            ],
+            "guidance": [
+              "Place zooplankton in the food web."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 11,
+            "images": [],
+            "chapterIds": [
+              18
+            ]
+          },
+          {
+            "id": "fm24-42-6(a)(iii)",
+            "label": "6(a)(iii)",
+            "marks": 2,
+            "prompt": "Name two processes that add carbon dioxide to the atmosphere.",
+            "markScheme": [
+              "Respiration and combustion."
+            ],
+            "guidance": [
+              "Give two carbon-cycle processes."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 12,
+            "images": [],
+            "chapterIds": [
+              11,
+              18
+            ]
+          },
+          {
+            "id": "fm24-42-6(a)(iv)",
+            "label": "6(a)(iv)",
+            "marks": 3,
+            "prompt": "Describe an environmental effect of additional atmospheric carbon dioxide.",
+            "markScheme": [
+              "Enhanced greenhouse effect; global warming; climate change or sea-level rise."
+            ],
+            "guidance": [
+              "Link CO2 to the greenhouse effect."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 12,
+            "images": [],
+            "chapterIds": [
+              19
+            ]
+          },
+          {
+            "id": "fm24-42-6(b)(i)",
+            "label": "6(b)(i)",
+            "marks": 1,
+            "prompt": "Label the trophic level containing herbivores on the pyramid.",
+            "markScheme": [
+              "Primary consumers / second trophic level."
+            ],
+            "guidance": [
+              "Herbivores feed on producers."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 12,
+            "images": [
+              {
+                "src": "images/paper4-fm24-42-fig6-2.png",
+                "label": "fig6-2",
+                "alt": "Ocean food-chain energy pyramid.",
+                "caption": "fig6-2 · 0610/42/F/M/24, printed page 18. © UCLES 24. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              18
+            ]
+          },
+          {
+            "id": "fm24-42-6(b)(ii)",
+            "label": "6(b)(ii)",
+            "marks": 3,
+            "prompt": "Explain why energy pyramids usually have fewer than five trophic levels.",
+            "markScheme": [
+              "Energy is lost at each transfer; losses include respiration/heat and uneaten material; too little remains to support many higher levels."
+            ],
+            "guidance": [
+              "Explain energy loss between trophic levels."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 12,
+            "images": [],
+            "chapterIds": [
+              18
+            ]
+          },
+          {
+            "id": "fm24-42-6(b)(iii)",
+            "label": "6(b)(iii)",
+            "marks": 2,
+            "prompt": "State two advantages of a pyramid of energy over biomass.",
+            "markScheme": [
+              "Shows energy flow/rate; allows comparison of different organisms or avoids inverted biomass pyramids."
+            ],
+            "guidance": [
+              "Give two valid advantages."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 13,
+            "images": [],
+            "chapterIds": [
+              18
+            ]
+          },
+          {
+            "id": "fm24-42-6(c)(i)",
+            "label": "6(c)(i)",
+            "marks": 2,
+            "prompt": "Define sustainable resource.",
+            "markScheme": [
+              "Used at a rate that does not deplete it; it can be replaced or replenished for future use."
+            ],
+            "guidance": [
+              "Include present use and future availability."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 13,
+            "images": [],
+            "chapterIds": [
+              19
+            ]
+          },
+          {
+            "id": "fm24-42-6(c)(ii)",
+            "label": "6(c)(ii)",
+            "marks": 2,
+            "prompt": "Explain one way fishing can conserve fish stocks.",
+            "markScheme": [
+              "Set quotas/seasonal limits or use nets with suitable mesh; allow breeding populations to recover."
+            ],
+            "guidance": [
+              "Describe a management method and its effect."
+            ],
+            "sourcePage": 20,
+            "markSchemePage": 13,
+            "images": [],
+            "chapterIds": [
+              19
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-fm25-42",
+    "code": "0610/42/F/M/25",
+    "session": "February/March 2025",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_42.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_42.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Diffusion, osmosis and epithelial cells",
+        "chapterIds": [
+          3,
+          7
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm25-42-1(a)(i)",
+            "label": "1(a)(i)",
+            "marks": 2,
+            "prompt": "Describe diffusion.",
+            "markScheme": [
+              "Net movement of particles from higher to lower concentration, down a concentration gradient, due to random motion."
+            ],
+            "guidance": [
+              "Include net movement and concentration gradient."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 2,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig1-1.png",
+                "label": "fig1-1",
+                "alt": "Particle movement through a small-intestine epithelial cell.",
+                "caption": "fig1-1 · 0610/42/F/M/25, printed page 2. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              3
+            ]
+          },
+          {
+            "id": "fm25-42-1(a)(ii)",
+            "label": "1(a)(ii)",
+            "marks": 1,
+            "prompt": "State the type of energy needed for diffusion.",
+            "markScheme": [
+              "Kinetic energy."
+            ],
+            "guidance": [
+              "Particles move randomly because of kinetic energy."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 2,
+            "images": [],
+            "chapterIds": [
+              3
+            ]
+          },
+          {
+            "id": "fm25-42-1(b)(i)",
+            "label": "1(b)(i)",
+            "marks": 1,
+            "prompt": "Name the process in human cells that produces carbon dioxide.",
+            "markScheme": [
+              "Aerobic respiration."
+            ],
+            "guidance": [
+              "Carbon dioxide is a product of aerobic respiration."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 3,
+            "images": [],
+            "chapterIds": [
+              11
+            ]
+          },
+          {
+            "id": "fm25-42-1(b)(ii)",
+            "label": "1(b)(ii)",
+            "marks": 1,
+            "prompt": "Show the direction of carbon dioxide diffusion on Figure 1.1.",
+            "markScheme": [
+              "From the epithelial cell/blood side towards the lumen, down its gradient."
+            ],
+            "guidance": [
+              "Use the concentration gradient."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 3,
+            "images": [],
+            "chapterIds": [
+              3,
+              11
+            ]
+          },
+          {
+            "id": "fm25-42-1(c)",
+            "label": "1(c)",
+            "marks": 3,
+            "prompt": "Identify and explain the particle movement represented by arrow Q.",
+            "markScheme": [
+              "Osmosis; water molecules move through a partially permeable membrane from higher to lower water potential."
+            ],
+            "guidance": [
+              "Name osmosis and explain membrane/water potential."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 3,
+            "images": [],
+            "chapterIds": [
+              3
+            ]
+          },
+          {
+            "id": "fm25-42-1(d)",
+            "label": "1(d)",
+            "marks": 2,
+            "prompt": "Suggest why particle R cannot be starch.",
+            "markScheme": [
+              "Starch molecules are too large to pass through the membrane / cannot be absorbed intact; starch must be digested to smaller sugars."
+            ],
+            "guidance": [
+              "Link size and digestion."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 4,
+            "images": [],
+            "chapterIds": [
+              3,
+              7
+            ]
+          },
+          {
+            "id": "fm25-42-1(e)",
+            "label": "1(e)",
+            "marks": 6,
+            "prompt": "Describe and explain the difference in red onion cells before and after salt solution.",
+            "markScheme": [
+              "After salt solution the vacuole/cell contents are smaller; membrane pulls from wall; water leaves by osmosis because salt solution has lower water potential; cells become plasmolysed/flaccid."
+            ],
+            "guidance": [
+              "Use observations and osmosis explanation."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig1-2-3.png",
+                "label": "fig1-2-3",
+                "alt": "Red onion cells before and after salt solution.",
+                "caption": "fig1-2-3 · 0610/42/F/M/25, printed page 4. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Homeostasis and temperature regulation",
+        "chapterIds": [
+          13,
+          12
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm25-42-2(a)(i)",
+            "label": "2(a)(i)",
+            "marks": 1,
+            "prompt": "Calculate the temperature range from Figure 2.1.",
+            "markScheme": [
+              "Highest temperature minus lowest temperature, in °C."
+            ],
+            "guidance": [
+              "Read the two extremes from the graph."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 4,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig2-1.png",
+                "label": "fig2-1",
+                "alt": "Internal body-temperature graph.",
+                "caption": "fig2-1 · 0610/42/F/M/25, printed page 6. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              13
+            ]
+          },
+          {
+            "id": "fm25-42-2(a)(ii)",
+            "label": "2(a)(ii)",
+            "marks": 1,
+            "prompt": "Show the set point on Figure 2.1.",
+            "markScheme": [
+              "Line at approximately 37 °C."
+            ],
+            "guidance": [
+              "The set point is the normal target temperature."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 4,
+            "images": [],
+            "chapterIds": [
+              13
+            ]
+          },
+          {
+            "id": "fm25-42-2(a)(iii)",
+            "label": "2(a)(iii)",
+            "marks": 1,
+            "prompt": "Name the mechanism for homeostatic control.",
+            "markScheme": [
+              "Negative feedback."
+            ],
+            "guidance": [
+              "Responses oppose a change from the set point."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 4,
+            "images": [],
+            "chapterIds": [
+              13
+            ]
+          },
+          {
+            "id": "fm25-42-2(a)(iv)",
+            "label": "2(a)(iv)",
+            "marks": 5,
+            "prompt": "Explain how the body causes the change in temperature shown in region F.",
+            "markScheme": [
+              "Receptors detect change; hypothalamus/brain coordinates; effectors respond; sweating and vasodilation increase heat loss or shivering and vasoconstriction reduce heat loss."
+            ],
+            "guidance": [
+              "Match the response to whether temperature rises or falls."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 4,
+            "images": [],
+            "chapterIds": [
+              13,
+              12
+            ]
+          },
+          {
+            "id": "fm25-42-2(b)(i)",
+            "label": "2(b)(i)",
+            "marks": 1,
+            "prompt": "Identify the skin structure that produces sweat.",
+            "markScheme": [
+              "Sweat gland, labelled E."
+            ],
+            "guidance": [
+              "Use the skin cross-section."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig2-2.png",
+                "label": "fig2-2",
+                "alt": "Cross-section of human skin.",
+                "caption": "fig2-2 · 0610/42/F/M/25, printed page 8. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              13
+            ]
+          },
+          {
+            "id": "fm25-42-2(b)(ii)",
+            "label": "2(b)(ii)",
+            "marks": 2,
+            "prompt": "Name structures C and D in the skin.",
+            "markScheme": [
+              "C: sweat duct/pore; D: hair or hair follicle, as labelled."
+            ],
+            "guidance": [
+              "Follow the labels in Figure 2.2."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 5,
+            "images": [],
+            "chapterIds": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Water and cholera",
+        "chapterIds": [
+          1,
+          10,
+          20,
+          7
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm25-42-3(a)(i)",
+            "label": "3(a)(i)",
+            "marks": 2,
+            "prompt": "Calculate the mass of water in a 28 g eye containing 95% water.",
+            "markScheme": [
+              "28 × 0.95 = 26.6 g, to two significant figures 27 g."
+            ],
+            "guidance": [
+              "Multiply mass by percentage as a decimal."
+            ],
+            "sourcePage": 9,
+            "markSchemePage": 6,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig3-1.png",
+                "label": "fig3-1",
+                "alt": "Percentage water in body structures.",
+                "caption": "fig3-1 · 0610/42/F/M/25, printed page 9. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              7
+            ]
+          },
+          {
+            "id": "fm25-42-3(a)(ii)",
+            "label": "3(a)(ii)",
+            "marks": 3,
+            "prompt": "Describe the importance of water in the human body.",
+            "markScheme": [
+              "Solvent; transport medium; reactant in metabolism; coolant in sweating; component of cells."
+            ],
+            "guidance": [
+              "Give three distinct functions."
+            ],
+            "sourcePage": 9,
+            "markSchemePage": 6,
+            "images": [],
+            "chapterIds": [
+              7,
+              13
+            ]
+          },
+          {
+            "id": "fm25-42-3(b)(i)",
+            "label": "3(b)(i)",
+            "marks": 2,
+            "prompt": "Name structures L and M in the cholera pathogen diagram.",
+            "markScheme": [
+              "Cell wall/membrane and flagellum, according to the labels."
+            ],
+            "guidance": [
+              "Use the diagram labels."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 7,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig3-2.png",
+                "label": "fig3-2",
+                "alt": "Cholera pathogen diagram.",
+                "caption": "fig3-2 · 0610/42/F/M/25, printed page 10. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              1,
+              2
+            ]
+          },
+          {
+            "id": "fm25-42-3(b)(ii)",
+            "label": "3(b)(ii)",
+            "marks": 2,
+            "prompt": "Identify two prokaryotic features shown.",
+            "markScheme": [
+              "No nucleus; circular DNA/plasmid; cell wall; flagellum."
+            ],
+            "guidance": [
+              "Give two visible features."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 7,
+            "images": [],
+            "chapterIds": [
+              2
+            ]
+          },
+          {
+            "id": "fm25-42-3(b)(iii)",
+            "label": "3(b)(iii)",
+            "marks": 1,
+            "prompt": "State the type of pathogen causing cholera.",
+            "markScheme": [
+              "Bacterium."
+            ],
+            "guidance": [
+              "Cholera is caused by Vibrio cholerae."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 7,
+            "images": [],
+            "chapterIds": [
+              10
+            ]
+          },
+          {
+            "id": "fm25-42-3(b)(iv)",
+            "label": "3(b)(iv)",
+            "marks": 1,
+            "prompt": "State the genus of Vibrio cholerae.",
+            "markScheme": [
+              "Vibrio."
+            ],
+            "guidance": [
+              "The genus is the first word of the binomial name."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 7,
+            "images": [],
+            "chapterIds": [
+              1
+            ]
+          },
+          {
+            "id": "fm25-42-3(b)(v)",
+            "label": "3(b)(v)",
+            "marks": 3,
+            "prompt": "Explain how cholera causes dehydration.",
+            "markScheme": [
+              "Toxin causes chloride ions to move into the intestine; water follows by osmosis; diarrhoea causes water and salts to be lost."
+            ],
+            "guidance": [
+              "Link ion movement, osmosis and loss."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [],
+            "chapterIds": [
+              10,
+              3
+            ]
+          },
+          {
+            "id": "fm25-42-3(b)(vi)",
+            "label": "3(b)(vi)",
+            "marks": 3,
+            "prompt": "Complete the genetic-modification sentences about plasmids.",
+            "markScheme": [
+              "Sticky ends; DNA ligase; recombinant plasmid."
+            ],
+            "guidance": [
+              "Use the standard recombinant-DNA terms."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [],
+            "chapterIds": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Placenta, amniotic fluid and STIs",
+        "chapterIds": [
+          15,
+          10
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm25-42-4(a)(i)",
+            "label": "4(a)(i)",
+            "marks": 4,
+            "prompt": "Describe functions of the placenta and umbilical cord.",
+            "markScheme": [
+              "Placenta transfers oxygen/nutrients to fetus and carbon dioxide/urea away; cord connects fetus to placenta and contains vessels."
+            ],
+            "guidance": [
+              "Include exchange and transport."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig4-1.png",
+                "label": "fig4-1",
+                "alt": "Placenta and umbilical cord.",
+                "caption": "fig4-1 · 0610/42/F/M/25, printed page 12. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              15
+            ]
+          },
+          {
+            "id": "fm25-42-4(a)(ii)",
+            "label": "4(a)(ii)",
+            "marks": 3,
+            "prompt": "Describe functions of the amniotic sac and fluid.",
+            "markScheme": [
+              "Fluid cushions fetus, absorbs shocks, allows movement and maintains a stable environment; sac encloses/protects fetus."
+            ],
+            "guidance": [
+              "Give three functions."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 9,
+            "images": [],
+            "chapterIds": [
+              15
+            ]
+          },
+          {
+            "id": "fm25-42-4(b)(i)",
+            "label": "4(b)(i)",
+            "marks": 1,
+            "prompt": "Name another STI that can pass from mother to fetus.",
+            "markScheme": [
+              "HIV, herpes or gonorrhoea."
+            ],
+            "guidance": [
+              "Give one valid STI."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 9,
+            "images": [],
+            "chapterIds": [
+              10,
+              15
+            ]
+          },
+          {
+            "id": "fm25-42-4(b)(ii)",
+            "label": "4(b)(ii)",
+            "marks": 2,
+            "prompt": "State two ways to control the spread of STIs.",
+            "markScheme": [
+              "Use condoms; reduce number of sexual partners/abstinence; testing and treatment."
+            ],
+            "guidance": [
+              "Give two valid controls."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 9,
+            "images": [],
+            "chapterIds": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Leaf structure and aquatic adaptations",
+        "chapterIds": [
+          6,
+          8
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm25-42-5(a)(i)",
+            "label": "5(a)(i)",
+            "marks": 1,
+            "prompt": "Circle one vascular bundle on Figure 5.1.",
+            "markScheme": [
+              "Correct bundle identified."
+            ],
+            "guidance": [
+              "Use the supplied leaf section."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig5-1.png",
+                "label": "fig5-1",
+                "alt": "Cross-section of an aquatic leaf.",
+                "caption": "fig5-1 · 0610/42/F/M/25, printed page 14. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              6,
+              8
+            ]
+          },
+          {
+            "id": "fm25-42-5(a)(ii)",
+            "label": "5(a)(ii)",
+            "marks": 1,
+            "prompt": "Label the palisade mesophyll tissue X.",
+            "markScheme": [
+              "Correct tissue label."
+            ],
+            "guidance": [
+              "Palisade cells lie below the upper epidermis."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": [],
+            "chapterIds": [
+              6
+            ]
+          },
+          {
+            "id": "fm25-42-5(a)(iii)",
+            "label": "5(a)(iii)",
+            "marks": 1,
+            "prompt": "Name the cell structure where photosynthesis occurs.",
+            "markScheme": [
+              "Chloroplast."
+            ],
+            "guidance": [
+              "Chlorophyll is found in chloroplasts."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": [],
+            "chapterIds": [
+              6
+            ]
+          },
+          {
+            "id": "fm25-42-5(a)(iv)",
+            "label": "5(a)(iv)",
+            "marks": 4,
+            "prompt": "Describe functions of tissues in a leaf vascular bundle.",
+            "markScheme": [
+              "Xylem transports water/mineral ions and supports; phloem translocates sucrose/assimilates."
+            ],
+            "guidance": [
+              "Cover both tissues and their functions."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": [],
+            "chapterIds": [
+              8
+            ]
+          },
+          {
+            "id": "fm25-42-5(b)(i)",
+            "label": "5(b)(i)",
+            "marks": 1,
+            "prompt": "State the term for plants adapted to live in water.",
+            "markScheme": [
+              "Hydrophytes."
+            ],
+            "guidance": [
+              "Use the ecological term."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 11,
+            "images": [],
+            "chapterIds": [
+              6
+            ]
+          },
+          {
+            "id": "fm25-42-5(b)(ii)",
+            "label": "5(b)(ii)",
+            "marks": 2,
+            "prompt": "Identify feature T and explain how it helps the leaf float.",
+            "markScheme": [
+              "Large air spaces/aerenchyma; reduce density/provide buoyancy."
+            ],
+            "guidance": [
+              "Link structure to floating."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 11,
+            "images": [],
+            "chapterIds": [
+              6
+            ]
+          },
+          {
+            "id": "fm25-42-5(b)(iii)",
+            "label": "5(b)(iii)",
+            "marks": 2,
+            "prompt": "Explain one other adaptation of aquatic plants.",
+            "markScheme": [
+              "Stomata on upper surface; thin waxy cuticle; flexible leaves; reduced roots, with a linked advantage."
+            ],
+            "guidance": [
+              "Give a feature and its benefit."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 11,
+            "images": [],
+            "chapterIds": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Microplastics and marine food webs",
+        "chapterIds": [
+          18,
+          19
+        ],
+        "context": "",
+        "parts": [
+          {
+            "id": "fm25-42-6(a)(i)",
+            "label": "6(a)(i)",
+            "marks": 2,
+            "prompt": "Suggest why the 2000–2020 microplastic values are estimates.",
+            "markScheme": [
+              "Direct measurements are incomplete/unavailable; data are modelled or reconstructed from limited samples."
+            ],
+            "guidance": [
+              "Explain why those historical values are not exact."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig6-1.png",
+                "label": "fig6-1",
+                "alt": "Microplastics mass graph.",
+                "caption": "fig6-1 · 0610/42/F/M/25, printed page 16. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              19
+            ]
+          },
+          {
+            "id": "fm25-42-6(a)(ii)",
+            "label": "6(a)(ii)",
+            "marks": 2,
+            "prompt": "Calculate the predicted percentage increase in ocean microplastics between 2000 and 2040.",
+            "markScheme": [
+              "(2040 value − 2000 value) ÷ 2000 value ×100."
+            ],
+            "guidance": [
+              "Read values from Figure 6.1 and show working."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 11,
+            "images": [],
+            "chapterIds": [
+              19
+            ]
+          },
+          {
+            "id": "fm25-42-6(b)(i)",
+            "label": "6(b)(i)",
+            "marks": 2,
+            "prompt": "Define producer.",
+            "markScheme": [
+              "Organism that makes organic food from inorganic substances, usually by photosynthesis."
+            ],
+            "guidance": [
+              "Include making food and energy source."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 12,
+            "images": [],
+            "chapterIds": [
+              18
+            ]
+          },
+          {
+            "id": "fm25-42-6(b)(ii)",
+            "label": "6(b)(ii)",
+            "marks": 2,
+            "prompt": "Suggest how microplastics reach shearwater birds.",
+            "markScheme": [
+              "Phytoplankton absorb them; fish eat phytoplankton; birds eat fish, so microplastics pass through the food chain."
+            ],
+            "guidance": [
+              "Trace the chain from producer to bird."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 12,
+            "images": [
+              {
+                "src": "images/paper4-fm25-42-fig6-2.png",
+                "label": "fig6-2",
+                "alt": "Shearwater bird diagram.",
+                "caption": "fig6-2 · 0610/42/F/M/25, printed page 17. © UCLES 25. Original source figure crop; open image for full size.",
+                "collapsed": false
+              }
+            ],
+            "chapterIds": [
+              18,
+              19
+            ]
+          },
+          {
+            "id": "fm25-42-6(b)(iii)",
+            "label": "6(b)(iii)",
+            "marks": 3,
+            "prompt": "Describe three ways to conserve the shearwater population.",
+            "markScheme": [
+              "Protect habitat/nesting sites; control predators or pollution; regulate fishing; captive breeding or legal protection."
+            ],
+            "guidance": [
+              "Give three distinct conservation measures."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 12,
+            "images": [],
+            "chapterIds": [
+              19
+            ]
+          },
+          {
+            "id": "fm25-42-6(b)(iv)",
+            "label": "6(b)(iv)",
+            "marks": 3,
+            "prompt": "Explain risks if population size decreases.",
+            "markScheme": [
+              "Small gene pool/inbreeding; reduced genetic variation; less ability to adapt; greater extinction risk."
+            ],
+            "guidance": [
+              "Link small population to genetic and survival risks."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 13,
+            "images": [],
+            "chapterIds": [
+              17,
+              19
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-fm23-42",
+    "code": "0610/42/F/M/23",
+    "session": "February/March 2023",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_42.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Question 1 — biological systems and data",
+        "chapterIds": [
+          1,
+          2
+        ],
+        "context": "Original 0610/42/F/M/23 Paper 4 question 1; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "fm23-42-1-whole",
+            "label": "1 (all parts)",
+            "marks": 13,
+            "prompt": "2 0610/42/F/M/23 1 (a) Fig. 1.1 is a simplified diagram of the circulatory system in humans. other organs F A C B D E Y Fig. 1.1 (i) State the letter from Fig. 1.1 that represents the blood vessel that contains blood with the highest concentration of oxygen. ..................................................................................................................................... [1] (ii) State the letter from Fig. 1.1 that represents the hepatic portal vein. ..................................................................................................................................... [1] (iii) State all the letters from Fig. 1.1 that represent arteries. ..................................................................................................................................... [1] 3 0610/42/F/M/23 [Turn over (iv) Explain the importance of the part labelled Y in Fig. 1.1. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] (v) State the evidence from Fig. 1.1 that the diagram shows a double circulation system. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] 4 0610/42/F/M/23 (b) Fig. 1.2 shows the pressure of blood flowing through different blood vessels as it travels around the body. (Venules are narrow vessels that connect capillaries to veins.) 0 2 4 6 8 10 12 14 16 18 arteries capillaries venules veins X blood pressure / kPa type of blood vessel Fig. 1.2 (i) Blood vessels X in Fig. 1.2 supply blood to skin-surface capillaries and have a role in maintaining a constant internal temperature. State the name of the blood vessels that are represented by the letter X in Fig. 1.2. ..................................................................................................................................... [1] (ii) Explain reasons for the changes in pressure seen in the arteries in Fig. 1.2. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] 5 0610/42/F/M/23 [Turn over (iii) Using the information in Fig. 1.2, explain the structural adaptations of arteries and veins. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ...............................................................................................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED February/March 2023 © UCLES 2023 Page 5 of 10 Question Answer Marks Guidance 1(a)(i) B ; 1 1(a)(ii) C ; 1 1(a)(iii) A D E ; 1 A in any order 1(a)(iv) separates the left side and the right side of the heart / separates right atria and ventricle from the left atria and ventricle ; keep deoxygenated blood and oxygenated blood separate ; 2 1(a)(v) blood flows through the heart twice in one circuit (of the body) ; there are two separate blood circuits / pulmonary circuit and systemic circuit / described ; 2 1(b)(i) arterioles ; 1 1(b)(ii) any two from: (change in pressure) caused by contraction of muscles (of the, heart / ventricle) ; pressure increases when the, heart / ventricles, contract / pumps ; pressure decreases when the, heart / ventricles, relax ; pressure decreases as you move further from the heart / AW ; AVP ; 2 1(b)(iii) any four from: arteries: 1 thick / muscular, wall to withstand the high blood pressure ; 2 wall contains elastic tissue to stretch and recoil ; 3 (relatively) narrow / small, lumen maintains (high) blood pressure ; veins: 4 (relatively) large / wide, lumen to provide less resistance for blood flow / AW (at low pressure) ; 5 large lumen to carry larger volume of blood ; 6 valves to prevent backflow (caused by low pressure) ; 4"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Question 2 — cells and transport",
+        "chapterIds": [
+          1,
+          2
+        ],
+        "context": "Original 0610/42/F/M/23 Paper 4 question 2; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "fm23-42-2-whole",
+            "label": "2 (all parts)",
+            "marks": 14,
+            "prompt": "6 0610/42/F/M/23 2 A student investigated the digestion of starch. Fig. 2.1 shows the apparatus she used. starch solution distilled water dialysis tubing dialysis tubing starch solution + amylase distilled water test-tube A test-tube B Fig. 2.1 Dialysis tubing is used to represent a cell membrane. The dialysis tubing material allows small molecules to move across it, but not larger molecules. Test-tubes A and B were set up as shown in Fig. 2.1 and placed in a water-bath at 37 °C for 30 minutes. The liquid outside the dialysis tubing in test-tubes A and B was tested with Benedict’s solution at 0 minutes and after 30 minutes. Table 2.1 shows the results. Table 2.1 test-tube colour with Benedict’s solution at 0 minutes colour with Benedict’s solution at 30 minutes A blue blue B blue red 7 0610/42/F/M/23 [Turn over (a) Using the information in Fig. 2.1 and Table 2.1, explain the reasons for the difference in the results for test-tubes A and B in Table 2.1. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [6] 8 0610/42/F/M/23 (b) Complete Table 2.2 by writing in the names of the missing enzymes, substrates and products. Table 2.2 enzyme substrate product or products pepsin fatty acids and glycerol trypsin glucose [4] (c) State the name of the structures that increase the surface area for absorption in the small intestine. ............................................................................................................................................. [1] [Total: 11]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED February/March 2023 © UCLES 2023 Page 6 of 10 Question Answer Marks Guidance 2(a) 1 Benedict’s solution in A, remains blue / no colour change / negative result, as there is no, maltose / breakdown of starch ; 2 Benedict’s solution in B, turns red / changes colour / positive result, in the presence of maltose ; 3 amylase breaks down starch ; 4 into maltose ; 5 (maltose) is a small / soluble, molecule ; 6 maltose is able to pass through the dialysis tubing ; 7 by diffusion ; 8 from an area of high concentration to low concentration / down a concentration gradient ; 6 2(b) pepsin protein amino acids / peptides lipase fats / oils / lipids fatty acid and glycerol trypsin protein amino acids / peptides maltase maltose glucose ;;;; 4 one mark for each correct row 2(c) villi / microvilli ; 1 Question Answer Marks Guidance 3(a)(i) flowering plants ; dicotyledons ; 2 I flowers A dicots"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Question 3 — coordination and response",
+        "chapterIds": [
+          12,
+          18
+        ],
+        "context": "Original 0610/42/F/M/23 Paper 4 question 3; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "fm23-42-3-whole",
+            "label": "3 (all parts)",
+            "marks": 14,
+            "prompt": "9 0610/42/F/M/23 [Turn over 3 (a) Fig. 3.1 shows part of a classification diagram for plants. (i) Complete Fig. 3.1. ...........…………………............. plants ...........…………………............. ferns monocotyledons Fig. 3.1 [2] (ii) Describe two identifying features of monocotyledons. 1 ........................................................................................................................................ 2 ........................................................................................................................................ [2] 10 0610/42/F/M/23 (b) Fig. 3.2 shows the life cycle of a fern. The life cycle of a fern has some similarities and some differences compared with the life cycles of other plants. The letters represent processes that occur during the life cycle. The haploid stages of the life cycle are represented by (n). The diploid stages of the life cycle are represented by (2n). adult sporophyte (2n) spores (n) zygote (2n) gametes (n) adult gametophyte (n) A B C C D not to scale Fig. 3.2 (i) The adult sporophyte has 1200 chromosomes in its body cells. State the number of chromosomes in the body cells of the gametophyte. ..................................................................................................................................... [1] (ii) Identify and describe process A in Fig. 3.2. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [3] (iii) State the name of process D in Fig. 3.2. ..................................................................................................................................... [1] 11 0610/42/F/M/23 [Turn over (c) Fig. 3.3 shows the parts of two flowers from two different plants of the same species. Fig. 3.3 (i) Describe what is meant by the term species. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] (ii) Annotate Fig. 3.3 to show the mechanism of cross-pollination by: • labelling the structures involved • drawing an arrow to show the pathway of pollen. [3] (iii) Draw an X on Fig. 3.3 to show where fertilisation occurs. [1] (iv) Explain the disadvantages of cross-pollination compared with self-pollination. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... .......................................................................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED February/March 2023 © UCLES 2023 Page 6 of 10 Question Answer Marks Guidance 2(a) 1 Benedict’s solution in A, remains blue / no colour change / negative result, as there is no, maltose / breakdown of starch ; 2 Benedict’s solution in B, turns red / changes colour / positive result, in the presence of maltose ; 3 amylase breaks down starch ; 4 into maltose ; 5 (maltose) is a small / soluble, molecule ; 6 maltose is able to pass through the dialysis tubing ; 7 by diffusion ; 8 from an area of high concentration to low concentration / down a concentration gradient ; 6 2(b) pepsin protein amino acids / peptides lipase fats / oils / lipids fatty acid and glycerol trypsin protein amino acids / peptides maltase maltose glucose ;;;; 4 one mark for each correct row 2(c) villi / microvilli ; 1 Question Answer Marks Guidance 3(a)(i) flowering plants ; dicotyledons ; 2 I flowers A dicots"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 9,
+            "markSchemePage": 6,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Question 4 — ecology and human influence",
+        "chapterIds": [
+          12,
+          18
+        ],
+        "context": "Original 0610/42/F/M/23 Paper 4 question 4; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "fm23-42-4-whole",
+            "label": "4 (all parts)",
+            "marks": 13,
+            "prompt": "12 0610/42/F/M/23 4 (a) Fig. 4.1 is a photograph of a tree that has been girdled. Girdling involves removing a complete circle of bark and phloem from around the tree. Fig. 4.1 (i) Explain why the area above the girdle in Fig. 4.1 will become swollen. Use the terms source and sink in your answer. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [4] 13 0610/42/F/M/23 [Turn over (ii) Explain why the leaves in girdled trees are still able to receive mineral ions from the roots. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] (b) Explain why glucose made during photosynthesis is required for the absorption of mineral ions by the roots. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [3] (c) State the balanced symbol equation for photosynthesis. ............................................................................................................................................. [2] [Total: 11]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED February/March 2023 © UCLES 2023 Page 8 of 10 Question Answer Marks Guidance 4(a)(i) any four from: 1 ref to translocation ; 2 carbohydrates / glucose / sugars / amino acids, made in the leaves OR ref to photosynthesis in leaves ; 3 glucose / carbohydrates, converted to sucrose ; 4 leaves act as a source and roots act as a sink ; 5 phloem transports sucrose / amino acids ; 6 sucrose / (named) sugars, collect above the girdle ; 4 4(a)(ii) xylem is still intact / idea that xylem is further inside the trunk ; mineral ions transported by xylem ; 2 4(b) any three from: idea that glucose required, for (aerobic) respiration / to release energy / for ATP production ; ref. to active transport ; to transport mineral ions, from low to high concentration / against their concentration gradient ; 3 4(c) 6CO2 + 6H2O → C6H12O6 + 6O2 ;; 2 Question Answer Marks Guidance 5(a) contains (a group of) receptor cells ; that, detect / respond, to, light / (specific) stimuli ; 2 5(b) brain ; spinal cord ; 2 A in either order 5(c)(i) blind spot labelled ; 1"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 8,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Question 5 — genetics and variation",
+        "chapterIds": [
+          16,
+          20
+        ],
+        "context": "Original 0610/42/F/M/23 Paper 4 question 5; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "fm23-42-5-whole",
+            "label": "5 (all parts)",
+            "marks": 13,
+            "prompt": "14 0610/42/F/M/23 5 The eye is a sense organ that is part of the nervous system. (a) Explain why the eye can be described as a sense organ. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [2] (b) State the two parts of the central nervous system. 1 ................................................................................................................................................ 2 ................................................................................................................................................ [2] (c) Fig. 5.1 is a diagram of a section through the human eye. A B C G H D E F Fig. 5.1 (i) Draw an X on Fig. 5.1 to identify the blind spot. [1] 15 0610/42/F/M/23 [Turn over (ii) Table 5.1 shows some of the parts labelled in Fig. 5.1, their names and their functions. Complete Table 5.1. Table 5.1 name of the part letter in Fig. 5.1 function H transmits impulses to the central nervous system cornea [3] (d) State the names of the two effectors that contract and relax during the pupil reflex. ................................................................... and ................................................................... [1] (e) Explain why a person is unable to focus on distant objects if the suspensory ligaments become permanently overstretched. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [3] [Total: 12]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED February/March 2023 © UCLES 2023 Page 8 of 10 Question Answer Marks Guidance 4(a)(i) any four from: 1 ref to translocation ; 2 carbohydrates / glucose / sugars / amino acids, made in the leaves OR ref to photosynthesis in leaves ; 3 glucose / carbohydrates, converted to sucrose ; 4 leaves act as a source and roots act as a sink ; 5 phloem transports sucrose / amino acids ; 6 sucrose / (named) sugars, collect above the girdle ; 4 4(a)(ii) xylem is still intact / idea that xylem is further inside the trunk ; mineral ions transported by xylem ; 2 4(b) any three from: idea that glucose required, for (aerobic) respiration / to release energy / for ATP production ; ref. to active transport ; to transport mineral ions, from low to high concentration / against their concentration gradient ; 3 4(c) 6CO2 + 6H2O → C6H12O6 + 6O2 ;; 2 Question Answer Marks Guidance 5(a) contains (a group of) receptor cells ; that, detect / respond, to, light / (specific) stimuli ; 2 5(b) brain ; spinal cord ; 2 A in either order 5(c)(i) blind spot labelled ; 1"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 8,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Question 6 — biotechnology and practical biology",
+        "chapterIds": [
+          16,
+          20
+        ],
+        "context": "Original 0610/42/F/M/23 Paper 4 question 6; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "fm23-42-6-whole",
+            "label": "6 (all parts)",
+            "marks": 13,
+            "prompt": "16 0610/42/F/M/23 6 Golden rice is a type of rice that has been genetically modified to contain a nutrient called beta-carotene. Fig. 6.1 shows the genetic modification process used to produce golden rice. bacterial cell plant DNA tissue culture A B C rice plants with the ability to produce beta-carotene are grown rice plant cells infected with the genetically modified bacteria not to scale Fig. 6.1 17 0610/42/F/M/23 [Turn over (a) Using the information in Fig. 6.1, complete the sentences to describe how rice is genetically modified to contain beta-carotene. The part labelled A in the bacterial cell is a ................................................... . Part A is extracted and cut using a .................................................. enzyme forming ..................................................... ends. The part labelled B is the .................................................. that codes for the production of beta-carotene. The enzyme used to cut part A is also used to cut part B from the plant DNA. Part B is inserted into the part labelled A using the enzyme .......................................... . This forms the part labelled C, which is called a ........................................................... . Part C is put into a bacterium. The bacterium is taken up by rice plant cells, giving them the ability to produce beta-carotene. Tissue culture is a form of .............................................................. reproduction that is used to produce many identical rice plants producing beta-carotene for commercial use. [7] (b) Apart from structural features, state two reasons why bacteria are useful for genetic modification. 1 ................................................................................................................................................ 2 ................................................................................................................................................ [2] 18 0610/42/F/M/23 (c) Discuss the disadvantages of genetically modifying rice plants to produce beta-carotene. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [3] (d) Beta-carotene is required to produce vitamin A, which is essential for eye function. State the nutrient required to prevent: scurvy ....................................................................................................................................... rickets. ...................................................................................................................................... [2] [Total: 14]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED February/March 2023 © UCLES 2023 Page 9 of 10 Question Answer Marks Guidance 5(c)(ii) retina H contains, receptor (cells) / rods and cones optic nerve G transmits impulses to the central nervous system cornea D refracts light / allows light to enter the eye ;;; 3 one mark for each correct row 5(d) circular muscle and radial muscle ; 1 A in either order 5(e) any three from: ciliary muscles relax ; suspensory ligaments can no longer become taut ; lens, is not stretched / remains wide ; angle of refraction remains unchanged / AW ; 3 Question Answer Marks Guidance 6(a) plasmid ; restriction ; sticky ; gene ; (DNA) ligase ; recombinant (plasmid) ; asexual ; 7 6(b) any two from: reproduce rapidly ; no ethical / welfare, issues ; ability to make complex molecules ; easy to maintain or store / don’t take up too much space ; idea that share a genetic code with other (named) organisms ; 2"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 9,
+            "images": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-mj23-42",
+    "code": "0610/42/M/J/23",
+    "session": "May/June 2023",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_42.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Question 1 — biological systems and data",
+        "chapterIds": [
+          1,
+          2
+        ],
+        "context": "Original 0610/42/M/J/23 Paper 4 question 1; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "mj23-42-1-whole",
+            "label": "1 (all parts)",
+            "marks": 13,
+            "prompt": "2 0610/42/M/J/23 1 Fig. 1.1 is a diagram of part of a cross‑section of a leaf. layer A layer B layer C stomata Fig. 1.1 (a) Explain why a leaf is considered to be an organ. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [2] 3 0610/42/M/J/23 [Turn over (b) Explain how layer B and layer C in Fig. 1.1 are adapted for their functions. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [6] 4 0610/42/M/J/23 (c) A student placed a plant in a very hot room for 12 hours. There was a bright light in the room and the plant was not given any water during the 12‑hour period. Fig. 1.2 shows a series of sketches that the student made of the stomata during the investigation. time / hours 1 2 3 4 5 6 7 8 9 10 11 12 stomata D Fig. 1.2 (i) Identify the cell labelled D on Fig. 1.2. ..................................................................................................................................... [1] (ii) State the main function of the stomata. ..................................................................................................................................... [1] (iii) State the advantage to the plant of the change to the stomata shown in Fig. 1.2. ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [1] (d) The student increased the humidity in the room and repeated the investigation. Predict and explain the effect of high humidity on the stomata. ................................................................................................................................................... ....................................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED May/June 2023 © UCLES 2023 Page 5 of 12 Question Answer Marks Guidance 1(a) it is made of (named) tissues (in a leaf) ; (tissues), working together / for a specific (named) function(s) ; 2 1(b) ref to photosynthesis ; B is the palisade (mesophyll / tissue / layer / cells) and C contains spongy (mesophyll / tissue / layer / cells) / vascular bundles / xylem / phloem ; any three from: layer B cells are, tightly / vertically, packed or columnar or few cross walls ; (cells / layer) positioned (immediately) below, layer A / the upper epidermis ; to (maximise) light (energy) reaching, cells / chloroplasts / layer ; ref to many chloroplasts / lots of chlorophyll ; (large) vacuole keeps the chloroplasts towards the sides of cells ; any three from: layer C cells are loosely packed / layer contains (interconnecting) air spaces (between cells) ; (mesophyll / air spaces) to allow, gas exchange / diffusion of (named) gases ; (mesophyll / air spaces) to allow evaporation (of water) from cell surfaces (into air spaces) ; (xylem) has, thick / lignified / waterproofed / pitted, cell wall ; (xylem) (long) continuous tube / no cytoplasm / hollow or no end / cross, walls ; (xylem) to allow transport of, water / mineral ions ; (phloem) to allow, translocation / transport of, sucrose / sugar / amino acids ; 6 MP1 A transpiration 1(c)(i) guard (cell) ; 1 1(c)(ii) gas exchange (described) / (regulation of) transpiration / AW ; 1"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Question 2 — cells and transport",
+        "chapterIds": [
+          1,
+          2
+        ],
+        "context": "Original 0610/42/M/J/23 Paper 4 question 2; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "mj23-42-2-whole",
+            "label": "2 (all parts)",
+            "marks": 14,
+            "prompt": "6 0610/42/M/J/23 2 Fig. 2.1 is a diagram of part of a DNA molecule. Fig. 2.1 (a) Draw a circle on Fig. 2.1 to identify one pair of bases. [1] (b) The percentage of T bases in the DNA of a species is 29%. Calculate the percentage of bases that would be base G in the DNA of this species. Space for working. G ......................................................% [1] 7 0610/42/M/J/23 [Turn over (c) (i) State the name given to a length of DNA that codes for a protein. ..................................................................................................................................... [1] (ii) Explain how proteins are made by a cell. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [5] (iii) DNA controls cell function by controlling the production of proteins. State two types of cell membrane proteins. 1 ........................................................................................................................................ 2 ........................................................................................................................................ [2] [Total: 10]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED May/June 2023 © UCLES 2023 Page 6 of 12 Question Answer Marks Guidance 1(c)(iii) reduce water loss (through transpiration) ; ref to preventing wilting ; 1 1(d) any three from: stomata will take longer to close / reduces (stomatal) closure / reduces (stomatal) response ; reduced, water vapour / concentration / diffusion, gradient (between the air spaces and the outside) ; so the (guard) cells do not lose water (as, quickly / much as the first experiment) ; the (guard) cells, stay / become, turgid or (guard) cells take longer to become flaccid ; 3 Question Answer Marks Guidance 2(a) circle one pair of the inward pointing horizontal sections opposite each other ; 1 2(b) 21(%) ; 1 2(c)(i) gene ; 1 2(c)(ii) any five from: ribosomes make, proteins / polypeptides ; mRNA is copied from, gene / DNA ; DNA stays in the nucleus / mRNA is made in nucleus / mRNA leaves nucleus / mRNA moves to cytoplasm ; mRNA passes through ribosome / AW ; ribosome, assembles amino acids / translates mRNA (into a protein) / AW ; (protein synthesis) uses energy ; order of amino acids determined by base sequence of, mRNA / DNA / gene ; 5"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Question 3 — coordination and response",
+        "chapterIds": [
+          12,
+          18
+        ],
+        "context": "Original 0610/42/M/J/23 Paper 4 question 3; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "mj23-42-3-whole",
+            "label": "3 (all parts)",
+            "marks": 14,
+            "prompt": "8 0610/42/M/J/23 3 (a) Antibiotic resistance is an increasing problem worldwide. Erythromycin is an antibiotic. Fig. 3.1 shows the daily doses of erythromycin per 1000 people over a 13‑year period. The number of bacterial infections resistant to erythromycin per 1000 people is also shown. 0.0 0.5 1.0 1.5 2.0 2.5 3.0 0 20 40 60 80 100 120 140 160 180 200 daily doses of erythromycin per 1000 people daily doses of erythromycin per 1000 people number of bacterial infections resistant to erythromycin per 1000 people number of bacterial infections resistant to erythromycin per 1000 people 1983 1985 1987 1989 year Key 1991 1993 1995 Fig. 3.1 (i) Calculate the percentage change in the number of bacterial infections resistant to erythromycin per 1000 people between 1993 and 1995. Give your answer to two significant figures. Space for working. .............................................................% [3] 9 0610/42/M/J/23 [Turn over (ii) Describe the data shown in Fig. 3.1. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [3] (iii) Suggest reasons for the change in the number of bacterial infections resistant to erythromycin from 1993 to 1995 shown in Fig. 3.1. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] (iv) Explain how bacteria become resistant to antibiotics. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [5] 10 0610/42/M/J/23 (b) (i) Bacteria are prokaryotes. State two features of all prokaryotes. 1 .............",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED May/June 2023 © UCLES 2023 Page 7 of 12 Question Answer Marks Guidance 2(c)(iii) any two from: carriers ; receptor(s) (proteins) ; maltase / enzyme ; AVP ; 2 Question Answer Marks Guidance 3(a)(i) correct readings from graph ; –44 (%) ;; 3 MP1 correct readings from graph (180 and 100) MP2 correct answer to any number of significant figures i.e. -44.4 recurring MP3 correct rounding to two significant figures ecf from previous step 3(a)(ii) any three from: daily doses / use (of erythromycin), peak, 1989 / at 2.8 doses per 1000 people ; (bacterial) infections (resistant to erythromycin) peak, in 1993 / at 180 bacterial infections per 1000 people ; no record of resistant infections, until 1991 / from 1983 to 1989 / first 6 years ; delay (of 4 years) between peak of doses and peak of (resistant) infections ; 3"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 7,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Question 4 — ecology and human influence",
+        "chapterIds": [
+          12,
+          18
+        ],
+        "context": "Original 0610/42/M/J/23 Paper 4 question 4; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "mj23-42-4-whole",
+            "label": "4 (all parts)",
+            "marks": 13,
+            "prompt": "12 0610/42/M/J/23 4 (a) A student recorded the information about an aquatic habitat. Fig. 4.1 shows the student’s notes. Aquatic plants provide food for freshwater shrimps and midges. Mayflies also feed on aquatic plants. The mayflies provide food for salmon. Stoneflies feed on midges and are eaten by salmon. Salmon also eat freshwater shrimps. Herons feed on salmon. Fig. 4.1 (i) Construct a food web to show the feeding relationships described in Fig. 4.1. Do not draw the organisms. [4] 13 0610/42/M/J/23 [Turn over (ii) Complete Table 4.1 using the information in Fig. 4.1 by identifying the names of the missing trophic levels and one organism at each different trophic level. Table 4.1 name of the trophic level organism in Fig. 4.1 producer aquatic plants primary consumer secondary consumer [3] (iii) Outline how the energy in the primary consumers in this aquatic food web is used to produce biomass in the secondary consumers. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [3] (iv) Humans also eat salmon. Predict the impact on the feeding relationships shown in Fig. 4.1 of overharvesting of salmon. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [3] 14 0610/42/M/J/23 (b) Describe what is meant by the term decomposer. ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [1] (c) Animals such as salmon can be farmed for meat. Explain why it is more energy efficient for humans to eat crop plants than to eat livestock that have been fed on crop plants. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ....................................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED May/June 2023 © UCLES 2023 Page 9 of 12 Question Answer Marks Guidance 4(a)(i) aquatic plants  midges  stoneflies  salmon  herons ; aquatic plants  mayflies  salmon  herons ; aquatic plants  freshwater shrimps  salmon  herons ; all arrows drawn correct way from food to feeder and no additional wrong links and drawn as a food web ; 4 4(a)(ii) name of trophic level organism in Fig. 4.1 producer aquatic plants primary consumer mayflies / midges / (freshwater) shrimps and secondary consumer salmon / stoneflies ; tertiary consumer and salmon / herons ; quaternary consumer and herons ; 3 MP1 one correct organism in primary and one correct organism in secondary consumer rows MP2 tertiary consumer and one correct tertiary consumer organism MP3 quaternary consumer and one correct quaternary consumer organism 4(a)(iii) any three from: primary consumers (tissues) contain chemical energy ; energy is transferred to, secondary consumers / predator (from primary consumers / prey, that are eaten) ; ora (named) food particles (of primary consumer) are digested (to make energy / glucose, available for respiration) ; energy (released) is used for, growth / to make, more / new / larger, cells / mitosis ; energy is used for, protein synthesis / reproduction / assimilation / storage as fat / storage as glycogen ; 3"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 9,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Question 5 — genetics and variation",
+        "chapterIds": [
+          16,
+          20
+        ],
+        "context": "Original 0610/42/M/J/23 Paper 4 question 5; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "mj23-42-5-whole",
+            "label": "5 (all parts)",
+            "marks": 13,
+            "prompt": "16 0610/42/M/J/23 5 Fig. 5.1 is a photomicrograph of a structure found in animal and plant cells. A Fig. 5.1 (a) State the name and function of the cell structure labelled A in Fig. 5.1. name ......................................................................................................................................... function ..................................................................................................................................... ................................................................................................................................................... [2] (b) State the two pieces of information needed to calculate the actual length of cell structure A in Fig. 5.1. 1 ................................................................................................................................................ 2 ................................................................................................................................................ [1] 17 0610/42/M/J/23 [Turn over (c) The actual length of cell structure A is 0.000 75 mm. Convert this value to micrometres (µm). ..................................................... µm [1] [Total: 4]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED May/June 2023 © UCLES 2023 Page 10 of 12 Question Answer Marks Guidance 4(a)(iv) any three from: fewer herons (as less, food / salmon) ; more, mayflies / stoneflies / (freshwater) shrimps (as less salmon to eat them) ; fewer midges (as more stoneflies) ; fewer / more, no change in, aquatic plants (as more, mayflies / freshwater shrimps / fewer midges, feeding on them) ; 3 4(b) (organism) that gets its energy, from dead / waste organic, material ; 1 4(c) any four from: as fewer trophic levels / plants are at a lower trophic level (than salmon / livestock) ; ora idea that energy transfer along food chain is inefficient ; (energy lost in) respiration / heat / (named) metabolic process / movement / muscle contraction ; ref to (more) material that is lost as, faeces / egested / inedible / not digestible (in longer food chains) ; (energy lost in) excretion / urine ; 4 Question Answer Marks Guidance 5(a) mitochondrion ; (aerobic) respiration ; 2 A release energy A cytoplasm for MP1 with correct function for MP2 i.e. allows / location of, (biochemical / metabolic) reactions / cell processes ecf MP2 from incorrect structure in MP1 5(b) length of the (cell structure), in image / picture / photomicrograph / diagram and magnification ; 1"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 10,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Question 6 — biotechnology and practical biology",
+        "chapterIds": [
+          16,
+          20
+        ],
+        "context": "Original 0610/42/M/J/23 Paper 4 question 6; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "mj23-42-6-whole",
+            "label": "6 (all parts)",
+            "marks": 13,
+            "prompt": "18 0610/42/M/J/23 6 (a) A student investigated plant growth responses in roots and shoots. They used this method: • Damp cotton wool was placed in two Petri dishes. • Three bean seedlings were attached to the cotton wool in each Petri dish. • Each seedling was orientated so that the roots pointed in a different direction in each Petri dish. • Petri dish 1 was kept on its side in a fixed position. • Petri dish 2 was kept on its side and rotated constantly. • Both Petri dishes were kept in the dark. • Both Petri dishes were kept in these conditions for two days. • After two days the seedlings were observed. Fig. 6.1 is a diagram of the apparatus. Petri dish 1 Petri dish 2 B C A E F D damp cotton wool motor to rotate Petri dish 2 support so that Petri dish 1 is in a fixed position bean seedling Fig. 6.1 Fig. 6.2 shows the seedlings after two days. E F D Petri dish 1 Petri dish 2 B C A Fig. 6.2 19 0610/42/M/J/23 [Turn over (i) Describe the pattern of growth of the bean roots and shoots in Petri dish 1 shown in Fig. 6.2. ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [1] (ii) State the name of the growth responses observed in the bean roots and shoots. ..................................................................................................................................... [1] (iii) Explain how auxin causes the difference in the pattern of growth shown by the shoots of seedlings B and E shown in Fig. 6.2. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [5] (b) Seeds require oxygen and water to germinate. (i) State one other environmental condition that affects germination. ..................................................................................................................................... [1] (ii) Suggest why oxygen and water are required for germination. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] [Total: 10] 20 0610/42/M/J/23 Permission to reproduce items where third‑party owned material protected by copyright is included has been soug",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED May/June 2023 © UCLES 2023 Page 11 of 12 Question Answer Marks Guidance 5(c) 0.75 (m) ; 1 A 7.5 x 10-1 Question Answer Marks Guidance 6(a)(i) either (all) roots have grown, downwards / with gravity (no matter which way they were facing at the start) or roots show positive, gravitropism / geotropism and either (all) shoots have grown, upwards / in opposite direction to gravity (no matter which way they were facing at the start) or shoots show negative, gravitropism / geotropism ; 1 6(a)(ii) gravitropism ; 1 6(a)(iii) any five from: (auxin) made in / released from, (shoot) tip ; (auxin) moves by diffusion ; (auxin) stimulates cell elongation ; in B / Petri dish 1: (auxin) has a higher concentration of auxin on the lower surface (of the shoot) ; ora (auxin stimulates cell) elongation more on lower side of the shoot ; ora shoot grows away from the pull of gravity / AW ; in E / Petri dish 2: (auxin is) equally distributed (in the shoot) ; (auxin stimulates cell) elongation equally on, both / all, sides of the shoot ; (shoots grow neither up or down / shoot grows straight) because the effect of gravity is, constantly changing / countered by rotating (the Petri dish) 5"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 11,
+            "images": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-on23-42",
+    "code": "0610/42/O/N/23",
+    "session": "October/November 2023",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_42.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Question 1 — biological systems and data",
+        "chapterIds": [
+          1,
+          2
+        ],
+        "context": "Original 0610/42/O/N/23 Paper 4 question 1; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "on23-42-1-whole",
+            "label": "1 (all parts)",
+            "marks": 13,
+            "prompt": "2 0610/42/O/N/23 1 (a) Red blood cells are specialised cells that transport oxygen. State the substance in red blood cells that combines with oxygen. ............................................................................................................................................. [1] (b) State the name of the component of blood that promotes blood clotting. ............................................................................................................................................. [1] (c) Some students investigated the effect of immersing red blood cells in different concentrations of salt solution. They measured the diameters of samples of red blood cells and calculated the mean. They then immersed each red blood cell sample in a different concentration of salt solution. After two minutes they measured and calculated the mean of the samples again. Table 1.1 shows the results. Table 1.1 percentage concentration of the salt solution mean initial diameter of the red blood cells / µm mean diameter of the red blood cells after two minutes / µm 0.4 7.5 cells burst 0.8 7.5 8.2 0.9 7.5 7.5 1.8 7.5 6.0 (i) Calculate the percentage increase in the mean diameter of red blood cells that were immersed in the 0.8% salt solution. Give your answer to two significant figures. Space for working. ............................................................ % [3] 3 0610/42/O/N/23 [Turn over (ii) Explain the results for the red blood cells that were immersed in the 1.8% salt solution. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [3] (iii) State why there was no change in the mean diameter of the red blood cells immersed in the 0.9% salt solution. ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [1] (d) State why red blood cells burst when immersed in pure water but plant cells do not. ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [1] (e) State two uses of water in a plant. 1 ................................................................................................................................................ 2 ................................................................................................................................................ [2] [Total: 12]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED October/November 2023 © UCLES 2023 Page 6 of 13 Question Answer Marks Guidance 1(a) haemoglobin ; 1 1(b) platelets ; 1 1(c)(i) 9.3 ;;; 3 MP1 selection of correct values from table MP2 correct calculation to any number of significant figures MP3 correct rounding to two significant figures 1(c)(ii) any three from: (salt) solution has a lower water potential than the (red blood) cells/ ora ; (diameter decreases because) water leaves the (red blood) cells by osmosis ; water travels, from higher water potential to lower water potential / down a water potential gradient ; across the, cell / partially permeable, membrane ; 3 1(c)(iii) any one from: water potential (of red blood cells) is the same (as the salt solution) / AW ; no, net / overall, movement of water (across membrane / in or out of cell) ; 1 1(d) (red blood cells) do not have a (rigid) cell wall / ora ; 1 1(e) any two from: transport (of ions / sucrose / AW) / translocation ; as a reactant / (used in) photosynthesis ; as a solvent / substances dissolve in it ; medium for, chemical / enzyme / metabolic, reactions ; support / (maintaining) turgidity (of cells) / (maintaining) turgor pressure / prevent wilting ; AVP ; 2 e.g. cooling / temperature regulation / germination / elongation of cells (in growth)"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 6,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Question 2 — cells and transport",
+        "chapterIds": [
+          1,
+          2
+        ],
+        "context": "Original 0610/42/O/N/23 Paper 4 question 2; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "on23-42-2-whole",
+            "label": "2 (all parts)",
+            "marks": 14,
+            "prompt": "4 0610/42/O/N/23 2 Fig. 2.1 is a photograph of some leaves of a water lily, which is a hydrophyte. The water lily has adaptive features that are found in many different hydrophytes. Fig. 2.1 (a) Describe what is meant by an adaptive feature. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [2] 5 0610/42/O/N/23 [Turn over (b) Fig. 2.2 is a photomicrograph of a cross-section of a part of a water lily leaf. B A C Fig. 2.2 (i) State the names of the parts labelled A, B and C in Fig. 2.2. A ........................................................................................................................................ B ........................................................................................................................................ C ........................................................................................................................................ [3] (ii) Explain how part C in Fig. 2.2 adapts the hydrophyte for its environment. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [3] 6 0610/42/O/N/23 (c) A scientist calculated the mean number of stomata per mm2 in the upper and lower epidermis in tomato plants and water lily plants. Tomato plants are a type of terrestrial plant. Table 2.1 shows the results. Table 2.1 mean number of stomata per mm2 plant in upper epidermis in lower epidermis tomato 10 129 water lily 475 0 (i) Compare and explain the differences in the mean number of stomata in a tomato plant and in a water lily plant. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... .................................................................................................................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED October/November 2023 © UCLES 2023 Page 7 of 13 Question Answer Marks Guidance 2(a) an inherited (structural) feature ; that helps an organism to, survive / reproduce (in its environment) ; 2 2(b)(i) A – palisade mesophyll ; B – spongy mesophyll ; C – air spaces ; 3 2(b)(ii) any three from: many (air spaces) / large (air spaces) ; reduces density (of the leaf) ; allowing it to float / be on water / be near surface of water ; (so) accessible, to light / carbon dioxide / gas exchange / AW, for photosynthesis ; 3 2(c)(i) total of five from: comparison - max three from: 1 tomato has more stomata on its lower epidermis than its upper epidermis ; 2 water lily has, stomata only on upper epidermis / no stomata on lower epidermis ; 3 water lily has more stomata on upper epidermis than tomato ; ORA 4 water lily has more stomata (per mm2) than tomato ; ORA 5 any use of comparative manipulated figures from table including unit (at least once in the answer) ; explanation: 6 (tomato has most stomata on lower epidermis) so not facing the sun ; 7 idea that tomato needs to reduce, water loss / transpiration / evaporation ; 8 water lily (floats on water so) only upper surface is exposed to air ; 9 (water lily has large number of stomata) as water does not need to be conserved ; 5 2(c)(ii) guard (cells) ; 1"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 7,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Question 3 — coordination and response",
+        "chapterIds": [
+          12,
+          18
+        ],
+        "context": "Original 0610/42/O/N/23 Paper 4 question 3; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "on23-42-3-whole",
+            "label": "3 (all parts)",
+            "marks": 14,
+            "prompt": "8 0610/42/O/N/23 3 Fig. 3.1 is a diagram of the junction between two neurones in a healthy person. Fig. 3.2 is a diagram of the junction between the same two neurones in a person who has Parkinson’s disease. This disease affects the nervous system. X neurotransmitter neurotransmitter receptor protein receptor protein Y Fig. 3.1 Fig. 3.2 (a) Identify the parts labelled X and Y in Fig. 3.2. X ............................................................................................................................................... Y ................................................................................................................................................ [2] (b) Parkinson’s disease affects neurones in the brain that are responsible for movement. Using the information in Fig. 3.1 and Fig. 3.2, suggest and explain the effect of Parkinson’s disease on a person’s movement. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [5] 9 0610/42/O/N/23 [Turn over (c) Describe two ways nervous control differs from hormonal control. 1 ................................................................................................................................................ ................................................................................................................................................... 2 ................................................................................................................................................ ................................................................................................................................................... [2] (d) (i) The shape of the receptor proteins shown in Fig. 3.1 and Fig. 3.2 is important for their function. Explain how the shape of the receptor proteins is determined. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] (ii) Cell membranes also contain protein carriers. Describe the role of protein carriers. ........................................................................................................................................... ........................................................................................................................................... ..........................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED October/November 2023 © UCLES 2023 Page 8 of 13 Question Answer Marks Guidance 3(a) X – vesicle (membrane) ; Y – synapse / synaptic gap ; 2 3(b) any five from: movement is, impaired / slower / non-existent ; slower reflexes / AW ; fewer vesicles ; fewer neurotransmitters in, vesicles / X ; fewer neurotransmitters, released (when an impulse arrives) ; fewer neurotransmitters diffuse across the, synapse / gap / cleft ; fewer neurotransmitters bind to receptor proteins ; fewer / no, impulses (in the, postsynaptic / second / next, neurone) ; AVP ; 5 3(c) any two from: more rapid ; short-lived effect ; localised / AW ; transmission of (electrical) impulses ; (transmission is through) neurones / nerve cells ; 2 A ora for hormonal control throughout, i.e.: slower (some may have) long-lasting effect widespread / AW hormones are chemicals transmission through the, blood / circulatory, system 3(d)(i) any two from: sequence of bases in, gene / DNA / mRNA, determines sequence of amino acids ; sequence of amino acids determines shape of receptor proteins ; 2 3(d)(ii) move / carry, (named) molecules / ions, across membrane(s) / into or out of cells ; by active transport / using energy from respiration ; movement against concentration gradient / from low to high concentration ; 2"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 8,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Question 4 — ecology and human influence",
+        "chapterIds": [
+          12,
+          18
+        ],
+        "context": "Original 0610/42/O/N/23 Paper 4 question 4; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "on23-42-4-whole",
+            "label": "4 (all parts)",
+            "marks": 13,
+            "prompt": "10 0610/42/O/N/23 4 A scientist investigated the effect of temperature on the rate of photosynthesis in one species of plant. Photosynthesis involves enzyme-controlled reactions. Discs were cut from a leaf and kept at different temperatures. The total surface area of the discs was kept the same for each temperature. The volume of oxygen that was produced by the leaf discs was measured and used to estimate the rate of photosynthesis. The results are shown in Fig. 4.1. 10 20 25 30 35 40 temperature / °C rate of photosynthesis / arbitrary units 45 50 55 15 20 25 30 35 40 Fig. 4.1 (a) Identify the optimum temperature for photosynthesis in Fig. 4.1. ..................................................... °C [1] 11 0610/42/O/N/23 [Turn over (b) Explain the results shown in Fig. 4.1. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [6] (c) Carbon dioxide was supplied in excess at each temperature during the investigation. Explain why. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [2] (d) Suggest why not all of the oxygen produced by the leaf is released. ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [1] 12 0610/42/O/N/23 (e) Describe the role of chlorophyll in photosynthesis. ................................................................................................................................................... ................................................................................................................................................... .....................................................................",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED October/November 2023 © UCLES 2023 Page 9 of 13 Question Answer Marks Guidance 4(a) 40 (°C) ; 1 4(b) any six from: before 40 °C 1 increasing temperature increases the kinetic energy (of reactants / molecules) ; 2 increasing the, frequency / rate, of (effective) collisions ; 3 more enzyme-substrate complexes are formed ; 4 releasing more, oxygen / glucose / products ; 5 temperature is the limiting factor ; at 40 °C 6 (optimum temperature) maximum number of, enzyme-substrate complexes / collisions; after 40 °C 7 increasing temperature changes the shape of active site(s) (of enzyme(s)) ; 8 ref. to denaturation ; 9 substrate, no longer complementary (to active sites) / can no longer fit into active sites ; 10 fewer / no, enzyme-substrate complexes are formed ; 11 fewer / no, products are released ; 12 AVP ; 6 e.g. stomata close (as high rate of transpiration) so no CO2 enters 4(c) any two from: carbon dioxide is a limiting factor / so that carbon dioxide is not a limiting factor / AW ; so that temperature is the only, variable / limiting factor ; to ensure that the effects are caused (only) by temperature ; 2 4(d) any one from: (some is) used, for (aerobic) respiration / to react with glucose ; some remains in air spaces ; 1"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 9,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Question 5 — genetics and variation",
+        "chapterIds": [
+          16,
+          20
+        ],
+        "context": "Original 0610/42/O/N/23 Paper 4 question 5; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "on23-42-5-whole",
+            "label": "5 (all parts)",
+            "marks": 13,
+            "prompt": "14 0610/42/O/N/23 5 (a) Describe two ways in which the circulatory system of a fish is different from the circulatory system of a mammal. 1 ................................................................................................................................................ ................................................................................................................................................... 2 ................................................................................................................................................ ................................................................................................................................................... [2] (b) Explain the advantages of a double circulatory system. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [3] (c) Fig. 5.1 shows part of the circulatory system of a mammal. hepatic artery A renal vein B C D E F X Fig. 5.1 15 0610/42/O/N/23 [Turn over (i) State the letter from Fig. 5.1 that identifies where these processes occur: absorption of the products of digestion into the blood ....................................................... excretion of carbon dioxide from the body ........................................................................ formation of urine .............................................................................................................. production of bile. . ............................................................................................................. [4] (ii) Identify the name of the blood vessel labelled X in Fig. 5.1. ..................................................................................................................................... [1] (d) Describe the role of the liver in excretion. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [4] [Total: 14]",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED October/November 2023 © UCLES 2023 Page 10 of 13 Question Answer Marks Guidance 4(e) any two from: absorbs / traps / captures, light ; transfers / converts, light energy into chemical energy ; for the synthesis of, glucose / carbohydrates ; 2 Question Answer Marks Guidance 5(a) any two from: single circulation / blood flows through the heart once on one circuit of the body ; ref. to, one atrium and one ventricle / two chambers in the heart ; no septum in the heart ; only deoxygenated blood / no separation of oxygenated and deoxygenated blood, in the heart ; blood is under less pressure ; 2 assume answer is about fish unless mammal stated A no separate systemic and pulmonary circuits if answered for mammals: MP1 double circulation / blood flows twice through the heart in one circuit of the body A systemic and pulmonary circuits MP2 two atria and two ventricles / four chambers MP3 heart has a septum MP4 oxygenated and deoxygenated are separated MP5 blood pressure is higher"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Question 6 — biotechnology and practical biology",
+        "chapterIds": [
+          16,
+          20
+        ],
+        "context": "Original 0610/42/O/N/23 Paper 4 question 6; the complete native prompt is shown below.",
+        "parts": [
+          {
+            "id": "on23-42-6-whole",
+            "label": "6 (all parts)",
+            "marks": 13,
+            "prompt": "16 0610/42/O/N/23 6 (a) State the names of two hormones released by the ovaries. 1 ................................................................................................................................................ 2 ................................................................................................................................................ [2] (b) During pregnancy, antibodies are acquired by the fetus from the mother. State the organ the antibodies cross to reach the fetus. ............................................................................................................................................. [1] (c) A baby was breastfed for six months. The concentration of antibodies in the baby’s blood obtained from breast milk and the concentration of antibodies made by the baby itself were measured. Fig. 6.1 shows the results. 0 0 20 40 60 80 100 1 2 3 4 5 6 age of the baby / months breastfeeding stopped concentration of antibodies in the baby’s blood / arbitrary units 7 8 9 10 11 12 Key: antibodies acquired by the baby from the mother antibodies produced by the baby Fig. 6.1 17 0610/42/O/N/23 [Turn over (i) Complete the sentences to describe the changes in antibody concentration in the baby. After birth the concentration of antibodies acquired from the mother decreases rapidly to 0 arbitrary units at ....................................... months. Antibodies start being produced by cells called ....................................... in the baby immediately after birth. The total concentration of antibodies in the baby from both sources is ....................................... arbitrary units at 4 months. The concentration of antibodies acquired from the mother and the concentration of antibodies produced by the baby are the same at ....................................... months. [4] (ii) Describe the benefits of breastfeeding a baby for the first six months of life. ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ........................................................................................................................................... ..................................................................................................................................... [2] (iii) State two ways, other than breastfeeding, that a baby can acquire immunity. 1 ........................................................................................................................................ ........................................................................................................................................... 2 ........................................................................................................................................ ........................................................................................................................................... [2] 18 0610/42/O/N/23 (d) Explain the importance of the shape of an antibody. ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ................................................................................................................................................... ............................................................................................................................................. [3] (e) Antibodies are proteins. State the chemical elements present in all proteins that are also found in ca",
+            "markScheme": [
+              "0610/42 Cambridge IGCSE – Mark Scheme PUBLISHED October/November 2023 © UCLES 2023 Page 11 of 13 Question Answer Marks Guidance 5(b) any three from: 1 prevents mixing of oxygenated and deoxygenated blood ; 2 blood able to flow at high pressure (to the body) ; 3 efficient / fast, supply of, blood / glucose / oxygen / nutrients ; 4 efficient / fast, removal of, waste / carbon dioxide / urea / lactic acid ; 5 allows efficient filtration in kidneys (for excretion) ; 6 to allow / maintain, a high, metabolic rate / rate of respiration ; 7 lower pressure, in pulmonary circuit / to lungs ; 8 to prevent damage to, delicate tissue / capillaries, in lungs ; 9 allows more time for gas exchange ; 10 AVP ; 3 e.g. larger diffusion gradient between capillaries and respiring tissues / allows large body size 5(c)(i) C ; A ; D ; B ; 4 5(c)(ii) hepatic portal vein ; 1 5(d) any four from: 1 deamination / removal of nitrogen-containing part of amino acids ; 2 removing excess amino acids (from blood regulating concentration of amino acids (in blood)) ; 3 forming urea ; 4 urea, released / diffuses, into blood (to travel to kidney) ; 5 breakdown / respiration / oxidation, of lactic acid ; 6&7 AVP ; 4 e.g. breakdown of, alcohol / hormones / drugs / toxins Question Answer Marks Guidance 6(a) oestrogen ; progesterone ; 2"
+            ],
+            "guidance": [
+              "Use the original question wording, show working and units where required, and compare your response with the published mark scheme."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 11,
+            "images": []
+          }
+        ]
+      }
+    ]
   }
 ];

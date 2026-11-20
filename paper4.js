@@ -50,7 +50,7 @@
   nav.replaceChildren(...buttons);
   const position=scope.indexOf(index);byId('theory-previous').disabled=position===0;byId('theory-next').textContent=position===scope.length-1?'Back to first question':'Next question';
  }
- function sourceFigure(image){const f=element('figure',undefined,'theory-original'),a=element('a'),img=element('img');a.href=image.src;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',`Open ${image.label||'figure'} at full size`);img.src=image.src;img.alt=image.alt;img.loading='lazy';a.append(img);f.append(a,element('figcaption',image.caption||'Original question figure. Open image for full size.'));return f;}
+ function sourceFigure(image){const f=element('figure',undefined,'theory-original'),a=element('a'),img=element('img');a.href=image.src;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',`Open ${image.label||'figure'} at full size`);img.src=image.src;img.alt=image.alt;img.loading='lazy';a.append(img);f.append(a,element('figcaption',image.caption||'Original question figure. Open image for full size.'));window.annotateImageFigure?.(f);return f;}
  function appendImages(parent,images){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),sourceFigure(image));parent.append(details);}else parent.append(sourceFigure(image));}}
  function render(){
   const q=paper.questions[index],sourcePaper=questionOwners.get(q);renderPaperDetails(sourcePaper);title.textContent=`Question ${q.number}${q.title?' — '+q.title:''}`;questionRoot.replaceChildren();

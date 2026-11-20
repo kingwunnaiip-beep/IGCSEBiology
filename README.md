@@ -1,21 +1,11 @@
-# IGCSE Biology 0610 Practice — 804 Paper 2 MCQs, 15 Paper 4 papers and Paper 6 practice
+# IGCSE Biology0610 — 854 Paper2 questions, Paper4 and Paper6 practice
 
-This release adds 50 Paper 2 questions (755–804) from February/March component 22, with seven questions from each year 2020–2025 and eight from 2026. Each retains its original A–D order, published mark-scheme key, paper code, original question number and question-paper/mark-scheme links.
+This release adds50 Paper2 MCQs805–854 from2020–2026. Each retains its original A–D ordering, published key, paper code, printed question number and QP/MS links. Question prose and selectable answer tables are native; source crops contain scientific figures only. Each new explanation has an illustrated SVG, a credited supporting image, reasoning for all four options and an exam tip.
 
-Questions use native prose and clickable answer-table rows, with figure-only source crops where needed. Every new explanation includes a subject illustration in SVG, a relevant credited online supporting image, reasoning for all four choices and an exam tip. The online images are included locally for offline use. Questions555–754 retain their previously reviewed illustrations and supporting images.
+Paper4 image panels now support Draw, Undo and Clear, matching the Paper2/Paper6 annotation controls. Annotations are temporary visual notes and do not change saved answers or marks. Existing Paper2 questions, Paper4/Paper6 data, filters and navigation are preserved.
 
-All earlier754 question objects and1581 image files are preserved. Chapter and paper filters, four-column navigation, text controls, saved answers and both Next question buttons continue to work. Paper 4 now has 18 papers, 518 assessable parts and 1,437 marks. Paper 6 includes 0610/61/M/J/26 with 3 questions and 40 marks.
+Install biology-quiz-854-update.zip over the current804 release: replace included files and merge images/. Retain earlier assets and uploads, then hard-refresh. A cumulative ZIP also includes preceding Paper4/Paper6 and annotation updates for older804 installations.
 
-Install biology-quiz-804-update.zip over the illustrated754 release: replace included files and merge images/; retain earlier assets and uploads. The cumulative biology-quiz-804-paper4-update.zip supports the504 baseline and includes intervening corrections and illustrated explanations. Hard-refresh after installation.
+See IMAGE-CREDITS.md for image provenance and source attribution.
 
-See QUESTION-DISPLAY-GUIDE.md and IMAGE-CREDITS.md for authoring rules and image provenance.
-
-Source mapping and published keys: `verified-past-paper-sources.json`.
-
-Paper 4 now includes the February/March 2024 and February/March 2025 42 variants, with official question-paper and mark-scheme links, native written-answer fields, source pages and mark-scheme guidance.
-
-Paper 6 practice includes the official 0610/61/M/J/26 May/June 2026 paper, with source figures, question-paper/mark-scheme links, mark-scheme guidance and saved written answers.
-
-Paper 4 also includes the February/March, May/June and October/November 2023 42 variants.
-
-Paper 2 and Paper 6 image panels now include an accessible drawing layer with Draw, Undo and Clear controls. Annotations are temporary visual notes and do not change saved answers.
+Whole-page annotation now replaces the per-image controls in all three practice sections. A movable icon expands into a single-column translucent toolbar with drawing, text, shapes, selection/resizing, erasing, laser, colour/width, undo/redo, clear and annotated PNG export. See ANNOTATION-GUIDE.md.

@@ -13146,14 +13146,14 @@
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Restriction enzymes cut DNA, so they open bacterial plasmids and isolate the required human gene.</li><li>DNA ligase joins the inserted DNA to plasmid DNA, producing a recombinant plasmid. The correct order is restriction, ligase, restriction.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"754\"><a href=\"images/online-bacterial-plasmids.png\" target=\"_blank\" rel=\"noopener\" aria-label=\"Open supporting image at full size\"><img src=\"images/online-bacterial-plasmids.png\" width=\"960\" height=\"450\" alt=\"Bacterial chromosome and separate circular plasmids.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Plasmids are circular bacterial DNA vectors. Restriction enzymes cut the plasmid and isolate the gene, while ligase joins the inserted gene to the plasmid. Image: Spaully on English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Plasmid_(english).svg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 2.5</a>. Image reused unchanged. <a href=\"images/online-bacterial-plasmids.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Ligase joins rather than cuts, while restriction enzymes do not perform the joining step.</td></tr><tr><th scope=\"row\">B</th><td>The gene-isolation enzyme is correct, but the first two enzyme roles are reversed.</td></tr><tr><th scope=\"row\">C</th><td>Restriction enzymes cut both DNA sources and ligase joins them.</td></tr><tr><th scope=\"row\">D</th><td>The first two roles are correct, but gene isolation requires a restriction enzyme rather than ligase.</td></tr></tbody></table><p><strong>Exam tip:</strong> Restriction enzymes cut; ligase links. Remember the action before matching each stage.</p><p><strong>Final answer: C — Cut plasmid: restriction; join: ligase; isolate gene: restriction</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_23.pdf\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/24 question 40, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_23.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
   },
-{
+  {
     "title": "Protease works fastest in acidic conditions at body temperature",
     "legend": "Select the test-tube.",
     "options": [
-        "A: egg albumen + protease",
-        "B: egg albumen + dilute hydrochloric acid",
-        "C: egg albumen + dilute hydrochloric acid + protease",
-        "D: egg albumen + dilute hydrochloric acid + boiled protease"
+      "A: egg albumen + protease",
+      "B: egg albumen + dilute hydrochloric acid",
+      "C: egg albumen + dilute hydrochloric acid + protease",
+      "D: egg albumen + dilute hydrochloric acid + boiled protease"
     ],
     "correct": "C",
     "answer": "C: egg albumen + dilute hydrochloric acid + protease",
@@ -13162,15 +13162,15 @@
     "paperQuestion": 10,
     "context": "<p>10 The diagram shows an experiment on the digestion of the protein in egg albumen by protease.\n\n   The protease was taken from a human stomach.\n\n     In which test-tube will the protein be digested most quickly?\n\n         A          B          C          D\n\n\n\n                                                                              water-bath\n                                                                                         at 37 °C\n\n\n\n       egg albumen    egg albumen    egg albumen    egg albumen\n           +             +             +             +\n          protease            dilute               dilute               dilute\n                           hydrochloric      hydrochloric      hydrochloric\n                               acid              acid              acid\n                                       +             +\n                                            protease      boiled protease</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Protease digests protein, and the human stomach provides an acidic environment. The test tube containing egg albumen, dilute hydrochloric acid and active protease has the correct conditions.</li><li>The water bath is at 37 °C, close to body temperature, so active protease works rapidly. Boiling denatures protease and acid alone cannot digest protein.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"755\"><a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-digestive-enzymes.png\" width=\"960\" height=\"768\" alt=\"Reference table of digestive enzymes, substrates, release sites and pH.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Digestive enzymes break large food molecules into smaller soluble products; this supports the protease experiment. Image: Stephaniegrenwood (attributed by Wikimedia Commons), <a href=\"https://commons.wikimedia.org/wiki/File:Major_digestive_enzymes.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Protease is missing, so protein digestion does not occur rapidly.</td></tr><tr><th scope=\"row\">B</th><td>Acid alone does not hydrolyse the albumen as an enzyme would.</td></tr><tr><th scope=\"row\">C</th><td>Acid, active protease and 37 °C provide the optimum combination.</td></tr><tr><th scope=\"row\">D</th><td>Boiling denatures protease and changes its active site.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: C — C: egg albumen + dilute hydrochloric acid + protease</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 10, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Carbohydrates are digested in the mouth and small intestine",
     "legend": "Select the food group.",
     "options": [
-        "Carbohydrates",
-        "Mineral salts",
-        "Proteins",
-        "Vitamins"
+      "Carbohydrates",
+      "Mineral salts",
+      "Proteins",
+      "Vitamins"
     ],
     "correct": "A",
     "answer": "Carbohydrates",
@@ -13179,15 +13179,15 @@
     "paperQuestion": 16,
     "context": "<p>16</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Carbohydrates are chemically digested by amylase in the mouth. Salivary amylase begins breaking starch into smaller sugars.</li><li>In the small intestine, pancreatic and intestinal enzymes continue carbohydrate digestion to glucose. Mineral salts and vitamins are not chemically digested; proteins are not chemically digested in the mouth.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"756\"><a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-digestive-enzymes.png\" width=\"960\" height=\"768\" alt=\"Reference table of digestive enzymes, substrates, release sites and pH.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The digestive tract reference supports the locations where carbohydrate-digesting enzymes act. Image: Stephaniegrenwood (attributed by Wikimedia Commons), <a href=\"https://commons.wikimedia.org/wiki/File:Major_digestive_enzymes.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Carbohydrates are digested in the mouth and their digestion continues in the small intestine.</td></tr><tr><th scope=\"row\">B</th><td>Mineral salts are absorbed as ions and are not chemically digested.</td></tr><tr><th scope=\"row\">C</th><td>Protein digestion starts in the stomach rather than the mouth.</td></tr><tr><th scope=\"row\">D</th><td>Vitamins do not need chemical digestion into smaller molecules.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: A — Carbohydrates</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 16, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "A vein carries blood from Q towards P",
     "legend": "Select the vessel type and direction.",
     "options": [
-        "artery; P to Q",
-        "artery; Q to P",
-        "vein; P to Q",
-        "vein; Q to P"
+      "artery; P to Q",
+      "artery; Q to P",
+      "vein; P to Q",
+      "vein; Q to P"
     ],
     "correct": "D",
     "answer": "vein; Q to P",
@@ -13196,15 +13196,15 @@
     "paperQuestion": 20,
     "context": "<p>20 The diagram shows a section through a blood vessel.\n\n\n\n                                  P\n\n\n\n\n\n                            Q</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The vessel has a relatively wide lumen and a thin wall, which are features of a vein rather than an artery.</li><li>The direction shown is from Q to P. Veins carry blood towards the heart, so the correct combination is vein, Q to P.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"757\"><a href=\"images/online-artery-vein-comparison.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-artery-vein-comparison.jpg\" width=\"1280\" height=\"1736\" alt=\"Artery and vein wall structures and cross-sections.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A vessel comparison supports the structural difference between arteries and veins used in the diagram. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2102_Comparison_of_Artery_and_Vein.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-artery-vein-comparison.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>An artery is not the vessel shown and the direction is reversed.</td></tr><tr><th scope=\"row\">B</th><td>An artery usually has a thick muscular wall and carries blood away from the heart.</td></tr><tr><th scope=\"row\">C</th><td>A vein with the opposite direction would carry blood from P to Q, not as shown.</td></tr><tr><th scope=\"row\">D</th><td>The wide lumen and thin wall identify a vein, and the arrow is Q to P.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: D — vein; Q to P</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 20, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "The sperm mid-piece contains mitochondria",
     "legend": "Select the labelled part.",
     "options": [
-        "A",
-        "B",
-        "C",
-        "D"
+      "A",
+      "B",
+      "C",
+      "D"
     ],
     "correct": "B",
     "answer": "B",
@@ -13213,15 +13213,15 @@
     "paperQuestion": 30,
     "context": "<p>30 The diagram shows a sperm cell.</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The sperm tail (flagellum) beats to move the sperm. This movement requires energy released by aerobic respiration.</li><li>Mitochondria are concentrated in the mid-piece next to the flagellum, so the labelled mid-piece is the part that supplies ATP.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"758\"><a href=\"images/online-male-reproductive-anatomy.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-male-reproductive-anatomy.png\" width=\"705\" height=\"453\" alt=\"Labelled human male reproductive anatomy illustration showing a testis and associated organs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A sperm-cell reference supports the head, mitochondria-rich mid-piece and flagellum arrangement. Image: Laura Guerin / CK-12 Foundation, <a href=\"https://commons.wikimedia.org/wiki/File:Human_male_reproductive_anatomy.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Image reused unchanged. <a href=\"images/online-male-reproductive-anatomy.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The head contains the nucleus and acrosome, not the main energy supply.</td></tr><tr><th scope=\"row\">B</th><td>The mid-piece contains many mitochondria and is the correct part.</td></tr><tr><th scope=\"row\">C</th><td>The long tail provides movement but contains few mitochondria compared with the mid-piece.</td></tr><tr><th scope=\"row\">D</th><td>The diagram label points to a different region, not the mitochondria-rich mid-piece.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: B — B</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 30, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Stem cells are unspecialised and divide by mitosis",
     "legend": "Select a row.",
     "options": [
-        "specialised; meiosis",
-        "specialised; mitosis",
-        "unspecialised; meiosis",
-        "unspecialised; mitosis"
+      "specialised; meiosis",
+      "specialised; mitosis",
+      "unspecialised; meiosis",
+      "unspecialised; mitosis"
     ],
     "correct": "D",
     "answer": "unspecialised; mitosis",
@@ -13231,15 +13231,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 759 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Stem-cell features</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Cell type</th><th scope=\"col\">Division</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Cell type: specialised; Division: meiosis\" aria-pressed=\"false\">A</button></th><td>specialised</td><td>meiosis</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Cell type: specialised; Division: mitosis\" aria-pressed=\"false\">B</button></th><td>specialised</td><td>mitosis</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Cell type: unspecialised; Division: meiosis\" aria-pressed=\"false\">C</button></th><td>unspecialised</td><td>meiosis</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Cell type: unspecialised; Division: mitosis\" aria-pressed=\"false\">D</button></th><td>unspecialised</td><td>mitosis</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Stem cells have not yet become specialised, so they are unspecialised cells.</li><li>They make genetically identical daughter cells by mitosis; some daughter cells can later differentiate into specialised cells.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"759\"><a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitosis-cytokinesis.jpg\" width=\"1118\" height=\"861\" alt=\"Stages of mitosis and cytokinesis with cell micrographs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Stem-cell imaging supports the idea of undifferentiated cells giving rise to specialised descendants. Image: OpenStax, Anatomy and Physiology (2016 edition), <a href=\"https://commons.wikimedia.org/wiki/File:0331_Stages_of_Mitosis_and_Cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Stem cells are unspecialised and do not normally produce gametes by meiosis.</td></tr><tr><th scope=\"row\">B</th><td>Specialised cells are the products of differentiation, not the defining state of stem cells.</td></tr><tr><th scope=\"row\">C</th><td>Meiosis produces haploid gametes and is not the division used for stem-cell renewal.</td></tr><tr><th scope=\"row\">D</th><td>Unspecialised cells dividing by mitosis is the correct combination.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: D — unspecialised; mitosis</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 33, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Energy enters as light, moves as chemical energy and leaves as heat",
     "legend": "Select a row.",
     "options": [
-        "chemical; heat; light",
-        "heat; chemical; heat",
-        "light; chemical; heat",
-        "light; heat; chemical"
+      "chemical; heat; light",
+      "heat; chemical; heat",
+      "light; chemical; heat",
+      "light; heat; chemical"
     ],
     "correct": "C",
     "answer": "light; chemical; heat",
@@ -13249,15 +13249,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 760 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Energy transfers</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Entering</th><th scope=\"col\">Between organisms</th><th scope=\"col\">Leaving</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Entering: chemical; Between organisms: heat; Leaving: light\" aria-pressed=\"false\">A</button></th><td>chemical</td><td>heat</td><td>light</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Entering: heat; Between organisms: chemical; Leaving: heat\" aria-pressed=\"false\">B</button></th><td>heat</td><td>chemical</td><td>heat</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Entering: light; Between organisms: chemical; Leaving: heat\" aria-pressed=\"false\">C</button></th><td>light</td><td>chemical</td><td>heat</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Entering: light; Between organisms: heat; Leaving: chemical\" aria-pressed=\"false\">D</button></th><td>light</td><td>heat</td><td>chemical</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Light energy from the Sun enters the biological system through photosynthesis. Plants convert it into chemical energy in carbohydrates.</li><li>Chemical energy is transferred between organisms when feeding occurs. Energy is eventually released as heat during respiration and leaves the system.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"760\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>An energy-flow illustration supports the one-way movement of energy through an ecosystem. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Energy does not enter mainly as chemical energy, and light is not the form leaving the system.</td></tr><tr><th scope=\"row\">B</th><td>Heat is not the energy transferred in food between organisms.</td></tr><tr><th scope=\"row\">C</th><td>Light enters, chemical energy passes through food chains, and heat leaves to the environment.</td></tr><tr><th scope=\"row\">D</th><td>Chemical energy is not the normal energy lost to the environment from the system.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: C — light; chemical; heat</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 37, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Lactase hydrolyses lactose to make lactose-free milk",
     "legend": "Select the method.",
     "options": [
-        "filtering milk to remove lactose",
-        "heating milk to break down lactose",
-        "using lactase to break down lactose",
-        "using lipase to denature lactose"
+      "filtering milk to remove lactose",
+      "heating milk to break down lactose",
+      "using lactase to break down lactose",
+      "using lipase to denature lactose"
     ],
     "correct": "C",
     "answer": "using lactase to break down lactose",
@@ -13266,15 +13266,15 @@
     "paperQuestion": 39,
     "context": "<p>39</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Lactose is the sugar in milk. Lactase is the enzyme with a complementary active site that binds lactose.</li><li>Lactase catalyses hydrolysis, splitting lactose into glucose and galactose. Filtering or heating does not specifically produce lactose-free milk, and lipase acts on fats.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"761\"><a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-active-site.png\" width=\"1088\" height=\"713\" alt=\"Folded enzyme protein with a labelled active site and substrate.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A lactase reference supports enzyme-specific hydrolysis of lactose into smaller sugars. Image: User:Mcy_jerry on EN WP as en:File:Enzymeactivesite.png, <a href=\"https://commons.wikimedia.org/wiki/File:Enzyme_active_site.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Filtering cannot selectively hydrolyse lactose into smaller sugars.</td></tr><tr><th scope=\"row\">B</th><td>Heating is not the enzyme-catalysed method stated for lactose-free milk.</td></tr><tr><th scope=\"row\">C</th><td>Lactase breaks down lactose by hydrolysis, producing lactose-free milk.</td></tr><tr><th scope=\"row\">D</th><td>Lipase digests lipids, not lactose, and does not denature a sugar.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: C — using lactase to break down lactose</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 39, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Woodlice move towards damp conditions: sensitivity",
     "legend": "Select the characteristic.",
     "options": [
-        "growth",
-        "nutrition",
-        "respiration",
-        "sensitivity"
+      "growth",
+      "nutrition",
+      "respiration",
+      "sensitivity"
     ],
     "correct": "D",
     "answer": "sensitivity",
@@ -13283,15 +13283,15 @@
     "paperQuestion": 1,
     "context": "<p>1   Woodlice are small organisms that live in damp places.\n\n     In an experiment, three live woodlice are put into a glass container. The diagram shows what\n    happens after 30 minutes.\n\n                                  woodlice placed\n                                            in hole here\n                      damp                dry\n\n                                                            gauze\n\n\n\n                                                                   chemical to            water\n                                                                 absorb water</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The dry and damp regions create a difference in humidity. This environmental change is the stimulus.</li><li>The woodlice move towards the damp side, showing detection of a stimulus and an appropriate response: sensitivity.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"762\"><a href=\"images/earthworm.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/earthworm.jpg\" width=\"960\" height=\"720\" alt=\"An earthworm on damp soil\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A woodlouse reference supports the organism being tested; the source diagram supplies the damp/dry stimulus. Image: Jochem Kühnen, <a href=\"https://commons.wikimedia.org/wiki/File:Aporrectodea_rosea_(Gelderland,_Netherlands).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Image reused unchanged. <a href=\"images/earthworm.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Growth is a permanent increase in size or dry mass, not movement in a choice chamber.</td></tr><tr><th scope=\"row\">B</th><td>Nutrition is taking in materials for energy and growth; it is not shown here.</td></tr><tr><th scope=\"row\">C</th><td>Respiration releases energy from food but is not the behaviour illustrated.</td></tr><tr><th scope=\"row\">D</th><td>Movement in response to the humidity stimulus demonstrates sensitivity.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: D — sensitivity</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Magnification calculation gives an actual size of 2.5 micrometres",
     "legend": "Select the actual size.",
     "options": [
-        "0.00025 µm",
-        "0.0025 µm",
-        "0.025 µm",
-        "2.5 µm"
+      "0.00025 µm",
+      "0.0025 µm",
+      "0.025 µm",
+      "2.5 µm"
     ],
     "correct": "D",
     "answer": "2.5 µm",
@@ -13300,15 +13300,15 @@
     "paperQuestion": 6,
     "context": "<p>6  A student draws a diagram of a mitochondrion.\n\n   The diagram has a magnification of 20 000.\n\n\n\n\n\n   The diagram is 5 cm long.\n\n   What is the actual size of the mitochondrion?\n\n   A  0.00025 m   B  0.0025 m   C  0.025 m    D   2.5 m</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Use magnification = image size ÷ actual size, so actual size = image size ÷ magnification.</li><li>5 cm ÷ 20 000 = 0.00025 cm. Since 1 cm = 10 000 µm, 0.00025 cm = 2.5 µm.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"763\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A mitochondrion reference supports the organelle being measured; the numerical result comes from the question data. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This is much too small for the stated image and magnification.</td></tr><tr><th scope=\"row\">B</th><td>The unit conversion or division is incorrect.</td></tr><tr><th scope=\"row\">C</th><td>The value is ten times too small after conversion.</td></tr><tr><th scope=\"row\">D</th><td>2.5 µm is the result of dividing 5 cm by 20 000 and converting to micrometres.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: D — 2.5 µm</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 6, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Brown gas spreads by diffusion in both directions",
     "legend": "Select the process.",
     "options": [
-        "diffusion both upwards and downwards",
-        "diffusion downwards only",
-        "diffusion upwards only",
-        "diffusion and osmosis"
+      "diffusion both upwards and downwards",
+      "diffusion downwards only",
+      "diffusion upwards only",
+      "diffusion and osmosis"
     ],
     "correct": "A",
     "answer": "diffusion both upwards and downwards",
@@ -13317,15 +13317,15 @@
     "paperQuestion": 7,
     "context": "<p>7  A jar of air was placed upside down on top of a jar containing a brown gas as shown.\n\n\n                                    air\n\n\n\n                                                                                   air and\n                                                        brown gas\n\n                  brown gas\n\n\n\n                                     at start              after one hour</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Gas particles are in constant random motion. They move from regions where their concentration is high to regions where it is lower.</li><li>Brown gas spreads upward into the air jar while air particles spread downward into the brown-gas jar, so diffusion occurs in both directions until more uniform.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"764\"><a href=\"images/online-simple-diffusion.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-simple-diffusion.jpg\" width=\"726\" height=\"339\" alt=\"Simple diffusion across a plasma membrane from a concentration difference towards equilibrium.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A particle-motion reference supports random diffusion in both directions. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:0305_Simple_Diffusion_Across_Plasma_Membrane_labeled.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-simple-diffusion.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Diffusion is bidirectional at the particle level, not only upward.</td></tr><tr><th scope=\"row\">B</th><td>Particles also move upward, so downward-only is incomplete.</td></tr><tr><th scope=\"row\">C</th><td>Particles also move downward, so upward-only is incomplete.</td></tr><tr><th scope=\"row\">D</th><td>Osmosis is water movement through a partially permeable membrane; no membrane is involved.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mechanism in the question, then check each option against the biological definition.</p><p><strong>Final answer: A — diffusion both upwards and downwards</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 7, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which statements about the enzyme-temperature graph are correct?",
     "legend": "Select an answer.",
     "options": [
-        "1, 2 and 3",
-        "1 and 2 only",
-        "1 only",
-        "2 and 3 only"
+      "1, 2 and 3",
+      "1 and 2 only",
+      "1 only",
+      "2 and 3 only"
     ],
     "correct": "B",
     "answer": "1 and 2 only",
@@ -13334,15 +13334,15 @@
     "paperQuestion": 10,
     "context": "<p>The graph shows the effect of temperature on the rate of an enzyme-controlled reaction.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q765-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q765-native-figure.png\" alt=\"An enzyme reaction-rate curve rises from X to a peak Y and falls to Z as temperature increases, with both axes and all three labels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21, Q10, page 5</a>. © UCLES 2021. <a href=\"images/q765-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>Which statements are correct?</p><ol><li>The collision frequency between substrate and enzyme increases between X and Y.</li><li>The shape of the active site is altered between Y and Z.</li><li>The enzyme is denatured irreversibly at X and Z.</li></ol>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Between X and Y, rising temperature increases molecular kinetic energy and the frequency of collisions between substrate and enzyme. Statement 1 is correct.</li><li>Between Y and Z, high temperature changes the enzyme’s structure and active-site shape, so statement 2 is correct. X is a low-temperature point, where slow activity is not irreversible denaturation; statement 3 is false.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"765\"><a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-active-site.png\" width=\"1088\" height=\"713\" alt=\"Folded enzyme protein with a labelled active site and substrate.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The labelled active site shows why enzyme shape matters. Warming from X to Y increases collisions; excessive heat between Y and Z changes this site. Image: User:Mcy_jerry on EN WP as en:File:Enzymeactivesite.png, <a href=\"https://commons.wikimedia.org/wiki/File:Enzyme_active_site.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Includes statement 3, which wrongly says low temperature at X irreversibly denatures the enzyme.</td></tr><tr><th scope=\"row\">B</th><td>Correctly includes increased collision frequency and high-temperature active-site change, while rejecting statement 3.</td></tr><tr><th scope=\"row\">C</th><td>Statement 1 is correct, but this omits the correct active-site change in statement 2.</td></tr><tr><th scope=\"row\">D</th><td>Statement 2 is correct, but statement 3 is false and statement 1 has been omitted.</td></tr></tbody></table><p><strong>Exam tip:</strong> Low temperature slows enzyme activity; sufficiently high temperature can denature the enzyme. Distinguish the two ends of the curve.</p><p><strong>Final answer: B — 1 and 2 only</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 10, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Where are the capillaries in the box located?",
     "legend": "Select an answer.",
     "options": [
-        "Fish body",
-        "Fish gills",
-        "Mammalian lungs",
-        "Mammalian body"
+      "Fish body",
+      "Fish gills",
+      "Mammalian lungs",
+      "Mammalian body"
     ],
     "correct": "C",
     "answer": "Mammalian lungs",
@@ -13351,15 +13351,15 @@
     "paperQuestion": 19,
     "context": "<p>The diagram shows the circulation of blood in an organism.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q766-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q766-native-figure.png\" alt=\"Blood follows heart to boxed capillaries to heart to other capillaries to heart. Oxygen enters and carbon dioxide leaves the boxed capillaries; the reverse exchanges occur at the other capillaries.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21, Q19, page 8</a>. © UCLES 2021. <a href=\"images/q766-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>In which part of the organism are the capillaries in the box located?</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The boxed capillaries receive oxygen and lose carbon dioxide. They are a respiratory gas-exchange surface rather than body tissues.</li><li>Blood returns to the heart after these capillaries before going to a second capillary bed. This is double circulation, identifying mammalian lungs rather than fish gills.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"766\"><a href=\"images/online-bronchioles-alveoli.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bronchioles-alveoli.jpg\" width=\"960\" height=\"733\" alt=\"Alveoli and their associated blood capillaries.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Alveoli and their capillaries are the mammalian exchange surface where blood gains oxygen and loses carbon dioxide before returning to the heart. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2309_The_Respiratory_Zone.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bronchioles-alveoli.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Body tissues receive oxygen from the blood rather than adding oxygen to it.</td></tr><tr><th scope=\"row\">B</th><td>Fish gills do add oxygen to blood, but fish have single circulation: blood then travels to body tissues before returning to the heart.</td></tr><tr><th scope=\"row\">C</th><td>Lung capillaries gain oxygen and lose carbon dioxide, and blood returns to the heart before entering the body circuit.</td></tr><tr><th scope=\"row\">D</th><td>Mammalian body capillaries take oxygen from blood and add carbon dioxide, the opposite of the boxed exchanges.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use both clues: the direction of gas exchange and whether blood returns to the heart between the two capillary beds.</p><p><strong>Final answer: C — Mammalian lungs</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 19, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which row completes the sunflower chromosome statements?",
     "legend": "Select a row.",
     "options": [
-        "Meiosis; identical to; 34",
-        "Meiosis; different from; 34",
-        "Mitosis; identical to; 17",
-        "Mitosis; different from; 34"
+      "Meiosis; identical to; 34",
+      "Meiosis; different from; 34",
+      "Mitosis; identical to; 17",
+      "Mitosis; different from; 34"
     ],
     "correct": "B",
     "answer": "Meiosis; different from; 34",
@@ -13369,15 +13369,15 @@
     "context": "<p>A sunflower has <strong>17 chromosomes in each pollen nucleus</strong>. These nuclei are produced by the process of <strong>…1…</strong> in the anthers. They are genetically <strong>…2…</strong> all the pollen nuclei produced by those anthers. After fertilisation the resulting zygote will have <strong>…3…</strong> chromosomes.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 767 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">1: process</th><th scope=\"col\">2: genetic comparison</th><th scope=\"col\">3: zygote chromosomes</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: 1: process: meiosis; 2: genetic comparison: identical to; 3: zygote chromosomes: 34\" aria-pressed=\"false\">A</button></th><td>meiosis</td><td>identical to</td><td>34</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: 1: process: meiosis; 2: genetic comparison: different from; 3: zygote chromosomes: 34\" aria-pressed=\"false\">B</button></th><td>meiosis</td><td>different from</td><td>34</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: 1: process: mitosis; 2: genetic comparison: identical to; 3: zygote chromosomes: 17\" aria-pressed=\"false\">C</button></th><td>mitosis</td><td>identical to</td><td>17</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: 1: process: mitosis; 2: genetic comparison: different from; 3: zygote chromosomes: 34\" aria-pressed=\"false\">D</button></th><td>mitosis</td><td>different from</td><td>34</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Meiosis in the anthers produces haploid nuclei and generates genetic variation. The intended terms are meiosis and different from.</li><li>A pollen nucleus has 17 chromosomes, so the haploid number is 17. Fusion with an egg nucleus of 17 at fertilisation gives a diploid zygote with 34.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"767\"><a href=\"images/online-pollen-sem.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-pollen-sem.jpg\" width=\"1228\" height=\"935\" alt=\"Scanning electron micrograph showing pollen grains of several shapes and surface textures.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This electron micrograph shows pollen grains. The chromosome count comes from the question: pollen nuclei are haploid with 17, and fertilisation restores 34. Image: Dartmouth College Electron Microscope Facility, <a href=\"https://commons.wikimedia.org/wiki/File:Misc_pollen.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-pollen-sem.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Meiosis and 34 are correct, but meiotic products are genetically varied rather than all identical.</td></tr><tr><th scope=\"row\">B</th><td>Meiosis produces varied haploid nuclei, and fertilisation restores 17 + 17 = 34 chromosomes.</td></tr><tr><th scope=\"row\">C</th><td>The process is meiosis, variation is produced, and the zygote has 34 rather than 17 chromosomes.</td></tr><tr><th scope=\"row\">D</th><td>The genetic comparison and zygote count are correct, but meiosis is the relevant chromosome-reducing process.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep the processes separate: meiosis halves chromosome number; fertilisation restores the diploid number.</p><p><strong>Final answer: B — Meiosis; different from; 34</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 34, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "What is the probability that the first child is resistant to malaria?",
     "legend": "Select an answer.",
     "options": [
-        "0.125",
-        "0.25",
-        "0.5",
-        "0.75"
+      "0.125",
+      "0.25",
+      "0.5",
+      "0.75"
     ],
     "correct": "C",
     "answer": "0.5",
@@ -13386,15 +13386,15 @@
     "paperQuestion": 35,
     "context": "<p>A man heterozygous for the sickle cell anaemia allele, <strong>Hb<sup>S</sup>Hb<sup>A</sup></strong>, has children with a woman homozygous for the normal haemoglobin allele, <strong>Hb<sup>A</sup>Hb<sup>A</sup></strong>.</p><p>What is the probability that the first child will be resistant to malaria?</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The father produces HbS or HbA gametes with equal probability. The mother produces only HbA gametes.</li><li>Half the offspring are HbS HbA heterozygotes and half HbA HbA. In this inheritance model the heterozygotes have increased resistance to malaria, so the probability is 1/2 = 0.5.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"768\"><a href=\"images/question-30-red-blood-cells.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-30-red-blood-cells.jpg\" width=\"614\" height=\"706\" alt=\"Scanning electron micrograph of red blood cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Red blood cells contain haemoglobin, the protein affected by the HbS allele. These are ordinary red cells; calculate the child’s increased malaria resistance from the parental alleles, not from this photograph. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:1903_Shape_of_Red_Blood_Cells.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-30-red-blood-cells.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>0.125 is too small: one of the father’s two equally likely alleles gives the resistant heterozygous combination.</td></tr><tr><th scope=\"row\">B</th><td>0.25 would undercount the two heterozygous outcomes in a four-cell Punnett square.</td></tr><tr><th scope=\"row\">C</th><td>Two of four equally likely outcomes are HbS HbA, giving 0.5.</td></tr><tr><th scope=\"row\">D</th><td>0.75 overcounts the resistant outcomes; the mother cannot supply HbS, and half the offspring receive only HbA alleles.</td></tr></tbody></table><p><strong>Exam tip:</strong> A parent homozygous for an allele produces just one allele type in its gametes. Each child’s probability is calculated independently.</p><p><strong>Final answer: C — 0.5</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 35, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "What is the magnification of the mitochondrion diagram?",
     "legend": "Select an answer.",
     "options": [
-        "×0.0007",
-        "×70",
-        "×7000",
-        "×70 000"
+      "×0.0007",
+      "×70",
+      "×7000",
+      "×70 000"
     ],
     "correct": "D",
     "answer": "×70 000",
@@ -13403,15 +13403,15 @@
     "paperQuestion": 3,
     "context": "<p>The diagram shows a mitochondrion. The scale bar shows the actual size of the mitochondrion.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q769-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q769-native-figure.png\" alt=\"A mitochondrion with folded inner membrane and a complete scale bar spanning its length, labelled 1 micrometre.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q3, page 3</a>. © UCLES 2022. <a href=\"images/q769-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>The diagram is <strong>70 mm long</strong>. What is its magnification?</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The scale bar spans the mitochondrion and gives its actual length as 1 µm. Convert the 70 mm diagram length to the same unit: 70 × 1000 = 70 000 µm.</li><li>Magnification = image length ÷ actual length = 70 000 µm ÷ 1 µm = ×70 000.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"769\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The labelled mitochondrion illustrates the same organelle and its folded inner membrane. Use the question’s 1 µm scale bar and 70 mm image length for the calculation. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This reverses or misapplies the ratio and unit conversion; the enlarged diagram must have a magnification much greater than one.</td></tr><tr><th scope=\"row\">B</th><td>70 ignores the conversion from millimetres to micrometres.</td></tr><tr><th scope=\"row\">C</th><td>7000 is ten times too small; 70 mm equals 70 000 µm.</td></tr><tr><th scope=\"row\">D</th><td>Converting to matching units gives 70 000 ÷ 1 = 70 000.</td></tr></tbody></table><p><strong>Exam tip:</strong> 1 mm = 1000 µm. Magnification is a ratio, so it has no length unit.</p><p><strong>Final answer: D — ×70 000</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 3, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "What does the plant-cell diagram show about solution P?",
     "legend": "Select a row.",
     "options": [
-        "Higher water potential; plasmolysed and turgid",
-        "Higher water potential; under high turgor pressure",
-        "Lower water potential; plasmolysed and flaccid",
-        "Same water potential; under low turgor pressure"
+      "Higher water potential; plasmolysed and turgid",
+      "Higher water potential; under high turgor pressure",
+      "Lower water potential; plasmolysed and flaccid",
+      "Same water potential; under low turgor pressure"
     ],
     "correct": "C",
     "answer": "Lower water potential; plasmolysed and flaccid",
@@ -13421,15 +13421,15 @@
     "context": "<p>The diagram shows a plant cell after it has been submerged in solution <strong>P for 20 minutes</strong>.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q770-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q770-native-figure.png\" alt=\"A plant cell has a rigid outer cell wall and cell contents pulled away from the wall, indicating plasmolysis.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q6, page 4</a>. © UCLES 2022. <a href=\"images/q770-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>Which row describes the water potential of solution P at the start and the condition of the cell after 20 minutes?</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 770 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Solution P water potential at the start</th><th scope=\"col\">Cell after 20 minutes</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Solution P water potential at the start: higher than inside the cell; Cell after 20 minutes: plasmolysed and turgid\" aria-pressed=\"false\">A</button></th><td>higher than inside the cell</td><td>plasmolysed and turgid</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Solution P water potential at the start: higher than inside the cell; Cell after 20 minutes: under high turgor pressure\" aria-pressed=\"false\">B</button></th><td>higher than inside the cell</td><td>under high turgor pressure</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Solution P water potential at the start: lower than inside the cell; Cell after 20 minutes: plasmolysed and flaccid\" aria-pressed=\"false\">C</button></th><td>lower than inside the cell</td><td>plasmolysed and flaccid</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Solution P water potential at the start: the same as inside the cell; Cell after 20 minutes: under low turgor pressure\" aria-pressed=\"false\">D</button></th><td>the same as inside the cell</td><td>under low turgor pressure</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The cell contents have pulled away from the rigid wall. This is plasmolysis, caused by loss of water rather than water gain.</li><li>Water left by osmosis because solution P initially had lower water potential than the cell contents. Turgor was lost, so the cell is flaccid rather than turgid.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"770\"><a href=\"images/onion-plasmolysis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/onion-plasmolysis.jpg\" width=\"500\" height=\"501\" alt=\"Microscope image of plasmolysed red onion cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The shrunken purple contents of these real onion cells show plasmolysis: water has left and the membrane has pulled away from the wall. Image: Trương Minh Khải, <a href=\"https://commons.wikimedia.org/wiki/File:Plasmolysis_of_red_onion_(Allium_cepa)_cells.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/onion-plasmolysis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Higher external water potential would cause net water entry, and plasmolysed and turgid are incompatible conditions.</td></tr><tr><th scope=\"row\">B</th><td>Higher external water potential can produce turgor, but the diagram instead shows water loss and a detached protoplast.</td></tr><tr><th scope=\"row\">C</th><td>Lower external water potential causes water loss, plasmolysis and flaccidity, matching the diagram.</td></tr><tr><th scope=\"row\">D</th><td>Equal initial water potentials would not explain the net water loss and visible plasmolysis.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify the membrane pulling away from the wall before deciding the direction of water movement.</p><p><strong>Final answer: C — Lower water potential; plasmolysed and flaccid</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 6, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "In which molecule are cross-links formed between bases?",
     "legend": "Select an answer.",
     "options": [
-        "Carbohydrate",
-        "DNA",
-        "Fat",
-        "Glycogen"
+      "Carbohydrate",
+      "DNA",
+      "Fat",
+      "Glycogen"
     ],
     "correct": "B",
     "answer": "DNA",
@@ -13438,15 +13438,15 @@
     "paperQuestion": 8,
     "context": "<p>In which molecule are cross-links formed between bases?</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>DNA consists of two strands with bases facing towards each other. Adenine pairs with thymine, and guanine pairs with cytosine.</li><li>Hydrogen bonds form cross-links between the paired bases on opposite strands. Carbohydrates and fats do not have this paired-base structure.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"771\"><a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-base-pairing.png\" width=\"500\" height=\"781\" alt=\"Molecular model of complementary DNA base pairs A–T and G–C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Complementary DNA bases pair across the two strands. These base pairs are held together by hydrogen-bond cross-links, the feature asked about in this question. Image: Geometry guy, <a href=\"https://commons.wikimedia.org/wiki/File:Four_nucleobase_pairs_of_DNA.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Carbohydrates are made from sugar units and do not contain complementary base pairs.</td></tr><tr><th scope=\"row\">B</th><td>DNA has complementary bases on opposite strands joined by hydrogen-bond cross-links.</td></tr><tr><th scope=\"row\">C</th><td>Fats contain fatty acids and glycerol, rather than paired nitrogenous bases.</td></tr><tr><th scope=\"row\">D</th><td>Glycogen is a branched glucose polymer and has no paired-base cross-links.</td></tr></tbody></table><p><strong>Exam tip:</strong> Link complementary base pairing to double-stranded DNA: A with T, and G with C.</p><p><strong>Final answer: B — DNA</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 8, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which statement about the sprouting potato is correct?",
     "legend": "Select an answer.",
     "options": [
-        "The tuber is a sink.",
-        "The soil is a sink.",
-        "The shoots are sources.",
-        "The shoots are sinks."
+      "The tuber is a sink.",
+      "The soil is a sink.",
+      "The shoots are sources.",
+      "The shoots are sinks."
     ],
     "correct": "D",
     "answer": "The shoots are sinks.",
@@ -13455,15 +13455,15 @@
     "paperQuestion": 16,
     "context": "<p>The diagram shows potato tubers with new shoots beginning to grow. Sucrose is being translocated from source to sink.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q772-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q772-native-figure.png\" alt=\"Two underground potato tubers have emerging shoots and roots, with tuber, shoot and soil labels and their complete leader lines.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q16, page 8</a>. © UCLES 2022. <a href=\"images/q772-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The sprouting tuber supplies carbohydrate from its stored reserves. Sucrose is exported from it, so it is the source in this situation.</li><li>The young shoots receive sucrose and use it for growth and respiration. Structures receiving and using sucrose are sinks.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"772\"><a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phloem-source-sink.png\" width=\"960\" height=\"599\" alt=\"Diagram of sucrose translocation from source to sink in phloem.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Phloem translocates sucrose from a source to a sink. In this sprouting potato, stored tuber reserves supply the growing shoots; source and sink roles depend on the stage of growth. Image: Alyssa Pham, <a href=\"https://commons.wikimedia.org/wiki/File:Translocation_from_the_source_to_the_sink_within_the_phloem.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A sprouting tuber is exporting its stored carbohydrate, so it acts as a source here.</td></tr><tr><th scope=\"row\">B</th><td>Soil is not the plant structure receiving sucrose through phloem in this pathway.</td></tr><tr><th scope=\"row\">C</th><td>These young shoots are receiving sucrose for growth rather than supplying it.</td></tr><tr><th scope=\"row\">D</th><td>The growing shoots import and use sucrose, so they are sinks.</td></tr></tbody></table><p><strong>Exam tip:</strong> A storage organ can be a sink when filling and a source when its reserves are mobilised. Read the growth stage.</p><p><strong>Final answer: D — The shoots are sinks.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 16, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "What is the function of heart structure Q?",
     "legend": "Select an answer.",
     "options": [
-        "It controls the amount of blood leaving the heart.",
-        "It increases the pressure in part R.",
-        "It prevents backflow of blood into part P.",
-        "It prevents blood flowing into the vena cava."
+      "It controls the amount of blood leaving the heart.",
+      "It increases the pressure in part R.",
+      "It prevents backflow of blood into part P.",
+      "It prevents blood flowing into the vena cava."
     ],
     "correct": "C",
     "answer": "It prevents backflow of blood into part P.",
@@ -13472,15 +13472,15 @@
     "paperQuestion": 17,
     "context": "<p>The diagram shows a section through the heart.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q773-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q773-native-figure.png\" alt=\"A complete heart section labels atrium P, atrioventricular valve Q and ventricle R, with all label lines visible.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q17, page 8</a>. © UCLES 2022. <a href=\"images/q773-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>What is the function of the structure labelled Q?</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Q is an atrioventricular valve between atrium P and the ventricle below it. Its function is to keep blood moving in one direction.</li><li>When the ventricle contracts, its pressure rises and closes Q. This prevents blood flowing backwards into atrium P.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"773\"><a href=\"images/online-cardiac-cycle.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-cardiac-cycle.jpg\" width=\"960\" height=\"1045\" alt=\"Diagram showing stages of the cardiac cycle.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>During ventricular contraction, atrioventricular valves close to prevent backflow into the atria. The cardiac-cycle diagram provides context for the action of Q. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2027_Phases_of_the_Cardiac_Cycle.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-cardiac-cycle.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Q is between an atrium and ventricle, rather than at the exit into an artery. Its key role is preventing backflow.</td></tr><tr><th scope=\"row\">B</th><td>The ventricle’s muscle creates pressure; Q does not raise pressure in the other ventricle R.</td></tr><tr><th scope=\"row\">C</th><td>The atrioventricular valve closes during ventricular contraction and prevents backflow into P.</td></tr><tr><th scope=\"row\">D</th><td>Q does not control the entry of blood from the vena cava, which enters the right atrium.</td></tr></tbody></table><p><strong>Exam tip:</strong> Locate a valve before stating its function: atrioventricular valves prevent backflow into atria; semilunar valves prevent backflow into ventricles.</p><p><strong>Final answer: C — It prevents backflow of blood into part P.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 17, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which test-cross outcome rows are possible?",
     "legend": "Select an answer.",
     "options": [
-        "1 and 3",
-        "1 only",
-        "2 and 4",
-        "2 only"
+      "1 and 3",
+      "1 only",
+      "2 and 4",
+      "2 only"
     ],
     "correct": "C",
     "answer": "2 and 4",
@@ -13489,15 +13489,15 @@
     "paperQuestion": 33,
     "context": "<p>In a species of pea plant, height is controlled by one gene. The allele for tall is dominant to the allele for short. A test cross is done to identify the genotype of a tall pea plant.</p><p>The table gives possible offspring phenotypes and descriptions of the tall parent’s genotype.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll data table if needed\"><table class=\"comparison-table\"><caption>Possible test-cross outcomes</caption><thead><tr><th scope=\"col\">Row</th><th scope=\"col\">Offspring phenotypes</th><th scope=\"col\">Genotype of the tall parent</th></tr></thead><tbody><tr><td>1</td><td>all tall</td><td>heterozygous</td></tr><tr><td>2</td><td>all tall</td><td>homozygous dominant</td></tr><tr><td>3</td><td>all short</td><td>homozygous dominant</td></tr><tr><td>4</td><td>tall and short</td><td>heterozygous</td></tr></tbody></table></div><p>If a large number of offspring are produced, which rows are possible?</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>A test cross pairs the unknown tall plant with a homozygous recessive short plant, tt. If the tall parent is TT, all offspring are Tt and tall, matching row 2.</li><li>If the tall parent is Tt, crossing with tt gives approximately half Tt tall and half tt short among many offspring, matching row 4. Rows 1 and 3 do not match these expected outcomes.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"774\"><a href=\"images/online-abo-codominance.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-abo-codominance.png\" width=\"960\" height=\"956\" alt=\"ABO blood-group inheritance diagram showing codominance.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This reference illustrates how parental alleles combine to give alternative offspring genotypes. The pea test cross uses a different system: T is dominant to t, and the tester is tt; use those pea alleles for this question. Image: YassineMrabet, based on an NIH illustration, <a href=\"https://commons.wikimedia.org/wiki/File:ABO_system_codominance.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-abo-codominance.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Row 1 assigns all tall to a heterozygous parent, and row 3 incorrectly predicts all short from a homozygous dominant parent.</td></tr><tr><th scope=\"row\">B</th><td>A heterozygous tall plant crossed with tt produces tall and short offspring in the expected large-sample result.</td></tr><tr><th scope=\"row\">C</th><td>TT × tt gives all tall in row 2; Tt × tt gives tall and short in row 4.</td></tr><tr><th scope=\"row\">D</th><td>Row 2 is correct, but this omits the possible heterozygous cross in row 4.</td></tr></tbody></table><p><strong>Exam tip:</strong> The tester in a test cross is homozygous recessive. Use the large number of offspring to judge the expected segregation pattern rather than a chance outcome in a tiny family.</p><p><strong>Final answer: C — 2 and 4</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 33, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which processes occur at the numbered stages?",
     "legend": "Select a row.",
     "options": [
-        "Absorption 2; decomposition 4; denitrification 5; nitrification 1; nitrogen fixation 3",
-        "Absorption 2; decomposition 3; denitrification 1; nitrification 4; nitrogen fixation 5",
-        "Absorption 1; decomposition 5; denitrification 2; nitrification 3; nitrogen fixation 4",
-        "Absorption 1; decomposition 2; denitrification 3; nitrification 5; nitrogen fixation 4"
+      "Absorption 2; decomposition 4; denitrification 5; nitrification 1; nitrogen fixation 3",
+      "Absorption 2; decomposition 3; denitrification 1; nitrification 4; nitrogen fixation 5",
+      "Absorption 1; decomposition 5; denitrification 2; nitrification 3; nitrogen fixation 4",
+      "Absorption 1; decomposition 2; denitrification 3; nitrification 5; nitrogen fixation 4"
     ],
     "correct": "B",
     "answer": "Absorption 2; decomposition 3; denitrification 1; nitrification 4; nitrogen fixation 5",
@@ -13507,15 +13507,15 @@
     "context": "<p>The diagram shows some of the stages involved in the nitrogen cycle.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q775-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q775-native-figure.png\" alt=\"Original nitrogen-cycle diagram with atmospheric nitrogen, nitrate, ammonium compounds and plant protein, and arrows numbered 1–5.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q37, page 16</a>. © UCLES 2022. <a href=\"images/q775-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 775 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Absorption</th><th scope=\"col\">Decomposition</th><th scope=\"col\">Denitrification</th><th scope=\"col\">Nitrification</th><th scope=\"col\">Nitrogen fixation</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Absorption: 2; Decomposition: 4; Denitrification: 5; Nitrification: 1; Nitrogen fixation: 3\" aria-pressed=\"false\">A</button></th><td>2</td><td>4</td><td>5</td><td>1</td><td>3</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Absorption: 2; Decomposition: 3; Denitrification: 1; Nitrification: 4; Nitrogen fixation: 5\" aria-pressed=\"false\">B</button></th><td>2</td><td>3</td><td>1</td><td>4</td><td>5</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Absorption: 1; Decomposition: 5; Denitrification: 2; Nitrification: 3; Nitrogen fixation: 4\" aria-pressed=\"false\">C</button></th><td>1</td><td>5</td><td>2</td><td>3</td><td>4</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Absorption: 1; Decomposition: 2; Denitrification: 3; Nitrification: 5; Nitrogen fixation: 4\" aria-pressed=\"false\">D</button></th><td>1</td><td>2</td><td>3</td><td>5</td><td>4</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Follow the direction of each arrow. Plants absorb nitrate at 2; decomposition converts plant protein to ammonium compounds at 3.</li><li>Nitrification changes ammonium compounds to nitrate at 4. Denitrification returns nitrate nitrogen to the atmosphere at 1, while fixation brings atmospheric nitrogen into compounds at 5.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"775\"><a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/root-hairs.jpg\" width=\"2752\" height=\"2208\" alt=\"Fluorescence micrograph showing root hair cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Root hairs absorb mineral ions, including nitrate, from soil. This reference micrograph supports the absorption stage; the five numbered stages are those in the question’s own nitrogen-cycle diagram. Image: G Lens Microscopist / Megan Gerber, <a href=\"https://commons.wikimedia.org/wiki/File:Arabidopsis_root_hairs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Absorption 2 is correct, but the other four processes are assigned to incorrect arrows.</td></tr><tr><th scope=\"row\">B</th><td>All five processes match their reactants, products and arrow directions.</td></tr><tr><th scope=\"row\">C</th><td>Stage 1 is denitrification, not absorption; the other assignments also do not match the diagram.</td></tr><tr><th scope=\"row\">D</th><td>Stage 1 is not absorption, and decomposition and nitrification are also incorrectly assigned.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the substance at the start and end of an arrow, rather than remembering the arrow number.</p><p><strong>Final answer: B — Absorption 2; decomposition 3; denitrification 1; nitrification 4; nitrogen fixation 5</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 37, page 16</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "What is the magnification of this red blood cell?",
     "legend": "Select an answer.",
     "options": [
-        "×70",
-        "×700",
-        "×7000",
-        "×70 000"
+      "×70",
+      "×700",
+      "×7000",
+      "×70 000"
     ],
     "correct": "C",
     "answer": "×7000",
@@ -13524,15 +13524,15 @@
     "paperQuestion": 4,
     "context": "<p>The diagram shows a red blood cell.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q776-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q776-native-figure.png\" alt=\"Original red blood cell drawing with a 49 mm image-diameter dimension bar.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q4, page 3</a>. © UCLES 2023. <a href=\"images/q776-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>The actual diameter of the cell is 7.0 micrometres.</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Magnification equals image size divided by actual size. First put both sizes in the same units: 49 mm = 49 000 µm.</li><li>Divide 49 000 µm by 7.0 µm to obtain 7000. Magnification is a ratio, so the result has no length unit.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"776\"><a href=\"images/question-30-red-blood-cells.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-30-red-blood-cells.jpg\" width=\"614\" height=\"706\" alt=\"Scanning electron micrograph of red blood cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This electron micrograph shows the biconcave form of red blood cells. Use the stated 49 mm image diameter and 7.0 µm actual diameter for the question’s magnification, rather than measuring this separate reference image. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:1903_Shape_of_Red_Blood_Cells.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-30-red-blood-cells.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>×70 is too small; multiplying the actual 7.0 µm by 70 gives only 490 µm, not 49 mm.</td></tr><tr><th scope=\"row\">B</th><td>×700 would give a 4.9 mm image, ten times smaller than the stated image.</td></tr><tr><th scope=\"row\">C</th><td>×7000 gives 7.0 µm × 7000 = 49 000 µm = 49 mm.</td></tr><tr><th scope=\"row\">D</th><td>×70 000 would give a 490 mm image, ten times larger than stated.</td></tr></tbody></table><p><strong>Exam tip:</strong> Convert mm to µm by multiplying by 1000 before dividing; do not divide unlike units.</p><p><strong>Final answer: C — ×7000</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 4, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which diagram shows the appearance of the leaf after the test?",
     "legend": "Select a diagram.",
     "options": [
-        "Diagram A",
-        "Diagram B",
-        "Diagram C",
-        "Diagram D"
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
     ],
     "correct": "B",
     "answer": "Diagram B",
@@ -13541,15 +13541,15 @@
     "paperQuestion": 11,
     "context": "<p>A plant is placed in the dark until all its stored starch is used up. The plant is placed in light with black paper over part of one green leaf.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q777-native-experiment.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q777-native-experiment.png\" alt=\"Original green leaf partly covered on both sides with opaque black paper containing a window.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q11, page 5</a>. © UCLES 2023. <a href=\"images/q777-native-experiment.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>After eight hours, the leaf is tested for starch.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q777-native-options.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q777-native-options.png\" alt=\"Original four starch-test leaf diagrams A–D and the shading key.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q11, page 5</a>. © UCLES 2023. <a href=\"images/q777-native-options.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Destarching removes the plant’s earlier starch, so the final test shows where starch was made during the eight hours in light.</li><li>Light reaches the uncovered part of the green leaf and the hole in the paper. Both make starch and stain blue-black with iodine; the rest under the opaque covering does not. Diagram B has this pattern.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"777\"><a href=\"images/online-iodine-starch-test.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-iodine-starch-test.jpg\" width=\"1280\" height=\"892\" alt=\"Iodine tests with dark starch-positive samples and yellow-brown negative samples.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Iodine becomes blue-black in the presence of starch and remains yellow-brown without it. The leaf’s exposed and masked regions determine where this positive result occurs in the question. Image: Flo Sorg, <a href=\"https://commons.wikimedia.org/wiki/File:Jodprobe.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-iodine-starch-test.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A shows starch mainly under the paper and omits the exposed region and window, reversing the expected result.</td></tr><tr><th scope=\"row\">B</th><td>B shows starch in the uncovered area and the window, but not in the shaded covered area.</td></tr><tr><th scope=\"row\">C</th><td>C shows starch throughout most of the covered region but not in the window, which is the opposite of light availability there.</td></tr><tr><th scope=\"row\">D</th><td>D includes the window but wrongly omits starch from the uncovered green area.</td></tr></tbody></table><p><strong>Exam tip:</strong> An uncovered window is an illuminated region: consider the mask and the hole separately.</p><p><strong>Final answer: B — Diagram B</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 11, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "What will happen in the seed respirometer?",
     "legend": "Select a row.",
     "options": [
-        "Seeds take in carbon dioxide; chemical absorbs oxygen; liquid moves towards the seeds",
-        "Seeds take in carbon dioxide; chemical absorbs oxygen; liquid moves away from the seeds",
-        "Seeds take in oxygen; chemical absorbs carbon dioxide; liquid moves towards the seeds",
-        "Seeds take in oxygen; chemical absorbs carbon dioxide; liquid moves away from the seeds"
+      "Seeds take in carbon dioxide; chemical absorbs oxygen; liquid moves towards the seeds",
+      "Seeds take in carbon dioxide; chemical absorbs oxygen; liquid moves away from the seeds",
+      "Seeds take in oxygen; chemical absorbs carbon dioxide; liquid moves towards the seeds",
+      "Seeds take in oxygen; chemical absorbs carbon dioxide; liquid moves away from the seeds"
     ],
     "correct": "C",
     "answer": "Oxygen taken in; carbon dioxide absorbed; liquid moves towards the seeds",
@@ -13559,15 +13559,15 @@
     "context": "<p>The apparatus shown was used to investigate aerobic respiration in seeds. The apparatus was placed in a dark room.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q778-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q778-native-figure.png\" alt=\"Original seed respirometer including soaked seeds, gas-absorbing chemical in wire mesh, ruler and capillary liquid marker.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q21, page 9</a>. © UCLES 2023. <a href=\"images/q778-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p>All environmental conditions were kept constant.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 778 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Gas taken in by seeds</th><th scope=\"col\">Gas absorbed by chemical</th><th scope=\"col\">Liquid movement</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Gas taken in by seeds: carbon dioxide; Gas absorbed by chemical: oxygen; Liquid movement: towards the seeds\" aria-pressed=\"false\">A</button></th><td>carbon dioxide</td><td>oxygen</td><td>towards the seeds</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Gas taken in by seeds: carbon dioxide; Gas absorbed by chemical: oxygen; Liquid movement: away from the seeds\" aria-pressed=\"false\">B</button></th><td>carbon dioxide</td><td>oxygen</td><td>away from the seeds</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Gas taken in by seeds: oxygen; Gas absorbed by chemical: carbon dioxide; Liquid movement: towards the seeds\" aria-pressed=\"false\">C</button></th><td>oxygen</td><td>carbon dioxide</td><td>towards the seeds</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Gas taken in by seeds: oxygen; Gas absorbed by chemical: carbon dioxide; Liquid movement: away from the seeds\" aria-pressed=\"false\">D</button></th><td>oxygen</td><td>carbon dioxide</td><td>away from the seeds</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Aerobically respiring seeds use oxygen and release carbon dioxide. The chemical removes the carbon dioxide produced.</li><li>Because oxygen is used and the replacement carbon dioxide is absorbed, the enclosed gas volume and pressure decrease. Atmospheric pressure moves the liquid marker towards the seeds. Constant environmental conditions avoid temperature-related pressure changes.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"778\"><a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-seed-germination.jpg\" width=\"1305\" height=\"641\" alt=\"Photographs showing successive stages of seed germination.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Germinating seeds need energy and respire aerobically. These separate seed photographs provide organism context; the gas uptake and marker movement are measured by the respirometer in the question. Image: Alena Kravchenko, <a href=\"https://commons.wikimedia.org/wiki/File:Different_stages_of_seed_germination(Arabidopsis_thaliana).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The movement direction is right, but the two gases are reversed.</td></tr><tr><th scope=\"row\">B</th><td>Both gas identities are reversed, and the liquid should move towards the seeds.</td></tr><tr><th scope=\"row\">C</th><td>Seeds use oxygen, the chemical absorbs carbon dioxide, and the marker moves towards the reduced gas pressure beside the seeds.</td></tr><tr><th scope=\"row\">D</th><td>The gases are correct, but gas uptake and carbon dioxide absorption move the marker towards the seeds, not away.</td></tr></tbody></table><p><strong>Exam tip:</strong> Count both gas processes: oxygen disappears into respiration and the carbon dioxide is removed by the absorbent.</p><p><strong>Final answer: C — Oxygen taken in; carbon dioxide absorbed; liquid moves towards the seeds</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 21, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Which mother–fetus exchange diagram is correctly labelled?",
     "legend": "Select a diagram.",
     "options": [
-        "Diagram A",
-        "Diagram B",
-        "Diagram C",
-        "Diagram D"
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
     ],
     "correct": "D",
     "answer": "Diagram D",
@@ -13576,15 +13576,15 @@
     "paperQuestion": 29,
     "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q779-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q779-native-figure.png\" alt=\"Original four mother–fetus exchange diagrams A–D with placenta, umbilical cord, nutrient and waste-product labels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q29, page 12</a>. © UCLES 2023. <a href=\"images/q779-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The placenta is the exchange organ attached to the uterine wall. The umbilical cord connects the fetus to the placenta.</li><li>Nutrients move from the mother across the placenta to fetal blood and travel to the fetus. Fetal waste products travel back towards the placenta for transfer to the mother. D labels both structures and both directions correctly.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"779\"><a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-placenta-exchange.jpg\" width=\"1280\" height=\"664\" alt=\"Placenta diagram showing maternal and fetal blood supplies and exchange.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The placenta provides exchange surfaces between maternal and fetal blood. Nutrients pass towards fetal blood and wastes pass towards maternal blood; the umbilical cord links fetal circulation to this placenta. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The placenta and cord are identified correctly, but the nutrient and waste-product directions are reversed.</td></tr><tr><th scope=\"row\">B</th><td>Both the placenta/cord labels and the nutrient/waste-product directions are incorrect.</td></tr><tr><th scope=\"row\">C</th><td>The exchange directions are appropriate, but the placenta and umbilical cord labels are swapped.</td></tr><tr><th scope=\"row\">D</th><td>The placenta and cord are correctly identified; nutrients move to the fetus and wastes move away from it.</td></tr></tbody></table><p><strong>Exam tip:</strong> Check anatomical labels first, then check each arrow direction relative to the fetus.</p><p><strong>Final answer: D — Diagram D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 29, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which diagram shows a pyramid of energy for this food chain?",
     "legend": "Select a diagram.",
     "options": [
-        "Diagram A",
-        "Diagram B",
-        "Diagram C",
-        "Diagram D"
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
     ],
     "correct": "C",
     "answer": "Diagram C",
@@ -13593,15 +13593,15 @@
     "paperQuestion": 35,
     "context": "<p>The diagram shows a food chain.</p><p class=\"relationship\">phytoplankton → zooplankton → herring → sea lion</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q780-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q780-native-figure.png\" alt=\"Original four energy-pyramid options A–D, retaining the widths, labels and option letters.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q35, page 14</a>. © UCLES 2023. <a href=\"images/q780-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Phytoplankton are the producers and form the widest base. Above them are zooplankton, herring and then sea lion in feeding order.</li><li>Energy is lost at each trophic transfer, including through respiration and uneaten or unassimilated material. A pyramid of energy must become narrower at each higher level. C has both the correct order and the correct widths.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"780\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This general energy-pyramid reference shows the decrease from producers to higher consumers. Apply the named phytoplankton → zooplankton → herring → sea lion chain in the question; the widths here are qualitative, not the question’s measured values. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The feeding order is correct, but the zooplankton level is wider than the producer base, which is not a valid energy pyramid.</td></tr><tr><th scope=\"row\">B</th><td>The trophic order is reversed and the level widths also fail to show energy decreasing upwards.</td></tr><tr><th scope=\"row\">C</th><td>The producer is at the widest base and each successive consumer level is narrower.</td></tr><tr><th scope=\"row\">D</th><td>The widths narrow upwards, but the organism labels are in reverse feeding order.</td></tr></tbody></table><p><strong>Exam tip:</strong> A pyramid of energy is upright even when pyramids of numbers or biomass may have unusual shapes.</p><p><strong>Final answer: C — Diagram C</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 35, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "How does untreated sewage affect this river?",
     "legend": "Select a row.",
     "options": [
-        "Bacteria decrease; oxygen decrease; fish increase",
-        "Bacteria increase; oxygen decrease; fish decrease",
-        "Bacteria decrease; oxygen increase; fish decrease",
-        "Bacteria no change; oxygen no change; fish no change"
+      "Bacteria decrease; oxygen decrease; fish increase",
+      "Bacteria increase; oxygen decrease; fish decrease",
+      "Bacteria decrease; oxygen increase; fish decrease",
+      "Bacteria no change; oxygen no change; fish no change"
     ],
     "correct": "B",
     "answer": "Bacteria increase; oxygen decreases; fish decrease",
@@ -13611,15 +13611,15 @@
     "context": "<p>Untreated sewage is accidentally released into a river for several weeks.</p><p>How will this affect the number of bacteria, the oxygen concentration of the water and the number of fish?</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 781 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Number of bacteria</th><th scope=\"col\">Oxygen concentration</th><th scope=\"col\">Number of fish</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Number of bacteria: decrease; Oxygen concentration: decrease; Number of fish: increase\" aria-pressed=\"false\">A</button></th><td>decrease</td><td>decrease</td><td>increase</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Number of bacteria: increase; Oxygen concentration: decrease; Number of fish: decrease\" aria-pressed=\"false\">B</button></th><td>increase</td><td>decrease</td><td>decrease</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Number of bacteria: decrease; Oxygen concentration: increase; Number of fish: decrease\" aria-pressed=\"false\">C</button></th><td>decrease</td><td>increase</td><td>decrease</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Number of bacteria: no change; Oxygen concentration: no change; Number of fish: no change\" aria-pressed=\"false\">D</button></th><td>no change</td><td>no change</td><td>no change</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Sewage supplies organic material for decomposer bacteria. The bacteria grow and reproduce, so their number increases.</li><li>Aerobic bacterial respiration uses dissolved oxygen. The oxygen concentration falls, leaving less oxygen for fish, so fewer fish survive.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"781\"><a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eutrophic-lake.jpg\" width=\"745\" height=\"591\" alt=\"Eutrophic lake with visible excess algal growth.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Polluted, nutrient-enriched waters may develop oxygen problems. This is a separate eutrophic-lake example; the river question specifically concerns bacterial decomposition of organic material from sewage. Image: USGS, <a href=\"https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Bacteria should increase, not decrease, and oxygen depletion does not increase fish survival.</td></tr><tr><th scope=\"row\">B</th><td>More decomposer bacteria use more dissolved oxygen, causing oxygen concentration and fish numbers to decrease.</td></tr><tr><th scope=\"row\">C</th><td>The prediction for fish is right, but bacteria increase and oxygen falls rather than the reverse.</td></tr><tr><th scope=\"row\">D</th><td>Sustained sewage input changes food availability for bacteria and oxygen availability for fish; no change is not expected.</td></tr></tbody></table><p><strong>Exam tip:</strong> For sewage, follow the organic material → decomposers → respiration → oxygen sequence.</p><p><strong>Final answer: B — Bacteria increase; oxygen decreases; fish decrease</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 37, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Which method ensures that mainly large fish are caught?",
     "legend": "Select an answer.",
     "options": [
-        "Having closed seasons",
-        "Having protected areas",
-        "Having a minimum mesh size for nets",
-        "Setting legal fishing quotas"
+      "Having closed seasons",
+      "Having protected areas",
+      "Having a minimum mesh size for nets",
+      "Setting legal fishing quotas"
     ],
     "correct": "C",
     "answer": "Having a minimum mesh size for nets",
@@ -13628,15 +13628,15 @@
     "paperQuestion": 38,
     "context": "<p>Fish stocks can be conserved in various ways.</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>A minimum mesh size prevents the use of very fine nets. The larger openings allow small fish to pass through while larger fish are retained.</li><li>Closed seasons control when fishing occurs, protected areas control where it occurs, and quotas control the amount caught. These do not directly separate fish by body size as the net openings do.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"782\"><a href=\"images/online-pacific-sardines.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-pacific-sardines.jpg\" width=\"545\" height=\"388\" alt=\"Catch of Pacific sardines.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This photograph of caught fish provides fisheries context. A minimum net mesh size is the size-selective measure: sufficiently large holes let smaller fish escape. The photograph does not establish which capture method was used. Image: NOAA, photographer not named, <a href=\"https://commons.wikimedia.org/wiki/File:Catch_of_Pacific_sardines.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-pacific-sardines.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A closed season restricts fishing at particular times, rather than selecting fish by size.</td></tr><tr><th scope=\"row\">B</th><td>Protected areas restrict where fishing occurs, rather than setting the size of captured fish.</td></tr><tr><th scope=\"row\">C</th><td>Mesh openings large enough to release small fish make the catch mainly larger fish.</td></tr><tr><th scope=\"row\">D</th><td>Quotas limit the total catch; they do not directly ensure that each caught fish is large.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match the method to what it directly controls: time, place, body size or total catch.</p><p><strong>Final answer: C — Having a minimum mesh size for nets</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 38, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "What is limiting the rate of photosynthesis at X?",
     "legend": "Select a row.",
     "options": [
-        "Light intensity: no; temperature: no",
-        "Light intensity: no; temperature: yes",
-        "Light intensity: yes; temperature: no",
-        "Light intensity: yes; temperature: yes"
+      "Light intensity: no; temperature: no",
+      "Light intensity: no; temperature: yes",
+      "Light intensity: yes; temperature: no",
+      "Light intensity: yes; temperature: yes"
     ],
     "correct": "C",
     "answer": "Light intensity yes; temperature no",
@@ -13646,15 +13646,15 @@
     "context": "<p>In an investigation, the rate of photosynthesis in a plant is measured at different temperatures. The investigation is carried out at three different light intensities. The results are shown.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q783-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q783-native-figure.png\" alt=\"Original photosynthesis-rate graph against temperature, retaining high, medium and low light curves and point X.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24, Q13, page 6</a>. © UCLES 2024. <a href=\"images/q783-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 783 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Light intensity limiting</th><th scope=\"col\">Temperature limiting</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Light intensity limiting: no; Temperature limiting: no\" aria-pressed=\"false\">A</button></th><td>no</td><td>no</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Light intensity limiting: no; Temperature limiting: yes\" aria-pressed=\"false\">B</button></th><td>no</td><td>yes</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Light intensity limiting: yes; Temperature limiting: no\" aria-pressed=\"false\">C</button></th><td>yes</td><td>no</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Light intensity limiting: yes; Temperature limiting: yes\" aria-pressed=\"false\">D</button></th><td>yes</td><td>yes</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>X is on the horizontal part of the medium-light curve. Increasing temperature along this plateau does not increase the rate, so temperature is not limiting at X.</li><li>At the same temperature, the high-light curve has a higher photosynthetic rate. Increasing light intensity would raise the rate, so light intensity is limiting. This is row C.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"783\"><a href=\"images/question-36-oxygen-bubbles.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-36-oxygen-bubbles.jpg\" width=\"960\" height=\"720\" alt=\"Aquatic plants releasing oxygen bubbles in sunlight.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Aquatic plants photosynthesise in light. This underwater plant photograph supplies organism context; decide the limiting factors from the three curves and X in the question’s graph. Image: Rcaravit, <a href=\"https://commons.wikimedia.org/wiki/File:Photosynthesis_in_action.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-36-oxygen-bubbles.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Light is limiting because a higher light intensity gives a higher rate at the same temperature.</td></tr><tr><th scope=\"row\">B</th><td>This reverses both conclusions: temperature is not limiting on the plateau, while light intensity is.</td></tr><tr><th scope=\"row\">C</th><td>The medium-light plateau shows no temperature response, but the higher-light curve shows an increase when light is raised.</td></tr><tr><th scope=\"row\">D</th><td>Temperature is not limiting at X because the medium-light curve is flat there.</td></tr></tbody></table><p><strong>Exam tip:</strong> Compare along a curve to test temperature, and between curves at the same temperature to test light.</p><p><strong>Final answer: C — Light intensity yes; temperature no</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 13, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Which food would be best for a child who has rickets?",
     "legend": "Select a food.",
     "options": [
-        "Calcium and vitamin C present; iron and vitamin D absent",
-        "Calcium and vitamin D present; iron and vitamin C absent",
-        "Iron and vitamin C present; calcium and vitamin D absent",
-        "Iron and vitamin D present; calcium and vitamin C absent"
+      "Calcium and vitamin C present; iron and vitamin D absent",
+      "Calcium and vitamin D present; iron and vitamin C absent",
+      "Iron and vitamin C present; calcium and vitamin D absent",
+      "Iron and vitamin D present; calcium and vitamin C absent"
     ],
     "correct": "B",
     "answer": "Food B: calcium and vitamin D",
@@ -13664,15 +13664,15 @@
     "context": "<p>Poor nutrition can lead to a condition called rickets in which bones fail to develop properly. The table shows some minerals and vitamins present in four foods.</p><p>✓ = substance present; ✗ = substance absent.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 784 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the best food</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Calcium</th><th scope=\"col\">Iron</th><th scope=\"col\">Vitamin C</th><th scope=\"col\">Vitamin D</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Calcium: ✓; Iron: ✗; Vitamin C: ✓; Vitamin D: ✗\" aria-pressed=\"false\">A</button></th><td>✓</td><td>✗</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Calcium: ✓; Iron: ✗; Vitamin C: ✗; Vitamin D: ✓\" aria-pressed=\"false\">B</button></th><td>✓</td><td>✗</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Calcium: ✗; Iron: ✓; Vitamin C: ✓; Vitamin D: ✗\" aria-pressed=\"false\">C</button></th><td>✗</td><td>✓</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Calcium: ✗; Iron: ✓; Vitamin C: ✗; Vitamin D: ✓\" aria-pressed=\"false\">D</button></th><td>✗</td><td>✓</td><td>✗</td><td>✓</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Healthy development and mineralisation of growing bones require calcium and vitamin D. Vitamin D supports calcium absorption.</li><li>Food B contains both calcium and vitamin D. A lacks vitamin D, C lacks both relevant nutrients, and D lacks calcium, so B is the best listed choice for nutritional rickets.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"784\"><a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-balanced-diet.jpg\" width=\"960\" height=\"640\" alt=\"Selection of foods from several food groups.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A varied diet supplies minerals and vitamins. This general food photograph provides nutrition context; in the question’s own presence/absence table, food B is the one with both calcium and vitamin D. Image: National Cancer Institute / NIH, <a href=\"https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Calcium is present, but vitamin D is absent.</td></tr><tr><th scope=\"row\">B</th><td>Both calcium and vitamin D are present, supporting normal bone development.</td></tr><tr><th scope=\"row\">C</th><td>Both calcium and vitamin D are absent; iron and vitamin C do not replace their roles in bone mineralisation.</td></tr><tr><th scope=\"row\">D</th><td>Vitamin D is present, but calcium is absent.</td></tr></tbody></table><p><strong>Exam tip:</strong> For rickets, look for the pair calcium plus vitamin D, rather than just one of them.</p><p><strong>Final answer: B — Food B: calcium and vitamin D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 16, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Which row about bile is correct?",
     "legend": "Select an answer.",
     "options": [
-        "gall bladder; increases; chemical digestion",
-        "gall bladder; decreases; physical digestion",
-        "liver; decreases; chemical digestion",
-        "liver; increases; physical digestion"
+      "gall bladder; increases; chemical digestion",
+      "gall bladder; decreases; physical digestion",
+      "liver; decreases; chemical digestion",
+      "liver; increases; physical digestion"
     ],
     "correct": "D",
     "answer": "liver; increases; physical digestion",
@@ -13682,15 +13682,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 785 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Organ where bile is produced</th><th scope=\"col\">Effect on fat-droplet surface area</th><th scope=\"col\">Process involved</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Organ where bile is produced: gall bladder; Effect on fat-droplet surface area: increases; Process involved: chemical digestion\" aria-pressed=\"false\">A</button></th><td>gall bladder</td><td>increases</td><td>chemical digestion</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Organ where bile is produced: gall bladder; Effect on fat-droplet surface area: decreases; Process involved: physical digestion\" aria-pressed=\"false\">B</button></th><td>gall bladder</td><td>decreases</td><td>physical digestion</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Organ where bile is produced: liver; Effect on fat-droplet surface area: decreases; Process involved: chemical digestion\" aria-pressed=\"false\">C</button></th><td>liver</td><td>decreases</td><td>chemical digestion</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Organ where bile is produced: liver; Effect on fat-droplet surface area: increases; Process involved: physical digestion\" aria-pressed=\"false\">D</button></th><td>liver</td><td>increases</td><td>physical digestion</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Bile is produced by the liver and stored in the gall bladder. Production and storage are different roles.</li><li>Bile emulsifies a large fat droplet into smaller droplets, increasing their total surface area for lipase action. This physical change does not break the fat molecules into digestion products.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"785\"><a href=\"images/online-pancreas-digestive-organs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-pancreas-digestive-organs.jpg\" width=\"805\" height=\"1002\" alt=\"Anatomy of the liver, pancreas and associated digestive organs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The accessory-organ anatomy locates the liver and gall bladder involved in bile production and storage. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2422_Accessory_Organs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-pancreas-digestive-organs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The gall bladder stores rather than produces bile, and emulsification is physical rather than chemical digestion.</td></tr><tr><th scope=\"row\">B</th><td>The production organ is wrong, and dividing droplets increases rather than decreases their total surface area.</td></tr><tr><th scope=\"row\">C</th><td>The liver is correct, but surface area increases and emulsification is physical digestion.</td></tr><tr><th scope=\"row\">D</th><td>All three entries are correct: liver production, increased droplet surface area and physical digestion.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish the organ that makes a substance from the organ that stores it; bile is not a digestive enzyme.</p><p><strong>Final answer: D — liver; increases; physical digestion</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 18, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Which statements about the villi are important for the efficient absorption of glucose?",
     "legend": "Select an answer.",
     "options": [
-        "1, 2, 3 and 4",
-        "1, 3 and 4 only",
-        "1 and 3 only",
-        "2 and 4 only"
+      "1, 2, 3 and 4",
+      "1, 3 and 4 only",
+      "1 and 3 only",
+      "2 and 4 only"
     ],
     "correct": "B",
     "answer": "1, 3 and 4 only",
@@ -13699,15 +13699,15 @@
     "paperQuestion": 19,
     "context": "<p>The small intestine is where most digested foods are absorbed. The small intestine has many villi.</p><p>These are some features of villi.</p><ol><li>Each villus contains a network of capillaries.</li><li>Each villus contains a lacteal.</li><li>The surface of each epithelial cell is covered with microvilli.</li><li>Villi increase the internal surface area of the small intestine.</li></ol>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Villi and the microvilli on their epithelial cells increase the area available for glucose absorption. This makes statements 3 and 4 relevant.</li><li>Blood capillaries carry absorbed glucose away, helping maintain a concentration gradient; statement 1 is also relevant. The lacteal mainly carries absorbed fat products, so statement 2 is not the glucose route.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"786\"><a href=\"images/question-40-intestine-villi.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-40-intestine-villi.jpg\" width=\"960\" height=\"733\" alt=\"Small intestine folds, villus, blood capillaries, lacteal and microvilli.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The intestinal reference shows villi, their blood vessels and lacteals, and the microvillus surface. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2418_Histology_Small_IntestinesN.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-40-intestine-villi.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This includes the lacteal, which is not the principal route for absorbed glucose.</td></tr><tr><th scope=\"row\">B</th><td>Capillaries, microvilli and the increased area provided by villi all support efficient glucose absorption.</td></tr><tr><th scope=\"row\">C</th><td>This omits statement 4: the increased surface area provided by whole villi is also important.</td></tr><tr><th scope=\"row\">D</th><td>This includes the lacteal and omits capillaries and microvilli, both relevant to glucose absorption.</td></tr></tbody></table><p><strong>Exam tip:</strong> Choose adaptations for the named nutrient: glucose enters blood capillaries, while fat products enter lacteals.</p><p><strong>Final answer: B — 1, 3 and 4 only</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 19, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which structure is the hepatic vein?",
     "legend": "Select an answer.",
     "options": [
-        "Structure A",
-        "Structure B",
-        "Structure C",
-        "Structure D"
+      "Structure A",
+      "Structure B",
+      "Structure C",
+      "Structure D"
     ],
     "correct": "D",
     "answer": "Structure D",
@@ -13716,15 +13716,15 @@
     "paperQuestion": 22,
     "context": "<p>The diagram shows part of the human circulatory system.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q787-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q787-native-figure.png\" alt=\"Original circulation schematic with lungs, heart, liver, small intestine and kidney; vessels A, B, C and D retain their flow arrows.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24, Q22, page 9</a>. © UCLES 2024. <a href=\"images/q787-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>“Hepatic” means associated with the liver. The hepatic vein carries blood away from the liver towards the heart.</li><li>In the source diagram, D joins the liver to the venous return towards the heart. A brings blood to the liver from the arterial side; B brings blood from the small intestine.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"787\"><a href=\"images/online-hepatic-portal-vein.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-hepatic-portal-vein.jpg\" width=\"960\" height=\"619\" alt=\"Liver and blood vessels of the hepatic portal system.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference locates the liver and the vessels of the hepatic circulation; compare each vessel’s route. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2138_Hepatic_Portal_Vein_System.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-hepatic-portal-vein.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A is the hepatic artery, carrying blood from the heart towards the liver.</td></tr><tr><th scope=\"row\">B</th><td>B is the hepatic portal vein, carrying blood from the small intestine to the liver.</td></tr><tr><th scope=\"row\">C</th><td>C is a kidney vein, returning blood from the kidney rather than the liver.</td></tr><tr><th scope=\"row\">D</th><td>D returns blood from the liver towards the heart, so it is the hepatic vein.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify a vein by flow towards the heart, then use “hepatic” to locate the organ it drains.</p><p><strong>Final answer: D — Structure D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 22, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which line represents FSH (follicle-stimulating hormone)?",
     "legend": "Select an answer.",
     "options": [
-        "Line A",
-        "Line B",
-        "Line C",
-        "Line D"
+      "Line A",
+      "Line B",
+      "Line C",
+      "Line D"
     ],
     "correct": "B",
     "answer": "Line B",
@@ -13733,15 +13733,15 @@
     "paperQuestion": 34,
     "context": "<p>The graphs show the concentrations in the blood of four hormones involved in controlling the menstrual cycle.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q788-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q788-native-figure.png\" alt=\"Original two-panel menstrual hormone graph, with complete concentration labels, day axis 0–28 and curves A, B, C and D.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24, Q34, page 15</a>. © UCLES 2024. <a href=\"images/q788-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>FSH is released by the pituitary gland and stimulates ovarian follicle development. It shows a smaller rise around mid-cycle than the sharp LH surge.</li><li>B is the smaller pituitary-hormone curve in the upper graph. A is LH; the lower curves C and D represent oestrogen and progesterone respectively.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"788\"><a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-menstrual-cycle.png\" width=\"500\" height=\"500\" alt=\"General menstrual-cycle diagram showing hormones, ovulation and uterine lining.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The menstrual-cycle reference relates FSH and the other hormones to follicle development, ovulation and the uterine lining. Image: Isometrik, Kaldari; Begoon; Marnanel, <a href=\"https://commons.wikimedia.org/wiki/File:Menstrual_cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A has the large, sharp mid-cycle surge characteristic of LH.</td></tr><tr><th scope=\"row\">B</th><td>B shows the smaller FSH rise, including a modest peak near the middle of the cycle.</td></tr><tr><th scope=\"row\">C</th><td>C peaks before mid-cycle and has a smaller later rise, matching oestrogen rather than FSH.</td></tr><tr><th scope=\"row\">D</th><td>D rises after ovulation and stays high during much of the luteal phase, matching progesterone.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use both timing and relative shape: the largest sharp surge at about day 14 is LH, not FSH.</p><p><strong>Final answer: B — Line B</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 34, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which percentage of the offspring will have red eyes?",
     "legend": "Select an answer.",
     "options": [
-        "25%",
-        "50%",
-        "75%",
-        "100%"
+      "25%",
+      "50%",
+      "75%",
+      "100%"
     ],
     "correct": "C",
     "answer": "75%",
@@ -13750,15 +13750,15 @@
     "paperQuestion": 36,
     "context": "<p>Fruit flies can either have red eyes or white eyes.</p><p>This is a sex-linked characteristic with the gene for eye colour located on the X chromosome.</p><p>The allele for red eyes (R) is dominant over the allele for white eyes (r).</p><p>A fruit fly with the genotype XᴿXʳ was crossed with a fruit fly with the genotype XᴿY.</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The female produces Xᴿ and Xʳ gametes; the male produces Xᴿ and Y gametes. The four equally likely offspring are XᴿXᴿ, XᴿXʳ, XᴿY and XʳY.</li><li>The first three have a dominant red-eye allele. Only XʳY is white-eyed, so 3 out of 4 offspring, or 75%, have red eyes.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"789\"><a href=\"images/online-red-eyed-fruit-fly.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-red-eyed-fruit-fly.jpg\" width=\"546\" height=\"424\" alt=\"Side-view photograph of a fruit fly, Drosophila melanogaster, with a visibly red compound eye.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The photograph shows the visibly red compound eye of Drosophila, the organism used in this genetic cross. Image: André Karwath, <a href=\"https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_side_(aka).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 2.5</a>. Image reused unchanged. <a href=\"images/online-red-eyed-fruit-fly.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>25% is the expected white-eyed fraction, not the red-eyed fraction.</td></tr><tr><th scope=\"row\">B</th><td>Half of the sons are red-eyed, but the question asks about all offspring, including the red-eyed daughters.</td></tr><tr><th scope=\"row\">C</th><td>Three of the four equally likely offspring genotypes have red eyes, giving 75%.</td></tr><tr><th scope=\"row\">D</th><td>A white-eyed son, XʳY, can be produced, so the red-eyed proportion is not 100%.</td></tr></tbody></table><p><strong>Exam tip:</strong> For a sex-linked cross, list the mother’s two X gametes and the father’s X and Y; count the phenotype among all requested offspring.</p><p><strong>Final answer: C — 75%</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 36, page 16</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which species has the least similar base sequences in their DNA compared to the other three species of bacteria?",
     "legend": "Select an answer.",
     "options": [
-        "P",
-        "Q",
-        "R",
-        "S"
+      "P",
+      "Q",
+      "R",
+      "S"
     ],
     "correct": "C",
     "answer": "R",
@@ -13767,15 +13767,15 @@
     "paperQuestion": 1,
     "context": "<p>The relationships of four species of bacteria, P, Q, R and S, were compared.</p><ul><li>Species P and Q have a more recent common ancestor than either species has with species R.</li><li>Species S developed recently from species P.</li></ul>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>P and Q share a more recent common ancestor with each other than with R. S developed recently from the P lineage, so S also belongs to the closer P–Q–S group.</li><li>R is the most distantly related of the four. A more distant common ancestry is expected to correspond to less similar DNA base sequences.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"790\"><a href=\"images/online-dna-sequence-comparison.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-sequence-comparison.jpg\" width=\"960\" height=\"155\" alt=\"A published alignment compares matching DNA nucleotide positions in seven human gyrovirus sequences, using marks for matching bases\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This real DNA alignment illustrates how base-sequence similarity is compared. It is a reference example and does not show the four bacterial species in this question. Image: Maggi F et al., <a href=\"https://commons.wikimedia.org/wiki/File:Alignment_of_the_nucleotide_sequences_-Human_Gyrovirus_DNA_genome.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-dna-sequence-comparison.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>P is closely related to Q and is the lineage from which S recently developed.</td></tr><tr><th scope=\"row\">B</th><td>Q shares a more recent common ancestor with P than either does with R.</td></tr><tr><th scope=\"row\">C</th><td>R is outside the more recently related P–Q–S group and is expected to have the least similar DNA sequences.</td></tr><tr><th scope=\"row\">D</th><td>S developed recently from P and is therefore especially closely related to P.</td></tr></tbody></table><p><strong>Exam tip:</strong> Group species by their most recent common ancestors before comparing expected DNA similarity.</p><p><strong>Final answer: C — R</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which structures are found in both plant cells and bacterial cells?",
     "legend": "Select an answer.",
     "options": [
-        "Cell membrane yes; cell wall yes; plasmid yes; ribosomes no",
-        "Cell membrane no; cell wall yes; plasmid yes; ribosomes yes",
-        "Cell membrane yes; cell wall no; plasmid yes; ribosomes yes",
-        "Cell membrane yes; cell wall yes; plasmid no; ribosomes yes"
+      "Cell membrane yes; cell wall yes; plasmid yes; ribosomes no",
+      "Cell membrane no; cell wall yes; plasmid yes; ribosomes yes",
+      "Cell membrane yes; cell wall no; plasmid yes; ribosomes yes",
+      "Cell membrane yes; cell wall yes; plasmid no; ribosomes yes"
     ],
     "correct": "D",
     "answer": "Cell membrane yes; cell wall yes; plasmid no; ribosomes yes",
@@ -13785,15 +13785,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 791 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Cell membrane</th><th scope=\"col\">Cell wall</th><th scope=\"col\">Plasmid</th><th scope=\"col\">Ribosomes</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Cell membrane: yes; Cell wall: yes; Plasmid: yes; Ribosomes: no\" aria-pressed=\"false\">A</button></th><td>yes</td><td>yes</td><td>yes</td><td>no</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Cell membrane: no; Cell wall: yes; Plasmid: yes; Ribosomes: yes\" aria-pressed=\"false\">B</button></th><td>no</td><td>yes</td><td>yes</td><td>yes</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Cell membrane: yes; Cell wall: no; Plasmid: yes; Ribosomes: yes\" aria-pressed=\"false\">C</button></th><td>yes</td><td>no</td><td>yes</td><td>yes</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Cell membrane: yes; Cell wall: yes; Plasmid: no; Ribosomes: yes\" aria-pressed=\"false\">D</button></th><td>yes</td><td>yes</td><td>no</td><td>yes</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Typical plant cells and bacterial cells both have a cell membrane, a cell wall and ribosomes. Ribosomes make proteins in both cell types.</li><li>Bacteria can contain small circular plasmids, but plasmids are not a shared structure of typical plant cells. The required pattern is yes, yes, no, yes.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"791\"><a href=\"images/online-bacterial-plasmids.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bacterial-plasmids.png\" width=\"960\" height=\"450\" alt=\"Bacterial chromosome and separate circular plasmids.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The bacterial reference distinguishes the main chromosome from separate circular plasmids, which are not a typical plant-cell structure. Image: Spaully on English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Plasmid_(english).svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bacterial-plasmids.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both cell types have ribosomes, so “no” is wrong; plasmids are also not shared with typical plant cells.</td></tr><tr><th scope=\"row\">B</th><td>Both cell types have cell membranes, so “no” is wrong; plasmids are not shared with typical plant cells.</td></tr><tr><th scope=\"row\">C</th><td>Both cell types have cell walls, so “no” is wrong; plasmids are not shared with typical plant cells.</td></tr><tr><th scope=\"row\">D</th><td>Cell membrane, cell wall and ribosomes are shared; plasmids are not shared with typical plant cells.</td></tr></tbody></table><p><strong>Exam tip:</strong> “Found in both” asks for shared structures; a structure present only in the bacterium should be marked no.</p><p><strong>Final answer: D — Cell membrane yes; cell wall yes; plasmid no; ribosomes yes</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 3, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "Which arrow shows the direction of movement of water through these cells?",
     "legend": "Select an answer.",
     "options": [
-        "→; W −600, X −450, Y −350, Z −250 kPa",
-        "→; W −350, X −400, Y −450, Z −600 kPa",
-        "←; W −400, X −450, Y −500, Z −550 kPa",
-        "←; W −200, X −300, Y −350, Z −450 kPa"
+      "→; W −600, X −450, Y −350, Z −250 kPa",
+      "→; W −350, X −400, Y −450, Z −600 kPa",
+      "←; W −400, X −450, Y −500, Z −550 kPa",
+      "←; W −200, X −300, Y −350, Z −450 kPa"
     ],
     "correct": "B",
     "answer": "→; W −350, X −400, Y −450, Z −600 kPa",
@@ -13803,15 +13803,15 @@
     "context": "<p>The diagram shows four mesophyll cells, W, X, Y and Z. Water moves through these cells.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q792-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q792-native-figure.png\" alt=\"Original four mesophyll cells labelled W, X, Y and Z; the complete cell outlines and labels are retained.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25, Q5, page 3</a>. © UCLES 2025. <a href=\"images/q792-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 792 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Direction of water movement</th><th scope=\"col\">W / kPa</th><th scope=\"col\">X / kPa</th><th scope=\"col\">Y / kPa</th><th scope=\"col\">Z / kPa</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Direction of water movement: →; W / kPa: −600; X / kPa: −450; Y / kPa: −350; Z / kPa: −250\" aria-pressed=\"false\">A</button></th><td>→</td><td>−600</td><td>−450</td><td>−350</td><td>−250</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Direction of water movement: →; W / kPa: −350; X / kPa: −400; Y / kPa: −450; Z / kPa: −600\" aria-pressed=\"false\">B</button></th><td>→</td><td>−350</td><td>−400</td><td>−450</td><td>−600</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Direction of water movement: ←; W / kPa: −400; X / kPa: −450; Y / kPa: −500; Z / kPa: −550\" aria-pressed=\"false\">C</button></th><td>←</td><td>−400</td><td>−450</td><td>−500</td><td>−550</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Direction of water movement: ←; W / kPa: −200; X / kPa: −300; Y / kPa: −350; Z / kPa: −450\" aria-pressed=\"false\">D</button></th><td>←</td><td>−200</td><td>−300</td><td>−350</td><td>−450</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Water moves by osmosis from a higher water potential to a lower water potential through a partially permeable membrane. With negative values, the less negative number is higher.</li><li>In row B, −350 is higher than −400, which is higher than −450 and then −600 kPa. The decreasing water potentials therefore give movement from W towards Z, to the right.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"792\"><a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-osmosis.png\" width=\"500\" height=\"682\" alt=\"Osmosis across a partially permeable membrane between two solutions.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The osmosis reference shows water moving across a partially permeable membrane down a water-potential gradient. Image: Yassine Mrabet, <a href=\"https://commons.wikimedia.org/wiki/File:Osmosis.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The water potentials increase from W to Z, so water would move left, opposite to the shown right arrow.</td></tr><tr><th scope=\"row\">B</th><td>Water potentials decrease from W to Z and the arrow correctly points right.</td></tr><tr><th scope=\"row\">C</th><td>The potentials decrease from W to Z, so the direction should be right, not left.</td></tr><tr><th scope=\"row\">D</th><td>Again the potentials decrease from W to Z, so the shown left arrow is incorrect.</td></tr></tbody></table><p><strong>Exam tip:</strong> Order negative numbers carefully: −350 kPa is higher than −600 kPa.</p><p><strong>Final answer: B — →; W −350, X −400, Y −450, Z −600 kPa</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 5, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "What is the structure labelled X?",
     "legend": "Select an answer.",
     "options": [
-        "guard cell",
-        "palisade mesophyll cell",
-        "spongy mesophyll cell",
-        "xylem vessel"
+      "guard cell",
+      "palisade mesophyll cell",
+      "spongy mesophyll cell",
+      "xylem vessel"
     ],
     "correct": "A",
     "answer": "guard cell",
@@ -13820,15 +13820,15 @@
     "paperQuestion": 11,
     "context": "<p>The photomicrograph shows part of the lower surface of a leaf.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q793-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q793-native-figure.png\" alt=\"Original lower-leaf-surface photomicrograph with its complete X label and leader pointing to a guard cell.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25, Q11, page 5</a>. © UCLES 2025. <a href=\"images/q793-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The image is a surface view of the leaf epidermis. X points to one of the paired curved cells surrounding a stomatal pore.</li><li>These are guard cells. They control the opening of the pore for gas exchange and water-vapour loss; they are not internal mesophyll or xylem cells.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"793\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The leaf anatomy reference locates stomata and guard cells in the epidermis, distinguishing them from internal mesophyll and xylem. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A guard cell is one of the two curved cells around a stomatal pore, matching X.</td></tr><tr><th scope=\"row\">B</th><td>Palisade mesophyll cells lie inside the leaf and are usually elongated; they are not the paired surface cells around a pore.</td></tr><tr><th scope=\"row\">C</th><td>Spongy mesophyll cells lie inside the leaf with air spaces between them, rather than forming a stomatal pair.</td></tr><tr><th scope=\"row\">D</th><td>A xylem vessel is a water-conducting tube in a vascular bundle, not a curved epidermal cell around a pore.</td></tr></tbody></table><p><strong>Exam tip:</strong> First decide whether an image is a surface view or a cross-section; paired cells around a pore identify a stoma.</p><p><strong>Final answer: A — guard cell</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 11, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "What should the student do to reduce their risk of scurvy?",
     "legend": "Select an answer.",
     "options": [
-        "The student should drink more milk which will provide more calcium.",
-        "The student should drink more milk which will provide more vitamin C.",
-        "The student should eat more citrus fruits which will provide more calcium.",
-        "The student should eat more citrus fruits which will provide more vitamin C."
+      "The student should drink more milk which will provide more calcium.",
+      "The student should drink more milk which will provide more vitamin C.",
+      "The student should eat more citrus fruits which will provide more calcium.",
+      "The student should eat more citrus fruits which will provide more vitamin C."
     ],
     "correct": "D",
     "answer": "The student should eat more citrus fruits which will provide more vitamin C.",
@@ -13837,15 +13837,15 @@
     "paperQuestion": 12,
     "context": "<p>A student is told that their diet is not balanced and they may be at risk of developing scurvy.</p>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Scurvy results from a deficiency of vitamin C. Vitamin C is needed for normal collagen formation and healthy connective tissues.</li><li>Citrus fruits are a useful source of vitamin C. Eating more citrus fruit addresses this deficiency; increasing calcium does not specifically prevent scurvy.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"794\"><a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-balanced-diet.jpg\" width=\"960\" height=\"640\" alt=\"Selection of foods from several food groups.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The food-group photograph illustrates dietary variety, including fruit and vegetables that can supply vitamins. Image: National Cancer Institute / NIH, <a href=\"https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Milk provides calcium, but calcium deficiency is not the cause of scurvy.</td></tr><tr><th scope=\"row\">B</th><td>Milk is not the useful vitamin-C source intended here; citrus fruits provide the required nutrient.</td></tr><tr><th scope=\"row\">C</th><td>Citrus fruit is appropriate, but the nutrient needed to prevent scurvy is vitamin C rather than calcium.</td></tr><tr><th scope=\"row\">D</th><td>This correctly pairs citrus fruit with vitamin C, the nutrient needed to reduce the risk of scurvy.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match a deficiency disease to its missing nutrient before choosing a food source.</p><p><strong>Final answer: D — The student should eat more citrus fruits which will provide more vitamin C.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 12, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "In a healthy human, in which blood vessel would you find the lowest concentration of urea?",
     "legend": "",
     "options": [
-        "hepatic artery",
-        "hepatic vein",
-        "renal artery",
-        "renal vein"
+      "hepatic artery",
+      "hepatic vein",
+      "renal artery",
+      "renal vein"
     ],
     "correct": "D",
     "answer": "renal vein",
@@ -13854,15 +13854,15 @@
     "paperQuestion": 20,
     "context": "",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>The liver forms urea when excess amino acids are deaminated. Blood carries this waste substance to the kidneys.</li><li>The kidneys remove urea from the blood and excrete it in urine. Blood leaving a healthy kidney through the renal vein therefore has less urea than the blood arriving through the renal artery.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"795\"><a href=\"images/online-kidney-anatomy.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-kidney-anatomy.jpg\" width=\"1280\" height=\"732\" alt=\"Kidney anatomy showing cortex, medulla, ureter, renal artery and renal vein.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The labelled kidney anatomy identifies the renal artery, renal vein and ureter. Urea removal is the physiological process explained here. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2610_The_Kidney.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-kidney-anatomy.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The hepatic artery supplies the liver; it has not just passed through the kidney for urea removal.</td></tr><tr><th scope=\"row\">B</th><td>The hepatic vein drains the liver, where urea is produced, so it is not the vessel with the lowest urea concentration.</td></tr><tr><th scope=\"row\">C</th><td>The renal artery brings urea-containing blood to the kidney before urea is removed.</td></tr><tr><th scope=\"row\">D</th><td>Correct. The renal vein carries blood away from the kidney after urea removal.</td></tr></tbody></table><p><strong>Exam tip:</strong> Arteries carry blood away from the heart; veins return blood towards the heart. The renal artery supplies the kidney and the renal vein drains it. Compare urea before and after blood passes through the kidney.</p><p><strong>Final answer: D — renal vein</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 20, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which organisms can be sources of energy for decomposers?",
     "legend": "Key: ✓ = yes; ✗ = no.",
     "options": [
-        "producers: yes; herbivores: yes; carnivores: yes",
-        "producers: yes; herbivores: no; carnivores: no",
-        "producers: no; herbivores: yes; carnivores: yes",
-        "producers: no; herbivores: no; carnivores: no"
+      "producers: yes; herbivores: yes; carnivores: yes",
+      "producers: yes; herbivores: no; carnivores: no",
+      "producers: no; herbivores: yes; carnivores: yes",
+      "producers: no; herbivores: no; carnivores: no"
     ],
     "correct": "A",
     "answer": "producers, herbivores and carnivores",
@@ -13872,15 +13872,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 796 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Producers</th><th scope=\"col\">Herbivores</th><th scope=\"col\">Carnivores</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Producers: ✓; Herbivores: ✓; Carnivores: ✓\" aria-pressed=\"false\">A</button></th><td>✓</td><td>✓</td><td>✓</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Producers: ✓; Herbivores: ✗; Carnivores: ✗\" aria-pressed=\"false\">B</button></th><td>✓</td><td>✗</td><td>✗</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Producers: ✗; Herbivores: ✓; Carnivores: ✓\" aria-pressed=\"false\">C</button></th><td>✗</td><td>✓</td><td>✓</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Producers: ✗; Herbivores: ✗; Carnivores: ✗\" aria-pressed=\"false\">D</button></th><td>✗</td><td>✗</td><td>✗</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Decomposers, including many fungi and bacteria, obtain energy by breaking down organic material and using the products in respiration.</li><li>Dead plants, dead animals and animal waste can all provide organic material. Producers, herbivores and carnivores can therefore each be sources of energy for decomposers.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"796\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The ecological pyramid identifies producer and consumer levels. Dead organic matter from each of these levels can supply energy to decomposers. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Correct. All three groups can provide organic material that decomposers use.</td></tr><tr><th scope=\"row\">B</th><td>This incorrectly excludes herbivores and carnivores; their dead bodies and waste can be decomposed.</td></tr><tr><th scope=\"row\">C</th><td>This incorrectly excludes producers; dead leaves and other plant material can be decomposed.</td></tr><tr><th scope=\"row\">D</th><td>This excludes every source, although decomposers obtain energy from organic material from all three groups.</td></tr></tbody></table><p><strong>Exam tip:</strong> Decomposers act on material from every trophic level. Energy flows to them from dead organic matter; mineral ions can then be recycled.</p><p><strong>Final answer: A — producers, herbivores and carnivores</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 36, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "The diagram shows a palisade mesophyll cell from a green leaf.",
     "legend": "In which labelled part does photosynthesis occur and where are chromosomes found?",
     "options": [
-        "photosynthesis: X; chromosomes: W",
-        "photosynthesis: X; chromosomes: Z",
-        "photosynthesis: Y; chromosomes: X",
-        "photosynthesis: Y; chromosomes: W"
+      "photosynthesis: X; chromosomes: W",
+      "photosynthesis: X; chromosomes: Z",
+      "photosynthesis: Y; chromosomes: X",
+      "photosynthesis: Y; chromosomes: W"
     ],
     "correct": "D",
     "answer": "photosynthesis occurs in Y; chromosomes are found in W",
@@ -13890,15 +13890,15 @@
     "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q797-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q797-native-figure.png\" alt=\"Original palisade cell diagram with labels W, X, Y and Z.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26, Q3, page 3</a>. © UCLES 2026. <a href=\"images/q797-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 797 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Where photosynthesis occurs</th><th scope=\"col\">Where chromosomes are found</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Where photosynthesis occurs: X; Where chromosomes are found: W\" aria-pressed=\"false\">A</button></th><td>X</td><td>W</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Where photosynthesis occurs: X; Where chromosomes are found: Z\" aria-pressed=\"false\">B</button></th><td>X</td><td>Z</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Where photosynthesis occurs: Y; Where chromosomes are found: X\" aria-pressed=\"false\">C</button></th><td>Y</td><td>X</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Where photosynthesis occurs: Y; Where chromosomes are found: W\" aria-pressed=\"false\">D</button></th><td>Y</td><td>W</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Identify Y as a chloroplast: one of the oval organelles in the cytoplasm. Chloroplasts contain chlorophyll and are the site of photosynthesis.</li><li>Identify W as the nucleus. At this syllabus level, the cell’s chromosomes are located in the nucleus. The required pairing is therefore Y and W.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"797\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The leaf diagram places palisade mesophyll in a green leaf. The source question focuses on a single cell within this photosynthetic tissue. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>W is the correct location of chromosomes, but photosynthesis occurs in chloroplast Y rather than X.</td></tr><tr><th scope=\"row\">B</th><td>Both locations are wrong: photosynthesis occurs in Y, and chromosomes are in nucleus W rather than vacuole Z.</td></tr><tr><th scope=\"row\">C</th><td>Y correctly identifies the photosynthetic organelle, but chromosomes are in W rather than X.</td></tr><tr><th scope=\"row\">D</th><td>Correct. Y is a chloroplast and W is the nucleus.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace each label line to its endpoint. In a two-column answer table, both entries must be correct.</p><p><strong>Final answer: D — photosynthesis occurs in Y; chromosomes are found in W</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 3, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "A plant cell was immersed in a concentrated salt solution and became plasmolysed.",
     "legend": "Which diagram shows the plasmolysed cell?",
     "options": [
-        "Diagram A",
-        "Diagram B",
-        "Diagram C",
-        "Diagram D"
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
     ],
     "correct": "D",
     "answer": "Diagram D",
@@ -13907,15 +13907,15 @@
     "paperQuestion": 5,
     "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q798-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q798-native-figure.png\" alt=\"Original cell diagrams A to D, including all four complete cell outlines.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26, Q5, page 4</a>. © UCLES 2026. <a href=\"images/q798-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>A concentrated salt solution has a lower water potential than the cell sap. Water moves out of the plant cell by osmosis through the partially permeable cell membrane.</li><li>The vacuole and cytoplasm shrink, and the cell membrane pulls away from the rigid cell wall. Diagram D shows the gap between the wall and shrunken cell contents.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"798\"><a href=\"images/question-37-plasmolysis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-37-plasmolysis.jpg\" width=\"500\" height=\"501\" alt=\"Microscope image of plasmolysed red-onion cells with shrunken purple cell contents\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The microscope photograph shows plasmolysed red-onion cells with shrunken contents. It supports the key feature in diagram D: contents withdrawn from the cell wall. Image: Trương Minh Khải, <a href=\"https://commons.wikimedia.org/wiki/File:Plasmolysis_of_red_onion_(Allium_cepa)_cells.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Image reused unchanged. <a href=\"images/question-37-plasmolysis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A does not show the cell contents clearly withdrawn from the wall; a changed outline alone does not establish plasmolysis.</td></tr><tr><th scope=\"row\">B</th><td>B shows a large vacuole with the cell contents pressed against the wall, rather than a separated protoplast.</td></tr><tr><th scope=\"row\">C</th><td>C shows the cell contents still contacting the wall; it lacks the characteristic gap of plasmolysis.</td></tr><tr><th scope=\"row\">D</th><td>Correct. D shows the shrunken cell contents separated from the rigid cell wall.</td></tr></tbody></table><p><strong>Exam tip:</strong> Look for a gap between the cell wall and the cell membrane. Water loss shrinks the contents; the rigid wall does not shrink with them.</p><p><strong>Final answer: D — Diagram D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 5, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which row shows the uses of some carbohydrates in plants?",
     "legend": "",
     "options": [
-        "glucose: cell walls; starch: transport; sucrose: energy storage",
-        "glucose: energy storage; starch: cell walls; sucrose: respiration",
-        "glucose: respiration; starch: energy storage; sucrose: transport",
-        "glucose: transport; starch: respiration; sucrose: cell walls"
+      "glucose: cell walls; starch: transport; sucrose: energy storage",
+      "glucose: energy storage; starch: cell walls; sucrose: respiration",
+      "glucose: respiration; starch: energy storage; sucrose: transport",
+      "glucose: transport; starch: respiration; sucrose: cell walls"
     ],
     "correct": "C",
     "answer": "glucose: respiration; starch: energy storage; sucrose: transport",
@@ -13925,15 +13925,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 799 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Glucose</th><th scope=\"col\">Starch</th><th scope=\"col\">Sucrose</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Glucose: cell walls; Starch: transport; Sucrose: energy storage\" aria-pressed=\"false\">A</button></th><td>cell walls</td><td>transport</td><td>energy storage</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Glucose: energy storage; Starch: cell walls; Sucrose: respiration\" aria-pressed=\"false\">B</button></th><td>energy storage</td><td>cell walls</td><td>respiration</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Glucose: respiration; Starch: energy storage; Sucrose: transport\" aria-pressed=\"false\">C</button></th><td>respiration</td><td>energy storage</td><td>transport</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Glucose: transport; Starch: respiration; Sucrose: cell walls\" aria-pressed=\"false\">D</button></th><td>transport</td><td>respiration</td><td>cell walls</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Plants use glucose as a substrate for respiration, releasing energy for cellular processes. Excess carbohydrate can be converted to insoluble starch for energy storage.</li><li>Sucrose is the main carbohydrate transported through phloem from sources to sinks. These three functions match row C.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"799\"><a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phloem-source-sink.png\" width=\"960\" height=\"599\" alt=\"Diagram of sucrose translocation from source to sink in phloem.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The source-to-sink diagram shows sucrose translocation in phloem, the transport role in the correct row. Image: Alyssa Pham, <a href=\"https://commons.wikimedia.org/wiki/File:Translocation_from_the_source_to_the_sink_within_the_phloem.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Cellulose forms plant cell walls; starch is a storage molecule and sucrose is the transport sugar. This row mixes up all three roles.</td></tr><tr><th scope=\"row\">B</th><td>Starch does not form cell walls, and this row does not match the standard glucose–respiration, starch–storage, sucrose–transport roles.</td></tr><tr><th scope=\"row\">C</th><td>Correct. Glucose is used in respiration, starch stores energy, and sucrose is transported in phloem.</td></tr><tr><th scope=\"row\">D</th><td>Sucrose does not form cell walls, and starch is not the directly transported respiratory sugar. The functions are misplaced.</td></tr></tbody></table><p><strong>Exam tip:</strong> Remember the three main syllabus associations: glucose for respiration, starch for storage, and sucrose for phloem transport.</p><p><strong>Final answer: C — glucose: respiration; starch: energy storage; sucrose: transport</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 10, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "A child decided to eat only meat, oily fish, cheese and bread, and drink only water.",
     "legend": "Which nutrient would be in low levels in this diet?",
     "options": [
-        "calcium",
-        "iron",
-        "vitamin C",
-        "vitamin D"
+      "calcium",
+      "iron",
+      "vitamin C",
+      "vitamin D"
     ],
     "correct": "C",
     "answer": "vitamin C",
@@ -13942,15 +13942,15 @@
     "paperQuestion": 11,
     "context": "",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Match nutrients to the named foods: cheese supplies calcium, meat can supply iron, and oily fish supplies vitamin D.</li><li>Fruit and vegetables are major sources of vitamin C. They are absent from this restricted diet, so vitamin C is the nutrient likely to be in low levels.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"800\"><a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-balanced-diet.jpg\" width=\"960\" height=\"640\" alt=\"Selection of foods from several food groups.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The varied foods illustrate a balanced diet that includes fruit and vegetables. The restricted diet in the question omits the main vitamin C-rich food sources. Image: National Cancer Institute / NIH, <a href=\"https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Cheese is a source of calcium, so calcium is not the best answer for the nutrient lacking from these foods.</td></tr><tr><th scope=\"row\">B</th><td>Meat supplies iron, so iron is not the best answer.</td></tr><tr><th scope=\"row\">C</th><td>Correct. The diet lacks fruit and vegetables, the main vitamin C-rich foods.</td></tr><tr><th scope=\"row\">D</th><td>Oily fish supplies vitamin D, so vitamin D is not the best answer.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the foods actually listed. A diet can contain enough protein, calcium and iron while still lacking a vitamin.</p><p><strong>Final answer: C — vitamin C</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 11, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "What is an advantage of a double circulatory system in mammals?",
     "legend": "",
     "options": [
-        "Blood can flow down the body on the left and up the body on the right.",
-        "Blood can flow more slowly along the circulatory system.",
-        "Blood pressure stays the same throughout the circulatory system.",
-        "Oxygenated and deoxygenated blood are kept separate."
+      "Blood can flow down the body on the left and up the body on the right.",
+      "Blood can flow more slowly along the circulatory system.",
+      "Blood pressure stays the same throughout the circulatory system.",
+      "Oxygenated and deoxygenated blood are kept separate."
     ],
     "correct": "D",
     "answer": "Oxygenated and deoxygenated blood are kept separate.",
@@ -13959,15 +13959,15 @@
     "paperQuestion": 14,
     "context": "",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>In one complete double-circulation circuit, blood passes through the heart twice: once in the pulmonary circuit to the lungs, and once in the systemic circuit to the body.</li><li>The right side carries deoxygenated blood to the lungs; the left side carries oxygenated blood to the body. Separation prevents mixing and maintains a high oxygen concentration for delivery to tissues.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"801\"><a href=\"images/online-cardiac-cycle.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-cardiac-cycle.jpg\" width=\"960\" height=\"1045\" alt=\"Diagram showing stages of the cardiac cycle.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The cardiac-cycle illustration shows the chambers of a mammalian heart. Separate right and left sides help maintain separate deoxygenated and oxygenated blood pathways. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2027_Phases_of_the_Cardiac_Cycle.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-cardiac-cycle.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The two circuits are heart–lungs and heart–body; they do not divide into left-side downward and right-side upward body flows.</td></tr><tr><th scope=\"row\">B</th><td>A general slowing of blood flow is not the advantage. The systemic circuit can deliver oxygen rapidly at higher pressure.</td></tr><tr><th scope=\"row\">C</th><td>Blood pressure changes along blood vessels and is different in the pulmonary and systemic circuits; it does not stay constant.</td></tr><tr><th scope=\"row\">D</th><td>Correct. Separate right and left sides of the heart maintain separate oxygenated and deoxygenated blood pathways.</td></tr></tbody></table><p><strong>Exam tip:</strong> Double circulation means two passages through the heart per complete circuit. The right and left heart pump to different destinations.</p><p><strong>Final answer: D — Oxygenated and deoxygenated blood are kept separate.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 14, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which row shows how white blood cells help to defend the body against pathogens?",
     "legend": "Key: ✓ = yes; ✗ = no.",
     "options": [
-        "antibody production: no; blood clotting: no; phagocytosis: yes",
-        "antibody production: no; blood clotting: yes; phagocytosis: no",
-        "antibody production: yes; blood clotting: no; phagocytosis: yes",
-        "antibody production: yes; blood clotting: yes; phagocytosis: no"
+      "antibody production: no; blood clotting: no; phagocytosis: yes",
+      "antibody production: no; blood clotting: yes; phagocytosis: no",
+      "antibody production: yes; blood clotting: no; phagocytosis: yes",
+      "antibody production: yes; blood clotting: yes; phagocytosis: no"
     ],
     "correct": "C",
     "answer": "antibody production: yes; blood clotting: no; phagocytosis: yes",
@@ -13977,15 +13977,15 @@
     "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 802 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Antibody production</th><th scope=\"col\">Blood clotting</th><th scope=\"col\">Phagocytosis</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Antibody production: ✗; Blood clotting: ✗; Phagocytosis: ✓\" aria-pressed=\"false\">A</button></th><td>✗</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Antibody production: ✗; Blood clotting: ✓; Phagocytosis: ✗\" aria-pressed=\"false\">B</button></th><td>✗</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Antibody production: ✓; Blood clotting: ✗; Phagocytosis: ✓\" aria-pressed=\"false\">C</button></th><td>✓</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Antibody production: ✓; Blood clotting: ✓; Phagocytosis: ✗\" aria-pressed=\"false\">D</button></th><td>✓</td><td>✓</td><td>✗</td></tr></tbody></table></div>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>White blood cells include lymphocytes, which produce antibodies against pathogens, and phagocytes, which engulf and digest pathogens by phagocytosis.</li><li>Blood clotting involves platelets and clotting proteins such as fibrin, rather than being a defence performed by white blood cells. The required row is therefore yes for antibodies, no for clotting and yes for phagocytosis.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"802\"><a href=\"images/online-phagocytosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phagocytosis.png\" width=\"375\" height=\"485\" alt=\"Diagram showing a cell engulfing a particle by phagocytosis.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The phagocytosis diagram shows a cell engulfing a particle. Phagocytes use this process to engulf and digest pathogens; other white blood cells, lymphocytes, produce antibodies. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:0309_Phagocytosis.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phagocytosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This correctly includes phagocytosis and excludes blood clotting, but incorrectly excludes antibody production by lymphocytes.</td></tr><tr><th scope=\"row\">B</th><td>This incorrectly includes blood clotting and excludes both antibody production and phagocytosis.</td></tr><tr><th scope=\"row\">C</th><td>Correct. White blood cells produce antibodies and carry out phagocytosis; blood clotting is associated with platelets and clotting proteins.</td></tr><tr><th scope=\"row\">D</th><td>This correctly includes antibody production but incorrectly includes blood clotting and excludes phagocytosis.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match each blood component to its role: red blood cells transport oxygen, white blood cells defend against pathogens, and platelets help clotting.</p><p><strong>Final answer: C — antibody production: yes; blood clotting: no; phagocytosis: yes</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 16, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
     "hideAnswerOptions": true
-},
-{
+  },
+  {
     "title": "A food chain has the pyramid of numbers shown.",
     "legend": "What is the pyramid of biomass for the same food chain?",
     "options": [
-        "Diagram A",
-        "Diagram B",
-        "Diagram C",
-        "Diagram D"
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
     ],
     "correct": "A",
     "answer": "Diagram A",
@@ -13994,15 +13994,15 @@
     "paperQuestion": 34,
     "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q803-numbers-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q803-numbers-figure.png\" alt=\"Original pyramid of numbers with producer, herbivorous insects and carnivorous insects labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26, Q34, page 14</a>. © UCLES 2026. <a href=\"images/q803-numbers-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q803-answer-figures.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q803-answer-figures.png\" alt=\"All four original candidate biomass pyramids labelled A, B, C and D.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26, Q34, page 14</a>. © UCLES 2026. <a href=\"images/q803-answer-figures.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>A pyramid of numbers counts organisms without measuring their size. A small number of large producers can therefore support many much smaller herbivorous insects.</li><li>Biomass measures the total dry mass at each trophic level. The producer level can have the greatest total biomass despite its low count, followed by herbivores and then carnivores; this is upright pyramid A.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"803\"><a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tropical-forest.jpg\" width=\"4032\" height=\"2688\" alt=\"Tropical forest at Mount Lempuyang, Bali.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A forest illustrates how a small number of large producers, such as trees, can support many small herbivores. The photograph is context; the question supplies the numbers pyramid. Image: Vyacheslav Argenberg, <a href=\"https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Tropical_forest,_Bali,_Indonesia.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Correct. The producer level is widest, herbivores are narrower, and carnivorous insects are narrowest.</td></tr><tr><th scope=\"row\">B</th><td>B places the greatest biomass in the top consumer level and very little in herbivores, which does not match this terrestrial chain.</td></tr><tr><th scope=\"row\">C</th><td>C repeats a very small producer base from the numbers pyramid; it confuses organism count with total biomass.</td></tr><tr><th scope=\"row\">D</th><td>D has the smallest producer biomass and the largest carnivore biomass, the reverse of the expected pattern here.</td></tr></tbody></table><p><strong>Exam tip:</strong> Read the quantity named: numbers count individuals, while biomass includes their mass. A single tree is one organism but can contain a large biomass.</p><p><strong>Final answer: A — Diagram A</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 34, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-},
-{
+  },
+  {
     "title": "Which factor could result in the death phase of a sigmoid population growth curve?",
     "legend": "",
     "options": [
-        "absence of limiting factors",
-        "abundance of food",
-        "decrease in competition for space",
-        "increase in predators"
+      "absence of limiting factors",
+      "abundance of food",
+      "decrease in competition for space",
+      "increase in predators"
     ],
     "correct": "D",
     "answer": "increase in predators",
@@ -14011,7 +14011,862 @@
     "paperQuestion": 35,
     "context": "",
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>During a death phase, the number of individuals in the population decreases. Deaths exceed births, assuming immigration and emigration do not reverse the change.</li><li>An increase in predators can kill more prey and increase the death rate. The other listed conditions favour survival or growth, so increased predation is the factor that could cause a death phase.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"804\"><a href=\"images/online-population-growth.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-population-growth.png\" width=\"1280\" height=\"963\" alt=\"General logistic population-growth curve approaching carrying capacity.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This general logistic population curve shows growth approaching carrying capacity. The question asks about a later decline, which can occur if factors such as predation make deaths exceed births. Image: Nchisick, <a href=\"https://commons.wikimedia.org/wiki/File:Logistic_Carrying_Capacity.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-population-growth.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>With limiting factors absent, conditions favour continued growth rather than a death phase.</td></tr><tr><th scope=\"row\">B</th><td>Abundant food generally supports survival and reproduction, reducing food limitation.</td></tr><tr><th scope=\"row\">C</th><td>Less competition for space gives individuals more resources and room; it does not explain increased deaths here.</td></tr><tr><th scope=\"row\">D</th><td>Correct. More predators can increase prey deaths until deaths exceed births and the population declines.</td></tr></tbody></table><p><strong>Exam tip:</strong> A stationary phase has births approximately equal to deaths; a death phase has deaths greater than births. Choose a change that increases mortality or reduces reproduction.</p><p><strong>Final answer: D — increase in predators</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 35, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
-}
+  },
+  {
+    "title": "Which row correctly identifies the parts of the Arctic fox binomial?",
+    "legend": "Select a row.",
+    "options": [
+      "Vulpes: genus; lagopus: kingdom",
+      "Vulpes: genus; lagopus: species",
+      "Vulpes: species; lagopus: genus",
+      "Vulpes: species; lagopus: kingdom"
+    ],
+    "correct": "B",
+    "answer": "Vulpes: genus; lagopus: species",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 2,
+    "context": "<p>Using the binomial naming system, the Arctic fox is called <i>Vulpes lagopus</i>.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 805 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Vulpes</th><th scope=\"col\">lagopus</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Vulpes: genus; lagopus: kingdom\" aria-pressed=\"false\">A</button></th><td>genus</td><td>kingdom</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Vulpes: genus; lagopus: species\" aria-pressed=\"false\">B</button></th><td>genus</td><td>species</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Vulpes: species; lagopus: genus\" aria-pressed=\"false\">C</button></th><td>species</td><td>genus</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Vulpes: species; lagopus: kingdom\" aria-pressed=\"false\">D</button></th><td>species</td><td>kingdom</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A binomial name has two words. The first word identifies the genus and begins with a capital letter; Vulpes is the genus here.</li><li>The second word is the specific name, written in lower case. Together Vulpes lagopus identifies the species; the exam table calls the second part species.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"805\"><a href=\"images/dunnock.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/dunnock.jpg\" width=\"960\" height=\"638\" alt=\"Dunnock showing its feathers and beak.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This dunnock is Prunella modularis, a second binomial example: Prunella is the genus and modularis is the specific name. Apply the same word order to Vulpes lagopus in the question. Image: Hobbyfotowiki, <a href=\"https://commons.wikimedia.org/wiki/File:The_dunnock_(Prunella_modularis).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/dunnock.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Vulpes is correctly identified as the genus, but lagopus is not a kingdom.</td></tr><tr><th scope=\"row\">B</th><td>Correct: Vulpes is the genus and lagopus is the species term in this table.</td></tr><tr><th scope=\"row\">C</th><td>This reverses the two name parts: the genus comes first.</td></tr><tr><th scope=\"row\">D</th><td>Vulpes is not the second species-name part, and lagopus is not a kingdom.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write the genus first and the specific name second. Both words together give the binomial species name.</p><p><strong>Final answer: B — Vulpes: genus; lagopus: species</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 2, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What structures can be found in both plant and animal cells?",
+    "legend": "Select an answer.",
+    "options": [
+      "Cell walls and cell membranes",
+      "Nuclei and cell walls",
+      "Cytoplasm and chloroplasts",
+      "Cell membranes and nuclei"
+    ],
+    "correct": "D",
+    "answer": "Cell membranes and nuclei",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 4,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Typical plant and animal cells are eukaryotic: each has a cell membrane enclosing cytoplasm and a nucleus containing genetic material.</li><li>Plant cells additionally have a cellulose wall, and photosynthetic plant cells contain chloroplasts. Animal cells have neither feature, so choose the pair of membrane and nucleus.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"806\"><a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitosis-cytokinesis.jpg\" width=\"1118\" height=\"861\" alt=\"Stages of mitosis and cytokinesis with cell micrographs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The cell reference shows nuclei and the boundaries of animal cells. The paired teaching drawing compares these shared features with a plant cell; animal cells have no cellulose wall or chloroplasts. Image: OpenStax, Anatomy and Physiology (2016 edition), <a href=\"https://commons.wikimedia.org/wiki/File:0331_Stages_of_Mitosis_and_Cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Animal cells lack cell walls, so the pair is not present in both.</td></tr><tr><th scope=\"row\">B</th><td>Nuclei are shared, but animal cells do not have cellulose walls.</td></tr><tr><th scope=\"row\">C</th><td>Cytoplasm is shared, but animal cells do not contain chloroplasts.</td></tr><tr><th scope=\"row\">D</th><td>Cell membranes and nuclei occur in typical cells of both groups.</td></tr></tbody></table><p><strong>Exam tip:</strong> Judge both structures in a paired option. One shared structure does not make the whole pair correct.</p><p><strong>Final answer: D — Cell membranes and nuclei</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 4, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is the function of a root hair cell?",
+    "legend": "Select an answer.",
+    "options": [
+      "Absorption",
+      "Photosynthesis",
+      "Reproduction",
+      "Support"
+    ],
+    "correct": "A",
+    "answer": "Absorption",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 6,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A root hair cell is a specialised epidermal cell on a young root. Its long projection contacts the water surrounding soil particles.</li><li>Water enters the root, mainly by osmosis, and mineral ions are taken up through transport proteins. These uptake processes give the overall function absorption.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"807\"><a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/root-hairs.jpg\" width=\"2752\" height=\"2208\" alt=\"Fluorescence micrograph showing root hair cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This micrograph shows the long projections of real root hair cells. They contact soil water and absorb water and mineral ions. Image: G Lens Microscopist / Megan Gerber, <a href=\"https://commons.wikimedia.org/wiki/File:Arabidopsis_root_hairs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Correct: root hair cells absorb water and mineral ions from soil.</td></tr><tr><th scope=\"row\">B</th><td>Root hair cells usually lack chloroplasts and are not the main photosynthetic cells.</td></tr><tr><th scope=\"row\">C</th><td>Root hairs do not produce gametes or carry out the plant’s reproductive role.</td></tr><tr><th scope=\"row\">D</th><td>Supporting the plant is not the root hair cell’s specialised function.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish the broad function absorption from the specific uptake mechanisms, such as osmosis or active transport.</p><p><strong>Final answer: A — Absorption</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 6, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row correctly labels the substances in photosynthesis?",
+    "legend": "Select a row.",
+    "options": [
+      "1 carbon dioxide; 2 glucose; 3 oxygen; 4 water",
+      "1 water; 2 carbon dioxide; 3 glucose; 4 oxygen",
+      "1 oxygen; 2 water; 3 carbon dioxide; 4 glucose",
+      "1 glucose; 2 oxygen; 3 water; 4 carbon dioxide"
+    ],
+    "correct": "B",
+    "answer": "1 water; 2 carbon dioxide; 3 glucose; 4 oxygen",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 12,
+    "context": "<p>A student drew a diagram showing substances used and produced during photosynthesis in a leaf. <strong>1 + 2 are used by the leaf; 3 + 4 are produced by the leaf.</strong></p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q808-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q808-native-figure.png\" alt=\"Original leaf diagram with the complete labels 1 + 2 used and 3 + 4 produced.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20, Q12, page 5</a>. © UCLES 2020. <a href=\"images/q808-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 808 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">1</th><th scope=\"col\">2</th><th scope=\"col\">3</th><th scope=\"col\">4</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: 1: carbon dioxide; 2: glucose; 3: oxygen; 4: water\" aria-pressed=\"false\">A</button></th><td>carbon dioxide</td><td>glucose</td><td>oxygen</td><td>water</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: 1: water; 2: carbon dioxide; 3: glucose; 4: oxygen\" aria-pressed=\"false\">B</button></th><td>water</td><td>carbon dioxide</td><td>glucose</td><td>oxygen</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: 1: oxygen; 2: water; 3: carbon dioxide; 4: glucose\" aria-pressed=\"false\">C</button></th><td>oxygen</td><td>water</td><td>carbon dioxide</td><td>glucose</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: 1: glucose; 2: oxygen; 3: water; 4: carbon dioxide\" aria-pressed=\"false\">D</button></th><td>glucose</td><td>oxygen</td><td>water</td><td>carbon dioxide</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The reactants used in photosynthesis are carbon dioxide and water. In row B, positions 1 and 2 contain water and carbon dioxide.</li><li>Photosynthesis forms glucose and releases oxygen. Row B places glucose and oxygen at the two product labels 3 and 4, so all four positions fit.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"808\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Photosynthetic mesophyll cells in a leaf contain chloroplasts. The input/output substances are identified from the photosynthesis equation, not from the tissue reference. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This incorrectly places glucose among the substances used by the leaf.</td></tr><tr><th scope=\"row\">B</th><td>Correct: water and carbon dioxide are reactants; glucose and oxygen are products.</td></tr><tr><th scope=\"row\">C</th><td>This incorrectly uses oxygen and produces carbon dioxide, reversing key parts of photosynthesis.</td></tr><tr><th scope=\"row\">D</th><td>Glucose and oxygen are products, so they cannot occupy both reactant positions.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write the word equation before judging a numbered table: carbon dioxide + water → glucose + oxygen, using light energy.</p><p><strong>Final answer: B — 1 water; 2 carbon dioxide; 3 glucose; 4 oxygen</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 12, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which process releases water vapour from tree leaves into the atmosphere?",
+    "legend": "Select an answer.",
+    "options": [
+      "Active transport",
+      "Osmosis",
+      "Respiration",
+      "Transpiration"
+    ],
+    "correct": "D",
+    "answer": "Transpiration",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 18,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Water evaporates from moist mesophyll cell walls into air spaces inside a leaf. Water vapour then diffuses out, mainly through stomata.</li><li>The overall loss of water vapour from plant leaves is called transpiration. Osmosis is movement of liquid water through a partially permeable membrane, rather than this vapour loss.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"809\"><a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-transpiration-overview.png\" width=\"960\" height=\"808\" alt=\"Diagram showing water movement through a plant and vapour loss from leaves.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference follows water entering roots, moving through the plant and leaving leaves as vapour. This last loss is transpiration. Image: Laurel Jules, <a href=\"https://commons.wikimedia.org/wiki/File:Transpiration_Overview.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Active transport uses energy to move particles against a concentration gradient; it is not leaf vapour loss.</td></tr><tr><th scope=\"row\">B</th><td>Osmosis concerns liquid water passing through a partially permeable membrane.</td></tr><tr><th scope=\"row\">C</th><td>Respiration releases energy from organic molecules; the named leaf water-loss process is transpiration.</td></tr><tr><th scope=\"row\">D</th><td>Correct: transpiration is loss of water vapour from leaves to the atmosphere.</td></tr></tbody></table><p><strong>Exam tip:</strong> For transpiration, include evaporation inside the leaf and diffusion of vapour out through stomata.</p><p><strong>Final answer: D — Transpiration</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 18, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "During physical activity, what stimulates the brain to increase breathing rate?",
+    "legend": "Select an answer.",
+    "options": [
+      "Decreased oxygen concentration in the blood",
+      "Decreased oxygen concentration in the lungs",
+      "Increased carbon dioxide concentration in the blood",
+      "Increased carbon dioxide concentration in the lungs"
+    ],
+    "correct": "C",
+    "answer": "Increased carbon dioxide concentration in the blood",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 22,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Working muscles carry out respiration faster and produce more carbon dioxide. This carbon dioxide enters the blood and is transported towards the lungs.</li><li>The rise in blood carbon dioxide, and associated fall in pH, stimulates the breathing-control system. The brain increases ventilation to remove carbon dioxide faster.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"810\"><a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-breathing-mechanics.jpg\" width=\"1280\" height=\"946\" alt=\"Diagrams showing diaphragm and rib movement during inspiration and expiration.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference shows the breathing movements that change ventilation. During exercise, rising carbon dioxide in blood stimulates the control system to increase the rate and depth of these movements. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2316_Inspiration_and_Expiration.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>In ordinary exercise regulation, raised blood carbon dioxide is the key stimulus specified here.</td></tr><tr><th scope=\"row\">B</th><td>The control system does not use decreased oxygen in lung air as the answer to this question.</td></tr><tr><th scope=\"row\">C</th><td>Correct: increased carbon dioxide in the blood stimulates the breathing-control system.</td></tr><tr><th scope=\"row\">D</th><td>The relevant monitored change is in the blood, not simply carbon dioxide concentration in lung air.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish the stimulus (raised blood carbon dioxide) from the response (increased breathing rate and depth).</p><p><strong>Final answer: C — Increased carbon dioxide concentration in the blood</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 22, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Where are neurotransmitter-containing vesicles found in this synapse?",
+    "legend": "Select an answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "B",
+    "answer": "B",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 26,
+    "context": "<p>The diagram shows a synapse. Where are vesicles containing neurotransmitter molecules found?</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q811-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q811-native-figure.png\" alt=\"Original synapse with labelled regions A, B, C and D, the synaptic-gap label and rightward impulse arrow.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20, Q26, page 10</a>. © UCLES 2020. <a href=\"images/q811-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Follow the direction of the impulse: it approaches the swollen ending on the left. This is the presynaptic axon terminal, labelled B.</li><li>Vesicles inside this terminal contain neurotransmitter. After the impulse arrives, they release it into the synaptic gap; the vesicles themselves are not located in the gap or postsynaptic neurone.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"811\"><a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-chemical-synapse.jpg\" width=\"1005\" height=\"930\" alt=\"Chemical synapse showing vesicles, neurotransmitter, cleft and receptors.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This reference shows neurotransmitter stored inside vesicles in the presynaptic ending. The question’s impulse arrow points towards the ending at B. Image: Young, Wise, DeSaix, Kruse, Poe, Johnson, Johnson, Korol, Betts and Womble / OpenStax Anatomy and Physiology, <a href=\"https://commons.wikimedia.org/wiki/File:1225_Chemical_Synapse.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A is the incoming axon shaft rather than the terminal containing the vesicles.</td></tr><tr><th scope=\"row\">B</th><td>Correct: B is the swollen presynaptic ending where neurotransmitter is stored in vesicles.</td></tr><tr><th scope=\"row\">C</th><td>C lies at the synaptic gap, where released neurotransmitter diffuses rather than being stored inside vesicles.</td></tr><tr><th scope=\"row\">D</th><td>D is on the receiving side of the synapse rather than the transmitter-storing terminal.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the impulse arrow to identify the presynaptic side before locating neurotransmitter vesicles.</p><p><strong>Final answer: B — B</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 26, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is a correct statement about lymphocytes?",
+    "legend": "Select an answer.",
+    "options": [
+      "Lymphocytes engulf pathogens.",
+      "Lymphocyte numbers can be reduced when a person is infected with HIV.",
+      "Lymphocytes produce antigens.",
+      "Lymphocytes transport oxygen to different parts of the body."
+    ],
+    "correct": "B",
+    "answer": "Lymphocyte numbers can be reduced when a person is infected with HIV.",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 31,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Lymphocytes are white blood cells involved in specific immune responses. Some produce antibodies, and HIV infects and damages a type of lymphocyte involved in coordinating these responses.</li><li>Over time, HIV infection can reduce lymphocyte numbers and weaken immune defence. Engulfing pathogens is the main role of phagocytes, while oxygen transport is the role of red blood cells.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"812\"><a href=\"images/online-lymphatic-system.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-lymphatic-system.jpg\" width=\"1115\" height=\"1181\" alt=\"Human lymphatic system with lymph nodes, vessels, spleen and thymus labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Lymphocytes occur in the immune and lymphatic systems, including lymph nodes and the thymus. HIV damages particular lymphocytes, impairing immune defence. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2201_Anatomy_of_the_Lymphatic_System.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-lymphatic-system.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Engulfing and digesting pathogens is phagocytosis, carried out by phagocytes.</td></tr><tr><th scope=\"row\">B</th><td>Correct: HIV infection can reduce the number of particular lymphocytes.</td></tr><tr><th scope=\"row\">C</th><td>Antigens stimulate immune responses; lymphocytes produce specific antibodies rather than being described as producing antigens here.</td></tr><tr><th scope=\"row\">D</th><td>Red blood cells transport oxygen using haemoglobin; this is not the lymphocyte’s function.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep the roles separate: lymphocytes and antibodies, phagocytes and engulfing, red blood cells and oxygen transport.</p><p><strong>Final answer: B — Lymphocyte numbers can be reduced when a person is infected with HIV.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 31, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which statement correctly describes a role of meiosis?",
+    "legend": "Select an answer.",
+    "options": [
+      "To create genetically identical daughter cells",
+      "To halve the chromosome number in the daughter cells",
+      "To create diploid daughter cells",
+      "To maintain the chromosome number in the daughter cells"
+    ],
+    "correct": "B",
+    "answer": "To halve the chromosome number in the daughter cells",
+    "paperCode": "0610/22/F/M/20",
+    "paperSession": "February/March 2020",
+    "paperQuestion": 34,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Meiosis is a reduction division: a diploid cell containing pairs of homologous chromosomes produces haploid cells with one member of each pair.</li><li>Halving chromosome number allows fertilisation to restore the diploid number when two haploid nuclei fuse. Genetic variation is also produced, so the products are not described as genetically identical.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"813\"><a href=\"images/online-meiosis-overview.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-meiosis-overview.jpg\" width=\"1118\" height=\"898\" alt=\"Stages of meiosis I and II showing separation of homologous chromosomes and sister chromatids.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference shows homologous chromosomes separating in meiosis I and sister chromatids separating in meiosis II. The resulting cells are haploid, with half the diploid chromosome number. Image: CNX OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:Figure_11_01_04.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-meiosis-overview.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Genetically identical daughter cells are characteristic of mitosis, not meiosis.</td></tr><tr><th scope=\"row\">B</th><td>Correct: meiosis halves the chromosome number to produce haploid cells.</td></tr><tr><th scope=\"row\">C</th><td>Meiosis normally produces haploid cells from a diploid starting cell.</td></tr><tr><th scope=\"row\">D</th><td>Maintaining chromosome number is a role of mitosis rather than meiosis.</td></tr></tbody></table><p><strong>Exam tip:</strong> Meiosis halves chromosome number; fertilisation restores it. Do not confuse chromosome number with the number of DNA strands.</p><p><strong>Final answer: B — To halve the chromosome number in the daughter cells</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/20 question 34, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "How is this root hair cell modified for water absorption?",
+    "legend": "Select an answer.",
+    "options": [
+      "It has a cellulose cell wall.",
+      "It has a thin layer of cytoplasm.",
+      "It has a large surface area.",
+      "It has a large vacuole."
+    ],
+    "correct": "C",
+    "answer": "It has a large surface area.",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 5,
+    "context": "<p>The diagram shows a root hair cell.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q814-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q814-native-figure.png\" alt=\"Original elongated root hair cell, retaining vacuole, nucleus, cytoplasm and cellulose-cell-wall labels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21, Q5, page 3</a>. © UCLES 2021. <a href=\"images/q814-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The cell has a long narrow projection extending into the soil. This adds a large area of cell surface in contact with soil water.</li><li>A greater surface area permits more water to enter at once, helping absorption. A wall, vacuole and thin cytoplasm are not the most distinctive absorption modification in the choices.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"814\"><a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/root-hairs.jpg\" width=\"2752\" height=\"2208\" alt=\"Fluorescence micrograph showing root hair cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The long root hairs in this micrograph increase the root’s contact area with water around soil particles. This is the absorption adaptation identified in the question. Image: G Lens Microscopist / Megan Gerber, <a href=\"https://commons.wikimedia.org/wiki/File:Arabidopsis_root_hairs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Many plant cells have cellulose walls, so this does not identify the special absorption adaptation.</td></tr><tr><th scope=\"row\">B</th><td>A thin cytoplasmic layer is not the key modification asked for in this diagram.</td></tr><tr><th scope=\"row\">C</th><td>Correct: the long root hair increases the surface area available for water uptake.</td></tr><tr><th scope=\"row\">D</th><td>A large vacuole is common in mature plant cells and is not the distinctive surface-area modification.</td></tr></tbody></table><p><strong>Exam tip:</strong> Link the root hair’s shape to the useful consequence: a long extension gives a large surface area for uptake.</p><p><strong>Final answer: C — It has a large surface area.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 5, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "In which process is oxygen a waste product?",
+    "legend": "Select an answer.",
+    "options": [
+      "Active transport",
+      "Aerobic respiration",
+      "Anaerobic respiration",
+      "Photosynthesis"
+    ],
+    "correct": "D",
+    "answer": "Photosynthesis",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 12,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Photosynthesis uses light energy to make carbohydrate from carbon dioxide and water. Oxygen is released as a product and can diffuse out of the leaf.</li><li>Aerobic respiration consumes oxygen rather than producing it. Active transport uses energy released by respiration, while anaerobic respiration does not release oxygen.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"815\"><a href=\"images/question-36-oxygen-bubbles.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-36-oxygen-bubbles.jpg\" width=\"960\" height=\"720\" alt=\"Aquatic plants releasing oxygen bubbles in sunlight.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Illuminated aquatic plants carry out photosynthesis and release oxygen. This photograph provides an example of plants in their natural underwater environment. Image: Rcaravit, <a href=\"https://commons.wikimedia.org/wiki/File:Photosynthesis_in_action.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-36-oxygen-bubbles.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Active transport moves substances against their concentration gradient using energy; oxygen is not its waste product.</td></tr><tr><th scope=\"row\">B</th><td>Aerobic respiration uses oxygen as a reactant and produces carbon dioxide and water.</td></tr><tr><th scope=\"row\">C</th><td>Anaerobic respiration occurs without using oxygen and does not produce it.</td></tr><tr><th scope=\"row\">D</th><td>Photosynthesis releases oxygen as a product, so this is the correct process.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish the oxygen-producing process, photosynthesis, from oxygen-consuming aerobic respiration.</p><p><strong>Final answer: D — Photosynthesis</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 12, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which layer in the leaf contains interconnecting air spaces?",
+    "legend": "Select an answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "C",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 13,
+    "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q816-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q816-native-figure.png\" alt=\"Original leaf cross-section retains all four layer brackets A–D; C is the loosely packed spongy mesophyll.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21, Q13, page 6</a>. © UCLES 2021. <a href=\"images/q816-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The loosely arranged cells in the spongy mesophyll leave air spaces that connect to one another. This layer is labelled C in the diagram.</li><li>The air spaces provide a route for gases to diffuse between stomata and photosynthesising cells. The epidermal layers and tightly packed palisade layer are not the interconnecting-air-space layer.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"816\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This leaf-tissue reference shows palisade and spongy mesophyll; the connected spaces around spongy cells are the feature labelled C in the question. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A is the upper epidermis, a protective surface layer.</td></tr><tr><th scope=\"row\">B</th><td>B is the palisade mesophyll, which contains closely packed elongated cells.</td></tr><tr><th scope=\"row\">C</th><td>C is the spongy mesophyll, whose loosely arranged cells leave connected air spaces.</td></tr><tr><th scope=\"row\">D</th><td>D is the lower epidermis; its stomata open into the air spaces above, but it is not the spongy layer.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify the spaces between cells, rather than the large vacuoles inside cells.</p><p><strong>Final answer: C — C</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 13, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Where does egestion take place?",
+    "legend": "Select an answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "D",
+    "answer": "D",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 14,
+    "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q817-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q817-native-figure.png\" alt=\"Original human alimentary-canal drawing retains labels A–D and all label lines; D points to the anus.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21, Q14, page 6</a>. © UCLES 2021. <a href=\"images/q817-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Egestion is the removal of undigested food from the alimentary canal as faeces. It occurs through the anus.</li><li>In the original body diagram, label D points to the anus. This is different from ingestion at the mouth and from excretion of metabolic waste.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"817\"><a href=\"images/online-pancreas-digestive-organs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-pancreas-digestive-organs.jpg\" width=\"805\" height=\"1002\" alt=\"Anatomy of the liver, pancreas and associated digestive organs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The digestive-organ reference gives context for the alimentary canal. Egestion occurs at the anus at the end of that canal; use label D in the question drawing. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2422_Accessory_Organs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-pancreas-digestive-organs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to the intestinal region, where digestion and absorption occur rather than the final exit.</td></tr><tr><th scope=\"row\">B</th><td>B points to the mouth, where ingestion takes place.</td></tr><tr><th scope=\"row\">C</th><td>C points to an internal digestive structure, not the exit through which faeces leave.</td></tr><tr><th scope=\"row\">D</th><td>D points to the anus, where undigested material is egested.</td></tr></tbody></table><p><strong>Exam tip:</strong> Egestion removes undigested food; excretion removes metabolic waste and excess substances.</p><p><strong>Final answer: D — D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 14, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which mapping matches the enzymes with the correct products?",
+    "legend": "Select a row.",
+    "options": [
+      "Amylase: simple sugars; lipase: amino acids; protease: fatty acids + glycerol",
+      "Amylase: amino acids; lipase: fatty acids + glycerol; protease: simple sugars",
+      "Amylase: simple sugars; lipase: fatty acids + glycerol; protease: amino acids",
+      "Amylase: simple sugars; lipase: amino acids + glycerol; protease: fatty acids"
+    ],
+    "correct": "C",
+    "answer": "Amylase: simple sugars; lipase: fatty acids + glycerol; protease: amino acids",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 16,
+    "context": "<p>The question matches three enzymes to the products of the reactions they catalyse. The following rows reproduce the connections in the original diagrams.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 818 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the enzyme-to-product mapping</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Amylase products</th><th scope=\"col\">Lipase products</th><th scope=\"col\">Protease products</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Amylase products: simple sugars; Lipase products: amino acids; Protease products: fatty acids + glycerol\" aria-pressed=\"false\">A</button></th><td>simple sugars</td><td>amino acids</td><td>fatty acids + glycerol</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Amylase products: amino acids; Lipase products: fatty acids + glycerol; Protease products: simple sugars\" aria-pressed=\"false\">B</button></th><td>amino acids</td><td>fatty acids + glycerol</td><td>simple sugars</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Amylase products: simple sugars; Lipase products: fatty acids + glycerol; Protease products: amino acids\" aria-pressed=\"false\">C</button></th><td>simple sugars</td><td>fatty acids + glycerol</td><td>amino acids</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Amylase products: simple sugars; Lipase products: amino acids + glycerol; Protease products: fatty acids\" aria-pressed=\"false\">D</button></th><td>simple sugars</td><td>amino acids + glycerol</td><td>fatty acids</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Amylase digests starch into smaller sugars. Lipase digests lipids into fatty acids and glycerol.</li><li>Protease digests proteins into amino acids. Row C is the only mapping with all three enzyme–product relationships correct.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"818\"><a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-digestive-enzymes.png\" width=\"960\" height=\"768\" alt=\"Reference table of digestive enzymes, substrates, release sites and pH.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Digestive enzymes act on particular food groups and produce smaller soluble molecules. This reference supports the three enzyme–product pairs in row C. Image: Stephaniegrenwood (attributed by Wikimedia Commons), <a href=\"https://commons.wikimedia.org/wiki/File:Major_digestive_enzymes.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Amylase is matched correctly, but lipase and protease have the wrong products.</td></tr><tr><th scope=\"row\">B</th><td>Lipase is correct, but amylase is wrongly linked to amino acids and protease to sugars.</td></tr><tr><th scope=\"row\">C</th><td>All three are correct: amylase → sugars; lipase → fatty acids and glycerol; protease → amino acids.</td></tr><tr><th scope=\"row\">D</th><td>Amylase is correct, but lipase and protease are incorrectly assigned amino acids/glycerol and fatty acids.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match each enzyme to its food group first: carbohydrase to carbohydrate, lipase to lipid and protease to protein.</p><p><strong>Final answer: C — Amylase: simple sugars; lipase: fatty acids + glycerol; protease: amino acids</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 16, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statement about a function of xylem tissue is correct?",
+    "legend": "Select an answer.",
+    "options": [
+      "It carries glucose from the roots to the leaves.",
+      "It helps to support stems and leaves.",
+      "It is the only transport tissue in the plant.",
+      "It carries water away from the leaves."
+    ],
+    "correct": "B",
+    "answer": "It helps to support stems and leaves.",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 17,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Xylem vessel walls are thickened with lignin. The strong walls help support stems and leaves as well as keeping vessels open for transport.</li><li>Xylem transports water and mineral ions from roots towards leaves. Phloem is another transport tissue and carries assimilates such as sucrose, so xylem is not the only transport tissue.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"819\"><a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phloem-source-sink.png\" width=\"960\" height=\"599\" alt=\"Diagram of sucrose translocation from source to sink in phloem.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The vascular-tissue reference distinguishes water transport in xylem from assimilate transport in phloem. Thick lignified xylem walls also support the plant. Image: Alyssa Pham, <a href=\"https://commons.wikimedia.org/wiki/File:Translocation_from_the_source_to_the_sink_within_the_phloem.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Glucose transport is not the stated role of xylem; assimilates are transported in phloem mainly as sucrose.</td></tr><tr><th scope=\"row\">B</th><td>Lignified xylem walls help provide structural support for stems and leaves.</td></tr><tr><th scope=\"row\">C</th><td>Phloem is also a transport tissue in plants.</td></tr><tr><th scope=\"row\">D</th><td>Xylem carries water towards the leaves, not away from them in the transpiration stream.</td></tr></tbody></table><p><strong>Exam tip:</strong> A tissue can have more than one function: xylem transports water and also provides support.</p><p><strong>Final answer: B — It helps to support stems and leaves.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 17, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is a function of a synapse?",
+    "legend": "Select an answer.",
+    "options": [
+      "To allow impulses to travel in both directions",
+      "To ensure impulses travel in one direction",
+      "To release vesicles into the synaptic gap",
+      "To transport neurotransmitters by osmosis"
+    ],
+    "correct": "B",
+    "answer": "To ensure impulses travel in one direction",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 25,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>At a chemical synapse, neurotransmitter is released from vesicles at the presynaptic ending and diffuses across the gap.</li><li>Receptors are on the receiving membrane, so the next impulse is initiated only in that cell. This arrangement ensures one-way transmission.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"820\"><a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-chemical-synapse.jpg\" width=\"1005\" height=\"930\" alt=\"Chemical synapse showing vesicles, neurotransmitter, cleft and receptors.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This synapse reference shows transmitter vesicles on one side and receptors on the other, explaining the one-way passage of information. Image: Young, Wise, DeSaix, Kruse, Poe, Johnson, Johnson, Korol, Betts and Womble / OpenStax Anatomy and Physiology, <a href=\"https://commons.wikimedia.org/wiki/File:1225_Chemical_Synapse.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Chemical synapses normally transmit impulses in one direction, not equally in both directions.</td></tr><tr><th scope=\"row\">B</th><td>Release at the presynaptic side and receptors at the postsynaptic side make transmission one-way.</td></tr><tr><th scope=\"row\">C</th><td>Vesicles remain within the presynaptic ending; their neurotransmitter contents are released into the gap.</td></tr><tr><th scope=\"row\">D</th><td>Neurotransmitter diffuses across the gap; osmosis refers specifically to water movement through a partially permeable membrane.</td></tr></tbody></table><p><strong>Exam tip:</strong> Separate the electrical impulse along a neurone from the chemical transmitter crossing the synaptic gap.</p><p><strong>Final answer: B — To ensure impulses travel in one direction</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 25, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "How do some antibiotics kill bacteria?",
+    "legend": "Select an answer.",
+    "options": [
+      "They damage the cell wall.",
+      "They damage the endoplasmic reticulum.",
+      "They damage the nucleus.",
+      "They damage the protein coat."
+    ],
+    "correct": "A",
+    "answer": "They damage the cell wall.",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 28,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Some antibiotics interfere with formation of the bacterial cell wall. A weakened wall cannot protect the cell against osmotic pressure, so the bacterium can burst.</li><li>Bacteria have neither an endoplasmic reticulum nor a membrane-bound nucleus. A protein coat is characteristic of viruses rather than the bacterial structure targeted here.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"821\"><a href=\"images/online-antibiotic-disk-diffusion.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-antibiotic-disk-diffusion.jpg\" width=\"614\" height=\"461\" alt=\"Antibiotic disk diffusion plate with zones of bacterial growth inhibition.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Clear zones around some antibiotic discs show inhibition of bacterial growth. The photograph demonstrates antibiotic action, while the question focuses on the cell-wall mechanism used by some antibiotics. Image: Microrao, JJMMC, Davangere, Karnataka, India, <a href=\"https://commons.wikimedia.org/wiki/File:Antibiotic_disk_diffusion.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-antibiotic-disk-diffusion.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Certain antibiotics disrupt the bacterial cell wall or its formation, which can kill the bacterium.</td></tr><tr><th scope=\"row\">B</th><td>Bacteria do not contain an endoplasmic reticulum.</td></tr><tr><th scope=\"row\">C</th><td>Bacteria do not have a membrane-bound nucleus.</td></tr><tr><th scope=\"row\">D</th><td>A protein coat is a viral feature; this is not the bacterial cell-wall target.</td></tr></tbody></table><p><strong>Exam tip:</strong> Antibiotics have different targets. The question says some: do not assume every antibiotic acts on the wall.</p><p><strong>Final answer: A — They damage the cell wall.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 28, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which method of birth control works by preventing an egg from being released?",
+    "legend": "Select an answer.",
+    "options": [
+      "Condom",
+      "Contraceptive pill",
+      "Monitoring body temperature",
+      "Vasectomy"
+    ],
+    "correct": "B",
+    "answer": "Contraceptive pill",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 31,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The contraceptive pill supplies hormones that suppress the hormonal signals needed for ovulation. An egg is therefore not released from the ovary.</li><li>Condoms act as barriers and vasectomy prevents sperm entering semen. Temperature monitoring estimates the fertile period; it does not itself stop egg release.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"822\"><a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-menstrual-cycle.png\" width=\"500\" height=\"500\" alt=\"General menstrual-cycle diagram showing hormones, ovulation and uterine lining.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The menstrual-cycle reference shows the hormonal changes associated with ovulation. Hormonal contraception can suppress the FSH/LH pattern required for an egg to be released. Image: Isometrik, Kaldari; Begoon; Marnanel, <a href=\"https://commons.wikimedia.org/wiki/File:Menstrual_cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A condom is a barrier that prevents sperm reaching the egg; it does not stop ovulation.</td></tr><tr><th scope=\"row\">B</th><td>The contraceptive pill can inhibit ovulation, preventing egg release.</td></tr><tr><th scope=\"row\">C</th><td>Monitoring temperature helps identify the fertile period without directly blocking ovulation.</td></tr><tr><th scope=\"row\">D</th><td>Vasectomy interrupts the sperm ducts in a male and does not affect release of an egg by a female.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match each method to its action: barrier, suppression of ovulation, fertility awareness, or blocking sperm transport.</p><p><strong>Final answer: B — Contraceptive pill</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 31, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What is a thread-like structure of DNA carrying genetic information as genes?",
+    "legend": "Select an answer.",
+    "options": [
+      "Allele",
+      "Chromosome",
+      "Protein",
+      "Zygote"
+    ],
+    "correct": "B",
+    "answer": "Chromosome",
+    "paperCode": "0610/22/F/M/21",
+    "paperSession": "February/March 2021",
+    "paperQuestion": 32,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A chromosome is a thread-like DNA structure carrying many genes. A gene is a length of DNA containing genetic information.</li><li>An allele is a version of a gene, while a zygote is a fertilised egg cell. A protein is made from amino acids rather than being the DNA structure described.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"823\"><a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-base-pairing.png\" width=\"500\" height=\"781\" alt=\"Molecular model of complementary DNA base pairs A–T and G–C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The paired DNA strands in this reference are the molecular material making up chromosomes. Genes are particular lengths of the chromosome’s DNA. Image: Geometry guy, <a href=\"https://commons.wikimedia.org/wiki/File:Four_nucleobase_pairs_of_DNA.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>An allele is an alternative form of a gene, not a whole thread-like DNA structure carrying many genes.</td></tr><tr><th scope=\"row\">B</th><td>A chromosome is the DNA structure carrying genetic information in the form of genes.</td></tr><tr><th scope=\"row\">C</th><td>Proteins are amino-acid molecules; chromosomes are made of DNA and associated proteins.</td></tr><tr><th scope=\"row\">D</th><td>A zygote is the diploid cell formed at fertilisation and contains chromosomes.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep the hierarchy clear: a cell contains chromosomes; a chromosome contains DNA; genes are sections of that DNA.</p><p><strong>Final answer: B — Chromosome</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/21 question 32, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What controls the speed of chemical reactions in all living cells?",
+    "legend": "Select an answer.",
+    "options": [
+      "Enzymes",
+      "Hormones",
+      "Ions",
+      "Vitamins"
+    ],
+    "correct": "A",
+    "answer": "Enzymes",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 9,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Enzymes are biological catalysts. They increase the rate of particular chemical reactions by lowering the activation energy required.</li><li>Cells contain different enzymes for different reactions, allowing the rates of metabolic pathways to be controlled. Hormones may regulate some processes, but they are not the universal catalysts of cell reactions.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"824\"><a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-active-site.png\" width=\"1088\" height=\"713\" alt=\"Folded enzyme protein with a labelled active site and substrate.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This active-site reference shows how a substrate binds to an enzyme. Catalysis speeds the reaction and leaves the enzyme available for another cycle. Image: User:Mcy_jerry on EN WP as en:File:Enzymeactivesite.png, <a href=\"https://commons.wikimedia.org/wiki/File:Enzyme_active_site.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Enzymes are the biological catalysts that control rates of chemical reactions in cells.</td></tr><tr><th scope=\"row\">B</th><td>Hormones are chemical messengers and are not the catalysts for all cellular reactions.</td></tr><tr><th scope=\"row\">C</th><td>Ions can be reactants or cofactors, but ions as a group do not provide the enzyme-specific control described.</td></tr><tr><th scope=\"row\">D</th><td>Some vitamins help enzymes function, but vitamins are not the catalysts controlling all living-cell reactions.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the key phrase biological catalyst for an enzyme, and distinguish a catalyst from a chemical messenger.</p><p><strong>Final answer: A — Enzymes</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 9, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which arrow shows carbon dioxide diffusion on a sunny day?",
+    "legend": "Select an answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "D",
+    "answer": "D",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 5,
+    "context": "<p>The diagram shows a cross-section through a leaf. Which arrow shows the direction of diffusion of carbon dioxide on a sunny day?</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q825-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q825-native-figure.png\" alt=\"Original leaf cross-section retaining all cells, stomatal pore and complete arrows A, B, C and D.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q5, page 4</a>. © UCLES 2022. <a href=\"images/q825-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>On a sunny day photosynthesis uses carbon dioxide in the mesophyll. Its concentration inside the leaf is therefore lower than outside, maintaining a concentration gradient into the leaf.</li><li>Carbon dioxide diffuses through the open stomatal pore into the air spaces and towards mesophyll cells. Arrow D points inward through the lower stoma; C points outward in the opposite direction.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"825\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The leaf-tissue reference shows mesophyll and stomata. On a sunny day, photosynthesis uses carbon dioxide inside the leaf, maintaining net diffusion inward through stomata; choose D in the original question. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Arrow A points outward through the upper surface, not the main inward route for carbon dioxide.</td></tr><tr><th scope=\"row\">B</th><td>Arrow B shows a direction inside the leaf rather than entry from the outside through an open stoma.</td></tr><tr><th scope=\"row\">C</th><td>Arrow C points out through the stoma, opposite to net carbon dioxide entry during photosynthesis.</td></tr><tr><th scope=\"row\">D</th><td>Correct: D points from outside through the stomatal pore into the leaf.</td></tr></tbody></table><p><strong>Exam tip:</strong> Follow both the substance and direction: carbon dioxide is used in photosynthesis, so on a sunny day its net diffusion is into the leaf.</p><p><strong>Final answer: D — D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 5, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which process uses energy released in respiration?",
+    "legend": "Select an answer.",
+    "options": [
+      "Diffusion",
+      "Evaporation",
+      "Growth",
+      "Osmosis"
+    ],
+    "correct": "C",
+    "answer": "Growth",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 23,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Growth is a permanent increase in size and dry mass. It involves making new biological molecules, organelles and cells, which requires energy released in respiration.</li><li>Diffusion and osmosis are passive processes driven by random particle motion. Evaporation requires thermal energy, but it is not a process specifically powered by energy from cellular respiration.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"826\"><a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-seed-germination.jpg\" width=\"1305\" height=\"641\" alt=\"Photographs showing successive stages of seed germination.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The growing seedlings illustrate a biological process that needs energy released in respiration to make new cell material. Image: Alena Kravchenko, <a href=\"https://commons.wikimedia.org/wiki/File:Different_stages_of_seed_germination(Arabidopsis_thaliana).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Diffusion does not require energy released in respiration.</td></tr><tr><th scope=\"row\">B</th><td>Evaporation uses thermal energy from the surroundings and is not a respiration-powered cellular process.</td></tr><tr><th scope=\"row\">C</th><td>Correct: the synthesis and cell activities involved in growth use energy released in respiration.</td></tr><tr><th scope=\"row\">D</th><td>Osmosis is passive net movement of water across a partially permeable membrane; it does not use respiratory energy.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish a process needing energy from respiration from passive movement driven by particle motion.</p><p><strong>Final answer: C — Growth</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 23, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which numbered parts form the central nervous system?",
+    "legend": "Select an answer.",
+    "options": [
+      "1 only",
+      "1 and 2",
+      "2 and 3",
+      "3 only"
+    ],
+    "correct": "B",
+    "answer": "1 and 2",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 25,
+    "context": "<p>The diagram shows parts of the human nervous system numbered 1, 2 and 3.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q827-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q827-native-figure.png\" alt=\"Original human nervous-system diagram retaining labels 1 at the brain, 2 at the spinal cord, and 3 at peripheral nerves, plus all leader lines.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22, Q25, page 11</a>. © UCLES 2022. <a href=\"images/q827-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The central nervous system consists of the brain and spinal cord. In the diagram, 1 points to the brain and 2 points to the spinal cord.</li><li>The branching nerves labelled 3 belong to the peripheral nervous system. Therefore both 1 and 2 are required, while 3 is excluded.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"827\"><a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-chemical-synapse.jpg\" width=\"1005\" height=\"930\" alt=\"Chemical synapse showing vesicles, neurotransmitter, cleft and receptors.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Synapses support communication between neurones throughout nervous pathways. The central nervous system is identified from the original anatomy as the brain and spinal cord, rather than from this separate synapse reference. Image: Young, Wise, DeSaix, Kruse, Poe, Johnson, Johnson, Korol, Betts and Womble / OpenStax Anatomy and Physiology, <a href=\"https://commons.wikimedia.org/wiki/File:1225_Chemical_Synapse.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The brain is part of the CNS, but this omits the spinal cord.</td></tr><tr><th scope=\"row\">B</th><td>Correct: 1 is the brain and 2 is the spinal cord, the two parts of the CNS.</td></tr><tr><th scope=\"row\">C</th><td>This includes peripheral nerves at 3 and omits the brain at 1.</td></tr><tr><th scope=\"row\">D</th><td>The nerves at 3 belong to the peripheral nervous system, not the CNS.</td></tr></tbody></table><p><strong>Exam tip:</strong> CNS means brain plus spinal cord; nerves outside them are part of the peripheral nervous system.</p><p><strong>Final answer: B — 1 and 2</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 25, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statement about reproduction is correct?",
+    "legend": "Select an answer.",
+    "options": [
+      "All living species can reproduce asexually.",
+      "Gametes are needed for asexual reproduction.",
+      "Only organisms separated from other organisms of the same species can reproduce asexually.",
+      "Some organisms reproduce asexually and sexually."
+    ],
+    "correct": "D",
+    "answer": "Some organisms reproduce asexually and sexually.",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 29,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Asexual reproduction involves one parent and no fusion of gametes. Sexual reproduction involves fusion of male and female gametes.</li><li>Some organisms can use both routes: for example, strawberry plants can reproduce sexually through flowers and seeds and asexually through runners. Asexual reproduction does not require the organism to be physically isolated.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"828\"><a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-seed-germination.jpg\" width=\"1305\" height=\"641\" alt=\"Photographs showing successive stages of seed germination.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Seedlings show growth from seeds, which are produced following sexual reproduction in flowering plants. Some plants also produce new individuals by vegetative methods such as runners; both routes are drawn in the teaching illustration. Image: Alena Kravchenko, <a href=\"https://commons.wikimedia.org/wiki/File:Different_stages_of_seed_germination(Arabidopsis_thaliana).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Not every species can reproduce asexually; many animals depend on sexual reproduction.</td></tr><tr><th scope=\"row\">B</th><td>Fusion of gametes is characteristic of sexual reproduction; it is not needed for asexual reproduction.</td></tr><tr><th scope=\"row\">C</th><td>Isolation is not a requirement. Asexual reproduction can occur even when other members of the species are present.</td></tr><tr><th scope=\"row\">D</th><td>Correct: some organisms, including many flowering plants, can reproduce by both sexual and asexual routes.</td></tr></tbody></table><p><strong>Exam tip:</strong> Classify the method by whether gametes fuse, rather than by whether other individuals are nearby.</p><p><strong>Final answer: D — Some organisms reproduce asexually and sexually.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 29, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What happens to the mass of DNA in a nucleus before mitosis?",
+    "legend": "Select an answer.",
+    "options": [
+      "It doubles.",
+      "It halves.",
+      "It stays the same.",
+      "It halves and then halves again."
+    ],
+    "correct": "A",
+    "answer": "It doubles.",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 32,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Before mitosis, during interphase, DNA is replicated. Each chromosome is copied to form two sister chromatids.</li><li>The nucleus therefore contains twice the DNA mass before mitosis begins. The chromosome number is still counted by centromeres at this stage, so doubling DNA mass does not mean doubling that chromosome count.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"829\"><a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitosis-cytokinesis.jpg\" width=\"1118\" height=\"861\" alt=\"Stages of mitosis and cytokinesis with cell micrographs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The mitosis reference shows chromosome separation and daughter-cell formation. DNA is replicated before these stages, so each daughter nucleus can receive a complete copy. Image: OpenStax, Anatomy and Physiology (2016 edition), <a href=\"https://commons.wikimedia.org/wiki/File:0331_Stages_of_Mitosis_and_Cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Correct: DNA replication doubles the DNA mass before mitosis.</td></tr><tr><th scope=\"row\">B</th><td>Halving would leave insufficient DNA to supply both daughter nuclei with complete copies.</td></tr><tr><th scope=\"row\">C</th><td>DNA mass cannot stay the same while a full second copy is being made.</td></tr><tr><th scope=\"row\">D</th><td>DNA is copied before mitosis; it does not undergo two successive halvings beforehand.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish DNA mass, chromatid number and chromosome number: DNA mass doubles during replication.</p><p><strong>Final answer: A — It doubles.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 32, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "How do small leaves and thick waxy cuticles affect water loss?",
+    "legend": "Select a row.",
+    "options": [
+      "Decreases; hydrophyte",
+      "Decreases; xerophyte",
+      "Increases; hydrophyte",
+      "Increases; xerophyte"
+    ],
+    "correct": "B",
+    "answer": "Decreases; xerophyte",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 35,
+    "context": "<p>Some plants have small leaves with thick waxy cuticles. Which row describes the effect on water loss and the type of plant?</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 830 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Effect on water loss</th><th scope=\"col\">Type of plant</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Effect on water loss: decreases; Type of plant: hydrophyte\" aria-pressed=\"false\">A</button></th><td>decreases</td><td>hydrophyte</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Effect on water loss: decreases; Type of plant: xerophyte\" aria-pressed=\"false\">B</button></th><td>decreases</td><td>xerophyte</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Effect on water loss: increases; Type of plant: hydrophyte\" aria-pressed=\"false\">C</button></th><td>increases</td><td>hydrophyte</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Effect on water loss: increases; Type of plant: xerophyte\" aria-pressed=\"false\">D</button></th><td>increases</td><td>xerophyte</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Small leaves provide less surface area for water loss, while a thick waxy cuticle forms a waterproof barrier that reduces evaporation from the leaf surface. Both features decrease water loss.</li><li>Plants adapted to dry conditions are xerophytes. Hydrophytes are plants adapted to living in water, so the correct row is decreases and xerophyte.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"830\"><a href=\"images/online-agave-americana.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-agave-americana.jpg\" width=\"960\" height=\"638\" alt=\"Agave americana plants with vegetative offsets.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Agave is a xerophyte adapted to dry conditions. This separate example supports the water-conservation role of leaf adaptations; the question specifically identifies small leaves and thick waxy cuticles. Image: Marc Ryckaert (MJJR), <a href=\"https://commons.wikimedia.org/wiki/File:Agave_americana_R01.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-agave-americana.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Water loss does decrease, but these dry-environment adaptations identify a xerophyte rather than a hydrophyte.</td></tr><tr><th scope=\"row\">B</th><td>Correct: both features decrease water loss and are characteristic of xerophytes.</td></tr><tr><th scope=\"row\">C</th><td>These features reduce rather than increase water loss, and a hydrophyte is adapted to water.</td></tr><tr><th scope=\"row\">D</th><td>The plant type is right, but the effect on water loss is reversed.</td></tr></tbody></table><p><strong>Exam tip:</strong> Xerophytes conserve water; hydrophytes are adapted to an aquatic environment.</p><p><strong>Final answer: B — Decreases; xerophyte</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 35, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "How many jointed legs does an insect have?",
+    "legend": "Select an answer.",
+    "options": [
+      "Two pairs",
+      "Three pairs",
+      "Four pairs",
+      "More than six pairs"
+    ],
+    "correct": "B",
+    "answer": "Three pairs",
+    "paperCode": "0610/22/F/M/23",
+    "paperSession": "February/March 2023",
+    "paperQuestion": 2,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Insects are arthropods with a body divided into head, thorax and abdomen. Their six jointed legs are attached to the thorax.</li><li>Six legs form three pairs. Four pairs is characteristic of arachnids, while many pairs occur in myriapods.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"831\"><a href=\"images/cricket.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/cricket.jpg\" width=\"960\" height=\"762\" alt=\"Field cricket with long antennae\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The cricket is an insect. Insects have three pairs of jointed legs attached to the thorax; antennae are not counted as legs. Image: Roberto Zanon, <a href=\"https://commons.wikimedia.org/wiki/File:Gryllus_campestris_3.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Image reused unchanged. <a href=\"images/cricket.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Two pairs would total four legs, fewer than the six legs of an insect.</td></tr><tr><th scope=\"row\">B</th><td>Correct: six legs make three pairs.</td></tr><tr><th scope=\"row\">C</th><td>Four pairs makes eight legs, characteristic of arachnids rather than insects.</td></tr><tr><th scope=\"row\">D</th><td>Many pairs of legs are characteristic of myriapods, not insects.</td></tr></tbody></table><p><strong>Exam tip:</strong> Count legs, not antennae or wings: insect = six jointed legs = three pairs.</p><p><strong>Final answer: B — Three pairs</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 2, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which substance is used to test a food for vitamin C?",
+    "legend": "Select an answer.",
+    "options": [
+      "Benedict’s solution",
+      "DCPIP",
+      "Ethanol",
+      "Iodine solution"
+    ],
+    "correct": "B",
+    "answer": "DCPIP",
+    "paperCode": "0610/22/F/M/23",
+    "paperSession": "February/March 2023",
+    "paperQuestion": 7,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>DCPIP is a blue dye used to test for vitamin C. Vitamin C reduces the dye, making it colourless.</li><li>The other reagents test for different food substances: Benedict’s solution tests for reducing sugar, ethanol is used in the lipid emulsion test, and iodine tests for starch.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"832\"><a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-balanced-diet.jpg\" width=\"960\" height=\"640\" alt=\"Selection of foods from several food groups.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A balanced diet contains vitamin-rich fruit and vegetables. DCPIP tests a sample for vitamin C; the dietary illustration supplies food context rather than the reagent result itself. Image: National Cancer Institute / NIH, <a href=\"https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Benedict’s solution tests for reducing sugars when heated; it is not the vitamin C reagent.</td></tr><tr><th scope=\"row\">B</th><td>Correct: DCPIP is decolourised by vitamin C.</td></tr><tr><th scope=\"row\">C</th><td>Ethanol is used in the emulsion test for lipids.</td></tr><tr><th scope=\"row\">D</th><td>Iodine solution tests for starch and turns blue-black if starch is present.</td></tr></tbody></table><p><strong>Exam tip:</strong> Memorise reagent and result together: vitamin C decolourises blue DCPIP.</p><p><strong>Final answer: B — DCPIP</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 7, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which feature explains the specificity of an enzyme?",
+    "legend": "Select an answer.",
+    "options": [
+      "Complementary shape of active site and substrate",
+      "Denaturation at certain pH values",
+      "Temperature change leading to change in enzyme activity",
+      "Varying frequency of effective collisions between enzyme and substrate"
+    ],
+    "correct": "A",
+    "answer": "Complementary shape of active site and substrate",
+    "paperCode": "0610/22/F/M/23",
+    "paperSession": "February/March 2023",
+    "paperQuestion": 10,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>An enzyme has an active site with a specific shape. Only substrates with a complementary shape can bind correctly to form an enzyme–substrate complex.</li><li>pH and temperature affect enzyme activity, and collision frequency affects reaction rate, but none of these alone explains why one substrate fits a particular enzyme better than another.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"833\"><a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-active-site.png\" width=\"1088\" height=\"713\" alt=\"Folded enzyme protein with a labelled active site and substrate.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The labelled active site and substrate illustrate complementary shape, the structural basis of enzyme specificity. Image: User:Mcy_jerry on EN WP as en:File:Enzymeactivesite.png, <a href=\"https://commons.wikimedia.org/wiki/File:Enzyme_active_site.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Correct: complementary active-site and substrate shapes explain specific binding.</td></tr><tr><th scope=\"row\">B</th><td>Denaturation changes enzyme shape but does not explain the original specificity of a functioning enzyme.</td></tr><tr><th scope=\"row\">C</th><td>Temperature changes the reaction rate or may denature an enzyme; it does not define which substrate fits.</td></tr><tr><th scope=\"row\">D</th><td>Collision frequency affects how often binding is attempted, not which substrate has the correct shape.</td></tr></tbody></table><p><strong>Exam tip:</strong> Specificity describes which substrate binds; activity describes how fast the enzyme works.</p><p><strong>Final answer: A — Complementary shape of active site and substrate</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 10, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which substances move from soil into a root hair cell?",
+    "legend": "Select an answer.",
+    "options": [
+      "Carbon dioxide and oxygen",
+      "Glucose and water",
+      "Mineral ions and glucose",
+      "Water and mineral ions"
+    ],
+    "correct": "D",
+    "answer": "Water and mineral ions",
+    "paperCode": "0610/22/F/M/23",
+    "paperSession": "February/March 2023",
+    "paperQuestion": 15,
+    "context": "<p>The arrows show the movement of substances from the soil into a root hair cell.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q834-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q834-native-figure.png\" alt=\"Original root hair cell extending between soil particles with both inward uptake arrows and full neighbouring cell outlines.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23, Q15, page 7</a>. © UCLES 2023. <a href=\"images/q834-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Water moves from the soil into root hair cells by osmosis when the soil has higher water potential than the cell contents.</li><li>Mineral ions are also absorbed from soil, often by active transport against a concentration gradient. Glucose is made by photosynthesis in green parts of the plant rather than normally absorbed from soil.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"834\"><a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/root-hairs.jpg\" width=\"2752\" height=\"2208\" alt=\"Fluorescence micrograph showing root hair cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The fluorescence micrograph shows root hairs, which increase the surface area for water and mineral-ion uptake. The arrows in the question identify absorption from soil. Image: G Lens Microscopist / Megan Gerber, <a href=\"https://commons.wikimedia.org/wiki/File:Arabidopsis_root_hairs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>These are gases rather than the main pair of substances taken up by root hairs from soil.</td></tr><tr><th scope=\"row\">B</th><td>Water is correct, but glucose is normally supplied by photosynthesis rather than root absorption.</td></tr><tr><th scope=\"row\">C</th><td>Mineral ions are correct, but glucose is not the other main substance absorbed from soil.</td></tr><tr><th scope=\"row\">D</th><td>Correct: root hair cells absorb water and mineral ions from soil.</td></tr></tbody></table><p><strong>Exam tip:</strong> Separate the routes: water enters by osmosis; mineral-ion uptake can require active transport.</p><p><strong>Final answer: D — Water and mineral ions</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 15, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Why is an MRSA infection difficult to treat?",
+    "legend": "Select an answer.",
+    "options": [
+      "MRSA is a bacterium.",
+      "MRSA is a virus.",
+      "MRSA is resistant to some antibiotics.",
+      "MRSA is resistant to some antibodies."
+    ],
+    "correct": "C",
+    "answer": "MRSA is resistant to some antibiotics.",
+    "paperCode": "0610/22/F/M/23",
+    "paperSession": "February/March 2023",
+    "paperQuestion": 27,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>MRSA is a strain of the bacterium Staphylococcus aureus. It has resistance to some antibiotics, so those drugs cannot effectively kill it or stop its growth.</li><li>Being a bacterium alone does not make an infection difficult to treat: many bacterial infections respond to appropriate antibiotics. The decisive feature is antibiotic resistance.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"835\"><a href=\"images/online-antibiotic-disk-diffusion.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-antibiotic-disk-diffusion.jpg\" width=\"614\" height=\"461\" alt=\"Antibiotic disk diffusion plate with zones of bacterial growth inhibition.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Antibiotic disks and surrounding bacterial growth demonstrate how susceptibility is tested. The teaching drawing is schematic; the photograph does not establish a diagnosis of MRSA. Image: Microrao, JJMMC, Davangere, Karnataka, India, <a href=\"https://commons.wikimedia.org/wiki/File:Antibiotic_disk_diffusion.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-antibiotic-disk-diffusion.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>MRSA is a bacterium, but this fact alone does not explain why the infection is difficult to treat.</td></tr><tr><th scope=\"row\">B</th><td>MRSA is a bacterium, not a virus.</td></tr><tr><th scope=\"row\">C</th><td>Resistance means some antibiotic treatments do not effectively kill or inhibit the bacteria.</td></tr><tr><th scope=\"row\">D</th><td>Antibodies are immune proteins; MRSA is named for antibiotic resistance, not resistance to antibodies.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep antibiotics (medicines used against bacteria) separate from antibodies (specific immune proteins).</p><p><strong>Final answer: C — MRSA is resistant to some antibiotics.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 27, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is the genotype of a red-green colour-blind male?",
+    "legend": "Select an answer.",
+    "options": [
+      "XᴿXᴿ",
+      "XʳXʳ",
+      "XᴿY",
+      "XʳY"
+    ],
+    "correct": "D",
+    "answer": "XʳY",
+    "paperCode": "0610/22/F/M/23",
+    "paperSession": "February/March 2023",
+    "paperQuestion": 32,
+    "context": "<p>In humans, red-green colour blindness is an X-linked recessive characteristic. The normal allele is R and the colour-blind allele is r.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A male has one X chromosome and one Y chromosome, so his genotype must contain X and Y rather than two X chromosomes.</li><li>For red-green colour blindness, the single X must carry the recessive r allele. The Y has no corresponding allele that masks it, giving XʳY.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"836\"><a href=\"images/online-x-linked-recessive.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-x-linked-recessive.jpg\" width=\"960\" height=\"727\" alt=\"X-linked recessive inheritance diagram with an unaffected father and carrier mother.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This reference illustrates X-linked recessive inheritance. Here only one person’s genotype is required, not an offspring probability. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2928_X-linked_Recessive_Inheritance-new.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-x-linked-recessive.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>XᴿXᴿ has two X chromosomes and describes a homozygous normal female.</td></tr><tr><th scope=\"row\">B</th><td>XʳXʳ describes a colour-blind female, not a male.</td></tr><tr><th scope=\"row\">C</th><td>XᴿY describes a male with the dominant normal allele.</td></tr><tr><th scope=\"row\">D</th><td>XʳY has male sex chromosomes and the recessive colour-blind allele on the X.</td></tr></tbody></table><p><strong>Exam tip:</strong> For an X-linked recessive characteristic, a male can express the recessive allele on his only X chromosome.</p><p><strong>Final answer: D — XʳY</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/23 question 32, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which characteristic is represented by gas exchange in the alveoli?",
+    "legend": "Select an answer.",
+    "options": [
+      "Excretion",
+      "Growth",
+      "Nutrition",
+      "Reproduction"
+    ],
+    "correct": "A",
+    "answer": "Excretion",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 1,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Carbon dioxide produced by respiration in body cells is a metabolic waste product. Blood carries it to the lung capillaries.</li><li>Carbon dioxide diffuses into the alveoli and is breathed out. Removing metabolic waste from the body is excretion, which is the characteristic represented among these options.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"837\"><a href=\"images/online-bronchioles-alveoli.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bronchioles-alveoli.jpg\" width=\"960\" height=\"733\" alt=\"Alveoli and their associated blood capillaries.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Alveoli provide the surface for carbon dioxide to leave blood and be exhaled, making the lungs a route for excretion. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2309_The_Respiratory_Zone.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bronchioles-alveoli.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Carbon dioxide removal through the lungs is excretion of a metabolic waste product.</td></tr><tr><th scope=\"row\">B</th><td>Growth is a permanent increase in size and dry mass, not the removal of carbon dioxide.</td></tr><tr><th scope=\"row\">C</th><td>Nutrition is taking in materials for energy, growth and development; it does not describe removal of carbon dioxide.</td></tr><tr><th scope=\"row\">D</th><td>Reproduction produces offspring and is not shown by alveolar gas exchange.</td></tr></tbody></table><p><strong>Exam tip:</strong> The lungs are excretory organs because they remove carbon dioxide; do not confuse gas exchange with the chemical reactions of respiration.</p><p><strong>Final answer: A — Excretion</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which group does this swimming animal belong to?",
+    "legend": "Select an answer.",
+    "options": [
+      "Amphibians",
+      "Fish",
+      "Mammals",
+      "Reptiles"
+    ],
+    "correct": "C",
+    "answer": "Mammals",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 4,
+    "context": "<p>An animal can swim, has a backbone and produces milk.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The backbone places the animal among vertebrates. Swimming alone is not decisive because several vertebrate groups include swimmers.</li><li>Producing milk to feed young is a defining mammalian characteristic. Therefore the animal belongs to the mammals, even though it lives or moves in water.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"838\"><a href=\"images/online-roan-shorthorn.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-roan-shorthorn.jpg\" width=\"2103\" height=\"1503\" alt=\"Roan Shorthorn heifer with intermixed red and white coat hairs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This cow is a mammal: cattle have backbones and females produce milk for their young. A swimming mammal has the same defining milk-production trait. Image: Robert Scarth, <a href=\"https://commons.wikimedia.org/wiki/File:Light_Roan_Shorthorn_Heifer_DSCN1872b.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-roan-shorthorn.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Amphibians do not produce milk to feed their young.</td></tr><tr><th scope=\"row\">B</th><td>Fish can swim and have backbones, but they do not produce milk.</td></tr><tr><th scope=\"row\">C</th><td>Milk production identifies mammals; aquatic mammals include dolphins and whales.</td></tr><tr><th scope=\"row\">D</th><td>Reptiles can include swimmers, but they do not produce milk.</td></tr></tbody></table><p><strong>Exam tip:</strong> Classify by diagnostic structures and reproduction, not simply by habitat or movement.</p><p><strong>Final answer: C — Mammals</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 4, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which formula calculates the actual size of an object?",
+    "legend": "Select an answer.",
+    "options": [
+      "Actual size = magnification ÷ image size",
+      "Actual size = image size ÷ magnification",
+      "Actual size = image size × magnification",
+      "Actual size = image size − magnification"
+    ],
+    "correct": "B",
+    "answer": "Actual size = image size ÷ magnification",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 6,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Magnification is the ratio of image size to actual size: magnification = image size ÷ actual size.</li><li>Rearranging gives actual size = image size ÷ magnification. Use consistent length units before calculating.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"839\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A microscopy diagram is an enlarged representation. Actual size is recovered by dividing its image size by its magnification. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This inverts the required ratio and would not give a length unit.</td></tr><tr><th scope=\"row\">B</th><td>Dividing image size by magnification gives actual size.</td></tr><tr><th scope=\"row\">C</th><td>Multiplication would make an enlarged image larger still, instead of recovering the smaller actual size.</td></tr><tr><th scope=\"row\">D</th><td>Magnification is a ratio, so subtracting it from a length is not meaningful.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the magnification triangle or rearrange the ratio; match units before substituting numbers.</p><p><strong>Final answer: B — Actual size = image size ÷ magnification</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 6, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Why does oxygen diffuse from an alveolus into the blood?",
+    "legend": "Select an answer.",
+    "options": [
+      "The oxygen concentration in the alveolus is greater than the carbon dioxide concentration in the blood.",
+      "The oxygen concentration in the alveolus is greater than the oxygen concentration in the blood.",
+      "The oxygen concentration in the blood is greater than the oxygen concentration in the alveolus.",
+      "The oxygen concentration in the blood is greater than the carbon dioxide concentration in the alveolus."
+    ],
+    "correct": "B",
+    "answer": "The oxygen concentration in the alveolus is greater than the oxygen concentration in the blood.",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 7,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Diffusion is net movement of particles from higher to lower concentration of the same substance. Oxygen has a concentration gradient between alveolar air and incoming blood.</li><li>The oxygen concentration is higher in the alveolus than in the blood arriving at the exchange surface. Oxygen therefore diffuses across the thin walls into the blood.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"840\"><a href=\"images/online-bronchioles-alveoli.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bronchioles-alveoli.jpg\" width=\"960\" height=\"733\" alt=\"Alveoli and their associated blood capillaries.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Alveolar air and incoming blood are separated by thin walls, allowing oxygen to diffuse down its concentration gradient. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2309_The_Respiratory_Zone.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bronchioles-alveoli.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This compares different gases rather than oxygen on the two sides of the surface.</td></tr><tr><th scope=\"row\">B</th><td>Higher oxygen concentration in alveolar air gives the correct gradient into the blood.</td></tr><tr><th scope=\"row\">C</th><td>This reverses the oxygen gradient and would predict net movement out of the blood.</td></tr><tr><th scope=\"row\">D</th><td>Comparing blood oxygen with alveolar carbon dioxide does not explain oxygen diffusion.</td></tr></tbody></table><p><strong>Exam tip:</strong> For a diffusion explanation, compare concentrations of the same substance on opposite sides of the surface.</p><p><strong>Final answer: B — The oxygen concentration in the alveolus is greater than the oxygen concentration in the blood.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 7, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which labelled bacterial structure is useful in genetic modification?",
+    "legend": "Select an answer.",
+    "options": [
+      "Structure A",
+      "Structure B",
+      "Structure C",
+      "Structure D"
+    ],
+    "correct": "D",
+    "answer": "Structure D",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 40,
+    "context": "<p>The diagram shows a bacterial cell. Which labelled structure is useful in genetic modification?</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q841-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q841-native-figure.png\" alt=\"Original bacterial cell and all complete A–D label lines, with D pointing to a small plasmid ring.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24, Q40, page 17</a>. © UCLES 2024. <a href=\"images/q841-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A plasmid is a small circular DNA molecule separate from the main bacterial chromosome. In the source diagram, D points to a small DNA ring.</li><li>A selected gene can be inserted into a plasmid, which acts as a vector to transfer that gene into a bacterium. Therefore D is the useful structure.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"841\"><a href=\"images/online-bacterial-plasmids.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bacterial-plasmids.png\" width=\"960\" height=\"450\" alt=\"Bacterial chromosome and separate circular plasmids.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The bacterial plasmid reference shows small DNA rings separate from the main chromosome. Plasmids can carry inserted genes as vectors. Image: Spaully on English Wikipedia, <a href=\"https://commons.wikimedia.org/wiki/File:Plasmid_(english).svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bacterial-plasmids.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to a cell-boundary structure rather than the small circular DNA vector.</td></tr><tr><th scope=\"row\">B</th><td>B points to the outer cell boundary, not to a plasmid that can carry an inserted gene.</td></tr><tr><th scope=\"row\">C</th><td>C identifies a small cell component rather than the circular plasmid used as the vector.</td></tr><tr><th scope=\"row\">D</th><td>D identifies a plasmid, a small circular DNA molecule into which a selected gene can be inserted.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish the small plasmid rings from the much larger main bacterial chromosome.</p><p><strong>Final answer: D — Structure D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 40, page 17</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which labelled organ has a major role in amino-acid assimilation?",
+    "legend": "Select an answer.",
+    "options": [
+      "Organ A",
+      "Organ B",
+      "Organ C",
+      "Organ D"
+    ],
+    "correct": "A",
+    "answer": "Organ A",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 27,
+    "context": "<p>Which labelled organ has a major role in the assimilation of amino acids by converting them to proteins?</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q842-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q842-native-figure.png\" alt=\"Original human torso diagram retaining complete A–D organ label lines: liver, lung, kidney and bladder.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Original figure from <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24, Q27, page 11</a>. © UCLES 2024. <a href=\"images/q842-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Assimilation means using absorbed nutrients in body cells, for example assembling amino acids into proteins. The liver is a major organ involved in amino-acid metabolism and protein synthesis.</li><li>In the source diagram, A labels the liver. B is a lung, C is a kidney and D is the bladder, so A is the correct labelled organ.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"842\"><a href=\"images/online-hepatic-portal-vein.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-hepatic-portal-vein.jpg\" width=\"960\" height=\"619\" alt=\"Liver and blood vessels of the hepatic portal system.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Blood from the intestine carries absorbed nutrients to the liver through the hepatic portal vein, supporting the liver’s role in assimilation. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2138_Hepatic_Portal_Vein_System.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-hepatic-portal-vein.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A is the liver, which has a major role in converting absorbed amino acids into proteins.</td></tr><tr><th scope=\"row\">B</th><td>B is a lung; its principal role here is gas exchange rather than the major assimilation role asked for.</td></tr><tr><th scope=\"row\">C</th><td>C is a kidney, which filters blood and excretes urea rather than being the organ asked for.</td></tr><tr><th scope=\"row\">D</th><td>D is the bladder, which stores urine rather than synthesising proteins from absorbed amino acids.</td></tr></tbody></table><p><strong>Exam tip:</strong> Assimilation uses absorbed nutrients to make body substances; deamination removes the nitrogen-containing part of excess amino acids.</p><p><strong>Final answer: A — Organ A</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 27, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which plant processes use energy from respiration?",
+    "legend": "Select an answer.",
+    "options": [
+      "1 and 2",
+      "1 and 4",
+      "2 and 3",
+      "3 and 4"
+    ],
+    "correct": "A",
+    "answer": "1 and 2",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 25,
+    "context": "<p>These processes occur in plants:</p><ol><li>Active transport</li><li>Cell division</li><li>Osmosis</li><li>Transpiration</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Active transport moves substances against their concentration gradient using membrane carriers and energy from respiration. Cell division also requires energy for cellular synthesis and division processes.</li><li>Osmosis is passive water movement down a water-potential gradient. Transpiration is driven by evaporation and diffusion, so neither process directly requires energy released by respiration. The required pair is 1 and 2.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"843\"><a href=\"images/online-active-transport-pump.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-active-transport-pump.jpg\" width=\"1016\" height=\"500\" alt=\"Sodium-potassium protein pump using ATP to move ions across a cell membrane.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A membrane carrier uses cellular energy for transport against a concentration gradient. Plant cell division also needs energy from respiration. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:0308_Sodium_Potassium_Pump_labeled.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-active-transport-pump.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both active transport and cell division require energy from respiration.</td></tr><tr><th scope=\"row\">B</th><td>Active transport requires energy, but transpiration does not directly require respiratory energy.</td></tr><tr><th scope=\"row\">C</th><td>Cell division requires energy, but osmosis is a passive process.</td></tr><tr><th scope=\"row\">D</th><td>Both osmosis and transpiration are passive physical processes rather than the energy-requiring pair.</td></tr></tbody></table><p><strong>Exam tip:</strong> Separate energy-requiring cellular work from passive movement down a gradient.</p><p><strong>Final answer: A — 1 and 2</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 25, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "A cell is 65 µm across. What is this measurement in mm?",
+    "legend": "Select an answer.",
+    "options": [
+      "0.00065 mm",
+      "0.0065 mm",
+      "0.065 mm",
+      "0.65 mm"
+    ],
+    "correct": "C",
+    "answer": "0.065 mm",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 4,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>One millimetre contains 1000 micrometres. Converting from the smaller unit µm to the larger unit mm makes the numerical value smaller.</li><li>Divide 65 by 1000: 65 µm = 0.065 mm.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"844\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Microscopy uses very small length units. The reference gives cell-organelle context; this question is a unit conversion and supplies its own 65 µm measurement. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>0.00065 mm equals 0.65 µm, so this conversion makes the cell 100 times too small.</td></tr><tr><th scope=\"row\">B</th><td>0.0065 mm equals 6.5 µm, so it is ten times too small.</td></tr><tr><th scope=\"row\">C</th><td>65 ÷ 1000 = 0.065 mm, the correct conversion.</td></tr><tr><th scope=\"row\">D</th><td>0.65 mm equals 650 µm, so it is ten times too large.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write 1 mm = 1000 µm before converting. From µm to mm divide by 1000.</p><p><strong>Final answer: C — 0.065 mm</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 4, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which chemical element is found in proteins but not in carbohydrates?",
+    "legend": "Select an answer.",
+    "options": [
+      "Carbon",
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "correct": "C",
+    "answer": "Nitrogen",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 8,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Carbohydrates contain carbon, hydrogen and oxygen. These three elements are also present in proteins, so they do not distinguish the two groups.</li><li>Proteins are made from amino acids, which contain nitrogen in their amino groups. Nitrogen is therefore the element present in proteins but absent from carbohydrates.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"845\"><a href=\"images/online-protein-synthesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-protein-synthesis.jpg\" width=\"548\" height=\"525\" alt=\"Diagram of transcription in the nucleus and translation in the cytoplasm.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Proteins are chains of amino acids. This protein reference supplies context for their nitrogen-containing amino-acid building blocks; carbohydrate molecules contain carbon, hydrogen and oxygen. Image: OpenStax (2016), <a href=\"https://commons.wikimedia.org/wiki/File:0328_Transcription-translation_Summary.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-protein-synthesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Carbon occurs in both proteins and carbohydrates.</td></tr><tr><th scope=\"row\">B</th><td>Hydrogen occurs in both groups.</td></tr><tr><th scope=\"row\">C</th><td>Nitrogen occurs in amino acids and proteins but is not a carbohydrate element.</td></tr><tr><th scope=\"row\">D</th><td>Oxygen occurs in both proteins and carbohydrates.</td></tr></tbody></table><p><strong>Exam tip:</strong> Remember carbohydrates: C, H and O; proteins also contain N.</p><p><strong>Final answer: C — Nitrogen</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 8, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What helps to keep the trachea open during breathing?",
+    "legend": "Select an answer.",
+    "options": [
+      "Cartilage",
+      "Cilia",
+      "External intercostal muscles",
+      "Larynx"
+    ],
+    "correct": "A",
+    "answer": "Cartilage",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 18,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Breathing changes pressure in the thorax and airways. The trachea must remain open so that air can continue to move to and from the lungs.</li><li>Rings of cartilage support the tracheal wall and resist collapse. Cilia clear mucus, external intercostal muscles move the ribs, and the larynx is the voice box.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"846\"><a href=\"images/online-trachea-bronchi-cartilage.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-trachea-bronchi-cartilage.jpg\" width=\"960\" height=\"703\" alt=\"Trachea and bronchi with cartilage and a micrograph of ciliated epithelium.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The airway reference shows cartilage associated with the trachea and bronchi. Cartilage supplies structural support, whereas cilia move mucus. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2308_The_Trachea.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-trachea-bronchi-cartilage.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Cartilage supports the airway wall and keeps its lumen open.</td></tr><tr><th scope=\"row\">B</th><td>Cilia move mucus and trapped particles, rather than holding the tube open.</td></tr><tr><th scope=\"row\">C</th><td>External intercostal muscles raise the ribs during inspiration; they do not form tracheal support.</td></tr><tr><th scope=\"row\">D</th><td>The larynx is the voice box at the upper airway, not the supporting rings in the trachea.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish airway support by cartilage from mucus removal by cilia.</p><p><strong>Final answer: A — Cartilage</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 18, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which term is defined as a length of DNA that codes for a protein?",
+    "legend": "Select an answer.",
+    "options": [
+      "Amino acid",
+      "Chromosome",
+      "Gene",
+      "Mutation"
+    ],
+    "correct": "C",
+    "answer": "Gene",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 29,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A DNA base sequence carries genetic information. A particular length of DNA provides the information needed to make a protein.</li><li>That protein-coding DNA length is a gene. A chromosome contains a long DNA molecule with many genes; a mutation is a change in genetic material, and an amino acid is a protein building block.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"847\"><a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-base-pairing.png\" width=\"500\" height=\"781\" alt=\"Molecular model of complementary DNA base pairs A–T and G–C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The paired DNA strands provide the molecular context. A gene is a particular sequence along DNA; the whole DNA molecule contains many such sequences. Image: Geometry guy, <a href=\"https://commons.wikimedia.org/wiki/File:Four_nucleobase_pairs_of_DNA.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>An amino acid is a small molecule used to build proteins, not a DNA length.</td></tr><tr><th scope=\"row\">B</th><td>A chromosome is a larger structure containing many genes.</td></tr><tr><th scope=\"row\">C</th><td>A gene is the specified length of DNA that codes for a protein.</td></tr><tr><th scope=\"row\">D</th><td>A mutation is a change in DNA, rather than the name of a protein-coding DNA length.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep the levels distinct: chromosome → DNA containing genes → protein products.</p><p><strong>Final answer: C — Gene</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 29, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which processes increase the carbon dioxide concentration in the atmosphere?",
+    "legend": "Select an answer.",
+    "options": [
+      "1 and 3",
+      "1 and 4",
+      "2 and 3",
+      "2 and 4"
+    ],
+    "correct": "B",
+    "answer": "1 and 4",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 35,
+    "context": "<p>The listed changes affect atmospheric carbon dioxide concentration.</p><ol><li>Increased deforestation</li><li>Increased tree planting</li><li>Decreased fossil fuel combustion</li><li>Increased fossil fuel combustion</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Increased deforestation reduces the number of photosynthesising trees, so less carbon dioxide is removed from the atmosphere. Process 1 can increase atmospheric carbon dioxide.</li><li>Increased fossil fuel combustion releases more carbon dioxide, so process 4 also increases it. Tree planting increases removal, and reduced combustion decreases the input. The pair is 1 and 4.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"848\"><a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tropical-forest.jpg\" width=\"4032\" height=\"2688\" alt=\"Tropical forest at Mount Lempuyang, Bali.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Trees remove carbon dioxide by photosynthesis. This forest reference supports the role of tree cover; cutting trees reduces that removal, while fuel combustion adds carbon dioxide. Image: Vyacheslav Argenberg, <a href=\"https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Tropical_forest,_Bali,_Indonesia.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Process 1 raises carbon dioxide, but process 3 reduces a carbon dioxide source.</td></tr><tr><th scope=\"row\">B</th><td>Both reduced tree cover in 1 and more combustion in 4 increase atmospheric carbon dioxide.</td></tr><tr><th scope=\"row\">C</th><td>Tree planting in 2 and reduced combustion in 3 both tend to lower atmospheric carbon dioxide.</td></tr><tr><th scope=\"row\">D</th><td>Process 4 raises carbon dioxide, but tree planting in 2 increases its removal.</td></tr></tbody></table><p><strong>Exam tip:</strong> For each change, decide whether it changes a carbon dioxide source or a carbon dioxide sink.</p><p><strong>Final answer: B — 1 and 4</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 35, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What can cause an increase in the size of a rabbit population?",
+    "legend": "Select an answer.",
+    "options": [
+      "An increase in a disease that affects rabbits",
+      "An increase in available food for the rabbits",
+      "An increase in pollution in the habitat of the rabbits",
+      "An increase in predation of rabbits"
+    ],
+    "correct": "B",
+    "answer": "An increase in available food for the rabbits",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 38,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A population increases when additions by births and immigration exceed losses by deaths and emigration. Food availability can limit survival and reproduction.</li><li>More available food can improve survival and allow more rabbits to reproduce. Increased disease, pollution or predation would generally increase losses rather than support population growth.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"849\"><a href=\"images/online-population-growth.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-population-growth.png\" width=\"1280\" height=\"963\" alt=\"General logistic population-growth curve approaching carrying capacity.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The population-growth reference shows how populations can change when limiting factors and resources change. More available food can allow more rabbits to survive and reproduce. Image: Nchisick, <a href=\"https://commons.wikimedia.org/wiki/File:Logistic_Carrying_Capacity.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-population-growth.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>More disease usually raises mortality or reduces reproduction.</td></tr><tr><th scope=\"row\">B</th><td>More food can increase survival and reproduction, allowing the population to grow.</td></tr><tr><th scope=\"row\">C</th><td>Greater pollution usually makes the habitat less suitable and may reduce survival.</td></tr><tr><th scope=\"row\">D</th><td>Increased predation increases the number of rabbits killed.</td></tr></tbody></table><p><strong>Exam tip:</strong> Link a limiting factor to births and deaths instead of assuming that every increase has the same effect.</p><p><strong>Final answer: B — An increase in available food for the rabbits</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 38, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which process provides the energy for growth?",
+    "legend": "Select an answer.",
+    "options": [
+      "Excretion",
+      "Movement",
+      "Respiration",
+      "Sensitivity"
+    ],
+    "correct": "C",
+    "answer": "Respiration",
+    "paperCode": "0610/22/F/M/26",
+    "paperSession": "February/March 2026",
+    "paperQuestion": 1,
+    "context": "<p>Growth is a characteristic feature of living organisms.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Growth requires energy to make new cell material and support cell division. Nutrient molecules contain stored chemical energy.</li><li>Respiration consists of chemical reactions that release energy from nutrient molecules in living cells. That energy can be used for growth; the other listed characteristics do not supply it.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"850\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Mitochondria carry out major stages of aerobic respiration. This organelle reference supports energy release in cells; organisms use that energy for growth and other processes. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Excretion removes metabolic wastes and substances in excess; it is not the energy-releasing process.</td></tr><tr><th scope=\"row\">B</th><td>Movement requires energy rather than supplying the energy for growth.</td></tr><tr><th scope=\"row\">C</th><td>Respiration releases energy from nutrient molecules for growth and other cellular activities.</td></tr><tr><th scope=\"row\">D</th><td>Sensitivity means detecting and responding to stimuli, not releasing energy from food.</td></tr></tbody></table><p><strong>Exam tip:</strong> Respiration is a chemical process in cells; breathing is ventilation of the lungs.</p><p><strong>Final answer: C — Respiration</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is an example of active transport?",
+    "legend": "Select an answer.",
+    "options": [
+      "Absorption of nitrate ions from the soil",
+      "Evaporation of water from leaf mesophyll cells",
+      "Movement of oxygen from an alveolus into a blood capillary",
+      "Movement of water from the small intestine into the blood"
+    ],
+    "correct": "A",
+    "answer": "Absorption of nitrate ions from the soil",
+    "paperCode": "0610/22/F/M/26",
+    "paperSession": "February/March 2026",
+    "paperQuestion": 6,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Active transport moves particles through a membrane against their concentration gradient, using energy from respiration and membrane transport proteins.</li><li>Root hair cells can absorb nitrate ions from dilute soil solution even when the ion concentration is higher inside the root. Oxygen transfer is diffusion, water transfer is osmosis, and evaporation is a physical change of state.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"851\"><a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/root-hairs.jpg\" width=\"2752\" height=\"2208\" alt=\"Fluorescence micrograph showing root hair cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Root hairs provide a large absorbing surface. Mineral ions such as nitrate can be moved into root hair cells against their concentration gradient using energy from respiration. Image: G Lens Microscopist / Megan Gerber, <a href=\"https://commons.wikimedia.org/wiki/File:Arabidopsis_root_hairs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Nitrate uptake by root hair cells can occur against the concentration gradient using energy.</td></tr><tr><th scope=\"row\">B</th><td>Evaporation is liquid water changing to water vapour, not membrane pumping.</td></tr><tr><th scope=\"row\">C</th><td>Oxygen diffuses down its concentration gradient from alveolar air to blood.</td></tr><tr><th scope=\"row\">D</th><td>Water enters by osmosis, which does not use respiratory energy to pump water.</td></tr></tbody></table><p><strong>Exam tip:</strong> Mineral-ion uptake is an active-transport example; water uptake is osmosis.</p><p><strong>Final answer: A — Absorption of nitrate ions from the soil</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 6, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Where in the alimentary canal do pepsin, trypsin and maltase act?",
+    "legend": "Select a row.",
+    "options": [
+      "Pepsin: small intestine; trypsin: stomach; maltase: small intestine",
+      "Pepsin: small intestine; trypsin: stomach; maltase: mouth",
+      "Pepsin: stomach; trypsin: small intestine; maltase: small intestine",
+      "Pepsin: stomach; trypsin: small intestine; maltase: mouth"
+    ],
+    "correct": "C",
+    "answer": "Pepsin: stomach; trypsin: small intestine; maltase: small intestine",
+    "paperCode": "0610/22/F/M/26",
+    "paperSession": "February/March 2026",
+    "paperQuestion": 12,
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 852 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Digestive-enzyme action sites</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Pepsin</th><th scope=\"col\">Trypsin</th><th scope=\"col\">Maltase</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: Pepsin: small intestine; Trypsin: stomach; Maltase: small intestine\" aria-pressed=\"false\">A</button></th><td>small intestine</td><td>stomach</td><td>small intestine</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: Pepsin: small intestine; Trypsin: stomach; Maltase: mouth\" aria-pressed=\"false\">B</button></th><td>small intestine</td><td>stomach</td><td>mouth</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: Pepsin: stomach; Trypsin: small intestine; Maltase: small intestine\" aria-pressed=\"false\">C</button></th><td>stomach</td><td>small intestine</td><td>small intestine</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: Pepsin: stomach; Trypsin: small intestine; Maltase: mouth\" aria-pressed=\"false\">D</button></th><td>stomach</td><td>small intestine</td><td>mouth</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Pepsin is a protease that acts in the acidic conditions of the stomach. Trypsin is released from the pancreas into the small intestine, where it acts on proteins.</li><li>Maltase acts at the surface of the small intestine, breaking maltose into glucose. Thus the sites in order are stomach, small intestine and small intestine.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"852\"><a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-digestive-enzymes.png\" width=\"960\" height=\"768\" alt=\"Reference table of digestive enzymes, substrates, release sites and pH.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The digestive-enzyme reference relates enzymes to the alimentary canal. The question asks where each enzyme acts: pepsin in the stomach, and trypsin and maltase in the small intestine. Image: Stephaniegrenwood (attributed by Wikimedia Commons), <a href=\"https://commons.wikimedia.org/wiki/File:Major_digestive_enzymes.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Pepsin and trypsin have been assigned to the wrong locations.</td></tr><tr><th scope=\"row\">B</th><td>The pepsin and trypsin sites are reversed, and maltase does not act in the mouth.</td></tr><tr><th scope=\"row\">C</th><td>All three sites are correct: stomach, small intestine and small intestine.</td></tr><tr><th scope=\"row\">D</th><td>Pepsin and trypsin are correct, but maltase acts in the small intestine rather than the mouth.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish where an enzyme is produced from where it acts; pancreatic trypsin acts in the small intestine.</p><p><strong>Final answer: C — Pepsin: stomach; trypsin: small intestine; maltase: small intestine</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 12, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "A decrease in which factor normally causes transpiration to increase?",
+    "legend": "Select an answer.",
+    "options": [
+      "Humidity",
+      "Light intensity",
+      "Number of stomata",
+      "Temperature"
+    ],
+    "correct": "A",
+    "answer": "Humidity",
+    "paperCode": "0610/22/F/M/26",
+    "paperSession": "February/March 2026",
+    "paperQuestion": 13,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Transpiration includes evaporation from mesophyll surfaces and diffusion of water vapour out through stomata. The internal leaf air is usually more humid than the external air.</li><li>Decreasing external humidity steepens the water-vapour concentration gradient and normally increases water loss. Lower light intensity, fewer stomata or lower temperature normally reduce transpiration.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"853\"><a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-transpiration-overview.png\" width=\"960\" height=\"808\" alt=\"Diagram showing water movement through a plant and vapour loss from leaves.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The transpiration reference shows water loss from leaves. Lower external humidity makes the leaf-to-air water-vapour gradient steeper, increasing diffusion out through stomata. Image: Laurel Jules, <a href=\"https://commons.wikimedia.org/wiki/File:Transpiration_Overview.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Lower humidity gives a steeper water-vapour gradient from leaf to air, increasing transpiration.</td></tr><tr><th scope=\"row\">B</th><td>Lower light intensity generally reduces stomatal opening and transpiration.</td></tr><tr><th scope=\"row\">C</th><td>Fewer stomata reduce the available route for water-vapour diffusion.</td></tr><tr><th scope=\"row\">D</th><td>Lower temperature reduces evaporation and particle movement, normally reducing transpiration.</td></tr></tbody></table><p><strong>Exam tip:</strong> Read the word decrease: the relevant change is drier air, not increased humidity.</p><p><strong>Final answer: A — Humidity</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 13, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is an effect of untreated sewage on aquatic ecosystems?",
+    "legend": "Select an answer.",
+    "options": [
+      "Decreased decomposition",
+      "Decreased nitrate ion concentration",
+      "Increased biodiversity",
+      "Increased growth of producers"
+    ],
+    "correct": "D",
+    "answer": "Increased growth of producers",
+    "paperCode": "0610/22/F/M/26",
+    "paperSession": "February/March 2026",
+    "paperQuestion": 36,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Untreated sewage adds organic matter and nutrients to aquatic ecosystems. Decomposition releases mineral ions that producers such as algae can use.</li><li>Greater nutrient availability can increase producer growth. Decomposition generally increases, and subsequent oxygen depletion can reduce biodiversity; it does not normally decrease nitrate availability.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"854\"><a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eutrophic-lake.jpg\" width=\"745\" height=\"591\" alt=\"Eutrophic lake with visible excess algal growth.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A eutrophic lake illustrates nutrient-enriched water and abundant algal producers. Untreated sewage supplies nutrients that can stimulate producer growth before later decomposition depletes oxygen. Image: USGS, <a href=\"https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Sewage provides more organic material for decomposers, so decomposition generally increases.</td></tr><tr><th scope=\"row\">B</th><td>Nutrient enrichment and decomposition add mineral ions rather than causing the suggested decrease.</td></tr><tr><th scope=\"row\">C</th><td>Oxygen depletion and pollution commonly reduce biodiversity.</td></tr><tr><th scope=\"row\">D</th><td>Nutrients from sewage can stimulate the growth of algal and other aquatic producers.</td></tr></tbody></table><p><strong>Exam tip:</strong> Separate the initial nutrient-driven algal growth from the later oxygen use by decomposers.</p><p><strong>Final answer: D — Increased growth of producers</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/26 question 36, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_ms_22.pdf\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  }
 ];
 
 const questionStates = questions.map(() => ({ selected: null, checked: false }));
@@ -16680,6 +17535,187 @@ const questionStates = questions.map(() => ({ selected: null, checked: false }))
     ],
     "804": [
         18
+    ],
+    "805": [
+        1
+    ],
+    "806": [
+        2
+    ],
+    "807": [
+        2,
+        8
+    ],
+    "808": [
+        6
+    ],
+    "809": [
+        8,
+        18
+    ],
+    "810": [
+        11,
+        12
+    ],
+    "811": [
+        12
+    ],
+    "812": [
+        10
+    ],
+    "813": [
+        16
+    ],
+    "814": [
+        2,
+        8
+    ],
+    "815": [
+        6,
+        11
+    ],
+    "816": [
+        6
+    ],
+    "817": [
+        7
+    ],
+    "818": [
+        5,
+        7,
+        4
+    ],
+    "819": [
+        8
+    ],
+    "820": [
+        12
+    ],
+    "821": [
+        10,
+        2
+    ],
+    "822": [
+        15,
+        12
+    ],
+    "823": [
+        16,
+        2
+    ],
+    "824": [
+        5
+    ],
+    "825": [
+        3,
+        6
+    ],
+    "826": [
+        11,
+        1
+    ],
+    "827": [
+        12
+    ],
+    "828": [
+        14,
+        15
+    ],
+    "829": [
+        16
+    ],
+    "830": [
+        6,
+        8
+    ],
+    "831": [
+        1
+    ],
+    "832": [
+        4,
+        7
+    ],
+    "833": [
+        5
+    ],
+    "834": [
+        3,
+        8
+    ],
+    "835": [
+        10,
+        17
+    ],
+    "836": [
+        16
+    ],
+    "837": [
+        1,
+        11,
+        13
+    ],
+    "838": [
+        1
+    ],
+    "839": [
+        2
+    ],
+    "840": [
+        3,
+        11
+    ],
+    "841": [
+        2,
+        20
+    ],
+    "842": [
+        7,
+        13,
+        16
+    ],
+    "843": [
+        3,
+        8,
+        16,
+        11
+    ],
+    "844": [
+        2
+    ],
+    "845": [
+        4
+    ],
+    "846": [
+        11
+    ],
+    "847": [
+        16
+    ],
+    "848": [
+        18,
+        19
+    ],
+    "849": [
+        18
+    ],
+    "850": [
+        1,
+        11
+    ],
+    "851": [
+        3,
+        8
+    ],
+    "852": [
+        5,
+        7
+    ],
+    "853": [
+        8
+    ],
+    "854": [
+        19,
+        18
     ]
 };
         let selectedChapter = "all";
@@ -17596,7 +18632,57 @@ const questionStates = questions.map(() => ({ selected: null, checked: false }))
     "801": "Double circulation keeps the two blood supplies separate",
     "802": "White blood cells make antibodies and engulf pathogens",
     "803": "A few large producers can support many small insects",
-    "804": "More predators can make a population decline"
+    "804": "More predators can make a population decline",
+    "805": "The first binomial word names the genus",
+    "806": "Plant and animal cells have membranes and nuclei",
+    "807": "Root hair cells absorb water and mineral ions",
+    "808": "Photosynthesis uses water and carbon dioxide",
+    "809": "Transpiration releases water vapour through leaves",
+    "810": "Raised blood carbon dioxide stimulates faster breathing",
+    "811": "Neurotransmitter vesicles are in the presynaptic ending",
+    "812": "HIV can reduce lymphocyte numbers",
+    "813": "Meiosis halves chromosome number",
+    "814": "A long root hair provides a large absorbing surface",
+    "815": "Photosynthesis releases oxygen from illuminated leaves",
+    "816": "Spongy mesophyll leaves connected spaces for gases",
+    "817": "Egestion removes undigested food through the anus",
+    "818": "Digestive enzymes split three different food molecules",
+    "819": "Lignified xylem walls strengthen stems and leaves",
+    "820": "Transmitter release and receptors make a synapse one-way",
+    "821": "Some antibiotics weaken the bacterial cell wall",
+    "822": "The contraceptive pill can suppress ovulation",
+    "823": "Chromosomes carry genes along a DNA molecule",
+    "824": "Enzymes catalyse reactions and are reused",
+    "825": "Carbon dioxide diffuses into the leaf through a stoma",
+    "826": "Growth needs energy to build new cell material",
+    "827": "The central nervous system is brain plus spinal cord",
+    "828": "A plant can reproduce by runners and by seeds",
+    "829": "DNA is copied before mitosis, so its mass doubles",
+    "830": "Small leaves and a thick cuticle reduce water loss",
+    "831": "An insect has three pairs of jointed legs",
+    "832": "Vitamin C decolourises blue DCPIP",
+    "833": "A complementary active site gives enzyme specificity",
+    "834": "Root hairs take up water and mineral ions from soil",
+    "835": "Antibiotic resistance allows MRSA bacteria to survive treatment",
+    "836": "A colour-blind male has the allele on his only X chromosome",
+    "837": "Exhaled carbon dioxide is excreted metabolic waste",
+    "838": "An aquatic animal that produces milk is a mammal",
+    "839": "Divide an image length by magnification to get actual length",
+    "840": "Oxygen diffuses down its own concentration gradient",
+    "841": "A plasmid can carry an inserted gene into a bacterium",
+    "842": "The liver uses absorbed amino acids to make proteins",
+    "843": "Respiration supplies energy for active transport and cell division",
+    "844": "A millimetre contains one thousand micrometres",
+    "845": "Proteins contain nitrogen; carbohydrates contain C, H and O",
+    "846": "Cartilage supports the trachea and keeps its airway open",
+    "847": "A gene is a length of DNA that codes for a protein",
+    "848": "Deforestation and more fuel combustion increase atmospheric CO₂",
+    "849": "More available food can support a larger rabbit population",
+    "850": "Respiration releases energy that cells use for growth",
+    "851": "Root hairs can take up nitrate against its concentration gradient",
+    "852": "Pepsin acts in the stomach; trypsin and maltase act in the intestine",
+    "853": "Drier air increases the leaf-to-air water-vapour gradient",
+    "854": "Nutrients in untreated sewage can increase producer growth"
 };
 
 const explanationDiagramDescriptions = {
@@ -17849,7 +18935,57 @@ const explanationDiagramDescriptions = {
     "801": "A divided four-chamber heart sends deoxygenated blood to lungs and oxygenated blood to body tissues. The septum keeps the streams separate while both pulmonary and systemic loops are shown.",
     "802": "A lymphocyte is drawn releasing Y-shaped antibodies. A phagocyte surrounds a bacterium and encloses it in a vesicle. Platelets are identified as the blood component involved in clotting.",
     "803": "A large tree and several small insects show why producer numbers can be low. A separate biomass pyramid has its widest level at the producer, a narrower herbivore level and the narrowest carnivore level.",
-    "804": "A labelled population-size graph rises sigmoidally, levels off and enters a declining death phase. A fox above a rabbit illustrates increased predation, which can make deaths exceed births."
+    "804": "A labelled population-size graph rises sigmoidally, levels off and enters a declining death phase. A fox above a rabbit illustrates increased predation, which can make deaths exceed births.",
+    "805": "An Arctic fox silhouette is paired with the two-word name Vulpes lagopus. The first word is labelled genus and the second specific name, identifying the species in this binomial.",
+    "806": "A rectangular plant cell and rounded animal cell both have a labelled cell membrane and nucleus. Only the plant drawing has a surrounding wall and chloroplasts.",
+    "807": "An elongated root hair projects between soil particles. Inward water arrows and mineral-ion dots cross into the cell, illustrating absorption from soil.",
+    "808": "A green leaf receives water through a stem and carbon dioxide through its surface. Glucose and oxygen are shown as products under illumination.",
+    "809": "A leaf section shows water moving out of moist mesophyll cell walls, evaporating into an air space and diffusing as vapour through a stomatal pore to the atmosphere.",
+    "810": "An active muscle sends carbon dioxide into blood. A brain detects the rise in blood carbon dioxide and drives increased ventilation at the lungs.",
+    "811": "An impulse approaches the left axon terminal. Vesicles filled with neurotransmitter are inside the presynaptic ending B. Released molecules cross the synaptic gap to postsynaptic receptors.",
+    "812": "Several lymphocytes with large nuclei are contrasted with a reduced group following HIV damage. A virus with envelope spikes is drawn above the transition.",
+    "813": "A diploid parent cell with two homologous pairs undergoes two divisions to form four haploid cells. Each daughter cell has one member of each pair rather than both homologues.",
+    "814": "A root hair cell projects between soil particles. Multiple arrows along the long projection show that its increased surface area increases contact with soil water.",
+    "815": "An illuminated green leaf takes in carbon dioxide and releases oxygen. A chloroplast with internal membrane stacks identifies the organelle where photosynthesis occurs.",
+    "816": "A leaf section has two epidermal layers, closely packed palisade cells and loosely spaced spongy cells. The gaps around the spongy cells are connected and support gas diffusion.",
+    "817": "The alimentary canal runs from the mouth through the stomach and intestine to the anus. An outward arrow at the anus shows faeces leaving during egestion.",
+    "818": "Drawn sugar chains, a glycerol molecule with three fatty-acid tails, and a peptide chain are split into smaller sugar units, glycerol plus fatty acids, and separate amino acids.",
+    "819": "A stem and two leaves are supported by two xylem vessels with thick spiral lignified walls. Upward water arrows show the transport role alongside mechanical support.",
+    "820": "A presynaptic ending contains transmitter vesicles. Transmitter dots cross a gap towards receptors on the receiving membrane, and impulse arrows both point forward.",
+    "821": "Two rod-shaped bacterial cells are compared. The second wall has a red disrupted region, illustrating how interference with cell-wall formation can kill bacteria.",
+    "822": "A pituitary gland and an ovary with developing follicles are drawn. Blocked hormone arrows and a blocked egg-release arrow show suppression of ovulation by contraceptive hormones.",
+    "823": "A cell contains a nucleus with a chromosome. A magnified chromosome has highlighted gene regions, and a DNA ladder at the right shows the molecular structure.",
+    "824": "An enzyme with a complementary active site binds a triangular substrate. Two product molecules leave and the enzyme remains unchanged, showing a catalytic cycle.",
+    "825": "A leaf cross-section contains upper epidermis, chloroplast-bearing palisade cells, spongy mesophyll and a lower stomatal pore. An inward arrow D carries carbon dioxide from outside through the open stoma towards the photosynthesising cells on a sunny day.",
+    "826": "An illustrated mitochondrion releases energy that supports synthesis and growth. Two plant-cell drawings increase in size and a growing seedling illustrates energy being used to make new cellular material.",
+    "827": "A front-view human outline contains a highlighted brain labelled 1 and spinal cord labelled 2. Grey branching peripheral nerves labelled 3 extend into the limbs and are distinguished from the central nervous system.",
+    "828": "One strawberry-like plant has a flower and a fruit containing seeds, representing sexual reproduction. A runner connects it to a rooted daughter plant, representing asexual reproduction by vegetative propagation.",
+    "829": "Two nuclei before mitosis contain the same two chromosomes. Before replication each chromosome has one chromatid; after replication each has two sister chromatids. The total DNA mass changes from M to 2M while chromosome number stays the same.",
+    "830": "A xerophyte with narrow leaves stands in dry soil. A magnified leaf section shows a thick outer waxy cuticle above epidermal and mesophyll cells. These features reduce evaporative water loss.",
+    "831": "An insect is drawn from above with a head, thorax, abdomen, two antennae and exactly three paired sets of jointed legs attached to the thorax. The pairs are labelled 1, 2 and 3.",
+    "832": "A dropper adds a vitamin-C solution to a blue DCPIP test tube. A second tube is colourless after the vitamin C reaction, illustrating the food test.",
+    "833": "A folded enzyme has a triangular pocket that accepts a triangular substrate. A round molecule cannot fit the pocket. A matching enzyme-substrate complex illustrates shape-specific binding.",
+    "834": "An elongated root hair projects into soil around mineral particles. Water arrows cross into the cell and mineral-ion dots move towards its membrane; a large vacuole and nucleus identify the living root hair cell.",
+    "835": "A Petri dish contains clustered bacterial cells and an antibiotic disk. Bacteria remain near the disk, representing survival despite exposure to an ineffective antibiotic.",
+    "836": "Inside a cell nucleus, an X chromosome carries a highlighted recessive r allele beside a Y chromosome. The labels identify Xʳ and Y, the colour-blind male genotype.",
+    "837": "An alveolus is bordered by a blood capillary containing red cells. Carbon-dioxide arrows travel from the blood into alveolar air and out through the airway.",
+    "838": "An adult dolphin and a smaller calf are drawn underwater. A row of schematic vertebrae highlights the backbone; a caption identifies milk production as the diagnostic mammal feature.",
+    "839": "A small cell and an enlarged image of the same cell are shown with corresponding measurement bars. The ratio above them connects image size, actual size and magnification.",
+    "840": "An alveolus contains many oxygen-particle dots, while the neighbouring incoming-blood region has fewer. A large arrow points from alveolus to blood; both labels name oxygen concentration.",
+    "841": "A bacterial cell contains a main chromosome and a highlighted small plasmid ring D. A magnified plasmid has an orange inserted gene segment, showing how the ring serves as a vector.",
+    "842": "A labelled liver receives separate amino-acid symbols from the intestine side. An outgoing linked chain represents a protein assembled from those amino acids.",
+    "843": "A growing plant root tip contains dividing cells. Beside it, a membrane carrier moves ions from a region with fewer particles to one with more, illustrating active transport. Both processes require energy from respiration.",
+    "844": "A cell has a bracket labelled 65 micrometres. A ruler represents the unit relation 1 millimetre = 1000 micrometres, leading to the division 65 by 1000.",
+    "845": "A schematic amino-acid backbone includes blue nitrogen atoms with carbon and oxygen; hydrogens and side chains are omitted. A glucose ring with a CH2OH side group and formula C6H12O6 contains carbon, hydrogen and oxygen but no nitrogen.",
+    "846": "A side view of the trachea has repeated cartilage rings, while a cross-section shows a supportive C-shaped cartilage ring around the open lumen. Cilia line the airway rather than supporting its shape.",
+    "847": "A segment of a DNA double strand is highlighted and bracketed as a gene. An arrow connects that segment with a drawn amino-acid chain, representing the protein encoded by its base sequence.",
+    "848": "A cut tree and stump represent deforestation, which reduces photosynthetic removal of carbon dioxide. A factory burns fossil fuel and releases carbon dioxide upwards into the atmosphere.",
+    "849": "A patch of plants feeds rabbits, with the population represented by two rabbits followed by five. An upward population curve shows how improved resources can allow births to exceed deaths.",
+    "850": "A mitochondrion with cristae illustrates aerobic respiration. An energy arrow leads to cells increasing in size and number, linking respiration to the energy requirements of growth.",
+    "851": "A root hair cell has fewer nitrate ions outside than inside. A membrane pump uses energy from respiration to move nitrate into the root hair against the concentration gradient.",
+    "852": "A simplified alimentary tract has a labelled stomach containing pepsin and a coiled small intestine labelled trypsin and maltase, separating enzyme production sites from the locations where they act.",
+    "853": "A leaf has a stomatal opening releasing water vapour. Numerous vapour molecules just inside the leaf and fewer outside illustrate a steeper concentration gradient when external humidity decreases.",
+    "854": "A sewage pipe adds mineral nutrients to lake water. Algae grow more densely near the nutrient input; a small diagram of an algal cell shows the chloroplast that supports photosynthesis."
 };
 
         function addExplanationDiagram(questionNumber) {
@@ -17859,7 +18995,7 @@ const explanationDiagramDescriptions = {
             const figure = document.createElement("figure");
             figure.className = "explanation-photo explanation-visual custom-explanation-diagram";
             figure.dataset.explanationDiagram = String(questionNumber);
-            const reviewedDiagram = questionNumber >= 555 && questionNumber <= 804;
+            const reviewedDiagram = questionNumber >= 555 && questionNumber <= 854;
             if (reviewedDiagram) figure.classList.add("reviewed-explanation-diagram");
             const link = document.createElement("a");
             link.href = src;

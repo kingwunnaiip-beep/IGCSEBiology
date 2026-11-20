@@ -1,67 +1,120 @@
 (() => {
   'use strict';
-  function makeFigure(fig) {
-    if (!fig || fig.dataset.annotationReady === 'true') return;
-    const image = fig.querySelector('img');
-    if (!image) return;
-    const anchor = image.closest('a');
-    if (!anchor) return;
-    fig.dataset.annotationReady = 'true';
-    const stage = document.createElement('div');
-    stage.className = 'annotation-stage';
-    const canvas = document.createElement('canvas');
-    canvas.className = 'annotation-canvas';
-    canvas.setAttribute('aria-label', 'Drawing layer');
-    canvas.setAttribute('role', 'img');
-    const toolbar = document.createElement('div');
-    toolbar.className = 'annotation-toolbar';
-    toolbar.setAttribute('role', 'group');
-    toolbar.setAttribute('aria-label', 'Image annotation tools');
-    const draw = document.createElement('button');
-    draw.type = 'button'; draw.className = 'annotation-draw'; draw.textContent = 'Draw';
-    draw.setAttribute('aria-pressed', 'false');
-    const undo = document.createElement('button');
-    undo.type = 'button'; undo.className = 'annotation-undo'; undo.textContent = 'Undo'; undo.disabled = true;
-    const clear = document.createElement('button');
-    clear.type = 'button'; clear.className = 'annotation-clear'; clear.textContent = 'Clear'; clear.disabled = true;
-    const status = document.createElement('span');
-    status.className = 'annotation-status'; status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
-    status.textContent = 'Use Draw to mark this image';
-    toolbar.append(draw, undo, clear, status);
-    anchor.parentNode.insertBefore(stage, anchor);
-    stage.append(anchor, canvas);
-    fig.insertBefore(toolbar, fig.querySelector('figcaption'));
-    const ctx = canvas.getContext('2d');
-    let active = false, drawing = false, strokes = [], current = null, resizeObserver;
-    function sizeCanvas() {
-      const r = image.getBoundingClientRect();
-      if (!r.width || !r.height) return;
-      const ratio = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
-      canvas.width = Math.round(r.width * ratio); canvas.height = Math.round(r.height * ratio);
-      canvas.style.width = `${r.width}px`; canvas.style.height = `${r.height}px`;
-      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      redraw();
+  // Older question renderers may call these hooks. Whole-page annotation needs no image wrappers.
+  window.annotateImagePanels = () => {};
+  window.annotateImageFigure = () => {};
+  function start() {
+    if (window.PageAnnotations || !window.PageAnnotationToolbar) return;
+    const NS='http://www.w3.org/2000/svg', contexts=new Map(), validTools=new Set(['cursor','pan','select','text','pen','highlighter','line','arrow','rectangle','ellipse','check','eraser','laser']);
+    let open=false,tool='pen',color='#ef4444',width=3,selected=null,gesture=null,frame=0,serial=0,busy=false,editor=null,laser=[];
+    const surface=document.createElementNS(NS,'svg');surface.id='page-annotation-surface';surface.setAttribute('aria-label','Whole-page annotation layer');surface.setAttribute('role','img');surface.setAttribute('data-page-annotation','true');
+    const live=document.createElement('span');live.className='pa-sr-only';live.setAttribute('role','status');live.setAttribute('aria-live','polite');
+    document.body.append(surface,live);
+    const ui=window.PageAnnotationToolbar.create(action);document.body.append(ui.element);
+    function contextKey() {
+      const page=location.pathname.split('/').pop()||'index.html';
+      const q=document.querySelector('#question-count');
+      if(q)return 'paper2:'+((q.textContent.match(/Question\s+(\d+)/i)||[])[1]||'1');
+      const title=document.querySelector('#theory-title')?.textContent||'', detail=document.querySelector('#theory-paper-detail')?.textContent||'';
+      return page+':'+((detail.match(/0610\/\d{2}\/(?:F\/M|M\/J|O\/N)\/\d{2}/)||[])[0]||'paper')+':'+((title.match(/Question\s+(\d+)/i)||[])[1]||'1');
     }
-    function redraw() {
-      const r = image.getBoundingClientRect(); if (!r.width || !r.height) return;
-      ctx.clearRect(0, 0, r.width, r.height); ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#c8342f'; ctx.lineWidth = Math.max(2, Math.min(5, r.width / 180));
-      for (const stroke of strokes) { if (stroke.length < 2) continue; ctx.beginPath(); stroke.forEach((p, i) => { const x = p.x * r.width, y = p.y * r.height; if (i) ctx.lineTo(x, y); else ctx.moveTo(x, y); }); ctx.stroke(); }
+    let key=contextKey();
+    function state(){if(!contexts.has(key))contexts.set(key,{marks:[],history:['[]'],index:0});return contexts.get(key);}
+    function clone(value){return JSON.parse(JSON.stringify(value));}
+    function announce(message){live.textContent=message;}
+    function sync(){const s=state();ui.setState({open,tool,color,width,canUndo:s.index>0,canRedo:s.index<s.history.length-1,hasMarks:s.marks.length>0});surface.style.pointerEvents=open&&tool!=='cursor'?'auto':'none';surface.style.cursor=({pan:'grab',select:'default',eraser:'cell',text:'text'})[tool]||'crosshair';}
+    function commit(){const s=state(), value=JSON.stringify(s.marks);if(value!==s.history[s.index]){s.history=s.history.slice(0,s.index+1);s.history.push(value);s.index++;}sync();schedule();}
+    function history(delta){finishGesture(true);cancelText();const s=state(), n=s.index+delta;if(n<0||n>=s.history.length)return;s.index=n;s.marks=JSON.parse(s.history[n]);selected=null;sync();schedule();announce(delta<0?'Annotation undone':'Annotation redone');}
+    function node(tag,attrs={},text){const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;}
+    function selector(el){if(el===document.body||el===document.documentElement)return null;let bits=[];while(el&&el!==document.body){if(el.id){bits.unshift('#'+CSS.escape(el.id));break;}const tag=el.localName;let n=1,p=el.previousElementSibling;while(p){if(p.localName===tag)n++;p=p.previousElementSibling;}bits.unshift(tag+':nth-of-type('+n+')');el=el.parentElement;}return bits.join(' > ');}
+    function underneath(x,y){return document.elementsFromPoint(x,y).find(el=>!el.closest('#page-annotation-surface,#page-annotation-ui,.pa-text-editor,.pa-sr-only'))||document.body;}
+    function anchorAt(x,y){let el=underneath(x,y);el=el.closest('img,svg,textarea,select,td,th,li,p,h1,h2,h3,h4,label,button,a,span')||el;const r=el.getBoundingClientRect();if(!r.width||!r.height||el===document.body||el===document.documentElement)return {selector:null,baseW:1,baseH:1};return {selector:selector(el),baseW:r.width,baseH:r.height};}
+    function geometry(anchor){if(!anchor.selector)return {x:-scrollX,y:-scrollY,w:1,h:1,el:document.documentElement};let el;try{el=document.querySelector(anchor.selector);}catch(_){return null;}if(!el||!el.getClientRects().length)return null;const r=el.getBoundingClientRect();if(!r.width||!r.height)return null;return {x:r.left,y:r.top,w:r.width,h:r.height,el};}
+    function point(x,y,a){const g=geometry(a);return g?{x:(x-g.x)/g.w,y:(y-g.y)/g.h}:{x:x+scrollX,y:y+scrollY};}
+    function project(p,g){return {x:g.x+p.x*g.w,y:g.y+p.y*g.h};}
+    function clipFor(el){let c={x:0,y:0,right:innerWidth,bottom:innerHeight};for(let p=el?.parentElement;p&&p!==document.body;p=p.parentElement){const st=getComputedStyle(p),r=p.getBoundingClientRect();if(/auto|scroll|hidden|clip/.test(st.overflowX)){c.x=Math.max(c.x,r.left+p.clientLeft);c.right=Math.min(c.right,r.left+p.clientLeft+p.clientWidth);}if(/auto|scroll|hidden|clip/.test(st.overflowY)){c.y=Math.max(c.y,r.top+p.clientTop);c.bottom=Math.min(c.bottom,r.top+p.clientTop+p.clientHeight);}}return c;}
+    let rendered=new Map();
+    function markNode(m,g){const ps=m.points.map(p=>project(p,g)),a=ps[0],b=ps[1]||a;const attrs={stroke:m.color,'stroke-width':m.width,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'};let n;
+      if(m.tool==='pen'||m.tool==='highlighter'){
+        attrs['stroke-width']=m.tool==='highlighter'?m.width*5:m.width;attrs.opacity=m.tool==='highlighter'?'.3':'1';
+        n=ps.length===1?node('circle',{cx:a.x,cy:a.y,r:Number(attrs['stroke-width'])/2,fill:m.color,opacity:attrs.opacity,stroke:'none'}):node('path',{...attrs,d:ps.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' ')});
+      }else if(m.tool==='rectangle')n=node('rect',{...attrs,x:Math.min(a.x,b.x),y:Math.min(a.y,b.y),width:Math.abs(b.x-a.x),height:Math.abs(b.y-a.y)});
+      else if(m.tool==='ellipse')n=node('ellipse',{...attrs,cx:(a.x+b.x)/2,cy:(a.y+b.y)/2,rx:Math.abs(b.x-a.x)/2,ry:Math.abs(b.y-a.y)/2});
+      else if(m.tool==='line'||m.tool==='arrow'){
+        n=node('g');n.append(node('path',{...attrs,d:`M${a.x} ${a.y} L${b.x} ${b.y}`}));
+        if(m.tool==='arrow'){const t=Math.atan2(b.y-a.y,b.x-a.x),len=Math.max(10,m.width*4);n.append(node('path',{...attrs,d:`M${b.x-len*Math.cos(t-.45)} ${b.y-len*Math.sin(t-.45)} L${b.x} ${b.y} L${b.x-len*Math.cos(t+.45)} ${b.y-len*Math.sin(t+.45)}`}));}
+      }else if(m.tool==='check'){const size=m.size||36;n=node('path',{...attrs,d:`M${a.x-size*.45} ${a.y} L${a.x-size*.1} ${a.y+size*.3} L${a.x+size*.5} ${a.y-size*.45}`});}
+      else if(m.tool==='text'){n=node('text',{x:a.x,y:a.y,fill:m.color,stroke:'none','font-family':'Arial, sans-serif','font-size':m.fontSize||20,'dominant-baseline':'hanging'});m.text.split('\n').forEach((line,i)=>n.append(node('tspan',{x:a.x,dy:i?'1.25em':'0'},line||' ')));}
+      return n;
     }
-    function point(e) { const r = image.getBoundingClientRect(); return {x: Math.max(0, Math.min(1, (e.clientX-r.left)/r.width)), y: Math.max(0, Math.min(1, (e.clientY-r.top)/r.height))}; }
-    function update() { undo.disabled = strokes.length === 0; clear.disabled = strokes.length === 0; }
-    draw.addEventListener('click', () => { active = !active; draw.classList.toggle('is-active', active); draw.setAttribute('aria-pressed', String(active)); canvas.classList.toggle('is-active', active); status.textContent = active ? 'Drawing enabled; drag over the image' : 'Drawing paused'; });
-    undo.addEventListener('click', () => { strokes.pop(); redraw(); update(); status.textContent = 'Last annotation removed'; });
-    clear.addEventListener('click', () => { strokes = []; redraw(); update(); status.textContent = 'Annotations cleared'; });
-    canvas.addEventListener('pointerdown', e => { if (!active) return; e.preventDefault(); canvas.setPointerCapture(e.pointerId); drawing = true; current = [point(e)]; strokes.push(current); redraw(); update(); });
-    canvas.addEventListener('pointermove', e => { if (!drawing) return; e.preventDefault(); current.push(point(e)); redraw(); });
-    function finish(e) { if (!drawing) return; drawing = false; try { canvas.releasePointerCapture(e.pointerId); } catch (_) {} }
-    canvas.addEventListener('pointerup', finish); canvas.addEventListener('pointercancel', finish); canvas.addEventListener('pointerleave', e => { if (drawing && !canvas.hasPointerCapture(e.pointerId)) finish(e); });
-    image.addEventListener('load', sizeCanvas, {once: true});
-    if (window.ResizeObserver) { resizeObserver = new ResizeObserver(sizeCanvas); resizeObserver.observe(image); } else window.addEventListener('resize', sizeCanvas);
-    sizeCanvas();
+    function schedule(){if(!frame)frame=requestAnimationFrame(render);}
+    function render(){frame=0;surface.setAttribute('width',innerWidth);surface.setAttribute('height',innerHeight);surface.setAttribute('viewBox',`0 0 ${innerWidth} ${innerHeight}`);const defs=node('defs'),nodes=[defs];rendered=new Map();
+      state().marks.forEach((m,i)=>{const g=geometry(m.anchor);if(!g)return;const c=clipFor(g.el);if(c.right<=c.x||c.bottom<=c.y)return;const clipid='pa-clip-'+i,cl=node('clipPath',{id:clipid});cl.append(node('rect',{x:c.x,y:c.y,width:c.right-c.x,height:c.bottom-c.y}));defs.append(cl);const group=node('g',{'data-mark-id':m.id,'data-tool':m.tool,'clip-path':`url(#${clipid})`}),art=markNode(m,g);if(!art)return;group.append(art);nodes.push(group);rendered.set(m.id,{group,g,clip:c,mark:m});});
+      const now=performance.now();laser=laser.filter(p=>now-p.time<1000);if(laser.length){nodes.push(node('path',{d:laser.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' '),stroke:color,'stroke-width':5,fill:'none','stroke-linecap':'round',opacity:Math.max(.08,1-(now-laser.at(-1).time)/1000),class:'pa-laser'}));schedule();}
+      surface.replaceChildren(...nodes);
+      for(const item of rendered.values()){const b=item.group.getBBox();item.box={x:b.x,y:b.y,w:Math.max(b.width,2),h:Math.max(b.height,2)};}
+      const box=rendered.get(selected)?.box;if(open&&tool==='select'&&box){const sel=node('g',{'data-selection':'true',stroke:'#3488e6',fill:'none','stroke-width':1.5});sel.append(node('rect',{x:box.x-4,y:box.y-4,width:box.w+8,height:box.h+8,'stroke-dasharray':'5 3'}));for(const [x,y] of [[box.x,box.y],[box.x+box.w,box.y],[box.x,box.y+box.h],[box.x+box.w,box.y+box.h]])sel.append(node('rect',{x:x-4,y:y-4,width:8,height:8,fill:'white'}));surface.append(sel);}
+    }
+    function distance(p,a,b){const dx=b.x-a.x,dy=b.y-a.y,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/(dx*dx+dy*dy||1)));return Math.hypot(p.x-a.x-t*dx,p.y-a.y-t*dy);}
+    function hit(x,y,tolerance=8){const p={x,y};for(const m of [...state().marks].reverse()){const v=rendered.get(m.id);if(!v)continue;const b=v.box,c=v.clip;if(x<c.x||x>c.right||y<c.y||y>c.bottom||x<b.x-tolerance||x>b.x+b.w+tolerance||y<b.y-tolerance||y>b.y+b.h+tolerance)continue;
+        if(m.tool==='text'||m.tool==='check')return m;
+        const ps=m.points.map(p=>project(p,v.g));let segments=[];
+        if(m.tool==='rectangle'){const a=ps[0],z=ps[1];segments=[a,{x:z.x,y:a.y},z,{x:a.x,y:z.y},a];}
+        else if(m.tool==='ellipse'){const a=ps[0],z=ps[1],cx=(a.x+z.x)/2,cy=(a.y+z.y)/2,rx=Math.abs(z.x-a.x)/2,ry=Math.abs(z.y-a.y)/2;for(let i=0;i<=40;i++){let t=i*Math.PI/20;segments.push({x:cx+rx*Math.cos(t),y:cy+ry*Math.sin(t)});}}
+        else segments=ps;
+        const radius=tolerance+(m.tool==='highlighter'?m.width*2.5:m.width/2);if(segments.length===1&&Math.hypot(x-segments[0].x,y-segments[0].y)<=radius)return m;
+        for(let i=1;i<segments.length;i++)if(distance(p,segments[i-1],segments[i])<=radius)return m;
+      }return null;}
+    function removeAt(x,y){const m=hit(x,y,8+width*2);if(m){state().marks=state().marks.filter(v=>v.id!==m.id);if(selected===m.id)selected=null;schedule();}}
+    function scrollTarget(el){for(let p=el;p&&p!==document.body;p=p.parentElement){const s=getComputedStyle(p);if((/auto|scroll/.test(s.overflowY)&&p.scrollHeight>p.clientHeight+1)||(/auto|scroll/.test(s.overflowX)&&p.scrollWidth>p.clientWidth+1))return p;}return window;}
+    surface.addEventListener('pointerdown',e=>{if(!open||tool==='cursor'||e.button!==0||e.isPrimary===false||gesture)return;e.preventDefault();cancelText();render();const pos={x:e.clientX,y:e.clientY},before=JSON.stringify(state().marks);
+      if(tool==='text'){openText(anchorAt(pos.x,pos.y),pos);return;}
+      if(tool==='pan'){gesture={id:e.pointerId,type:'pan',last:pos,target:scrollTarget(underneath(pos.x,pos.y))};surface.style.cursor='grabbing';}
+      else if(tool==='laser'){gesture={id:e.pointerId,type:'laser'};laser.push({...pos,time:performance.now()});schedule();}
+      else if(tool==='eraser'){gesture={id:e.pointerId,type:'erase',before};removeAt(pos.x,pos.y);}
+      else if(tool==='select'){
+        const current=rendered.get(selected);let handle=null;
+        if(current){const b=current.box;[[b.x,b.y],[b.x+b.w,b.y],[b.x,b.y+b.h],[b.x+b.w,b.y+b.h]].forEach((p,i)=>{if(Math.hypot(pos.x-p[0],pos.y-p[1])<10)handle=i;});}
+        const m=handle!==null?current.mark:hit(pos.x,pos.y);selected=m?.id||null;
+        if(m)gesture={id:e.pointerId,type:handle!==null?'resize':'move',before,start:pos,mark:m,original:clone(m),box:rendered.get(m.id).box,handle};schedule();
+      }else{const anchor=anchorAt(pos.x,pos.y),m={id:'pa-'+(++serial),tool,color,width,anchor,points:[point(pos.x,pos.y,anchor)]};if(['line','arrow','rectangle','ellipse'].includes(tool))m.points.push({...m.points[0]});if(tool==='check')m.size=36;state().marks.push(m);gesture={id:e.pointerId,type:'draw',before,mark:m,start:pos};selected=null;schedule();}
+      if(gesture)surface.setPointerCapture(e.pointerId);
+    });
+    surface.addEventListener('pointermove',e=>{if(!gesture||gesture.id!==e.pointerId)return;e.preventDefault();const p={x:e.clientX,y:e.clientY},g=gesture;
+      if(g.type==='pan'){g.target.scrollBy(g.last.x-p.x,g.last.y-p.y);g.last=p;schedule();}
+      else if(g.type==='laser'){laser.push({...p,time:performance.now()});schedule();}
+      else if(g.type==='erase')removeAt(p.x,p.y);
+      else if(g.type==='draw'){const m=g.mark,pt=point(p.x,p.y,m.anchor);if(['pen','highlighter'].includes(m.tool)){const geo=geometry(m.anchor),last=project(m.points.at(-1),geo);if(Math.hypot(last.x-p.x,last.y-p.y)>.4)m.points.push(pt);}else if(m.tool==='check')m.size=Math.max(24,Math.hypot(p.x-g.start.x,p.y-g.start.y));else m.points[1]=pt;schedule();}
+      else if(g.type==='move'){const geo=geometry(g.mark.anchor);if(!geo)return;g.mark.points=g.original.points.map(q=>({x:q.x+(p.x-g.start.x)/geo.w,y:q.y+(p.y-g.start.y)/geo.h}));schedule();}
+      else if(g.type==='resize'){const b=g.box,opposite=[[b.x+b.w,b.y+b.h],[b.x,b.y+b.h],[b.x+b.w,b.y],[b.x,b.y]][g.handle],nb={x:Math.min(p.x,opposite[0]),y:Math.min(p.y,opposite[1]),w:Math.max(8,Math.abs(p.x-opposite[0])),h:Math.max(8,Math.abs(p.y-opposite[1]))},geo=geometry(g.mark.anchor);if(!geo)return;g.mark.points=g.original.points.map(q=>{const qp=project(q,geo);return point(nb.x+(qp.x-b.x)*nb.w/b.w,nb.y+(qp.y-b.y)*nb.h/b.h,g.mark.anchor);});if(g.mark.tool==='text')g.mark.fontSize=Math.max(8,Math.min(120,g.original.fontSize*nb.h/b.h));if(g.mark.tool==='check')g.mark.size=g.original.size*nb.w/b.w;schedule();}
+    });
+    function finishGesture(cancel=false){const g=gesture;if(!g)return;gesture=null;if(surface.hasPointerCapture(g.id))surface.releasePointerCapture(g.id);if(cancel&&g.before)state().marks=JSON.parse(g.before);else if(g.type==='draw'){
+        const m=g.mark;if(['line','arrow','rectangle','ellipse'].includes(m.tool)&&Math.hypot((m.points[1].x-m.points[0].x)*m.anchor.baseW,(m.points[1].y-m.points[0].y)*m.anchor.baseH)<3){m.points[1]={x:m.points[0].x+60/m.anchor.baseW,y:m.points[0].y+(m.tool==='line'||m.tool==='arrow'?0:40/m.anchor.baseH)};}
+      }if(g.before&&!cancel)commit();else{sync();schedule();}}
+    surface.addEventListener('pointerup',()=>finishGesture());surface.addEventListener('pointercancel',()=>finishGesture(true));surface.addEventListener('lostpointercapture',()=>{if(gesture)finishGesture(true);});
+    surface.addEventListener('wheel',e=>{if(!open||tool==='cursor')return;e.preventDefault();scrollTarget(underneath(e.clientX,e.clientY)).scrollBy(e.deltaX,e.deltaY);schedule();},{passive:false});
+    surface.addEventListener('dblclick',e=>{if(tool!=='select')return;const m=hit(e.clientX,e.clientY);if(m?.tool==='text')openText(m.anchor,{x:e.clientX,y:e.clientY},m);});
+    function cancelText(){if(editor){editor.remove();editor=null;}}
+    function openText(anchor,pos,existing){cancelText();const root=document.createElement('div');root.className='pa-text-editor';root.setAttribute('data-annotation-editor','true');root.style.left=Math.max(8,Math.min(pos.x,innerWidth-240))+'px';root.style.top=Math.max(8,Math.min(pos.y,innerHeight-145))+'px';const input=document.createElement('textarea');input.setAttribute('aria-label','Annotation text');input.placeholder='Type a note';input.value=existing?.text||'';input.style.color=color;const save=document.createElement('button'),cancel=document.createElement('button');save.type=cancel.type='button';save.textContent='✓';save.title='Save text';save.setAttribute('aria-label','Save annotation text');cancel.textContent='×';cancel.title='Cancel text';cancel.setAttribute('aria-label','Cancel annotation text');root.append(input,save,cancel);document.body.append(root);editor=root;
+      function accept(){const text=input.value.trim();if(text){if(existing)existing.text=text;else state().marks.push({id:'pa-'+(++serial),tool:'text',color,width,anchor,points:[point(pos.x,pos.y,anchor)],fontSize:Math.max(16,width*5+8),text});commit();}cancelText();}
+      save.addEventListener('click',accept);cancel.addEventListener('click',cancelText);input.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();accept();}else if(e.key==='Escape'){e.preventDefault();cancelText();}});requestAnimationFrame(()=>input.focus());
+    }
+    let capturePromise;
+    function captureLibrary(){if(window.html2canvas)return Promise.resolve(window.html2canvas);if(!capturePromise)capturePromise=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src='vendor/html2canvas.min.js';s.onload=()=>resolve(window.html2canvas);s.onerror=()=>reject(new Error('Unable to load the bundled PNG exporter.'));document.head.append(s);});return capturePromise;}
+    async function download(){if(busy||!state().marks.length)return;finishGesture();cancelText();busy=true;announce('Preparing annotated page image');const prior=selected;selected=null;render();
+      // Freeze the ink before the DOM exporter temporarily measures/scrolls its cloned document.
+      const view={w:innerWidth,h:innerHeight,x:scrollX,y:scrollY},ink=surface.cloneNode(true);ink.removeAttribute('id');ink.setAttribute('xmlns',NS);ink.setAttribute('style','');ink.setAttribute('width',view.w);ink.setAttribute('height',view.h);ink.querySelector('.pa-laser')?.remove();const frozenInk=new XMLSerializer().serializeToString(ink);
+      try{await document.fonts.ready;const capture=await captureLibrary();const scale=Math.min(2,window.devicePixelRatio||1);const canvas=await capture(document.body,{scale,width:view.w,height:view.h,x:view.x,y:view.y,scrollX:view.x,scrollY:view.y,windowWidth:view.w,windowHeight:view.h,useCORS:true,backgroundColor:getComputedStyle(document.body).backgroundColor||'#f4f6ef',ignoreElements:el=>el.id==='page-annotation-ui'||el.id==='page-annotation-surface'||el.classList?.contains('pa-text-editor')||el.classList?.contains('pa-sr-only'),logging:false});
+        // Composite captured viewport ink over the text and scientific images.
+        const url=URL.createObjectURL(new Blob([frozenInk],{type:'image/svg+xml'}));const image=new Image();await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=reject;image.src=url;});const composite=canvas.getContext('2d');composite.save();composite.setTransform(1,0,0,1,0,0);composite.drawImage(image,0,0,canvas.width,canvas.height);composite.restore();URL.revokeObjectURL(url);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('PNG export failed');const href=URL.createObjectURL(blob),link=document.createElement('a');link.href=href;link.download='biology-'+key.replace(/[^a-z0-9-]/gi,'-')+'-annotated.png';link.click();setTimeout(()=>URL.revokeObjectURL(href),10000);announce('Annotated page view downloaded');
+      }catch(e){announce('Could not export this view: '+(e.message||'try again'));}finally{busy=false;selected=prior;schedule();}}
+    function action(type,value){if(type==='open'){open=true;if(tool==='cursor')tool='pen';}else if(type==='close'||type==='collapse'){finishGesture();cancelText();open=false;}else if(type==='tool'&&validTools.has(value)){finishGesture();cancelText();tool=value;selected=null;}else if(type==='color'&&/^#[0-9a-f]{6}$/i.test(value))color=value;else if(type==='width')width=Math.max(1,Math.min(16,Number(value)||3));else if(type==='undo'){history(-1);return;}else if(type==='redo'){history(1);return;}else if(type==='clear'){finishGesture();cancelText();state().marks=[];selected=null;commit();announce('Annotations cleared');return;}else if(type==='download'){download();return;}sync();schedule();}
+    document.addEventListener('keydown',e=>{if(!open||e.target.closest('input,textarea,[contenteditable="true"]'))return;const modifier=e.ctrlKey||e.metaKey;if(modifier&&e.key.toLowerCase()==='z'){e.preventDefault();history(e.shiftKey?1:-1);}else if(modifier&&e.key.toLowerCase()==='y'){e.preventDefault();history(1);}else if((e.key==='Delete'||e.key==='Backspace')&&selected){e.preventDefault();state().marks=state().marks.filter(m=>m.id!==selected);selected=null;commit();}else if(e.key==='Escape'){e.preventDefault();if(selected){selected=null;schedule();}else action('collapse');}});
+    document.addEventListener('scroll',schedule,true);window.addEventListener('resize',schedule,{passive:true});
+    new ResizeObserver(schedule).observe(document.body);
+    new MutationObserver(records=>{if(records.every(r=>surface.contains(r.target)||ui.element.contains(r.target)||r.target===live||r.target.closest?.('.pa-text-editor')))return;const next=contextKey();if(next!==key){finishGesture(true);cancelText();key=next;selected=null;laser=[];sync();}schedule();}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden','open']});
+    // Mark data is session-local and kept separate from all quiz answer and mark keys.
+    window.PageAnnotations=Object.freeze({getState:()=>Object.freeze({open,tool,color,width,context:key,count:state().marks.length,canUndo:state().index>0,canRedo:state().index<state().history.length-1,selected,busy,markTypes:state().marks.map(m=>m.tool)})});sync();schedule();
   }
-  function annotate(root) { (root || document).querySelectorAll('figure.explanation-photo, figure.theory-original').forEach(makeFigure); }
-  window.annotateImagePanels = annotate;
-  window.annotateImageFigure = makeFigure;
-  document.addEventListener('DOMContentLoaded', () => annotate(document));
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();

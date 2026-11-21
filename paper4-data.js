@@ -11730,5 +11730,2202 @@ window.paper4Papers = [
         ]
       }
     ]
+  },
+  {
+    "id": "0610-mj24-41",
+    "code": "0610/41/M/J/24",
+    "session": "May/June 2024",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_41.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_41.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Vertebrates and circulatory systems",
+        "chapterIds": [
+          1,
+          9
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-1(a)",
+            "label": "1(a)",
+            "marks": 2,
+            "prompt": "Figures 1.1 and 1.2 show a fish and an amphibian. State two visible features that distinguish the fish from the amphibian.",
+            "markScheme": [
+              "Any two visible fish features: fins/no legs; scales/scaly skin; operculum; deeper body/larger depth-to-length ratio. Accept corresponding comparisons: amphibian has two pairs of legs or smooth skin. Maximum two marks."
+            ],
+            "guidance": [
+              "Use features actually visible in the photographs. Give two distinct structural comparisons."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig1-1-1-2.png",
+                "label": "Figures 1.1 and 1.2",
+                "alt": "Original photographs: a deep-bodied fish with fins, scales and an operculum; an elongated amphibian with legs and smooth skin.",
+                "caption": "Figures 1.1 and 1.2 · 0610/41/M/J/24, printed page 2. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-1(b)",
+            "label": "1(b)",
+            "marks": 1,
+            "prompt": "Fish, amphibians and mammals are all vertebrate groups. State the name of one other vertebrate group.",
+            "markScheme": [
+              "Reptiles OR birds."
+            ],
+            "guidance": [
+              "Name a vertebrate group, rather than a species."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-41-1(c)",
+            "label": "1(c)",
+            "marks": 4,
+            "prompt": "Figures 1.3 and 1.4 show the circulatory systems of a fish and an amphibian. Describe their similarities and differences.",
+            "markScheme": [
+              "Four marks overall, with a maximum of three for similarities and three for differences.",
+              "Similarities: both have a heart/blood vessels/capillaries/arteries/veins; one ventricle/no visible septum; valves in the heart; blood passes through atrium then ventricle; no visible separation of oxygenated and deoxygenated blood.",
+              "Differences: fish have gill capillaries while amphibians have lung and skin capillaries; fish have single circulation while amphibians have incomplete double circulation; fish heart has two chambers while amphibian heart has three; fish has one atrium while amphibian has two; amphibian has a separate circuit to the gas exchange surface; fish has one heart valve while amphibian has three, as drawn."
+            ],
+            "guidance": [
+              "Include both similarities and differences. Trace the arrows and compare the chambers, valves and gas exchange circuits shown."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig1-3-1-4.png",
+                "label": "Figures 1.3 and 1.4",
+                "alt": "Fish single circulatory system: gill capillaries, one atrium and ventricle, body capillaries. Amphibian incomplete double circulation: lung and skin capillaries, two atria, one ventricle, body capillaries. Original arrows and valves retained.",
+                "caption": "Figures 1.3 and 1.4 · 0610/41/M/J/24, printed page 3. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-1(d)",
+            "label": "1(d)",
+            "marks": 3,
+            "prompt": "Explain the advantages of the type of circulatory system in mammals compared with that in fish.",
+            "markScheme": [
+              "Any three: double rather than single circulation (accept complete separation of oxygenated and deoxygenated blood/heart septum); higher blood pressure to body tissues; faster/more efficient transport of blood or named substances; supports faster metabolism/respiration; lower pressure to lungs; allows more time for gas exchange/oxygen absorption; prevents lung damage; another valid advantage, such as supporting temperature regulation. Maximum three marks."
+            ],
+            "guidance": [
+              "Connect the two circuits to their different pressures and then to an advantage for gas exchange or supply to tissues."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-41-1(e)",
+            "label": "1(e)",
+            "marks": 4,
+            "prompt": "Explain how the structure of arteries and veins relates to the difference in pressure of the blood they transport.",
+            "markScheme": [
+              "Four marks overall; maximum three for arteries.",
+              "Arteries: thick walls withstand high pressure; thick elastic tissue stretches and recoils with changing pressure; muscular tissue can alter pressure; narrower lumen maintains high pressure.",
+              "Veins: valves prevent backflow at low pressure; thin walls/large lumen reduce resistance or allow large volumes at low pressure; thin walls allow surrounding muscle contractions to move blood."
+            ],
+            "guidance": [
+              "For each named feature, explain its relationship to blood pressure. Include both vessel types."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-41-1(f)",
+            "label": "1(f)",
+            "marks": 3,
+            "prompt": "Complete Table 1.1 by naming the artery that brings blood to the lung, the organ supplied by the renal artery, and the artery that brings blood to the liver.",
+            "markScheme": [
+              "Lung → pulmonary artery (one mark).",
+              "Renal artery → kidney (one mark).",
+              "Liver → hepatic artery (one mark)."
+            ],
+            "guidance": [
+              "Arteries carry blood to organs. Distinguish the hepatic artery from the hepatic portal vein."
+            ],
+            "sourcePage": 5,
+            "markSchemePage": 7,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-table1-1.png",
+                "label": "Table 1.1",
+                "alt": "Three organ–artery rows to complete: lung with blank artery; blank organ with renal artery; liver with blank artery.",
+                "caption": "Table 1.1 · 0610/41/M/J/24, printed page 5. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Temperature regulation and human skin",
+        "chapterIds": [
+          12,
+          13
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-2(a)(i)",
+            "label": "2(a)(i)",
+            "marks": 1,
+            "prompt": "The internal body temperature range is 36.4°C to 37.0°C. State the range of the external environmental temperature shown in Figure 2.1.",
+            "markScheme": [
+              "28.0°C to 39.0°C."
+            ],
+            "guidance": [
+              "Read the minimum and maximum of the environmental curve; give both endpoints rather than their difference."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig2-1.png",
+                "label": "Figure 2.1",
+                "alt": "Temperature graph from 0 to 7 hours with complete axes, grid and key. Solid internal body temperature varies between 36.4 and 37.0°C; dashed environmental temperature rises from 28.0 to 39.0°C before falling.",
+                "caption": "Figure 2.1 · 0610/41/M/J/24, printed page 6. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-2(a)(ii)",
+            "label": "2(a)(ii)",
+            "marks": 6,
+            "prompt": "Explain the results for internal body temperature shown in Figure 2.1.",
+            "markScheme": [
+              "Any six: homeostasis/negative feedback maintains internal temperature; thermoreceptors/sensory neurones in skin detect external temperature; sensory impulses travel to the brain; brain detects changes in blood/core temperature; motor impulses travel to skin effectors.",
+              "When cold/environment below body temperature (before about 3½ hours): vasoconstriction; reduced blood flow to skin capillaries; shivering/increased metabolism generates heat or raised hairs trap insulating air.",
+              "When hot/environment above body temperature (after about 3½ hours): increased sweating; vasodilation; increased blood flow to skin capillaries. Accept another valid thermoregulatory point. Maximum six marks."
+            ],
+            "guidance": [
+              "Explain how negative feedback keeps core temperature nearly constant despite the changing environment. Link vasoconstriction or vasodilation to skin blood flow; sweat evaporation removes heat."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig2-1.png",
+                "label": "Figure 2.1",
+                "alt": "Temperature graph from 0 to 7 hours with complete axes, grid and key. Solid internal body temperature varies between 36.4 and 37.0°C; dashed environmental temperature rises from 28.0 to 39.0°C before falling.",
+                "caption": "Figure 2.1 · 0610/41/M/J/24, printed page 6. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-2(b)",
+            "label": "2(b)",
+            "marks": 3,
+            "prompt": "Complete Table 2.1 using Figure 2.2. For the row with the role “insulation”, give a part and its letter. For E, give its name and role. For “detect temperature changes”, give a part and its letter.",
+            "markScheme": [
+              "Insulation: fatty tissue, D; OR hair, F. The name and letter must agree (one mark).",
+              "E: hair erector muscle; contracts to raise hair and trap heat, or relaxes to lower hair and increase heat loss (one mark for the completed row).",
+              "Detect temperature changes: receptor/sensor/sensory neurone, B (one mark)."
+            ],
+            "guidance": [
+              "Each complete correct row earns one mark. Read the leader-line endpoints, not just the nearest letter."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 9,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig2-2.png",
+                "label": "Figure 2.2",
+                "alt": "Human skin cross-section with original labels A–F, hair, receptors, blood vessels, fat and hair erector muscle.",
+                "caption": "Figure 2.2 · 0610/41/M/J/24, printed page 8. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-41-table2-1.png",
+                "label": "Table 2.1",
+                "alt": "Skin table with columns name, letter and thermoregulation role. Given entries: insulation in row 1, E in row 2, detect temperature changes in row 3; other cells blank.",
+                "caption": "Table 2.1 · 0610/41/M/J/24, printed page 8. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          }
+        ],
+        "context": "Figure 2.1 compares internal body temperature and external environmental temperature over six hours."
+      },
+      {
+        "number": 3,
+        "title": "Specialised plant cells and xerophyte adaptations",
+        "chapterIds": [
+          2,
+          3,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-3(a)",
+            "label": "3(a)",
+            "marks": 5,
+            "prompt": "Figures 3.1 and 3.2 show a root hair cell and a palisade cell. Explain the reasons for the differences in their numbers of mitochondria and chloroplasts.",
+            "markScheme": [
+              "Five marks overall; maximum four for each organelle group.",
+              "Mitochondria: more in the root hair cell as drawn; site of aerobic respiration; release energy; needed for active uptake of mineral ions; uptake is against a concentration gradient.",
+              "Chloroplasts: present only in the palisade cell/absent in the root hair cell; light does not reach cells underground; site of photosynthesis; contain chlorophyll; transfer light energy to chemical energy; synthesise glucose/carbohydrate."
+            ],
+            "guidance": [
+              "Use the actual drawings for the comparison, then connect organelle function to the needs of each cell."
+            ],
+            "sourcePage": 9,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig3-1-3-2.png",
+                "label": "Figures 3.1 and 3.2",
+                "alt": "Original root hair and palisade cells with labelled mitochondria and chloroplast; root hair cell contains more mitochondria and no chloroplasts.",
+                "caption": "Figures 3.1 and 3.2 · 0610/41/M/J/24, printed page 9. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-3(b)(i)",
+            "label": "3(b)(i)",
+            "marks": 2,
+            "prompt": "Figure 3.3 is a photomicrograph of part of a xerophyte leaf. Explain why part A is a tissue.",
+            "markScheme": [
+              "A group of the same type of/similar cells (one mark).",
+              "The cells carry out a common/specific function (one mark)."
+            ],
+            "guidance": [
+              "Give both parts of the definition of tissue: similar cells and a shared function."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig3-3.png",
+                "label": "Figure 3.3",
+                "alt": "Xerophyte leaf cross-section photomicrograph with A pointing to a tissue and B pointing to a xylem vessel; complete original leader lines retained.",
+                "caption": "Figure 3.3 · 0610/41/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-3(b)(ii)",
+            "label": "3(b)(ii)",
+            "marks": 2,
+            "prompt": "Describe two ways structure B in Figure 3.3 is adapted for its function.",
+            "markScheme": [
+              "Any two: thick/lignified cell wall; no end/cross walls or a continuous hollow tube/no cell contents; wide lumen/large internal diameter; pits in the walls. Maximum two marks."
+            ],
+            "guidance": [
+              "B is a xylem vessel. Name two structural adaptations rather than describing unrelated tissues."
+            ],
+            "sourcePage": 10,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig3-3.png",
+                "label": "Figure 3.3",
+                "alt": "Xerophyte leaf cross-section photomicrograph with A pointing to a tissue and B pointing to a xylem vessel; complete original leader lines retained.",
+                "caption": "Figure 3.3 · 0610/41/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-3(b)(iii)",
+            "label": "3(b)(iii)",
+            "marks": 1,
+            "prompt": "Describe one way the leaves of xerophytes are adapted to their environment.",
+            "markScheme": [
+              "Any one: thick waxy cuticle; small leaves/small surface area/needle-like leaves; rolled leaves; leaves reduced to spines; hairs; fleshy/swollen leaves; few stomata; sunken stomata/stomata in grooves."
+            ],
+            "guidance": [
+              "Choose one adaptation that reduces water loss or stores water in dry conditions."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 10,
+            "images": []
+          },
+          {
+            "id": "mj24-41-3(b)(iv)",
+            "label": "3(b)(iv)",
+            "marks": 1,
+            "prompt": "Describe one way the roots of xerophytes are adapted to their environment.",
+            "markScheme": [
+              "Deep roots OR long shallow/widespread roots covering a wide area."
+            ],
+            "guidance": [
+              "Deep roots reach water below the surface; widespread shallow roots collect water over a large area."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 11,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Lactase, enzyme temperature and balanced diets",
+        "chapterIds": [
+          4,
+          5,
+          7
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-4(a)(i)",
+            "label": "4(a)(i)",
+            "marks": 3,
+            "prompt": "Explain the results for the three liquids in Table 4.1.",
+            "markScheme": [
+              "Any three: lactase breaks lactose in milk down into glucose (and galactose); lactose-free milk has already had its lactose broken down so glucose was already present; lactase does not break down sucrose/no lactose is present in the sucrose solution; lactase is specific to lactose because only lactose fits its active site. Maximum three marks."
+            ],
+            "guidance": [
+              "Explain all three rows using the presence of glucose and enzyme specificity. Brown indicates glucose, not simply any sugar."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-table4-1.png",
+                "label": "Table 4.1",
+                "alt": "Glucose indicator results before and after lactase: milk blue then brown; lactose-free milk brown then brown; sucrose solution blue then blue.",
+                "caption": "Table 4.1 · 0610/41/M/J/24, printed page 12. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-4(a)(ii)",
+            "label": "4(a)(ii)",
+            "marks": 4,
+            "prompt": "The student kept the solutions close to the optimum temperature. Explain why this was important, using your knowledge of temperature and enzyme activity.",
+            "markScheme": [
+              "Any four: maximum enzyme activity/reaction rate at the optimum (or reduced activity away from it); greatest rate of successful collisions/enzyme–substrate complex formation at the optimum; kinetic energy increases with temperature; above the optimum high temperatures denature the enzyme; active site shape changes; active site is no longer complementary to lactose; temperature is a standardised variable. Maximum four marks."
+            ],
+            "guidance": [
+              "Describe the benefit of sufficient kinetic energy and the risk of denaturation above the optimum. Low temperature slows reactions without denaturing the enzyme."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 12,
+            "images": []
+          },
+          {
+            "id": "mj24-41-4(b)(i)",
+            "label": "4(b)(i)",
+            "marks": 2,
+            "prompt": "Some governments recommend that children drink milk with vitamin D added as part of a balanced diet. Suggest the dietary reasons for this advice.",
+            "markScheme": [
+              "Any two: milk supplies calcium; calcium/vitamin D is needed for healthy bones/teeth; prevents rickets or a symptom of rickets; vitamin D promotes calcium absorption; calcium supports blood clotting/muscle contraction/nerve function. Maximum two marks."
+            ],
+            "guidance": [
+              "Connect the nutrients to growth or a named deficiency rather than saying only that milk is healthy."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 12,
+            "images": []
+          },
+          {
+            "id": "mj24-41-4(b)(ii)",
+            "label": "4(b)(ii)",
+            "marks": 2,
+            "prompt": "Describe what is meant by a balanced diet.",
+            "markScheme": [
+              "Contains all nutrients/food groups (one mark).",
+              "In appropriate proportions/amounts, or supplies a suitable amount of energy for activity/lifestyle (one mark)."
+            ],
+            "guidance": [
+              "A balanced diet concerns both the range of nutrients and the amounts suited to the individual."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 12,
+            "images": []
+          }
+        ],
+        "context": "A student treated milk, lactose-free milk and sucrose solution with lactase. The glucose indicator turned brown when glucose was present and stayed blue when glucose was absent. Table 4.1 shows tests before and after treatment."
+      },
+      {
+        "number": 5,
+        "title": "Temperature and transpiration",
+        "chapterIds": [
+          8
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-5(a)",
+            "label": "5(a)",
+            "marks": 3,
+            "prompt": "Describe the results shown in Figure 5.1.",
+            "markScheme": [
+              "Any three: transpiration increases then becomes constant as temperature rises; rate is higher from the lower surface; both reach a plateau at nearly the same temperature; in X the lower-surface rate increases faster than the upper-surface rate. Maximum three marks."
+            ],
+            "guidance": [
+              "Describe trends and compare both curves. The axes have no numerical scale, so do not invent values."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 13,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig5-1.png",
+                "label": "Figure 5.1",
+                "alt": "Transpiration rate against temperature for upper and lower leaf surfaces; both rise in X then plateau in Y, with lower-surface rate consistently higher.",
+                "caption": "Figure 5.1 · 0610/41/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-5(b)",
+            "label": "5(b)",
+            "marks": 4,
+            "prompt": "Explain the shape of the graph for the upper surface of the leaf at X and at Y in Figure 5.1.",
+            "markScheme": [
+              "Four marks overall; maximum three for X and three for Y.",
+              "At X: increasing temperature increases evaporation from mesophyll cells; increases diffusion of water vapour through stomata; molecules have more kinetic energy/move faster; temperature is limiting; more stomata open or they open wider.",
+              "At Y: diffusion of water vapour is at its maximum; evaporation from mesophyll is at its maximum; movement of water in xylem slows; water uptake is at its maximum; all stomata are fully open; another factor such as humidity/light intensity/number of stomata limits transpiration."
+            ],
+            "guidance": [
+              "Explain the rising section X and the plateau Y separately. At Y further warming does not raise the rate because another constraint limits it."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 13,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig5-1.png",
+                "label": "Figure 5.1",
+                "alt": "Transpiration rate against temperature for upper and lower leaf surfaces; both rise in X then plateau in Y, with lower-surface rate consistently higher.",
+                "caption": "Figure 5.1 · 0610/41/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-5(c)",
+            "label": "5(c)",
+            "marks": 1,
+            "prompt": "Suggest how the structure of the lower surface differs from the upper surface of this leaf.",
+            "markScheme": [
+              "More stomata on the lower surface OR a thinner cuticle on the lower surface; accept corresponding comparison with the upper surface."
+            ],
+            "guidance": [
+              "Link a structural difference to the higher transpiration rate shown for the lower surface."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 13,
+            "images": []
+          }
+        ],
+        "context": "Figure 5.1 shows transpiration from the upper and lower surfaces of a leaf with a constant water supply."
+      },
+      {
+        "number": 6,
+        "title": "Polio vaccination, immunity and blood",
+        "chapterIds": [
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-6(a)(i)",
+            "label": "6(a)(i)",
+            "marks": 3,
+            "prompt": "Calculate the percentage change in polio cases between 1950 and 1952 in Figure 6.1. Give your answer to two significant figures and show your working.",
+            "markScheme": [
+              "Select 220 cases in 1950 and 80 cases in 1952 (one mark).",
+              "Percentage change = (80 − 220) ÷ 220 × 100 = −63.636…% (one mark for correct calculation and decrease indicated).",
+              "Rounded to two significant figures: −64%, or a 64% decrease (one mark). Error carried forward may apply to an evidenced earlier calculation."
+            ],
+            "guidance": [
+              "Use the starting value, 220, as the denominator. Include the direction of change and round only the final answer."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 14,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig6-1.png",
+                "label": "Figure 6.1",
+                "alt": "Polio bar chart, 1950–1970. Cases in 1950 and 1952 are 220 and 80 respectively; peak 500 in 1956; vaccination began in 1957 and later bars fall towards zero. All axes and grid retained.",
+                "caption": "Figure 6.1 · 0610/41/M/J/24, printed page 16. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-6(a)(ii)",
+            "label": "6(a)(ii)",
+            "marks": 5,
+            "prompt": "Explain how vaccination causes the results shown between 1958 and 1970 in Figure 6.1.",
+            "markScheme": [
+              "Any five: vaccination provides active immunity; vaccine contains weakened/inactivated/dead virus or antigens; stimulates a primary immune response; lymphocytes produce antibodies; antibodies destroy/agglutinate/immobilise the virus; antibodies bind/mark it for destruction by phagocytes; memory cells form; long-term immunity develops; herd immunity protects unvaccinated people; person-to-person transmission is interrupted. Accept another valid point such as antibody specificity. Maximum five marks."
+            ],
+            "guidance": [
+              "Explain both the immune response within vaccinated people and how lower transmission reduces cases in the population."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 14,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig6-1.png",
+                "label": "Figure 6.1",
+                "alt": "Polio bar chart, 1950–1970. Cases in 1950 and 1952 are 220 and 80 respectively; peak 500 in 1956; vaccination began in 1957 and later bars fall towards zero. All axes and grid retained.",
+                "caption": "Figure 6.1 · 0610/41/M/J/24, printed page 16. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-6(a)(iii)",
+            "label": "6(a)(iii)",
+            "marks": 2,
+            "prompt": "Explain why the polio vaccine does not protect you from other diseases.",
+            "markScheme": [
+              "Any two: antibodies/immune response are antigen-specific; antibodies made to polio have shapes complementary only to polio antigens; antibodies bind only to polio virus; memory cells formed against polio are not activated by other pathogens. Maximum two marks."
+            ],
+            "guidance": [
+              "Relate specificity to complementary antigen–antibody shapes and the memory cells formed."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 14,
+            "images": []
+          },
+          {
+            "id": "mj24-41-6(b)",
+            "label": "6(b)",
+            "marks": 3,
+            "prompt": "Blood clotting helps prevent some infections. Outline how a blood clot forms and how it can prevent infections.",
+            "markScheme": [
+              "One mark: clot/scab forms a barrier to pathogen entry or traps pathogens in a mesh.",
+              "Up to two further marks: platelets have a role; fibrinogen is converted to fibrin; soluble protein becomes insoluble/fibrous; a network/mesh of fibres forms; a scab forms. Maximum three marks overall."
+            ],
+            "guidance": [
+              "Include the protective barrier as well as clot formation. Fibrinogen is soluble; fibrin forms insoluble fibres."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 15,
+            "images": []
+          },
+          {
+            "id": "mj24-41-6(c)",
+            "label": "6(c)",
+            "marks": 1,
+            "prompt": "State the name of the blood component responsible for transporting blood cells.",
+            "markScheme": [
+              "Plasma."
+            ],
+            "guidance": [
+              "Plasma is the liquid in which blood cells are suspended and transported."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 15,
+            "images": []
+          }
+        ],
+        "context": "Polio is a viral disease that can damage nerves. Vaccination began in this area in 1957. Figure 6.1 shows case numbers from 1950 to 1970."
+      },
+      {
+        "number": 7,
+        "title": "Eutrophication and bacterial population growth",
+        "chapterIds": [
+          18,
+          19
+        ],
+        "parts": [
+          {
+            "id": "mj24-41-7(a)",
+            "label": "7(a)",
+            "marks": 6,
+            "prompt": "Complete the six blanks in Figure 7.1, following the flowchart arrows from fertilisers entering a lake. Write each missing word or phrase with its position in the sequence.",
+            "markScheme": [
+              "Increased concentration: nitrate/ammonium/phosphate ions (one mark).",
+              "Increased surface growth: algae/plants/producers (one mark).",
+              "Blocked from entering water: light (one mark).",
+              "Underwater producers cannot: photosynthesise (one mark).",
+              "Bacterial decomposers use oxygen for: aerobic respiration (one mark).",
+              "Organisms require: dissolved oxygen (one mark)."
+            ],
+            "guidance": [
+              "Follow the arrows, which alternate direction between rows. Decomposers consume oxygen through respiration while breaking down dead organic matter."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 15,
+            "images": [
+              {
+                "src": "images/paper4-mj24-41-fig7-1.png",
+                "label": "Figure 7.1",
+                "alt": "Original eutrophication flowchart with six blanks, following arrows from fertilisers entering a lake through increased nutrients, surface growth, light blockage, producer death, decomposition, oxygen use and organism death.",
+                "caption": "Figure 7.1 · 0610/41/M/J/24, printed page 18. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-41-7(b)(i)",
+            "label": "7(b)(i)",
+            "marks": 1,
+            "prompt": "Bacterial decomposers were grown in a flask where resources became limiting. Population size was estimated and plotted. State the expected shape of the population growth curve.",
+            "markScheme": [
+              "Sigmoid/sigmoidal."
+            ],
+            "guidance": [
+              "A sigmoid curve is S-shaped, progressing through lag and exponential growth to a stationary phase as resources limit growth."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 15,
+            "images": []
+          },
+          {
+            "id": "mj24-41-7(b)(ii)",
+            "label": "7(b)(ii)",
+            "marks": 1,
+            "prompt": "State the name of the initial phase of bacterial population growth.",
+            "markScheme": [
+              "Lag phase."
+            ],
+            "guidance": [
+              "During lag, cells adapt to the growth conditions before rapid division."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 15,
+            "images": []
+          },
+          {
+            "id": "mj24-41-7(b)(iii)",
+            "label": "7(b)(iii)",
+            "marks": 1,
+            "prompt": "State one factor, other than a lack of resources, that would cause bacteria to die during the death phase.",
+            "markScheme": [
+              "Any one: build-up of toxins/waste/carbon dioxide; change in pH; high temperature; overcrowding; disease/virus attack."
+            ],
+            "guidance": [
+              "Choose a condition that causes death rather than repeating a shortage of nutrients or another resource."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 15,
+            "images": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-mj24-42",
+    "code": "0610/42/M/J/24",
+    "session": "May/June 2024",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_42.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_42.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Fungi, anaerobic respiration and yeast",
+        "chapterIds": [
+          1,
+          5,
+          11,
+          19
+        ],
+        "context": "Fungal cells and plant cells contain mitochondria. Yeast is a fungus. In the investigation in 1(c), one flask contained 100 cm³ of sugar solution and another contained 100 cm³ of water. Both contained the same mass of yeast and were maintained at 25 °C. Figure 1.1 shows the apparatus; Figure 1.2 shows the results.",
+        "parts": [
+          {
+            "id": "mj24-42-1(a)(i)",
+            "label": "1(a)(i)",
+            "marks": 1,
+            "prompt": "State the function of mitochondria.",
+            "markScheme": [
+              "Aerobic respiration."
+            ],
+            "guidance": [
+              "Mitochondria are the site of aerobic respiration, which releases energy for cell activities."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-42-1(a)(ii)",
+            "label": "1(a)(ii)",
+            "marks": 1,
+            "prompt": "State one feature of plants that is used to distinguish them from fungi.",
+            "markScheme": [
+              "Any one: cell wall composition, e.g. plant cell walls are made of cellulose OR fungal cell walls are made of chitin; plants contain chloroplasts/chlorophyll whereas fungi do not; another valid distinguishing feature. Either valid wall-composition statement is sufficient independently."
+            ],
+            "guidance": [
+              "Compare the composition of the cell wall or the presence of chloroplasts/chlorophyll. Both groups have cell walls, so simply stating “cell wall” does not distinguish them."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-42-1(b)",
+            "label": "1(b)",
+            "marks": 2,
+            "prompt": "Yeast can respire to produce ethanol. State the balanced chemical equation for this type of respiration in yeast.",
+            "markScheme": [
+              "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂.",
+              "One mark for the correct reactant; one mark for the correct products with balancing."
+            ],
+            "guidance": [
+              "This is anaerobic respiration in yeast. One glucose molecule forms two ethanol and two carbon dioxide molecules; check that C, H and O atoms balance."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-42-1(c)(i)",
+            "label": "1(c)(i)",
+            "marks": 3,
+            "prompt": "Using the gradient shown in Figure 1.2, calculate the rate of carbon dioxide gas produced by yeast in sugar solution between 10 minutes and 15 minutes. Include the unit and show your working.",
+            "markScheme": [
+              "Volume readings from Figure 1.2: 11 cm³ at 10 minutes and 19 cm³ at 15 minutes (1 mark).",
+              "Rate = (19 − 11) ÷ (15 − 10) = 1.6 (1 mark).",
+              "Correct rate unit: cm³ per minute / cm³ min⁻¹ (1 mark). Full answer: 1.6 cm³ min⁻¹."
+            ],
+            "guidance": [
+              "Calculate change in volume divided by change in time. The gradient uses an 8 cm³ increase in 5 minutes; do not divide the final volume by total time."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig1-2.png",
+                "label": "Figure 1.2",
+                "alt": "Original carbon dioxide volume against time graph, including all grid lines, gradient construction, labelled axes, 0–40 minute scale, 0–45 cm³ scale and both yeast treatment keys.",
+                "caption": "Figure 1.2 · 0610/42/M/J/24, printed page 3. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-1(c)(ii)",
+            "label": "1(c)(ii)",
+            "marks": 1,
+            "prompt": "Suggest the reason for the oil layer in the apparatus in Figure 1.1.",
+            "markScheme": [
+              "Any one: prevents oxygen entering the solution / maintains anaerobic conditions; allows carbon dioxide to escape."
+            ],
+            "guidance": [
+              "The oil covers the solution and limits oxygen entry, allowing yeast to respire anaerobically while carbon dioxide can leave."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig1-1.png",
+                "label": "Figure 1.1",
+                "alt": "Original yeast respiration apparatus: labelled gas syringe, thermometer, oil layer, yeast in sugar solution or water, and water bath at 25 °C.",
+                "caption": "Figure 1.1 · 0610/42/M/J/24, printed page 2. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-1(c)(iii)",
+            "label": "1(c)(iii)",
+            "marks": 1,
+            "prompt": "State one reason why no more carbon dioxide gas was produced after 35 minutes by yeast in sugar solution, as shown in Figure 1.2.",
+            "markScheme": [
+              "All the sugar/glucose/substrate has been used up/broken down by the yeast cells.",
+              "Accept ethanol/alcohol becoming toxic to the yeast."
+            ],
+            "guidance": [
+              "At the plateau, the volume stops increasing. A limiting supply of glucose or toxic accumulation of ethanol can stop further respiration."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig1-2.png",
+                "label": "Figure 1.2",
+                "alt": "Original carbon dioxide volume against time graph, including all grid lines, gradient construction, labelled axes, 0–40 minute scale, 0–45 cm³ scale and both yeast treatment keys.",
+                "caption": "Figure 1.2 · 0610/42/M/J/24, printed page 3. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-1(c)(iv)",
+            "label": "1(c)(iv)",
+            "marks": 3,
+            "prompt": "The scientist repeated the investigation with yeast and sugar solution at 95 °C. Explain why no carbon dioxide was produced at 95 °C.",
+            "markScheme": [
+              "Any three: the enzymes/active sites are denatured; enzyme/active site changes shape; the active site no longer fits/binds/is complementary to the substrate; denatured enzymes/dead yeast cannot respire anaerobically."
+            ],
+            "guidance": [
+              "Link high temperature to enzyme denaturation, loss of a complementary active site and failure of the respiration reactions that release carbon dioxide."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-42-1(d)",
+            "label": "1(d)",
+            "marks": 1,
+            "prompt": "State one way in which humans use carbon dioxide gas produced by yeast cells.",
+            "markScheme": [
+              "Bread-making / making dough rise / leavening; another valid use."
+            ],
+            "guidance": [
+              "Carbon dioxide bubbles become trapped in dough and make it rise."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-42-1(e)",
+            "label": "1(e)",
+            "marks": 1,
+            "prompt": "State the name of one gas, other than carbon dioxide, that contributes to the enhanced greenhouse effect.",
+            "markScheme": [
+              "Methane; another valid greenhouse gas."
+            ],
+            "guidance": [
+              "Methane is a named greenhouse gas. Nitrous oxide is another example; give a gas rather than a process."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Sense organs, the eye and colour blindness",
+        "chapterIds": [
+          12,
+          16
+        ],
+        "context": "Figure 2.1 shows the structure of the eye and the pathway taken by nerve impulses that bring about changes in the eye to focus light. Red–green colour blindness is controlled by a gene on the X chromosome; Xᴬ is the allele for no colour blindness and Xᵃ is the allele for colour blindness.",
+        "parts": [
+          {
+            "id": "mj24-42-2(a)",
+            "label": "2(a)",
+            "marks": 2,
+            "prompt": "Define the term sense organ.",
+            "markScheme": [
+              "A group of receptor cells/tissues, or a group of tissues working together to perform a specific function (1 mark).",
+              "Detects/senses/responds to stimuli or changes in the surroundings; alternatively, transmits impulses to a sensory neurone (1 mark)."
+            ],
+            "guidance": [
+              "Include both the organisation of receptor cells/tissues and their role in detecting a stimulus."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-42-2(b)(i)",
+            "label": "2(b)(i)",
+            "marks": 1,
+            "prompt": "Draw a label line and the letter X on Figure 2.1 to identify a motor neurone. Use the annotation tools or draw it in your notes.",
+            "markScheme": [
+              "A label line with X must touch the neurone carrying impulses from the brain to the eye."
+            ],
+            "guidance": [
+              "A motor neurone carries an impulse from the central nervous system to an effector. Follow the arrows returning from the brain to the eye."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig2-1.png",
+                "label": "Figure 2.1",
+                "alt": "Original eye section with labels A–K, complete leader lines, brain, both nerve impulse pathways and directional arrows; diagram not to scale.",
+                "caption": "Figure 2.1 · 0610/42/M/J/24, printed page 6. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-2(b)(ii)",
+            "label": "2(b)(ii)",
+            "marks": 3,
+            "prompt": "Describe how events at a synapse generate an impulse in the next neurone.",
+            "markScheme": [
+              "Any three: reference to neurotransmitter molecules; neurotransmitters are released from vesicles in the first/presynaptic neurone into the synaptic gap; neurotransmitters diffuse across the gap/cleft; neurotransmitters bind to receptors/membrane proteins on the next neurone."
+            ],
+            "guidance": [
+              "Describe the sequence: release from vesicles, diffusion across the cleft and binding to receptors on the next neurone. Transmission across the gap is chemical."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-42-2(b)(iii)",
+            "label": "2(b)(iii)",
+            "marks": 4,
+            "prompt": "Describe and explain accommodation in the eye to view a near object. Use the letters in Figure 2.1 in your answer.",
+            "markScheme": [
+              "Identify E as the ciliary muscle, K as the suspensory ligaments and F as the lens (1 mark for all three).",
+              "Plus a maximum of three: ciliary muscle/E contracts; suspensory ligaments/K slacken; lens/F becomes more convex/thicker; more refraction; light/image is focused onto the retina/fovea/A/B."
+            ],
+            "guidance": [
+              "For a near object, E contracts so K becomes slack and F becomes thicker/more convex. This increases refraction to focus the image on the retina. Include the diagram letters."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 6,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig2-1.png",
+                "label": "Figure 2.1",
+                "alt": "Original eye section with labels A–K, complete leader lines, brain, both nerve impulse pathways and directional arrows; diagram not to scale.",
+                "caption": "Figure 2.1 · 0610/42/M/J/24, printed page 6. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-2(c)",
+            "label": "2(c)",
+            "marks": 4,
+            "prompt": "Describe the distribution and function of rods and cones in the eye.",
+            "markScheme": [
+              "Any four from the following distribution and function points.",
+              "Both rods and cones are found in the retina/A.",
+              "The fovea/B contains a high concentration of/more cones OR has no rods; either statement independently earns this point.",
+              "There are no rods or cones at the blind spot/C.",
+              "Rods/cones are light receptors: they detect/respond to light or convert light energy into nerve/electrical impulses.",
+              "Rods detect low light intensity/dim light and give greyscale/black-and-white vision.",
+              "Cones detect high light intensity/bright light and give colour vision; different cones absorb different wavelengths."
+            ],
+            "guidance": [
+              "Include locations as well as functions. Link rods to dim-light, black-and-white vision and cones to bright-light, colour vision; the fovea has cones and the blind spot has neither receptor."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 7,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig2-1.png",
+                "label": "Figure 2.1",
+                "alt": "Original eye section with labels A–K, complete leader lines, brain, both nerve impulse pathways and directional arrows; diagram not to scale.",
+                "caption": "Figure 2.1 · 0610/42/M/J/24, printed page 6. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-2(d)(i)",
+            "label": "2(d)(i)",
+            "marks": 1,
+            "prompt": "State the term used to describe an alternative version of a gene.",
+            "markScheme": [
+              "Allele."
+            ],
+            "guidance": [
+              "An allele is an alternative form of the same gene."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 7,
+            "images": []
+          },
+          {
+            "id": "mj24-42-2(d)(ii)",
+            "label": "2(d)(ii)",
+            "marks": 1,
+            "prompt": "Red–green colour blindness is sex-linked. Xᴬ gives no colour blindness and Xᵃ gives colour blindness. State the genotype of a male with colour blindness.",
+            "markScheme": [
+              "XᵃY."
+            ],
+            "guidance": [
+              "A male has one X chromosome and one Y chromosome. Put the colour-blindness allele on the X chromosome; the Y carries no corresponding allele in this model."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 7,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Meiosis, mitosis and stem cells",
+        "chapterIds": [
+          14,
+          15,
+          16
+        ],
+        "context": "Figure 3.1 shows two life cycles. Organism 1 has a simple life cycle. Organism 2 has a multicellular stage A producing spores and a multicellular stage B producing gametes. The haploid number is n; the diploid number is 2n.",
+        "parts": [
+          {
+            "id": "mj24-42-3(a)(i)",
+            "label": "3(a)(i)",
+            "marks": 3,
+            "prompt": "Complete Table 3.1 by placing one tick in each row to show whether the division at P, Q, R, S and T in Figure 3.1 is meiosis or mitosis. You may write P: meiosis/mitosis, and so on.",
+            "markScheme": [
+              "P: meiosis; Q: mitosis; R: meiosis; S: mitosis; T: mitosis.",
+              "5 rows correct = 3 marks; 3 or 4 rows correct = 2 marks; 2 rows correct = 1 mark; 0 or 1 row correct = 0 marks. Reject any row with more than one tick."
+            ],
+            "guidance": [
+              "Meiosis reduces the chromosome number from 2n to n at P and R. Mitosis maintains the chromosome number, including haploid-to-haploid division at S."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig3-1.png",
+                "label": "Figure 3.1",
+                "alt": "Original two life cycles: organism 1 with adult, sperm, egg, zygote, embryo and P, Q, W; organism 2 with diploid stage A, spores, haploid stage B, male and female gametes, embryo, zygote and R, S, T. All arrows retained.",
+                "caption": "Figure 3.1 · 0610/42/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-42-table3-1.png",
+                "label": "Table 3.1",
+                "alt": "Original blank answer table with rows P, Q, R, S, T and columns meiosis and mitosis.",
+                "caption": "Table 3.1 · 0610/42/M/J/24, printed page 11. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-3(a)(ii)",
+            "label": "3(a)(ii)",
+            "marks": 1,
+            "prompt": "State the name of process W shown in Figure 3.1.",
+            "markScheme": [
+              "Fertilisation."
+            ],
+            "guidance": [
+              "W joins sperm and egg to form a zygote, restoring the diploid chromosome number."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig3-1.png",
+                "label": "Figure 3.1",
+                "alt": "Original two life cycles: organism 1 with adult, sperm, egg, zygote, embryo and P, Q, W; organism 2 with diploid stage A, spores, haploid stage B, male and female gametes, embryo, zygote and R, S, T. All arrows retained.",
+                "caption": "Figure 3.1 · 0610/42/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-3(a)(iii)",
+            "label": "3(a)(iii)",
+            "marks": 5,
+            "prompt": "Complete the sentences about stem cells and body cells.\n\nStem cells are __________ cells that divide by __________ to produce daughter cells that can become __________ for a specific function.\n\nMost body cells in an organism contain the same genes, but many genes in a particular cell are not __________ because the cell only makes the specific __________ it needs.",
+            "markScheme": [
+              "In order: unspecialised/undifferentiated; mitosis; specialised/differentiated; expressed; proteins/polypeptides. One mark for each correct completion."
+            ],
+            "guidance": [
+              "Stem cells divide by mitosis before differentiating. Cells can have the same genes but express different genes, producing the proteins needed for their particular functions."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": []
+          },
+          {
+            "id": "mj24-42-3(b)",
+            "label": "3(b)",
+            "marks": 2,
+            "prompt": "State the events in organism 1’s life cycle in Figure 3.1 that would not be present in a life cycle for asexual reproduction.",
+            "markScheme": [
+              "Any two: meiosis/P/a haploid stage; formation of gametes/eggs/sperm; process W/fertilisation/fusion of gamete nuclei, or formation of a zygote/embryo."
+            ],
+            "guidance": [
+              "Identify stages specific to sexual reproduction: making gametes by meiosis and their fusion at fertilisation. Asexual reproduction uses mitosis and does not involve gamete fusion."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 8,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig3-1.png",
+                "label": "Figure 3.1",
+                "alt": "Original two life cycles: organism 1 with adult, sperm, egg, zygote, embryo and P, Q, W; organism 2 with diploid stage A, spores, haploid stage B, male and female gametes, embryo, zygote and R, S, T. All arrows retained.",
+                "caption": "Figure 3.1 · 0610/42/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Photosynthesis, translocation and starch digestion",
+        "chapterIds": [
+          6,
+          7,
+          8
+        ],
+        "context": "Some algae are single-celled organisms that photosynthesise and contain chlorophyll. In the indicator investigation, carbon dioxide is an acidic gas. Table 4.1 shows hydrogencarbonate indicator is yellow at pH 7.6, red at pH 8.4 and purple at pH 9.2.",
+        "parts": [
+          {
+            "id": "mj24-42-4(a)",
+            "label": "4(a)",
+            "marks": 1,
+            "prompt": "State the name of one mineral ion needed to make chlorophyll.",
+            "markScheme": [
+              "Magnesium ions; another valid response."
+            ],
+            "guidance": [
+              "Magnesium is needed to make chlorophyll. Nitrate is needed for amino acid/protein synthesis, so magnesium is the direct named answer here."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 9,
+            "images": []
+          },
+          {
+            "id": "mj24-42-4(b)(i)",
+            "label": "4(b)(i)",
+            "marks": 4,
+            "prompt": "Two test-tubes contained algae and red hydrogencarbonate indicator at the start. One was placed in the dark and one in the light. After 20 minutes the indicator in the dark was yellow and the indicator in the light was purple. Explain these results. Use Table 4.1 as needed.",
+            "markScheme": [
+              "Any four: algae photosynthesise in light but not in darkness; photosynthesis uses/absorbs carbon dioxide; removing carbon dioxide in photosynthesis increases pH/makes the solution more alkaline, causing purple; algae respire in light and dark; respiration produces/releases carbon dioxide; in light the rate of photosynthesis is higher than the rate of respiration; carbon dioxide released in respiration lowers pH/makes the solution more acidic or less alkaline, causing yellow."
+            ],
+            "guidance": [
+              "Compare net carbon dioxide changes. In darkness only respiration releases carbon dioxide, lowering pH. In light photosynthesis removes carbon dioxide faster than respiration releases it, so pH rises. Respiration continues in both tubes."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 9,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-table4-1.png",
+                "label": "Table 4.1",
+                "alt": "Original hydrogencarbonate indicator table: pH 7.6 yellow, pH 8.4 red, pH 9.2 purple; all headings retained.",
+                "caption": "Table 4.1 · 0610/42/M/J/24, printed page 12. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-4(b)(ii)",
+            "label": "4(b)(ii)",
+            "marks": 3,
+            "prompt": "Figure 4.1 shows the effect of light intensity on the rate of photosynthesis. State which factors could limit the rate at X and at Y.",
+            "markScheme": [
+              "X: light intensity (1 mark).",
+              "Y: any two of temperature, carbon dioxide concentration, amount of chlorophyll/number of chloroplasts, and water (maximum 2 marks)."
+            ],
+            "guidance": [
+              "At X, increasing light intensity increases the rate, so light is limiting. At Y, further light makes no difference; name two other resources or conditions that could restrict the rate."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 9,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig4-1.png",
+                "label": "Figure 4.1",
+                "alt": "Original rate of photosynthesis versus light intensity graph, rising section labelled X, plateau labelled Y and complete arrowed axes.",
+                "caption": "Figure 4.1 · 0610/42/M/J/24, printed page 13. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-4(c)(i)",
+            "label": "4(c)(i)",
+            "marks": 2,
+            "prompt": "Starch and sucrose are made by plants after photosynthesis. State the name of the tissue that transports sucrose around a plant and one other biological molecule transported in this tissue.",
+            "markScheme": [
+              "Tissue: phloem (1 mark).",
+              "Other biological molecule: amino acids (1 mark)."
+            ],
+            "guidance": [
+              "Phloem translocates sucrose and amino acids. Xylem transports water and mineral ions."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 9,
+            "images": []
+          },
+          {
+            "id": "mj24-42-4(c)(ii)",
+            "label": "4(c)(ii)",
+            "marks": 6,
+            "prompt": "Describe how starch is broken down in the human digestive system so that it can be absorbed into the blood.",
+            "markScheme": [
+              "Any six: physical/mechanical digestion; physical digestion uses teeth in the mouth or churning in the stomach; physical digestion increases surface area for enzyme activity; chemical digestion by enzymes breaks large/insoluble molecules into smaller/soluble molecules; salivary glands/pancreas secrete/make amylase; amylase breaks starch into maltose; maltase is present on the epithelium lining the small intestine/duodenum/ileum; maltase breaks maltose into glucose; optimum pH for amylase/maltase/carbohydrases is neutral/pH 7/pH 8."
+            ],
+            "guidance": [
+              "Trace the enzyme sequence starch → maltose → glucose. Distinguish physical breakdown of food into smaller pieces from chemical hydrolysis of starch molecules. Include enzyme sources/sites and explain that small soluble products can be absorbed."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 10,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Mammals, sexual reproduction and pregnancy",
+        "chapterIds": [
+          1,
+          15,
+          17
+        ],
+        "context": "Figure 5.1 shows a koala. Koalas are marsupial mammals: they give birth to incompletely developed offspring, which develop further for several months in the mother’s pouch. Figure 5.2 is a side view of part of the human female reproductive system.",
+        "parts": [
+          {
+            "id": "mj24-42-5(a)",
+            "label": "5(a)",
+            "marks": 1,
+            "prompt": "State one feature visible in Figure 5.1 that identifies the koala as a mammal.",
+            "markScheme": [
+              "Any one: fur/hair; external ears/pinnae."
+            ],
+            "guidance": [
+              "Use a feature actually visible in the photograph. Fur and external ear flaps are visible; milk production is not shown."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig5-1.png",
+                "label": "Figure 5.1",
+                "alt": "Original full photograph of a koala with its external ears and fur clearly visible, including the original figure label.",
+                "caption": "Figure 5.1 · 0610/42/M/J/24, printed page 15. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-5(b)",
+            "label": "5(b)",
+            "marks": 3,
+            "prompt": "Mammals use sexual reproduction. Discuss the advantages of sexual reproduction in organisms such as the koala.",
+            "markScheme": [
+              "Any three: allows genetic variation/diversity/genetically different offspring; produces different combinations of alleles/DNA/mutations from parents or allows different recessive alleles to be expressed; allows adaptation/evolution/natural selection in changing/new/unpredictable conditions or improved fitness in the same environment; gives a valid environmental example where adaptation is advantageous (different diet, climate, competition, infectious disease, predators or pollutants); reduces extinction risk/increases chances of survival."
+            ],
+            "guidance": [
+              "Link variation from new allele combinations to a better chance that some offspring survive environmental change. A named example, such as a new disease or a changed food supply, makes the advantage concrete."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 11,
+            "images": []
+          },
+          {
+            "id": "mj24-42-5(c)",
+            "label": "5(c)",
+            "marks": 4,
+            "prompt": "Complete Table 5.1 using the letters in Figure 5.2, the structure names and functions.\n• Cervix: give its function and letter.\n• Ovary: give its function and letter.\n• Site of fertilisation: give the letter and structure name.\n• Site of implantation: give the letter and structure name.",
+            "markScheme": [
+              "Cervix: M; dilates during birth (or another valid function).",
+              "Ovary: L; releases/produces oestrogen or eggs/ova/female gametes (or another valid function).",
+              "Site of fertilisation: J; oviduct.",
+              "Site of implantation: P; uterus/uterine lining.",
+              "One mark for each complete correct row."
+            ],
+            "guidance": [
+              "Follow each leader line on the side-view diagram rather than relying on position alone. Fertilisation normally occurs in the oviduct; implantation occurs in the uterus lining."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig5-2.png",
+                "label": "Figure 5.2",
+                "alt": "Original side view of the female reproductive system with all leader lines and labels J, K, L, M, N, P retained.",
+                "caption": "Figure 5.2 · 0610/42/M/J/24, printed page 16. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-42-table5-1.png",
+                "label": "Table 5.1",
+                "alt": "Original answer table with function, letter in Figure 5.2 and name columns. Cervix and ovary names, site of fertilisation and site of implantation prompts and all blank cells retained.",
+                "caption": "Table 5.1 · 0610/42/M/J/24, printed page 16. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-5(d)(i)",
+            "label": "5(d)(i)",
+            "marks": 4,
+            "prompt": "Pregnant human females have a placenta. Describe the function of the placenta in humans.",
+            "markScheme": [
+              "Any four: gas exchange/oxygen transfers from mother to fetus/carbon dioxide transfers from fetus to mother; dissolved nutrients transfer from maternal to fetal circulation; excretory products transfer from fetal to maternal circulation; nutrients/excretory products transfer by diffusion; placenta secretes hormones (a correctly named hormone is accepted); antibodies transfer from mother to fetus/provide passive immunity; separates the fetal and maternal blood supplies; another valid point."
+            ],
+            "guidance": [
+              "Describe exchange in the correct direction and state that maternal and fetal blood supplies remain separate. Include nutrients, oxygen, wastes and antibody transfer or hormone production."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 12,
+            "images": []
+          },
+          {
+            "id": "mj24-42-5(d)(ii)",
+            "label": "5(d)(ii)",
+            "marks": 2,
+            "prompt": "The placenta is connected to the amniotic sac. State two functions of the amniotic fluid in the sac.",
+            "markScheme": [
+              "Any two: supports the fetus; protects from mechanical shock; maintains fetal temperature; allows movement/bone and muscle development/provides lubrication; maintains osmotic balance/prevents dehydration; swallowing of fluid supports digestive tract or lung development; provides a sterile environment."
+            ],
+            "guidance": [
+              "Give two distinct functions, such as cushioning against mechanical shock and allowing the fetus to move. Avoid repeating protection in two equivalent ways."
+            ],
+            "sourcePage": 17,
+            "markSchemePage": 12,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Teeth, villi and absorption",
+        "chapterIds": [
+          7
+        ],
+        "context": "Figure 6.1 shows a villus from the human digestive system.",
+        "parts": [
+          {
+            "id": "mj24-42-6(a)",
+            "label": "6(a)",
+            "marks": 4,
+            "prompt": "Complete the sentences about human teeth.\n\nThe process of taking food into the mouth is called __________.\n\nFlat sharp-edged teeth at the front of the mouth, called __________, are used for biting off pieces of food.\n\nThe __________ and __________ are large teeth towards the back of the mouth used for __________ the food.",
+            "markScheme": [
+              "Ingestion (1 mark).",
+              "Incisors (1 mark).",
+              "Molars and premolars, in either order (1 mark for both).",
+              "Chewing/grinding/crushing/mashing/masticating (1 mark)."
+            ],
+            "guidance": [
+              "Ingestion is taking food in. Incisors bite; premolars and molars have broad surfaces that crush and grind food."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 13,
+            "images": []
+          },
+          {
+            "id": "mj24-42-6(b)(i)",
+            "label": "6(b)(i)",
+            "marks": 1,
+            "prompt": "Draw labels and label lines on Figure 6.1 to identify a capillary and a lacteal. Use annotation tools or draw it in your notes.",
+            "markScheme": [
+              "One correct label line and label identifying a capillary, and one identifying the lacteal; both required for 1 mark."
+            ],
+            "guidance": [
+              "The lacteal is the central blind-ended vessel. The blood capillaries form the branching network around it; make each line touch its intended structure."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 13,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig6-1.png",
+                "label": "Figure 6.1",
+                "alt": "Original complete unlabelled villus diagram showing epithelium, capillary network and central lacteal, including complete basal vessels and figure label for annotation.",
+                "caption": "Figure 6.1 · 0610/42/M/J/24, printed page 18. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-6(b)(ii)",
+            "label": "6(b)(ii)",
+            "marks": 1,
+            "prompt": "State the part of the digestive system where villi are located.",
+            "markScheme": [
+              "Small intestine."
+            ],
+            "guidance": [
+              "Villi increase the absorptive surface area of the small intestine."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 13,
+            "images": []
+          },
+          {
+            "id": "mj24-42-6(b)(iii)",
+            "label": "6(b)(iii)",
+            "marks": 1,
+            "prompt": "State the function of the lacteal.",
+            "markScheme": [
+              "Absorbs/transports fatty acids/glycerol/fat/lipids."
+            ],
+            "guidance": [
+              "The lacteal carries absorbed lipid products into the lymphatic system. Amino acids and glucose enter the blood capillaries."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 13,
+            "images": [
+              {
+                "src": "images/paper4-mj24-42-fig6-1.png",
+                "label": "Figure 6.1",
+                "alt": "Original complete unlabelled villus diagram showing epithelium, capillary network and central lacteal, including complete basal vessels and figure label for annotation.",
+                "caption": "Figure 6.1 · 0610/42/M/J/24, printed page 18. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-42-6(c)",
+            "label": "6(c)",
+            "marks": 2,
+            "prompt": "Describe the pathway taken by products of protein digestion from the villi to the liver.",
+            "markScheme": [
+              "Any two: amino acids/products of protein digestion enter capillaries in villi; are carried in blood plasma; travel to the liver in the hepatic portal vein."
+            ],
+            "guidance": [
+              "Protein digestion produces amino acids. Trace them into villus blood capillaries and in plasma through the hepatic portal vein to the liver."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 13,
+            "images": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-mj24-43",
+    "code": "0610/43/M/J/24",
+    "session": "May/June 2024",
+    "minutes": 75,
+    "totalMarks": 80,
+    "questionPaperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_43.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_43.pdf",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Animal cells, osmosis and blood cells",
+        "chapterIds": [
+          2,
+          3,
+          9,
+          10
+        ],
+        "context": "Figure 1.1 shows an animal cell. Later parts investigate red blood cells in different liquids and identify a white blood cell.",
+        "parts": [
+          {
+            "id": "mj24-43-1(a)",
+            "label": "1(a)",
+            "marks": 4,
+            "prompt": "Complete Table 1.1 by giving the name AND function of each labelled part A, B, C and D in Figure 1.1.",
+            "markScheme": [
+              "One mark for each completely correct row (name and function).",
+              "A: nucleus; stores genetic information / contains DNA / controls the activity of the cell.",
+              "B: cytoplasm; where metabolic / chemical reactions take place.",
+              "C: cell membrane; controls what goes into and out of the cell.",
+              "D: mitochondria; aerobic respiration / provides or releases energy using oxygen / produces ATP using oxygen.",
+              "If no correct functions are given but all four names are correct, award one mark."
+            ],
+            "guidance": [
+              "Match the end of each leader line to the structure. For D, link energy release or ATP production specifically to oxygen / aerobic respiration."
+            ],
+            "sourcePage": 2,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig1-1.png",
+                "label": "Figure 1.1",
+                "alt": "Original animal-cell diagram with complete cell outline and leader lines labelled A, B, C and D.",
+                "caption": "Figure 1.1 · 0610/43/M/J/24, printed page 2. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-43-table1-1.png",
+                "label": "Table 1.1",
+                "alt": "Original blank table: label in Figure 1.1, name and function; rows A, B, C and D.",
+                "caption": "Table 1.1 · 0610/43/M/J/24, printed page 2. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-1(b)(i)",
+            "label": "1(b)(i)",
+            "marks": 3,
+            "prompt": "Explain how water moves into and out of animal cells.",
+            "markScheme": [
+              "Any three: by osmosis; from higher water potential to lower water potential / down a water-potential gradient; through a partially permeable membrane; reference to kinetic energy / random motion of molecules."
+            ],
+            "guidance": [
+              "State the process, its net direction in terms of water potential, and the membrane property. Water molecules still move randomly in both directions."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-43-1(b)(ii)",
+            "label": "1(b)(ii)",
+            "marks": 2,
+            "prompt": "Red blood cells from a person were put into three test-tubes containing different liquids: blood plasma, pure water and a very concentrated salt solution. Figure 1.2 shows their appearance under a microscope. Identify the liquid for each group, in order from top to bottom.",
+            "markScheme": [
+              "Top: blood plasma. Middle: a very concentrated salt solution. Bottom: pure water.",
+              "Three correct identifications = two marks; one or two correct identifications = one mark."
+            ],
+            "guidance": [
+              "Plasma maintains normal cell shape. Concentrated salt solution draws water out so cells crenate; pure water enters by osmosis and can burst cells."
+            ],
+            "sourcePage": 3,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig1-2.png",
+                "label": "Figure 1.2",
+                "alt": "Original three groups of red blood cells, arranged vertically: normal biconcave cells, crenated cells, then burst cells, with answer spaces.",
+                "caption": "Figure 1.2 · 0610/43/M/J/24, printed page 3. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-1(b)(iii)",
+            "label": "1(b)(iii)",
+            "marks": 1,
+            "prompt": "State the name of the molecule in red blood cells that combines with oxygen.",
+            "markScheme": [
+              "Haemoglobin."
+            ],
+            "guidance": [
+              "Name the oxygen-binding pigment, rather than the cell or an ion."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": []
+          },
+          {
+            "id": "mj24-43-1(b)(iv)",
+            "label": "1(b)(iv)",
+            "marks": 1,
+            "prompt": "Figure 1.3 shows a white blood cell. Identify the type of white blood cell.",
+            "markScheme": [
+              "Phagocyte."
+            ],
+            "guidance": [
+              "Use the lobed nucleus to recognise a phagocyte."
+            ],
+            "sourcePage": 4,
+            "markSchemePage": 5,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig1-3.png",
+                "label": "Figure 1.3",
+                "alt": "Original white-blood-cell drawing showing a lobed nucleus; entire cell retained.",
+                "caption": "Figure 1.3 · 0610/43/M/J/24, printed page 4. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Plant classification, asexual reproduction and pollination",
+        "chapterIds": [
+          1,
+          14
+        ],
+        "context": "Spider plants, Chlorophytum comosum, reproduce by producing an identical plantlet that grows away from the single parent plant. Hazel trees, Corylus avellana, have wind-pollinated flowers.",
+        "parts": [
+          {
+            "id": "mj24-43-2(a)(i)",
+            "label": "2(a)(i)",
+            "marks": 1,
+            "prompt": "Identify one feature visible in Figure 2.1 that shows spider plants are monocotyledons.",
+            "markScheme": [
+              "Any one: strap-shaped / narrow leaves; parallel / non-branched leaf veins."
+            ],
+            "guidance": [
+              "Describe a visible leaf feature; do not use a feature such as cotyledon number that is not shown."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig2-1.png",
+                "label": "Figure 2.1",
+                "alt": "Original photograph of spider plant, with parent plant and offspring plantlet labels and complete leader lines.",
+                "caption": "Figure 2.1 · 0610/43/M/J/24, printed page 6. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-2(a)(ii)",
+            "label": "2(a)(ii)",
+            "marks": 4,
+            "prompt": "Describe the advantages and disadvantages of asexual reproduction in a population of spider plants in the wild.",
+            "markScheme": [
+              "Any four valid points, describing advantages and disadvantages. Advantages: fast reproduction; no pollination / pollinators needed; no pollen / gametes / fertilisation needed; offspring already adapted to the parent’s environment.",
+              "Also accept only one parent / no mate needed; less energy required; lack of variation is advantageous in a stable environment.",
+              "Disadvantages: no / low genetic variation; more susceptible to environmental change (e.g. climate change); more susceptible to a new disease / disease spreads rapidly through the population; offspring grow close together and compete."
+            ],
+            "guidance": [
+              "Include both advantages and disadvantages. Explain why genetically similar offspring are successful in stable conditions but vulnerable when conditions change."
+            ],
+            "sourcePage": 6,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-43-2(b)(i)",
+            "label": "2(b)(i)",
+            "marks": 1,
+            "prompt": "Figure 2.2 shows pollen released from the wind-pollinated flowers of a hazel tree. Explain why a hazel tree has to produce very large amounts of pollen.",
+            "markScheme": [
+              "Increases the chance of pollen reaching a stigma / another plant; accept increased chance of pollination / reproduction, or that most pollen is blown away / lost."
+            ],
+            "guidance": [
+              "Wind dispersal is not targeted; only a small fraction of the pollen reaches a suitable stigma."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 6,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig2-2.png",
+                "label": "Figure 2.2",
+                "alt": "Original photograph of wind-pollinated hazel catkins releasing pollen, with pollen label and complete leader line.",
+                "caption": "Figure 2.2 · 0610/43/M/J/24, printed page 7. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-2(b)(ii)",
+            "label": "2(b)(ii)",
+            "marks": 1,
+            "prompt": "Describe how a stigma from a wind-pollinated plant is adapted for pollination.",
+            "markScheme": [
+              "Any one: large; long; feathery; hanging outside the flower."
+            ],
+            "guidance": [
+              "Describe the stigma, not the anthers. A large exposed feathery surface catches airborne pollen."
+            ],
+            "sourcePage": 7,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-43-2(c)",
+            "label": "2(c)",
+            "marks": 2,
+            "prompt": "The hazel tree uses cross-pollination rather than self-pollination. Describe cross-pollination.",
+            "markScheme": [
+              "Transfer of pollen grains from an anther to a stigma (one mark).",
+              "The stigma is on a different plant of the same species (one mark)."
+            ],
+            "guidance": [
+              "Both “different plant” and “same species” are needed for the second marking point."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 6,
+            "images": []
+          },
+          {
+            "id": "mj24-43-2(d)",
+            "label": "2(d)",
+            "marks": 4,
+            "prompt": "Outline the events that occur in a flower after pollination.",
+            "markScheme": [
+              "Any four: a pollen tube grows from a pollen grain; the pollen grain / tube releases enzymes; the tube grows down the style / into the ovary; the male / pollen nucleus travels down the tube; the tube or male nucleus passes through the micropyle / into the ovule; fertilisation occurs; male nucleus fuses with the female nucleus; a zygote is formed; another valid point such as mitosis."
+            ],
+            "guidance": [
+              "Follow the pollen grain from the stigma to the ovule, then describe nuclear fusion and zygote formation. Pollination and fertilisation are different events."
+            ],
+            "sourcePage": 8,
+            "markSchemePage": 7,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Protein synthesis and enzyme inhibition",
+        "chapterIds": [
+          16,
+          5
+        ],
+        "context": "Proteins are biological molecules. Figures 3.1–3.3 show an enzyme catalysing a reaction and the effects of another molecule and environmental conditions.",
+        "parts": [
+          {
+            "id": "mj24-43-3(a)",
+            "label": "3(a)",
+            "marks": 6,
+            "prompt": "Explain how proteins are made.",
+            "markScheme": [
+              "Any six: messenger RNA / mRNA is a copy of a gene / DNA; mRNA is made in the nucleus; the gene / DNA remains in the nucleus; mRNA moves to the cytoplasm / a ribosome; mRNA passes through ribosomes; the ribosome assembles amino acids into a polypeptide / protein; the specific amino-acid sequence is determined by the sequence of bases in mRNA; another valid point such as DNA unwinding."
+            ],
+            "guidance": [
+              "Describe transcription in the nucleus and translation at ribosomes. Link the order of bases in mRNA to the order of amino acids."
+            ],
+            "sourcePage": 9,
+            "markSchemePage": 7,
+            "images": []
+          },
+          {
+            "id": "mj24-43-3(b)(i)",
+            "label": "3(b)(i)",
+            "marks": 2,
+            "prompt": "Figure 3.1 shows enzyme 1 breaking molecule A into smaller molecules B and C. Molecule D (Figure 3.2) is added to the mixture and the rate of production of B and C decreases. Using both figures, suggest why the rate decreases.",
+            "markScheme": [
+              "Any two: D has a similar shape to substrate A; D has a shape complementary to the active site; D binds to / fits into the active site; this reduces / prevents substrate A binding to the enzyme; A cannot be broken down / less A is broken down."
+            ],
+            "guidance": [
+              "Compare D with A and the active site. D competes for the active site, so fewer enzyme–substrate complexes form with A."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 7,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig3-1.png",
+                "label": "Figure 3.1",
+                "alt": "Original enzyme diagram: molecule A enters enzyme 1, and molecules B and C are released. All molecule labels, enzyme labels and reaction arrow retained.",
+                "caption": "Figure 3.1 · 0610/43/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-43-fig3-2.png",
+                "label": "Figure 3.2",
+                "alt": "Original diagram showing molecule A, molecule D and enzyme 1, with all labels retained.",
+                "caption": "Figure 3.2 · 0610/43/M/J/24, printed page 10. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-3(b)(ii)",
+            "label": "3(b)(ii)",
+            "marks": 2,
+            "prompt": "Figure 3.3 shows enzyme 1 after a change in its environmental conditions. Suggest two changes that could cause this effect.",
+            "markScheme": [
+              "Increased temperature (one mark).",
+              "A change in pH — increased / decreased / extreme pH (one mark)."
+            ],
+            "guidance": [
+              "The active-site shape has changed. A sufficiently high temperature or unsuitable pH can denature an enzyme; decreasing temperature alone does not cause this permanent shape change."
+            ],
+            "sourcePage": 11,
+            "markSchemePage": 7,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig3-3.png",
+                "label": "Figure 3.3",
+                "alt": "Original diagram of enzyme 1 after an environmental change: altered active-site shape and complete label retained.",
+                "caption": "Figure 3.3 · 0610/43/M/J/24, printed page 11. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Mutation, selective breeding and natural selection",
+        "chapterIds": [
+          16,
+          17,
+          14,
+          19
+        ],
+        "context": "Plant characteristics are controlled by genes; alleles are alternative forms of a gene. The number of daylight hours affects flowering time and this response is controlled by genes.",
+        "parts": [
+          {
+            "id": "mj24-43-4(a)",
+            "label": "4(a)",
+            "marks": 2,
+            "prompt": "Explain how new alleles are formed.",
+            "markScheme": [
+              "Any two: through mutation; mutation is a change in the base sequence of DNA; mutation can be caused by ionising radiation / chemicals."
+            ],
+            "guidance": [
+              "Define mutation at the DNA-base-sequence level. Mutation produces new alleles; selection changes their frequency."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 8,
+            "images": []
+          },
+          {
+            "id": "mj24-43-4(b)(i)",
+            "label": "4(b)(i)",
+            "marks": 3,
+            "prompt": "A farmer wants to produce wheat that flowers when there are fewer hours of daylight. Describe how the farmer could selectively breed this type of wheat.",
+            "markScheme": [
+              "Any three: select individual plants that flower with fewer daylight hours / show the desired feature; cross the selected plants to produce the next generation; select offspring with the desired feature; repeat for many generations; another valid point such as bagging flowers to prevent unwanted pollination or using a paintbrush to pollinate."
+            ],
+            "guidance": [
+              "Keep the desired characteristic explicit at each selection stage. Include crossing and repeated selection across generations."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 8,
+            "images": []
+          },
+          {
+            "id": "mj24-43-4(b)(ii)",
+            "label": "4(b)(ii)",
+            "marks": 2,
+            "prompt": "Wheat is grown from seeds. State two conditions needed for the germination of seeds.",
+            "markScheme": [
+              "Any two: water; oxygen; a suitable temperature."
+            ],
+            "guidance": [
+              "List two independent conditions; light is not a general requirement for seed germination."
+            ],
+            "sourcePage": 12,
+            "markSchemePage": 8,
+            "images": []
+          },
+          {
+            "id": "mj24-43-4(b)(iii)",
+            "label": "4(b)(iii)",
+            "marks": 3,
+            "prompt": "Different types of wheat have also evolved through natural selection. Explain how natural selection differs from artificial selection.",
+            "markScheme": [
+              "Any three differences stated in terms of natural selection: selection pressure comes from the environment; better-adapted individuals survive and reproduce; characteristics suitable for the new environment are produced; the process is slower; many characteristics are affected."
+            ],
+            "guidance": [
+              "Contrast environmental selection with humans choosing the parents in artificial selection. Explain survival and reproduction rather than merely saying organisms “adapt”."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 8,
+            "images": []
+          },
+          {
+            "id": "mj24-43-4(c)",
+            "label": "4(c)",
+            "marks": 2,
+            "prompt": "Scientists can selectively breed for increased pest resistance in wheat. Explain the benefits of growing wheat with increased pest resistance.",
+            "markScheme": [
+              "Any two: less pesticide use; less pesticide contamination of food; less pollution / described environmental pollution; less crop damage / higher yield / higher crop quality; less risk to pollinators / non-target species; improved farm-worker health; less spread of plant disease; increased biodiversity."
+            ],
+            "guidance": [
+              "Connect pest resistance to reduced crop damage and/or reduced pesticide use and its consequences."
+            ],
+            "sourcePage": 13,
+            "markSchemePage": 9,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Photosynthesis, marine food webs and fat digestion",
+        "chapterIds": [
+          6,
+          18,
+          4,
+          7
+        ],
+        "context": "Phytoplankton are photosynthetic microorganisms. A marine food web includes phytoplankton, zooplankton, fish, krill, penguins, seals and orca.",
+        "parts": [
+          {
+            "id": "mj24-43-5(a)",
+            "label": "5(a)",
+            "marks": 2,
+            "prompt": "State the chemical equation for photosynthesis.",
+            "markScheme": [
+              "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+              "One mark for correct reactants; one mark for correct products."
+            ],
+            "guidance": [
+              "Use chemical formulae and balance the equation. Light supplies energy, with chlorophyll absorbing it."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 9,
+            "images": []
+          },
+          {
+            "id": "mj24-43-5(b)(i)",
+            "label": "5(b)(i)",
+            "marks": 2,
+            "prompt": "A scientist made these notes (Figure 5.1): phytoplankton photosynthesise; zooplankton eat phytoplankton; herring fish and cod fish eat phytoplankton; herring also eat zooplankton; cod eat other fish such as herring. Use this information to complete the four blank organism boxes in Figure 5.2. State the organism for each blank box by position.",
+            "markScheme": [
+              "Phytoplankton in the bottom box and zooplankton in the lower-left blank box (one mark for both correctly positioned).",
+              "Herring (fish) in the middle-left blank box and cod (fish) in the middle-right blank box (one mark for both correctly positioned)."
+            ],
+            "guidance": [
+              "Food-web arrows point from the organism eaten towards its consumer. Identify the producer first, then trace arrows from prey to predator."
+            ],
+            "sourcePage": 14,
+            "markSchemePage": 9,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig5-2.png",
+                "label": "Figure 5.2",
+                "alt": "Original incomplete marine food web. Complete boxes and arrows for orca, leopard seal, Adélie penguin, crabeater seal, krill and four blank organism boxes retained.",
+                "caption": "Figure 5.2 · 0610/43/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-5(b)(ii)",
+            "label": "5(b)(ii)",
+            "marks": 1,
+            "prompt": "State the principal source of energy for the food web in Figure 5.2.",
+            "markScheme": [
+              "The Sun / sunlight."
+            ],
+            "guidance": [
+              "Give the ultimate energy source rather than a particular food organism."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 9,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig5-2.png",
+                "label": "Figure 5.2",
+                "alt": "Original incomplete marine food web. Complete boxes and arrows for orca, leopard seal, Adélie penguin, crabeater seal, krill and four blank organism boxes retained.",
+                "caption": "Figure 5.2 · 0610/43/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-5(b)(iii)",
+            "label": "5(b)(iii)",
+            "marks": 3,
+            "prompt": "Complete Table 5.1 using Figure 5.2: state the maximum number of (a) trophic levels, (b) primary consumers and (c) tertiary consumers in this food web. The completed blank boxes are phytoplankton (bottom), zooplankton (lower left), herring (middle left) and cod (middle right).",
+            "markScheme": [
+              "Maximum number of trophic levels: 6 (one mark).",
+              "Maximum number of primary consumers: 5 (one mark).",
+              "Maximum number of tertiary consumers: 3 (one mark)."
+            ],
+            "guidance": [
+              "Follow the longest chain to count the maximum trophic levels. An organism may feed at more than one trophic level, so count all organisms capable of the specified consumer role."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig5-2.png",
+                "label": "Figure 5.2",
+                "alt": "Original incomplete marine food web. Complete boxes and arrows for orca, leopard seal, Adélie penguin, crabeater seal, krill and four blank organism boxes retained.",
+                "caption": "Figure 5.2 · 0610/43/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-43-table5-1.png",
+                "label": "Table 5.1",
+                "alt": "Original blank table asking the maximum number of trophic levels, primary consumers and tertiary consumers in Figure 5.2.",
+                "caption": "Table 5.1 · 0610/43/M/J/24, printed page 15. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-5(b)(iv)",
+            "label": "5(b)(iv)",
+            "marks": 2,
+            "prompt": "Figure 5.3 is a photograph of an orca. Using Figure 5.2, predict AND explain the most likely effect of a decrease in the orca population on the population sizes of (a) krill and (b) leopard seals.",
+            "markScheme": [
+              "Krill: decrease, because predation on krill increases by crabeater seals / Adélie penguins (one mark for the prediction and explanation).",
+              "Leopard seals: increase, because predation by orca decreases (one mark for the prediction and explanation)."
+            ],
+            "guidance": [
+              "For each population give both direction and cause. Fewer orca allow some of their prey to increase, which increases feeding pressure farther down the web."
+            ],
+            "sourcePage": 15,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig5-2.png",
+                "label": "Figure 5.2",
+                "alt": "Original incomplete marine food web. Complete boxes and arrows for orca, leopard seal, Adélie penguin, crabeater seal, krill and four blank organism boxes retained.",
+                "caption": "Figure 5.2 · 0610/43/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              },
+              {
+                "src": "images/paper4-mj24-43-fig5-3.png",
+                "label": "Figure 5.3",
+                "alt": "Original photograph of an orca, complete without surrounding question text.",
+                "caption": "Figure 5.3 · 0610/43/M/J/24, printed page 15. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-5(c)(i)",
+            "label": "5(c)(i)",
+            "marks": 1,
+            "prompt": "Krill and seals can be harvested to produce omega-3 fatty acids, which many people take as dietary supplements. List the chemical elements found in all fats.",
+            "markScheme": [
+              "Carbon, hydrogen and oxygen (all three for one mark)."
+            ],
+            "guidance": [
+              "List elements, rather than fatty acids or glycerol."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 10,
+            "images": []
+          },
+          {
+            "id": "mj24-43-5(c)(ii)",
+            "label": "5(c)(ii)",
+            "marks": 4,
+            "prompt": "Krill and seals can be harvested for omega-3 fatty acids. Using Figure 5.2, explain why using krill rather than seals is more energy efficient.",
+            "markScheme": [
+              "Energy is lost at each trophic level (one mark).",
+              "Two marks for two energy-loss routes: metabolism; excretion; movement; faeces; indigestible parts; active transport; thermoregulation.",
+              "Krill are at a lower trophic level than seals (one mark). Accept krill at the second trophic level / primary consumers and seals at the third, fourth or fifth trophic level / secondary, tertiary or quaternary consumers."
+            ],
+            "guidance": [
+              "Link harvesting at a lower trophic level to fewer energy transfers. Include two specific loss routes instead of only saying “energy is lost”."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 10,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig5-2.png",
+                "label": "Figure 5.2",
+                "alt": "Original incomplete marine food web. Complete boxes and arrows for orca, leopard seal, Adélie penguin, crabeater seal, krill and four blank organism boxes retained.",
+                "caption": "Figure 5.2 · 0610/43/M/J/24, printed page 14. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-5(d)",
+            "label": "5(d)",
+            "marks": 4,
+            "prompt": "Describe how fats ingested by humans are digested and absorbed.",
+            "markScheme": [
+              "Any four: physical / mechanical digestion; emulsification by bile in the small intestine; this increases the surface area of fat for enzymes; digestion by lipase; lipase is produced / secreted by the pancreas; lipase breaks fats into glycerol and fatty acids; absorption by lacteals / villi / microvilli; absorption occurs in the small intestine."
+            ],
+            "guidance": [
+              "Distinguish bile’s physical emulsification from lipase’s chemical digestion. Name the products and connect absorption with the small intestine and lacteals."
+            ],
+            "sourcePage": 16,
+            "markSchemePage": 11,
+            "images": []
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Endangered toads, beneficial bacteria and conservation",
+        "chapterIds": [
+          1,
+          19,
+          20,
+          15
+        ],
+        "context": "The boreal toad, Anaxyrus boreas, is endangered. Chytrid fungus causes disease in these toads. Scientists investigated whether beneficial skin bacteria could provide protection.",
+        "parts": [
+          {
+            "id": "mj24-43-6(a)",
+            "label": "6(a)",
+            "marks": 1,
+            "prompt": "Figure 6.1 shows the boreal toad, Anaxyrus boreas. State its genus.",
+            "markScheme": [
+              "Anaxyrus."
+            ],
+            "guidance": [
+              "The genus is the first word in a binomial name and begins with a capital letter."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-fig6-1.png",
+                "label": "Figure 6.1",
+                "alt": "Original complete photograph of a boreal toad, Anaxyrus boreas.",
+                "caption": "Figure 6.1 · 0610/43/M/J/24, printed page 18. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-6(b)",
+            "label": "6(b)",
+            "marks": 2,
+            "prompt": "Chytrid fungal disease is one cause of the boreal toad’s recent population decline. State two reasons OTHER THAN disease that could make the toad endangered.",
+            "markScheme": [
+              "Any two: climate change / global warming; habitat destruction / deforestation; hunting; pollution; introduced species; overharvesting; another valid reason such as disruption of food chains, increased predation, reduced food supply or increased competition for resources."
+            ],
+            "guidance": [
+              "Give two distinct causes. Disease is excluded by the question."
+            ],
+            "sourcePage": 18,
+            "markSchemePage": 11,
+            "images": []
+          },
+          {
+            "id": "mj24-43-6(c)(i)",
+            "label": "6(c)(i)",
+            "marks": 3,
+            "prompt": "Scientists used 42 toads in two groups of 21. Group 1 had its skin treated with beneficial bacteria; group 2 was untreated. Table 6.1 gives the numbers infected with fungus at 0, 20, 40, 60, 80 and 100 days: group 1 = 0, 2, 3, 9, 13, 13; group 2 = 0, 2, 4, 17, 19, 21. Calculate the percentage of the 21 group-1 toads infected after 100 days. Give your answer to TWO SIGNIFICANT FIGURES.",
+            "markScheme": [
+              "Selects 13 infected toads from group 1 at 100 days (one mark).",
+              "Correct calculation: (13 ÷ 21) × 100 = 61.904761…% (one mark).",
+              "Rounds to two significant figures: 62% (one mark). Error carried forward from a previous step is allowed when evidenced in the working."
+            ],
+            "guidance": [
+              "Use the 21 toads in group 1 as the denominator, not the total 42. Round only the final result to two significant figures."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 11,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-table6-1.png",
+                "label": "Table 6.1",
+                "alt": "Original results table. Days: 0, 20, 40, 60, 80, 100. Infected toads in group 1: 0, 2, 3, 9, 13, 13; in group 2: 0, 2, 4, 17, 19, 21. Complete headings and days unit retained.",
+                "caption": "Table 6.1 · 0610/43/M/J/24, printed page 19. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-6(c)(ii)",
+            "label": "6(c)(ii)",
+            "marks": 2,
+            "prompt": "Group 1 contains 21 toads treated with beneficial skin bacteria; group 2 contains 21 untreated toads. Using Table 6.1, describe the effect of treatment on fungal infection.",
+            "markScheme": [
+              "Any two: bacterial treatment reduces the number of toads with fungal infection; no effect during days 0–20 / the first 40 days; treatment reduces infection from days 40–100 / 60–100; a suitable comparative data quotation."
+            ],
+            "guidance": [
+              "Compare the groups at the same time. For example, at day 100 there are 13 infected treated toads versus 21 infected untreated toads; the treatment reduces infection but does not prevent every case."
+            ],
+            "sourcePage": 19,
+            "markSchemePage": 12,
+            "images": [
+              {
+                "src": "images/paper4-mj24-43-table6-1.png",
+                "label": "Table 6.1",
+                "alt": "Original results table. Days: 0, 20, 40, 60, 80, 100. Infected toads in group 1: 0, 2, 3, 9, 13, 13; in group 2: 0, 2, 4, 17, 19, 21. Complete headings and days unit retained.",
+                "caption": "Table 6.1 · 0610/43/M/J/24, printed page 19. © UCLES 2024. Original source crop; open image for full size.",
+                "collapsed": false
+              }
+            ]
+          },
+          {
+            "id": "mj24-43-6(d)(i)",
+            "label": "6(d)(i)",
+            "marks": 3,
+            "prompt": "Conservation programmes aim to reintroduce boreal toads to their natural habitat. Describe why conservation programmes are set up for animals such as the boreal toad.",
+            "markScheme": [
+              "Any three: maintain / increase biodiversity; reduce extinction / increase population size / repopulate; maintain food webs / chains; maintain future sources of food / drugs / genes; protect vulnerable habitats / ecosystems; maintain nutrient cycles; another valid point such as protecting keystone species, research, monitoring, education, moral responsibility, aesthetic value or ecotourism."
+            ],
+            "guidance": [
+              "Explain the ecological or wider value of conservation, rather than describing captive-breeding methods."
+            ],
+            "sourcePage": 20,
+            "markSchemePage": 12,
+            "images": []
+          },
+          {
+            "id": "mj24-43-6(d)(ii)",
+            "label": "6(d)(ii)",
+            "marks": 4,
+            "prompt": "Conservation programmes for other endangered animals, such as birds, use artificial insemination in captive breeding. Describe how artificial insemination is carried out as part of a captive-breeding programme.",
+            "markScheme": [
+              "Any four: collect sperm / semen / male gametes; choose males from different breeding programmes; do this to maximise genetic variation; screen / quality-check sperm; freeze sperm / semen; give the female drugs to induce ovulation; place sperm / semen in the vagina / uterus / oviduct (accept cloaca); insert sperm / semen at the appropriate time for ovulation."
+            ],
+            "guidance": [
+              "Describe collection, selection and handling of sperm, then insertion into the female reproductive tract at the correct time. Artificial insemination is not the same as fertilisation outside the body."
+            ],
+            "sourcePage": 20,
+            "markSchemePage": 12,
+            "images": []
+          }
+        ]
+      }
+    ]
   }
 ];

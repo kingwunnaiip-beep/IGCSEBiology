@@ -3150,3 +3150,25 @@ Original A–D order, paper code, printed question number and published keys are
 - Q852: [0610/22/F/M/26 original Q12, page7](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf), © UCLES2026; `q852-explanation.svg` original teaching illustration. Supporting `online-digestive-enzymes.png`: Stephaniegrenwood (attributed by Wikimedia Commons), [source](https://commons.wikimedia.org/wiki/File:Major_digestive_enzymes.png), [licence](https://commons.wikimedia.org/wiki/Commons:Public_domain); unchanged.
 - Q853: [0610/22/F/M/26 original Q13, page7](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf), © UCLES2026; `q853-explanation.svg` original teaching illustration. Supporting `online-transpiration-overview.png`: Laurel Jules, [source](https://commons.wikimedia.org/wiki/File:Transpiration_Overview.svg), [licence](https://creativecommons.org/licenses/by-sa/3.0); unchanged.
 - Q854: [0610/22/F/M/26 original Q36, page15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_22.pdf), © UCLES2026; `q854-explanation.svg` original teaching illustration. Supporting `online-eutrophic-lake.jpg`: USGS, [source](https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg), [licence](https://commons.wikimedia.org/wiki/Commons:Public_domain); unchanged.
+
+
+## May/June 2024 Paper 4 additions (variants 41, 42 and 43)
+Original question-paper figures/tables: © UCLES 2024 / Cambridge University Press & Assessment. These are source extracts for practice, not open-licence images. Original question wording is represented as native text; image crops retain only necessary scientific figures and tables. Official document links are provided per paper and per part.
+
+### 0610/41/M/J/24
+
+- [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_41.pdf)
+- [Published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_41.pdf)
+- Local figure/table crops: `images/paper4-mj24-41-fig1-1-1-2.png`, `images/paper4-mj24-41-fig1-3-1-4.png`, `images/paper4-mj24-41-fig2-1.png`, `images/paper4-mj24-41-fig2-2.png`, `images/paper4-mj24-41-fig3-1-3-2.png`, `images/paper4-mj24-41-fig3-3.png`, `images/paper4-mj24-41-fig5-1.png`, `images/paper4-mj24-41-fig6-1.png`, `images/paper4-mj24-41-fig7-1.png`, `images/paper4-mj24-41-table1-1.png`, `images/paper4-mj24-41-table2-1.png`, `images/paper4-mj24-41-table4-1.png`.
+
+### 0610/42/M/J/24
+
+- [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_42.pdf)
+- [Published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_42.pdf)
+- Local figure/table crops: `images/paper4-mj24-42-fig1-1.png`, `images/paper4-mj24-42-fig1-2.png`, `images/paper4-mj24-42-fig2-1.png`, `images/paper4-mj24-42-fig3-1.png`, `images/paper4-mj24-42-fig4-1.png`, `images/paper4-mj24-42-fig5-1.png`, `images/paper4-mj24-42-fig5-2.png`, `images/paper4-mj24-42-fig6-1.png`, `images/paper4-mj24-42-table3-1.png`, `images/paper4-mj24-42-table4-1.png`, `images/paper4-mj24-42-table5-1.png`.
+
+### 0610/43/M/J/24
+
+- [Question paper](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_43.pdf)
+- [Published mark scheme](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_43.pdf)
+- Local figure/table crops: `images/paper4-mj24-43-fig1-1.png`, `images/paper4-mj24-43-fig1-2.png`, `images/paper4-mj24-43-fig1-3.png`, `images/paper4-mj24-43-fig2-1.png`, `images/paper4-mj24-43-fig2-2.png`, `images/paper4-mj24-43-fig3-1.png`, `images/paper4-mj24-43-fig3-2.png`, `images/paper4-mj24-43-fig3-3.png`, `images/paper4-mj24-43-fig5-2.png`, `images/paper4-mj24-43-fig5-3.png`, `images/paper4-mj24-43-fig6-1.png`, `images/paper4-mj24-43-table1-1.png`, `images/paper4-mj24-43-table5-1.png`, `images/paper4-mj24-43-table6-1.png`.

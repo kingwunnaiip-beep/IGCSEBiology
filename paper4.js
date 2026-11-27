@@ -1,6 +1,10 @@
 (() => {
  'use strict';
- const papers=window.paper4Papers||[],chapters=window.paper4Chapters||[],byId=id=>document.getElementById(id);
+ function paperDate(source){
+  const match=String(source.code||'').match(/^0610\/(\d{2})\/(F\/M|M\/J|O\/N)\/(\d{2})$/);
+  return match?{year:2000+Number(match[3]),session:{'F/M':0,'M/J':1,'O/N':2}[match[2]],variant:Number(match[1])}:{year:0,session:0,variant:0};
+ }
+ const papers=[...(window.paper4Papers||[])].sort((a,b)=>{const x=paperDate(a),y=paperDate(b);return y.year-x.year||y.session-x.session||x.variant-y.variant;}),chapters=window.paper4Chapters||[],byId=id=>document.getElementById(id);
  const chooser=byId('theory-paper'),chapter=byId('theory-chapter'),questionRoot=byId('theory-question'),title=byId('theory-title'),nav=byId('theory-question-nav');
  const questionOwners=new Map(),partOwners=new Map();
  for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
@@ -53,15 +57,15 @@
  function sourceFigure(image){const f=element('figure',undefined,'theory-original'),a=element('a'),img=element('img');a.href=image.src;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',`Open ${image.label||'figure'} at full size`);img.src=image.src;img.alt=image.alt;img.loading='lazy';a.append(img);f.append(a,element('figcaption',image.caption||'Original question figure. Open image for full size.'));window.annotateImageFigure?.(f);return f;}
  function appendImages(parent,images){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),sourceFigure(image));parent.append(details);}else parent.append(sourceFigure(image));}}
  function render(){
-  const q=paper.questions[index],sourcePaper=questionOwners.get(q);renderPaperDetails(sourcePaper);title.textContent=`Question ${q.number}${q.title?' — '+q.title:''}`;questionRoot.replaceChildren();
+  const q=paper.questions[index],sourcePaper=questionOwners.get(q);renderPaperDetails(sourcePaper,q);title.textContent=`Question ${q.number}${q.title?' — '+q.title:''}`;questionRoot.replaceChildren();
   if(q.context)questionRoot.append(element('p',q.context));appendImages(questionRoot,q.images);
   for(const part of q.parts){
    const section=element('section',undefined,'theory-part'),heading=element('h3',part.withdrawn?`${part.label} [withdrawn · printed ${part.printedMarks} marks]`:`${part.label} [${part.marks} ${part.marks===1?'mark':'marks'}]`);
-   section.dataset.part=part.id;section.append(heading,element('p',part.prompt));appendImages(section,part.images);
+   section.dataset.part=part.id;section.append(heading,element('p',part.prompt,'theory-prompt'));appendImages(section,part.images);
    if(part.withdrawn){
     section.classList.add('theory-withdrawn');
     const notice=element('p','This part was withdrawn in the official mark scheme. It is shown for reference and excluded from self-marking.','theory-withdrawal');notice.setAttribute('role','note');section.insertBefore(notice,heading.nextSibling);
-    const link=element('a',`Official withdrawal notice · mark scheme page ${part.markSchemePage}`);link.href=sourcePaper.markSchemeUrl+'#page='+part.markSchemePage;link.target='_blank';link.rel='noopener';section.append(link,element('p',`${sourcePaper.code} · Question paper page ${part.sourcePage}`,'theory-source-note'));questionRoot.append(section);continue;
+    const link=element('a',`Official withdrawal notice · mark scheme page ${part.markSchemePage}`);link.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);link.target='_blank';link.rel='noopener';section.append(link,questionSource(sourcePaper,part));questionRoot.append(section);continue;
    }
    const s=state(part);
    const input=element('textarea',undefined,'theory-answer'),inputId='answer-'+part.id.replace(/[^\w-]/g,'-');input.id=inputId;input.value=s.answer;input.placeholder='Write your answer, working and units here.';
@@ -72,24 +76,30 @@
    const toggle=element('button'),marking=element('div',undefined,'theory-marking'),markId='mark-'+part.id.replace(/[^\w-]/g,'-');toggle.type='button';toggle.className='theory-reveal';marking.id=markId;marking.setAttribute('role','region');marking.setAttribute('aria-label',`Mark scheme for ${part.label}`);toggle.setAttribute('aria-controls',markId);
    marking.append(element('h4','Mark scheme'));const points=element('ul');for(const point of part.markScheme)points.append(element('li',point));marking.append(points);
    if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages);
-   const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=sourcePaper.markSchemeUrl+'#page='+part.markSchemePage;source.target='_blank';source.rel='noopener';marking.append(source);
+   const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);source.target='_blank';source.rel='noopener';marking.append(source);
    score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);score.addEventListener('change',()=>{s.score=score.value===''?null:Number(score.value);persist();updateProgress();});marking.append(scoreLabel,score);
    function sync(){marking.hidden=!s.revealed;toggle.textContent=s.revealed?'Hide mark scheme':'Reveal mark scheme';toggle.setAttribute('aria-expanded',String(s.revealed));}toggle.addEventListener('click',()=>{s.revealed=!s.revealed;persist();sync();});sync();
-   section.append(toggle,marking,element('p',`${sourcePaper.code} · Question paper page ${part.sourcePage}`,'theory-source-note'));questionRoot.append(section);
+   section.append(toggle,marking,questionSource(sourcePaper,part));questionRoot.append(section);
   }
   byId('theory-navigation').hidden=false;updateProgress();
  }
  function go(i){index=i;render();title.focus();}
  function renderChapters(){chapter.replaceChildren();const all=element('option',`All chapters (${paper.questions.length} questions)`);all.value='all';chapter.append(all);for(const c of chapters){const count=paper.questions.filter(q=>(q.chapterIds||[]).includes(c.id)).length,option=element('option',`${c.id}. ${c.title} (${count})`);option.value=String(c.id);option.disabled=count===0;chapter.append(option);}chapter.value='all';}
- function renderPaperDetails(source){
+ function pdfPage(url,page){return Number.isInteger(page)&&page>0?url.replace(/#.*$/,'')+'#page='+page:url;}
+ function questionSource(source,part){
+  const note=element('p',undefined,'theory-source-note'),link=element('a',`${source.code} · Question paper page ${part.sourcePage}`);
+  link.href=pdfPage(source.questionPaperUrl,part.sourcePage);link.target='_blank';link.rel='noopener';note.append(link);return note;
+ }
+ function renderPaperDetails(source,q){
   byId('theory-paper-detail').textContent=(paper===allPapers?`All past papers · ${papers.length} papers · ${paper.totalMarks} marks total\nCurrent paper: `:'')+`${source.code} · ${source.session} · ${source.minutes} minutes · ${source.totalMarks} ${source.printedTotalMarks?'assessable marks':'marks'}`+(source.assessmentNote?'\n'+source.assessmentNote:'');
-  const links=byId('theory-links');links.replaceChildren();for(const [name,url] of [['Question paper',source.questionPaperUrl],['Official mark scheme',source.markSchemeUrl]]){const a=element('a',name);a.href=url;a.target='_blank';a.rel='noopener';links.append(a);}
+  const links=byId('theory-links');links.replaceChildren();for(const [name,url,pageKey] of [['Question paper',source.questionPaperUrl,'sourcePage'],['Official mark scheme',source.markSchemeUrl,'markSchemePage']]){const page=Math.min(...q.parts.map(part=>part[pageKey]));const a=element('a',name);a.href=pdfPage(url,page);a.setAttribute('aria-label',`${name} · ${source.code}, question ${q.number}, page ${page} (PDF, new tab)`);a.target='_blank';a.rel='noopener';links.append(a);}
  }
  function selectPaper(id){paper=id==='all'?allPapers:papers.find(p=>p.id===id);if(!paper||!paper.questions.length)return;index=0;renderChapters();render();}
 
  for(const p of papers){const parts=p.questions.flatMap(q=>q.parts);if(!p.questions.length||parts.reduce((sum,part)=>sum+part.marks,0)!==p.totalMarks||new Set(parts.map(part=>part.id)).size!==parts.length)throw new Error('Paper mark totals or part identifiers do not match.');}
  if(papers.length){chooser.replaceChildren();const option=element('option','All past papers');option.value='all';chooser.append(option);}
- for(const p of papers){const option=element('option',`${p.code} · ${p.session}`);option.value=p.id;chooser.append(option);}
+ let yearGroup;
+ for(const p of papers){const year=String(paperDate(p).year);if(!yearGroup||yearGroup.label!==year){yearGroup=element('optgroup');yearGroup.label=year;chooser.append(yearGroup);}const option=element('option',`${p.code} · ${p.session}`);option.value=p.id;yearGroup.append(option);}
  chooser.addEventListener('change',()=>selectPaper(chooser.value));chapter.addEventListener('change',()=>{const scope=indexes();if(!scope.includes(index))index=scope[0];render();});
  byId('theory-previous').addEventListener('click',()=>{const scope=indexes();go(scope[Math.max(0,scope.indexOf(index)-1)]);});byId('theory-next').addEventListener('click',()=>{const scope=indexes();go(scope[(scope.indexOf(index)+1)%scope.length]);});
  function textSize(value){scale=Math.max(.75,Math.min(2,Math.round(value*100)/100));document.documentElement.style.setProperty('--theory-scale',scale);byId('theory-size').textContent=Math.round(scale*100)+'%';byId('theory-decrease').disabled=scale<=.75;byId('theory-increase').disabled=scale>=2;}

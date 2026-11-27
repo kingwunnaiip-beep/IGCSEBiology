@@ -6,3 +6,12 @@
 .pa-text-editor button { min-width:40px; min-height:40px; padding:5px 10px; margin:0 6px 0 0; color:white; background:#356a55; border:1px solid #ffffff40; border-radius:5px; font:22px/1 Arial,sans-serif; }
 .pa-sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
 @media print { #page-annotation-ui,.pa-text-editor,.pa-sr-only { display:none!important; } }
+
+/* Tap choices normally; dragging with an ink tool writes over the same areas. */
+body[data-pa-choice-writing] #answer-options label.answer,
+body[data-pa-choice-writing] #question-context tr[data-answer-choice],
+body[data-pa-choice-writing] #question-context tr[data-answer-choice] > td,
+body[data-pa-choice-writing] #question-context tr[data-answer-choice] > th,
+body[data-pa-choice-writing] #question-context [data-answer-choice],
+body[data-pa-choice-writing] label.theory-choice,
+body[data-pa-choice-writing] label.practice80-choice { touch-action:none; user-select:none; -webkit-user-select:none; }

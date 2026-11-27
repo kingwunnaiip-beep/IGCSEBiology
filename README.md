@@ -1,9 +1,13 @@
-# IGCSE Biology 0610 — 904 Paper 2 questions, 21 Paper 4 papers and Paper 6 practice
+# IGCSE Biology 0610 practice
 
-This release adds 50 source-verified Paper 2 MCQs855–904 from2020–2026. Every new task retains original A–D ordering, the published key, paper code, printed question number and QP/MS links. Question prose and clickable answer tables are native; original source images contain scientific figures only. Every explanation includes an original scientific SVG, a credited supporting image, reasoning for all four options and an exam tip.
+Paper 6 includes eight papers. Four 2025 papers were added from the uploaded question papers and mark schemes. Their complete questions, figures and marking criteria link to the source pages in the `papers/` folder. For ruler questions, print the relevant question paper page at actual size.
 
-The previous854questions,21Paper4papers,Paper6,DrKingWunna badges,filters,four-column navigator,bothNextbuttons andsaved-answer keys are preserved. Whole-page annotation retains its movable icon-only toolbar and native-control behavior: quizcontrols work with annotation open, while drawing strokes cannot activate controls they cross.
+Paper 4 includes 24 papers. The latest additions are 0610/41/M/J/23, 0610/43/M/J/23 and 0610/41/O/N/23. The past paper menu groups the papers by year, newest first. Within each year, October/November appears first, followed by May/June and February/March. Choose All past papers to practise across years.
 
-Install `biology-quiz-904-update.zip` over the latest854-question annotation-controls release: replace included files and merge `images/`, then hard-refresh. Retain existing images and uploads. The cumulative `biology-quiz-904-complete-update.zip` includes every change since the504-question release for installations that missed intervening updates.
+The Paper 4 mark schemes were checked against their published PDFs, including accepted answers, mark limits, calculations and source pages. The audit restored question 7 in 0610/42/M/J/23 and corrected the marks shown for the three older 2023 papers. Saved written answers remain available. A saved self-mark above a corrected maximum needs to be marked again.
 
-See IMAGE-CREDITS.md for provenance and ANNOTATION-GUIDE.md for drawing tools.
+The question paper and mark scheme links open at the relevant PDF pages. Use the floating pencil to annotate the page. Tap an answer to select it, or drag over it with an ink tool to write. See `ANNOTATION-GUIDE.md` for the tools and `IMAGE-CREDITS.md` for source figures.
+
+Open `index.html` and choose Paper 2, Paper 4 or Paper 6 in the practice menu. The site includes 904 Paper 2 questions, 24 Paper 4 papers and eight Paper 6 papers.
+
+Extract `biology-quiz-904-paper6-8-update.zip` over the release with four Paper 6 papers and replace the included files. Keep your existing images and logo. Use `biology-quiz-904-complete-paper6-8-update.zip` to update an installation from the 504-question release or later.

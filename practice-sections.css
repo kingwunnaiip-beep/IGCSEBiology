@@ -18,6 +18,7 @@
 .theory-paper-detail { color:var(--muted); line-height:1.6; }
 .theory-part { margin:22px 0; padding:20px; border:1px solid var(--line); border-radius:10px; background:rgba(255,254,250,.85); }
 .theory-part h3 { margin:0 0 12px; }
+.theory-prompt { white-space:pre-line; overflow-wrap:anywhere; }
 .theory-answer { display:block; min-height:160px; resize:vertical; margin:8px 0 12px; line-height:1.6; }
 .theory-original { margin:16px 0; }
 .theory-original img { display:block; width:100%; height:auto; background:white; border:1px solid var(--line); }
@@ -50,6 +51,24 @@
 .theory-panel-controls { display:flex; justify-content:flex-end; margin-bottom:12px; }
 .theory-panel-controls button { min-height:44px; max-width:100%; }
 
+/* Keep the panel opener reachable after scrolling deep into a paper. */
+#theory-show-panel-controls {
+ position:fixed;
+ right:18px;
+ /* Leave the lower-right badge unobstructed. */
+ bottom:calc(86px + env(safe-area-inset-bottom, 0px));
+ z-index:1200;
+ margin:0;
+ padding:4px;
+ border:1px solid rgba(40,58,48,.18);
+ border-radius:12px;
+ background:rgba(255,254,250,.82);
+ box-shadow:0 8px 24px rgba(20,35,27,.18);
+ backdrop-filter:blur(8px);
+}
+#theory-show-panel-controls .theory-menu-button { box-shadow:0 2px 5px rgba(20,35,27,.12); }
+#theory-show-panel-controls .theory-menu-button:focus-visible { outline:3px solid #91a944; outline-offset:2px; }
+
 .theory-panel-controls .theory-menu-button { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; padding:10px; }
 .theory-menu-icon { display:flex; flex-direction:column; gap:4px; width:22px; }
 .theory-menu-icon span { display:block; height:2px; width:100%; border-radius:1px; background:currentColor; }
@@ -57,3 +76,7 @@
 .theory-nav-paper { grid-column:1 / -1; margin:8px 0 0; font-size:.85em; font-weight:700; overflow-wrap:anywhere; }
 
 .theory-withdrawal { padding:12px; border-left:4px solid #a18425; background:#fff8dd; }
+
+@media(max-width:680px) {
+ #theory-show-panel-controls { right:12px; bottom:calc(78px + env(safe-area-inset-bottom, 0px)); }
+}

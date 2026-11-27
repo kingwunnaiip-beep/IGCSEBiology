@@ -3228,3 +3228,135 @@ Original option order, paper code, printed question number and published keys ar
 - Q902: [0610/23/M/J/26 original Q30, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf), © UCLES 2026; `q902-explanation.svg` original teaching illustration. Supporting `online-meiosis-overview.jpg`: CNX OpenStax, [source](https://commons.wikimedia.org/wiki/File:Figure_11_01_04.jpg), [licence](https://creativecommons.org/licenses/by/4.0); unchanged.
 - Q903: [0610/23/M/J/26 original Q35, page 14](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf), © UCLES 2026; `q903-explanation.svg` original teaching illustration. Supporting `online-eutrophic-lake.jpg`: USGS, [source](https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg), [licence](https://commons.wikimedia.org/wiki/Commons:Public_domain); unchanged.
 - Q904: [0610/23/M/J/26 original Q37, page 15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf), © UCLES 2026; `q904-explanation.svg` original teaching illustration. Supporting `online-population-growth.png`: Nchisick, [source](https://commons.wikimedia.org/wiki/File:Logistic_Carrying_Capacity.svg), [licence](https://creativecommons.org/licenses/by-sa/4.0); unchanged. `q904-native-figure.png`: original figure page 15.
+
+## Paper 4 2023 papers and audited figures
+
+Source extracts are from the cited Cambridge IGCSE Biology question papers and published mark schemes. © UCLES 2023–2025.
+
+- `images/paper4-fm23-42-fig1-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=2).
+- `images/paper4-fm23-42-fig1-2.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=4).
+- `images/paper4-fm23-42-fig2-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=6).
+- `images/paper4-fm23-42-fig3-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=9).
+- `images/paper4-fm23-42-fig3-2.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=10).
+- `images/paper4-fm23-42-fig3-3.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=11).
+- `images/paper4-fm23-42-fig4-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=12).
+- `images/paper4-fm23-42-fig5-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 14](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=14).
+- `images/paper4-fm23-42-fig6-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 16](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=16).
+- `images/paper4-fm23-42-table2-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=6).
+- `images/paper4-fm23-42-table2-2.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=8).
+- `images/paper4-fm23-42-table5-1.png`. [0610/42/F/M/23, 0610_m23_qp_42.pdf, page 15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m23_qp_42.pdf#page=15).
+- `images/paper4-fm24-42-fig4-1.png`. [0610/42/F/M/24, 0610_m24_qp_42.pdf, page 11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_42.pdf#page=11).
+- `images/paper4-fm24-42-fig6-2.png`. [0610/42/F/M/24, 0610_m24_qp_42.pdf, page 18](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_42.pdf#page=18).
+- `images/paper4-fm24-42-table5.png`. [0610/42/F/M/24, 0610_m24_qp_42.pdf, page 15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_42.pdf#page=15).
+- `images/paper4-fm25-42-fig1-2-audited.png`. [0610/42/F/M/25, 0610_m25_qp_42.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_42.pdf#page=4).
+- `images/paper4-fm25-42-fig1-3-audited.png`. [0610/42/F/M/25, 0610_m25_qp_42.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_42.pdf#page=4).
+- `images/paper4-fm25-42-fig6-2-audited.png`. [0610/42/F/M/25, 0610_m25_qp_42.pdf, page 17](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_42.pdf#page=17).
+- `images/paper4-fm25-42-ms5-a-i-audited.png`. [0610/42/F/M/25, 0610_m25_ms_42.pdf, page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_42.pdf#page=10).
+- `images/paper4-mj23-41-fig1-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 3](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=3).
+- `images/paper4-mj23-41-fig1-2.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 5](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=5).
+- `images/paper4-mj23-41-fig3-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=12).
+- `images/paper4-mj23-41-fig4-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 14](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=14).
+- `images/paper4-mj23-41-fig5-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 16](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=16).
+- `images/paper4-mj23-41-fig6-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 18](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=18).
+- `images/paper4-mj23-41-table1-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=4).
+- `images/paper4-mj23-41-table2-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=8).
+- `images/paper4-mj23-41-table3-1.png`. [0610/41/M/J/23, 0610_s23_qp_41.pdf, page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_41.pdf#page=13).
+- `images/paper4-mj23-42-fig1-1.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=2).
+- `images/paper4-mj23-42-fig1-2.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=4).
+- `images/paper4-mj23-42-fig2-1.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=6).
+- `images/paper4-mj23-42-fig3-1.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=8).
+- `images/paper4-mj23-42-fig5-1.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 16](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=16).
+- `images/paper4-mj23-42-fig6-1.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 18](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=18).
+- `images/paper4-mj23-42-fig6-2.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 18](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=18).
+- `images/paper4-mj23-42-table4-1.png`. [0610/42/M/J/23, 0610_s23_qp_42.pdf, page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_42.pdf#page=13).
+- `images/paper4-mj23-43-fig2-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=4).
+- `images/paper4-mj23-43-fig3-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=6).
+- `images/paper4-mj23-43-fig3-2.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=8).
+- `images/paper4-mj23-43-fig4-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=10).
+- `images/paper4-mj23-43-fig5-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=12).
+- `images/paper4-mj23-43-fig6-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 14](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=14).
+- `images/paper4-mj23-43-punnett5-c.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=13).
+- `images/paper4-mj23-43-table1-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=2).
+- `images/paper4-mj23-43-table6-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=15).
+- `images/paper4-mj23-43-table7-1.png`. [0610/43/M/J/23, 0610_s23_qp_43.pdf, page 17](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_43.pdf#page=17).
+- `images/paper4-on23-41-fig1-1.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=2).
+- `images/paper4-on23-41-fig2-1.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=4).
+- `images/paper4-on23-41-fig2-2.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=6).
+- `images/paper4-on23-41-fig3-1.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=8).
+- `images/paper4-on23-41-fig3-2.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=9).
+- `images/paper4-on23-41-fig3-3.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=10).
+- `images/paper4-on23-41-fig5-1.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=13).
+- `images/paper4-on23-41-fig6-1.png`. [0610/41/O/N/23, 0610_w23_qp_41.pdf, page 15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_41.pdf#page=15).
+- `images/paper4-on23-42-fig2-1.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=4).
+- `images/paper4-on23-42-fig2-2.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 5](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=5).
+- `images/paper4-on23-42-fig3-1-3-2.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=8).
+- `images/paper4-on23-42-fig4-1.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=10).
+- `images/paper4-on23-42-fig5-1.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 14](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=14).
+- `images/paper4-on23-42-fig6-1.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 16](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=16).
+- `images/paper4-on23-42-table1-1.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=2).
+- `images/paper4-on23-42-table2-1.png`. [0610/42/O/N/23, 0610_w23_qp_42.pdf, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_42.pdf#page=6).
+
+## Paper 6 additions for 2026
+
+Source figures, tables and graph grids are from the cited Cambridge IGCSE Biology question papers and mark schemes. © Cambridge University Press & Assessment 2026.
+
+- `images/paper6-fm26-62-fig1-1.png`. [0610/62/F/M/26, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=2).
+- `images/paper6-fm26-62-fig1-2.png`. [0610/62/F/M/26, page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=2).
+- `images/paper6-fm26-62-fig1-3.png`. [0610/62/F/M/26, page 3](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=3).
+- `images/paper6-fm26-62-fig1-4.png`. [0610/62/F/M/26, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=4).
+- `images/paper6-fm26-62-fig2-1.png`. [0610/62/F/M/26, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=8).
+- `images/paper6-fm26-62-graph-grid.png`. [0610/62/F/M/26, page 7](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=7).
+- `images/paper6-fm26-62-table1-1.png`. [0610/62/F/M/26, page 7](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m26_qp_62.pdf#page=7).
+- `images/paper6-mj26-62-figure-1-1.png`. [0610/62/M/J/26, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_62.pdf#page=4).
+- `images/paper6-mj26-62-figure-2-1.png`. [0610/62/M/J/26, page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_62.pdf#page=10).
+- `images/paper6-mj26-62-graph-grid-1c.png`. [0610/62/M/J/26, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_62.pdf#page=8).
+- `images/paper6-mj26-62-ms-1aii-example-tables.png`. [0610/62/M/J/26, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_62.pdf#page=8).
+- `images/paper6-mj26-62-table-1-1.png`. [0610/62/M/J/26, page 3](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_62.pdf#page=3).
+- `images/paper6-mj26-62-table-1-2.png`. [0610/62/M/J/26, page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_62.pdf#page=6).
+- `images/paper6-mj26-62-table-1-3.png`. [0610/62/M/J/26, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_62.pdf#page=8).
+- `images/paper6-mj26-63-fig1-1.png`. [0610/63/M/J/26, page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_63.pdf#page=4).
+- `images/paper6-mj26-63-fig2-1.png`. [0610/63/M/J/26, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_63.pdf#page=8).
+- `images/paper6-mj26-63-fig3-1.png`. [0610/63/M/J/26, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_63.pdf#page=12).
+- `images/paper6-mj26-63-graph-grid3ai.png`. [0610/63/M/J/26, page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_63.pdf#page=13).
+- `images/paper6-mj26-63-ms-table1aii.png`. [0610/63/M/J/26, page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_63.pdf#page=8).
+- `images/paper6-mj26-63-table1-1.png`. [0610/63/M/J/26, page 3](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_63.pdf#page=3).
+- `images/paper6-mj26-63-table3-1.png`. [0610/63/M/J/26, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_63.pdf#page=12).
+
+## Uploaded Paper 6 papers for 2025
+
+Source figures, tables and graph grids are from the cited Cambridge IGCSE Biology question papers and mark schemes. © Cambridge University Press & Assessment 2025.
+
+- `images/paper6-fm25-62-fig1-1.png`. [0610/62/F/M/25, page 3](papers/0610_m25_qp_62.pdf#page=3).
+- `images/paper6-fm25-62-fig2-1.png`. [0610/62/F/M/25, page 6](papers/0610_m25_qp_62.pdf#page=6).
+- `images/paper6-fm25-62-fig2-2.png`. [0610/62/F/M/25, page 8](papers/0610_m25_qp_62.pdf#page=8).
+- `images/paper6-fm25-62-fig2-3.png`. [0610/62/F/M/25, page 9](papers/0610_m25_qp_62.pdf#page=9).
+- `images/paper6-fm25-62-grid2ci.png`. [0610/62/F/M/25, page 10](papers/0610_m25_qp_62.pdf#page=10).
+- `images/paper6-fm25-62-table1-1.png`. [0610/62/F/M/25, page 2](papers/0610_m25_qp_62.pdf#page=2).
+- `images/paper6-fm25-62-table2-1.png`. [0610/62/F/M/25, page 8](papers/0610_m25_qp_62.pdf#page=8).
+- `images/paper6-fm25-62-table2-2.png`. [0610/62/F/M/25, page 10](papers/0610_m25_qp_62.pdf#page=10).
+- `images/paper6-mj25-61-figure-1-1.png`. [0610/61/M/J/25, page 2](papers/0610_s25_qp_61.pdf#page=2).
+- `images/paper6-mj25-61-figure-1-2.png`. [0610/61/M/J/25, page 3](papers/0610_s25_qp_61.pdf#page=3).
+- `images/paper6-mj25-61-figure-2-1.png`. [0610/61/M/J/25, page 10](papers/0610_s25_qp_61.pdf#page=10).
+- `images/paper6-mj25-61-graph-grid-2bi.png`. [0610/61/M/J/25, page 7](papers/0610_s25_qp_61.pdf#page=7).
+- `images/paper6-mj25-61-table-1-1.png`. [0610/61/M/J/25, page 2](papers/0610_s25_qp_61.pdf#page=2).
+- `images/paper6-mj25-61-table-2-1.png`. [0610/61/M/J/25, page 6](papers/0610_s25_qp_61.pdf#page=6).
+- `images/paper6-mj25-61-table-2-2.png`. [0610/61/M/J/25, page 8](papers/0610_s25_qp_61.pdf#page=8).
+- `images/paper6-mj25-62-figure-1-1.png`. [0610/62/M/J/25, page 3](papers/0610_s25_qp_62.pdf#page=3).
+- `images/paper6-mj25-62-figure-1-2.png`. [0610/62/M/J/25, page 3](papers/0610_s25_qp_62.pdf#page=3).
+- `images/paper6-mj25-62-figure-1-3.png`. [0610/62/M/J/25, page 4](papers/0610_s25_qp_62.pdf#page=4).
+- `images/paper6-mj25-62-figure-1-4.png`. [0610/62/M/J/25, page 4](papers/0610_s25_qp_62.pdf#page=4).
+- `images/paper6-mj25-62-figure-1-5.png`. [0610/62/M/J/25, page 8](papers/0610_s25_qp_62.pdf#page=8).
+- `images/paper6-mj25-62-figure-1-6.png`. [0610/62/M/J/25, page 9](papers/0610_s25_qp_62.pdf#page=9).
+- `images/paper6-mj25-62-graph-grid-2bi.png`. [0610/62/M/J/25, page 11](papers/0610_s25_qp_62.pdf#page=11).
+- `images/paper6-mj25-62-indicator-table-q3.png`. [0610/62/M/J/25, page 13](papers/0610_s25_qp_62.pdf#page=13).
+- `images/paper6-mj25-62-ms-1aiii-example-table.png`. [0610/62/M/J/25, page 8](papers/0610_s25_ms_62.pdf#page=8).
+- `images/paper6-mj25-62-ms-1ciii-comparison-table.png`. [0610/62/M/J/25, page 10](papers/0610_s25_ms_62.pdf#page=10).
+- `images/paper6-mj25-62-table-1-1.png`. [0610/62/M/J/25, page 3](papers/0610_s25_qp_62.pdf#page=3).
+- `images/paper6-mj25-62-table-2-1.png`. [0610/62/M/J/25, page 10](papers/0610_s25_qp_62.pdf#page=10).
+- `images/paper6-mj25-63-fig1-1.png`. [0610/63/M/J/25, page 2](papers/0610_s25_qp_63.pdf#page=2).
+- `images/paper6-mj25-63-fig2-1.png`. [0610/63/M/J/25, page 6](papers/0610_s25_qp_63.pdf#page=6).
+- `images/paper6-mj25-63-fig2-2.png`. [0610/63/M/J/25, page 8](papers/0610_s25_qp_63.pdf#page=8).
+- `images/paper6-mj25-63-graph-grid2bii.png`. [0610/63/M/J/25, page 9](papers/0610_s25_qp_63.pdf#page=9).
+- `images/paper6-mj25-63-ms-table1ai.png`. [0610/63/M/J/25, page 8](papers/0610_s25_ms_63.pdf#page=8).
+- `images/paper6-mj25-63-table2-1.png`. [0610/63/M/J/25, page 9](papers/0610_s25_qp_63.pdf#page=9).
+- `images/paper6-mj25-63-table2-2.png`. [0610/63/M/J/25, page 10](papers/0610_s25_qp_63.pdf#page=10).

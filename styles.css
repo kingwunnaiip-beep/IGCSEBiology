@@ -213,6 +213,24 @@
 
 		.panel-toggle:not(:disabled):hover { color: white; background: var(--green-dark); }
 
+		/* When the Paper 2 navigator is hidden, keep its opener reachable while
+		   scrolling and place it above the fixed Dr King Wunna badge. */
+		.quiz-layout.navigator-hidden .question-header .panel-toggle {
+			position: fixed;
+			right: 18px;
+			bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+			z-index: 1200;
+			margin: 0;
+			border-radius: 8px;
+			box-shadow: 0 8px 24px rgba(20, 35, 27, .18);
+			backdrop-filter: blur(8px);
+		}
+
+		.quiz-layout.navigator-hidden .question-header .panel-toggle:focus-visible {
+			outline: 3px solid #91a944;
+			outline-offset: 2px;
+		}
+
 		.question-context:empty { display: none; }
 
 		.comparison-table {
@@ -506,6 +524,10 @@
 		}
 
 		@media (max-width: 680px) {
+			.quiz-layout.navigator-hidden .question-header .panel-toggle {
+				right: 12px;
+				bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+			}
 			.page { width: min(100% - 20px, 760px); padding-top: 20px; }
 			.topbar { flex-wrap: wrap; gap: 12px; }
 			.brand-logo { top: 20px; left: 10px; }
@@ -1806,3 +1828,6 @@
 .annotation-toolbar .annotation-draw.is-active { background: var(--green); color: white; border-color: var(--green); }
 .annotation-status { color: var(--muted); font-size: .86em; }
 @media (max-width: 520px) { .annotation-toolbar { align-items: flex-start; } .annotation-status { flex-basis: 100%; } }
+
+/* Make question setup prose a little more prominent without changing hints or captions. */
+#question-context > p:not(.energy52-scroll-hint):not(.source-note) { font-weight: 600; overflow-wrap: anywhere; }

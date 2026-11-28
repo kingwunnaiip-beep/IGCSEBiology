@@ -10,18 +10,6 @@
  for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
  const storageKey='igcse0610-paper4-v1';let saved={},paper=null,index=0,scale=1;
- const sidePanel=byId('theory-side-panel'),showPanel=byId('theory-show-panel'),hidePanel=byId('theory-hide-panel');
- function panelVisibility(visible){
-  sidePanel.hidden=!visible;
-  sidePanel.closest('.theory-layout').classList.toggle('is-panel-hidden',!visible);
-  byId('theory-show-panel-controls').hidden=visible;
-  showPanel.setAttribute('aria-expanded',String(visible));
-  hidePanel.setAttribute('aria-expanded',String(visible));
-  (visible?hidePanel:showPanel).focus();
- }
- hidePanel.addEventListener('click',()=>panelVisibility(false));
- showPanel.addEventListener('click',()=>panelVisibility(true));
-
  try {const value=JSON.parse(localStorage.getItem(storageKey)||'{}');if(value&&typeof value==='object'&&!Array.isArray(value))saved=value;}
  catch (_) {byId('theory-save-status').textContent='Answers remain available during this visit; this browser could not read saved answers.';}
  function element(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
@@ -54,7 +42,30 @@
   nav.replaceChildren(...buttons);
   const position=scope.indexOf(index);byId('theory-previous').disabled=position===0;byId('theory-next').textContent=position===scope.length-1?'Back to first question':'Next question';
  }
- function sourceFigure(image){const f=element('figure',undefined,'theory-original'),a=element('a'),img=element('img');a.href=image.src;a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',`Open ${image.label||'figure'} at full size`);img.src=image.src;img.alt=image.alt;img.loading='lazy';a.append(img);f.append(a,element('figcaption',image.caption||'Original question figure. Open image for full size.'));window.annotateImageFigure?.(f);return f;}
+ function sourceFigure(image){
+  const figure=element('figure',undefined,'theory-original');
+  const fullSize=element('a');
+  fullSize.href=image.src;
+  fullSize.target='_blank';
+  fullSize.rel='noopener';
+  fullSize.setAttribute('aria-label',`Open ${image.label||'figure'} at full size`);
+  const img=element('img');
+  img.src=image.src;
+  img.alt=image.alt;
+  img.loading='lazy';
+  fullSize.append(img);
+  const caption=element('figcaption',image.caption||'Original question figure. Open image for full size.');
+  if(image.sourcePageUrl){
+   const source=element('a','Open source PDF page');
+   source.href=image.sourcePageUrl;
+   source.target='_blank';
+   source.rel='noopener';
+   caption.append(' ',source);
+  }
+  figure.append(fullSize,caption);
+  window.annotateImageFigure?.(figure);
+  return figure;
+ }
  function appendImages(parent,images){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),sourceFigure(image));parent.append(details);}else parent.append(sourceFigure(image));}}
  function render(){
   const q=paper.questions[index],sourcePaper=questionOwners.get(q);renderPaperDetails(sourcePaper,q);title.textContent=`Question ${q.number}${q.title?' — '+q.title:''}`;questionRoot.replaceChildren();
@@ -65,6 +76,12 @@
    if(part.withdrawn){
     section.classList.add('theory-withdrawn');
     const notice=element('p','This part was withdrawn in the official mark scheme. It is shown for reference and excluded from self-marking.','theory-withdrawal');notice.setAttribute('role','note');section.insertBefore(notice,heading.nextSibling);
+    const original = window.createOriginalMarkScheme?.(sourcePaper, part);
+    if (original) {
+     const details = element('details');
+     details.append(element('summary', 'Show original withdrawal notice'), original);
+     section.append(details);
+    }
     const link=element('a',`Official withdrawal notice · mark scheme page ${part.markSchemePage}`);link.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);link.target='_blank';link.rel='noopener';section.append(link,questionSource(sourcePaper,part));questionRoot.append(section);continue;
    }
    const s=state(part);
@@ -78,7 +95,18 @@
    if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages);
    const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);source.target='_blank';source.rel='noopener';marking.append(source);
    score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);score.addEventListener('change',()=>{s.score=score.value===''?null:Number(score.value);persist();updateProgress();});marking.append(scoreLabel,score);
-   function sync(){marking.hidden=!s.revealed;toggle.textContent=s.revealed?'Hide mark scheme':'Reveal mark scheme';toggle.setAttribute('aria-expanded',String(s.revealed));}toggle.addEventListener('click',()=>{s.revealed=!s.revealed;persist();sync();});sync();
+   let original;
+   function sync() {
+    marking.hidden = !s.revealed;
+    toggle.textContent = s.revealed ? 'Hide mark scheme' : 'Reveal mark scheme';
+    toggle.setAttribute('aria-expanded', String(s.revealed));
+    if (s.revealed && !original) {
+     original = window.createOriginalMarkScheme?.(sourcePaper, part);
+     if (original) marking.firstElementChild.after(original);
+    }
+   }
+   toggle.addEventListener('click', () => { s.revealed = !s.revealed; persist(); sync(); });
+   sync();
    section.append(toggle,marking,questionSource(sourcePaper,part));questionRoot.append(section);
   }
   byId('theory-navigation').hidden=false;updateProgress();

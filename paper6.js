@@ -6,18 +6,6 @@
  for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
  const storageKey='igcse0610-paper6-v1';let saved={},paper=null,index=0,scale=1;
- const sidePanel=byId('theory-side-panel'),showPanel=byId('theory-show-panel'),hidePanel=byId('theory-hide-panel');
- function panelVisibility(visible){
-  sidePanel.hidden=!visible;
-  sidePanel.closest('.theory-layout').classList.toggle('is-panel-hidden',!visible);
-  byId('theory-show-panel-controls').hidden=visible;
-  showPanel.setAttribute('aria-expanded',String(visible));
-  hidePanel.setAttribute('aria-expanded',String(visible));
-  (visible?hidePanel:showPanel).focus();
- }
- hidePanel.addEventListener('click',()=>panelVisibility(false));
- showPanel.addEventListener('click',()=>panelVisibility(true));
-
  try {const value=JSON.parse(localStorage.getItem(storageKey)||'{}');if(value&&typeof value==='object'&&!Array.isArray(value))saved=value;}
  catch (_) {byId('theory-save-status').textContent='Answers remain available during this visit; this browser could not read saved answers.';}
  function element(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
@@ -97,7 +85,18 @@
    if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages);
    const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);source.target='_blank';source.rel='noopener';marking.append(source);
    score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);score.addEventListener('change',()=>{s.score=score.value===''?null:Number(score.value);persist();updateProgress();});marking.append(scoreLabel,score);
-   function sync(){marking.hidden=!s.revealed;toggle.textContent=s.revealed?'Hide mark scheme':'Reveal mark scheme';toggle.setAttribute('aria-expanded',String(s.revealed));}toggle.addEventListener('click',()=>{s.revealed=!s.revealed;persist();sync();});sync();
+   let original;
+   function sync() {
+    marking.hidden = !s.revealed;
+    toggle.textContent = s.revealed ? 'Hide mark scheme' : 'Reveal mark scheme';
+    toggle.setAttribute('aria-expanded', String(s.revealed));
+    if (s.revealed && !original) {
+     original = window.createOriginalMarkScheme?.(sourcePaper, part);
+     if (original) marking.firstElementChild.after(original);
+    }
+   }
+   toggle.addEventListener('click', () => { s.revealed = !s.revealed; persist(); sync(); });
+   sync();
    section.append(toggle,marking,questionSource(sourcePaper,part));questionRoot.append(section);
   }
   byId('theory-navigation').hidden=false;updateProgress();

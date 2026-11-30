@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6ef"><title>IGCSE Biology 0610 Paper 4 Practice</title><link rel="stylesheet" href="styles.css?v=904-writing-links-20261127"><link rel="stylesheet" href="practice-sections.css?v=theory-drawer-20261128"><link rel="stylesheet" href="annotation.css?v=904-writing-links-20261127"><link rel="stylesheet" href="annotation-page.css?v=904-writing-links-20261127"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6ef"><title>IGCSE Biology 0610 Paper 4 Practice</title><link rel="stylesheet" href="styles.css?v=local-practice-20261128"><link rel="stylesheet" href="practice-sections.css?v=local-practice-20261128"><link rel="stylesheet" href="annotation.css?v=904-writing-links-20261127"><link rel="stylesheet" href="annotation-page.css?v=904-writing-links-20261127"></head>
 <body><div class="page theory-page"><header class="topbar"><div class="brand"><img class="brand-logo" src="images/dr-king-wunna-logo.png" alt="Dr King Wunna logo"><span>IGCSE Biology 0610</span></div><select class="practice-section-select" id="practice-section" aria-label="Practice paper"><option value="index.html">Paper 2 Practice</option><option value="paper4.html" selected>Paper 4 Practice</option><option value="paper6.html">Paper 6 Practice</option></select></header>
 <main class="theory-layout">
   <button type="button" id="theory-panel-toggle" class="theory-panel-toggle" aria-label="Show side panel" title="Show side panel" aria-controls="theory-side-panel" aria-expanded="false">
@@ -29,10 +29,11 @@
       <button type="button" id="theory-reset-size">Reset</button>
     </div>
     <p id="theory-total" class="theory-score-total"></p>
+    <button type="button" id="practice-reset-progress" class="practice-reset-progress">Reset saved progress</button>
+    <p id="theory-save-status" class="theory-status" role="status">Progress and annotations are saved in this browser.</p>
     <nav id="theory-question-nav" class="theory-question-nav" aria-label="Paper 4 questions"></nav>
     <p>Write your answer before revealing the mark scheme. Compare each point and enter your own mark.</p>
     <p>Use paper for drawings and record your working or notes in the answer box.</p>
-    <p id="theory-save-status" class="theory-status" role="status">Answers are saved on this device.</p>
   </aside>
 </main></div>
 <div class="teacher-badge" role="note" aria-label="Dr King Wunna">
@@ -40,11 +41,12 @@
 		<span>Dr King Wunna</span>
 	</div>
 <script src="annotation-ui.js?v=904-writing-links-20261127"></script>
-<script src="annotation.js?v=904-writing-links-20261127"></script>
+<script src="annotation.js?v=local-practice-20261128"></script>
 <script src="paper4-data.js?v=904-paper4-39-20261128"></script>
 <script src="theory-mark-scheme-crops.js?v=original-ms-20261128"></script>
 <script src="theory-mark-scheme.js?v=original-ms-20261128"></script>
-<script src="paper4.js?v=original-ms-20261128"></script>
+<script src="theory-practice-storage.js?v=local-practice-20261128"></script>
+<script src="paper4.js?v=local-practice-20261128"></script>
 <script src="theory-panel.js?v=theory-drawer-20261128"></script>
 <script src="practice-navigation.js"></script>
 </body></html>

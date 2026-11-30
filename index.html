@@ -5,8 +5,8 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f4f6ef">
 	<title>IGCSE Biology 0610 Paper 2 Practice</title>
-	<link rel="stylesheet" href="styles.css?v=904-writing-links-20261127">
-<link rel="stylesheet" href="practice-sections.css">
+	<link rel="stylesheet" href="styles.css?v=local-practice-20261128">
+<link rel="stylesheet" href="practice-sections.css?v=local-practice-20261128">
 <link rel="stylesheet" href="annotation.css?v=904-writing-links-20261127"><link rel="stylesheet" href="annotation-page.css?v=904-writing-links-20261127"></head>
 <body>
 	<div class="page">
@@ -40,7 +40,11 @@
 						<button id="increase-text" type="button" aria-label="Increase quiz text size">A+</button>
 						<button id="reset-text" type="button">Reset</button>
 					</div>
-					<button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Turn answer sounds off">Sound: On</button>
+					<div class="practice-controls">
+						<button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Turn answer sounds off">Sound: On</button>
+						<button class="practice-reset-progress" id="practice-reset-progress" type="button">Reset saved progress</button>
+						<p class="practice-save-status" id="practice-save-status" role="status">Progress and annotations are saved in this browser.</p>
+					</div>
 					<nav aria-label="Quiz questions" tabindex="0">
 						<div class="question-nav-list" id="question-nav-list"></div>
 					</nav>
@@ -96,6 +100,6 @@
 		<span>Dr King Wunna</span>
 	</div>
 
-	<script src="annotation-ui.js?v=904-writing-links-20261127"></script><script src="annotation.js?v=904-writing-links-20261127"></script><script src="script.js?v=904-writing-links-20261127"></script>
+	<script src="annotation-ui.js?v=904-writing-links-20261127"></script><script src="annotation.js?v=local-practice-20261128"></script><script src="script.js?v=local-practice-20261128"></script>
 <script src="practice-navigation.js"></script></body>
 </html>

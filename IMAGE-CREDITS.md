@@ -3615,3 +3615,114 @@ Original Cambridge IGCSE Biology materials © UCLES / Cambridge University Press
 - `assets/paper4/w21-43/fig-5-1.png`. [PDF page](papers/0610_w21_qp_43.pdf#page=16).
 - `assets/paper4/w21-43/fig-5-2.png`. [PDF page](papers/0610_w21_qp_43.pdf#page=17).
 - `assets/paper4/w21-43/fig-5-3.png`. [PDF page](papers/0610_w21_qp_43.pdf#page=17).
+
+## Paper 6 source figures from 2024 and October/November 2025
+
+Original Cambridge IGCSE Biology materials © UCLES / Cambridge University Press & Assessment. Each figure links to its exact question-paper PDF page. The original mark scheme screenshots link to their exact mark scheme pages.
+
+### 0610/61/O/N/25
+
+- `assets/paper6/w25-61/figure-1-1.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=2).
+- `assets/paper6/w25-61/figure-1-2.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=2).
+- `assets/paper6/w25-61/figure-1-3.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=3).
+- `assets/paper6/w25-61/figure-1-4.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=3).
+- `assets/paper6/w25-61/table-1-1.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=3).
+- `assets/paper6/w25-61/figure-1-5.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=4).
+- `assets/paper6/w25-61/figure-1-6.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=8).
+- `assets/paper6/w25-61/figure-1-7.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=8).
+- `assets/paper6/w25-61/figure-1-8.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=10).
+- `assets/paper6/w25-61/table-3-1.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=12).
+- `assets/paper6/w25-61/graph-grid-3ai.webp`. [PDF page](papers/0610_w25_qp_61.pdf#page=13).
+
+### 0610/62/O/N/25
+
+- `assets/paper6/w25-62/figure-1-1.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=2).
+- `assets/paper6/w25-62/figure-1-2.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=3).
+- `assets/paper6/w25-62/figure-1-3.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=4).
+- `assets/paper6/w25-62/figure-3-1.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=8).
+- `assets/paper6/w25-62/figures-3-2-3-3.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=10).
+- `assets/paper6/w25-62/table-3-1.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=12).
+- `assets/paper6/w25-62/histogram-grid-3bii.webp`. [PDF page](papers/0610_w25_qp_62.pdf#page=12).
+
+### 0610/63/O/N/25
+
+- `assets/paper6/w25-63/figure-1-1.webp`. [PDF page](papers/0610_w25_qp_63.pdf#page=2).
+- `assets/paper6/w25-63/figure-2-1.webp`. [PDF page](papers/0610_w25_qp_63.pdf#page=5).
+- `assets/paper6/w25-63/table-2-1.webp`. [PDF page](papers/0610_w25_qp_63.pdf#page=6).
+- `assets/paper6/w25-63/graph-grid-2bii.webp`. [PDF page](papers/0610_w25_qp_63.pdf#page=7).
+- `assets/paper6/w25-63/figure-3-1.webp`. [PDF page](papers/0610_w25_qp_63.pdf#page=8).
+- `assets/paper6/w25-63/figure-3-2.webp`. [PDF page](papers/0610_w25_qp_63.pdf#page=10).
+
+### 0610/61/O/N/24
+
+- `assets/paper6/w24-61/figure-1-1.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=2).
+- `assets/paper6/w24-61/figure-1-2.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=3).
+- `assets/paper6/w24-61/figure-1-3.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=4).
+- `assets/paper6/w24-61/figure-2-1.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=8).
+- `assets/paper6/w24-61/figure-2-2.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=8).
+- `assets/paper6/w24-61/figure-3-1.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=10).
+- `assets/paper6/w24-61/figure-3-2.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=11).
+- `assets/paper6/w24-61/figure-3-3.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=11).
+- `assets/paper6/w24-61/figure-3-4.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=13).
+- `assets/paper6/w24-61/table-3-1.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=14).
+- `assets/paper6/w24-61/grid-3-d-ii.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=15).
+- `assets/paper6/w24-61/table-3-2.webp`. [PDF page](papers/0610_w24_qp_61.pdf#page=16).
+
+### 0610/62/O/N/24
+
+- `assets/paper6/w24-62/figure-1-1.webp`. [PDF page](papers/0610_w24_qp_62.pdf#page=2).
+- `assets/paper6/w24-62/figure-1-2.webp`. [PDF page](papers/0610_w24_qp_62.pdf#page=4).
+- `assets/paper6/w24-62/figure-1-3.webp`. [PDF page](papers/0610_w24_qp_62.pdf#page=6).
+- `assets/paper6/w24-62/figure-2-1.webp`. [PDF page](papers/0610_w24_qp_62.pdf#page=9).
+- `assets/paper6/w24-62/table-2-1.webp`. [PDF page](papers/0610_w24_qp_62.pdf#page=10).
+- `assets/paper6/w24-62/grid-2-b-i.webp`. [PDF page](papers/0610_w24_qp_62.pdf#page=10).
+
+### 0610/63/O/N/24
+
+- `assets/paper6/w24-63/figure-1-1.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=3).
+- `assets/paper6/w24-63/figure-1-2.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=4).
+- `assets/paper6/w24-63/figure-1-3.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=4).
+- `assets/paper6/w24-63/figure-1-4.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=7).
+- `assets/paper6/w24-63/figure-2-1.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=10).
+- `assets/paper6/w24-63/figure-2-2.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=11).
+- `assets/paper6/w24-63/table-2-1.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=12).
+- `assets/paper6/w24-63/graph-grid-2bi.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=12).
+- `assets/paper6/w24-63/table-2-2.webp`. [PDF page](papers/0610_w24_qp_63.pdf#page=13).
+
+### 0610/61/M/J/24
+
+- `assets/paper6/s24-61/figure-1-1.webp`. [PDF page](papers/0610_s24_qp_61.pdf#page=2).
+- `assets/paper6/s24-61/figure-3-1.webp`. [PDF page](papers/0610_s24_qp_61.pdf#page=6).
+- `assets/paper6/s24-61/table-3-1.webp`. [PDF page](papers/0610_s24_qp_61.pdf#page=10).
+- `assets/paper6/s24-61/graph-grid-3dii.webp`. [PDF page](papers/0610_s24_qp_61.pdf#page=11).
+
+### 0610/62/M/J/24
+
+- `assets/paper6/s24-62/table-1-1.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=2).
+- `assets/paper6/s24-62/figure-1-1.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=3).
+- `assets/paper6/s24-62/figure-1-2.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=4).
+- `assets/paper6/s24-62/table-1-2.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=6).
+- `assets/paper6/s24-62/question-1b-grid.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=7).
+- `assets/paper6/s24-62/figure-2-1.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=8).
+- `assets/paper6/s24-62/figure-2-2.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=10).
+- `assets/paper6/s24-62/figure-2-3.webp`. [PDF page](papers/0610_s24_qp_62.pdf#page=11).
+
+### 0610/63/M/J/24
+
+- `assets/paper6/s24-63/figure-1-1.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=2).
+- `assets/paper6/s24-63/figure-1-2.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=3).
+- `assets/paper6/s24-63/figure-2-1.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=7).
+- `assets/paper6/s24-63/figure-2-2.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=8).
+- `assets/paper6/s24-63/figure-2-3.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=9).
+- `assets/paper6/s24-63/figure-2-4.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=10).
+- `assets/paper6/s24-63/table-2-1.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=12).
+- `assets/paper6/s24-63/question-2c-grid.webp`. [PDF page](papers/0610_s24_qp_63.pdf#page=13).
+
+### 0610/62/F/M/24
+
+- `assets/paper6/m24-62/figure-1-1.webp`. [PDF page](papers/0610_m24_qp_62.pdf#page=2).
+- `assets/paper6/m24-62/figure-1-2.webp`. [PDF page](papers/0610_m24_qp_62.pdf#page=3).
+- `assets/paper6/m24-62/table-1-1.webp`. [PDF page](papers/0610_m24_qp_62.pdf#page=5).
+- `assets/paper6/m24-62/table-1-2.webp`. [PDF page](papers/0610_m24_qp_62.pdf#page=6).
+- `assets/paper6/m24-62/graph-grid-1cv.webp`. [PDF page](papers/0610_m24_qp_62.pdf#page=7).
+- `assets/paper6/m24-62/figure-2-1.webp`. [PDF page](papers/0610_m24_qp_62.pdf#page=10).

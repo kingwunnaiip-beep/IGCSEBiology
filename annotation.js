@@ -6,27 +6,127 @@
   function start() {
     if (window.PageAnnotations || !window.PageAnnotationToolbar) return;
     const choiceAreas='#answer-options label.answer,#question-context tr[data-answer-choice],#question-context [data-answer-choice],label.theory-choice,label.practice80-choice';
-    const choiceWritingTools=new Set(['pen','highlighter','line','arrow','rectangle','ellipse','check','eraser','laser']);
-    const NS='http://www.w3.org/2000/svg', contexts=new Map(), validTools=new Set(['cursor','pan','select','text','pen','highlighter','line','arrow','rectangle','ellipse','check','eraser','laser']);
-    let open=false,tool='pen',color='#ef4444',width=3,selected=null,gesture=null,frame=0,serial=0,busy=false,editor=null,laser=[],annotationPointer=null,blockedClick=null,pendingChoice=null;
+    const shapeTools = new Set(['line', 'arrow', 'rectangle', 'ellipse']);
+    const choiceWritingTools = new Set(['pen', 'highlighter', ...shapeTools, 'check', 'eraser', 'laser']);
+    const markTools = new Set(['text', 'pen', 'highlighter', ...shapeTools, 'check']);
+    const validTools = new Set([...markTools, 'cursor', 'pan', 'select', 'eraser', 'laser']);
+    const NS='http://www.w3.org/2000/svg', contexts=new Map();
+    const page = location.pathname.split('/').pop() || 'index.html';
+    const questionCount = document.querySelector('#question-count');
+    const section = questionCount ? 'paper2' : page === 'paper6.html' ? 'paper6' : 'paper4';
+    const storageKey = `igcse0610-${section}-annotations-v1`;
+    const defaults = {tool: 'pen', color: '#ef4444', width: 3};
+    let {tool, color, width} = defaults;
+    let knownStorage;
+    let open=false,selected=null,gesture=null,frame=0,serial=0,busy=false,editor=null,laser=[],annotationPointer=null,blockedClick=null,pendingChoice=null;
     const surface=document.createElementNS(NS,'svg');surface.id='page-annotation-surface';surface.setAttribute('aria-label','Whole-page annotation layer');surface.setAttribute('role','img');surface.setAttribute('data-page-annotation','true');
     const live=document.createElement('span');live.className='pa-sr-only';live.setAttribute('role','status');live.setAttribute('aria-live','polite');
     document.body.append(surface,live);
     const ui=window.PageAnnotationToolbar.create(action);document.body.append(ui.element);
     function contextKey() {
-      const page=location.pathname.split('/').pop()||'index.html';
-      const q=document.querySelector('#question-count');
-      if(q)return 'paper2:'+((q.textContent.match(/Question\s+(\d+)/i)||[])[1]||'1');
+      if(questionCount)return 'paper2:'+((questionCount.textContent.match(/Question\s+(\d+)/i)||[])[1]||'1');
       const title=document.querySelector('#theory-title')?.textContent||'', detail=document.querySelector('#theory-paper-detail')?.textContent||'';
       return page+':'+((detail.match(/0610\/\d{2}\/(?:F\/M|M\/J|O\/N)\/\d{2}/)||[])[0]||'paper')+':'+((title.match(/Question\s+(\d+)/i)||[])[1]||'1');
     }
     let key=contextKey();
-    function state(){if(!contexts.has(key))contexts.set(key,{marks:[],history:['[]'],index:0});return contexts.get(key);}
+    function newContext(marks = []) {
+      return {marks, history: [JSON.stringify(marks)], index: 0};
+    }
+    function state(){if(!contexts.has(key))contexts.set(key,newContext());return contexts.get(key);}
+    function validColor(value) {
+      return typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value);
+    }
+    function validWidth(value) {
+      return Number.isFinite(value) && value >= 1 && value <= 16;
+    }
+    function positiveNumber(value) {
+      return Number.isFinite(value) && value > 0;
+    }
+    function validMark(mark) {
+      if (!mark || typeof mark.id !== 'string' || !/^pa-\d{1,12}$/.test(mark.id) ||
+          !markTools.has(mark.tool) || !validColor(mark.color) || !validWidth(mark.width)) return false;
+      const {anchor, points} = mark;
+      if (!anchor || (anchor.selector !== null && typeof anchor.selector !== 'string') ||
+          !positiveNumber(anchor.baseW) || !positiveNumber(anchor.baseH)) return false;
+      if (!Array.isArray(points) || points.length < (shapeTools.has(mark.tool) ? 2 : 1) ||
+          !points.every(point => point && Number.isFinite(point.x) && Number.isFinite(point.y))) return false;
+      if (mark.tool === 'text') return typeof mark.text === 'string' && positiveNumber(mark.fontSize);
+      if (mark.tool === 'check') return positiveNumber(mark.size);
+      return true;
+    }
+    function storageError() {
+      document.dispatchEvent(new CustomEvent('practice-storage-error', {
+        detail: 'Annotations could not be saved in this browser.'
+      }));
+    }
+    function restoreSaved(raw) {
+      let saved;
+      try { saved = JSON.parse(raw); } catch (_) { storageError(); }
+      finishGesture(true);
+      cancelText();
+      selected = annotationPointer = blockedClick = null;
+      laser = [];
+      contexts.clear();
+      serial = 0;
+      tool = validTools.has(saved?.tool) ? saved.tool : defaults.tool;
+      color = validColor(saved?.color) ? saved.color : defaults.color;
+      width = validWidth(saved?.width) ? saved.width : defaults.width;
+      for (const [context, marks] of Object.entries(saved?.notes ?? {})) {
+        if (!context.startsWith(`${questionCount ? 'paper2' : page}:`) || !Array.isArray(marks)) continue;
+        const ids = new Set();
+        const valid = marks.filter(mark => {
+          if (!validMark(mark) || ids.has(mark.id)) return false;
+          ids.add(mark.id);
+          serial = Math.max(serial, Number(mark.id.slice(3)));
+          return true;
+        });
+        if (valid.length) contexts.set(context, newContext(valid));
+      }
+      sync();
+      schedule();
+    }
+    function refreshSaved() {
+      try {
+        const raw = localStorage.getItem(storageKey);
+        if (raw === knownStorage) return;
+        knownStorage = raw;
+        restoreSaved(raw);
+      } catch (_) { storageError(); }
+    }
+    function save() {
+      try {
+        const raw = localStorage.getItem(storageKey);
+        // Honor an update from another tab even before its storage event arrives.
+        if (raw !== knownStorage) {
+          knownStorage = raw;
+          restoreSaved(raw);
+          return;
+        }
+        const notes = {};
+        for (const [context, {history, index}] of contexts) {
+          if (history[index] !== '[]') notes[context] = JSON.parse(history[index]);
+        }
+        const next = JSON.stringify({tool, color, width, notes});
+        localStorage.setItem(storageKey, next);
+        knownStorage = next;
+      } catch (_) { storageError(); }
+    }
+    function clearSaved() {
+      restoreSaved(null);
+      try {
+        localStorage.removeItem(storageKey);
+        knownStorage = null;
+        return true;
+      } catch (_) {
+        storageError();
+        return false;
+      }
+    }
     function clone(value){return JSON.parse(JSON.stringify(value));}
     function announce(message){live.textContent=message;}
     function sync(){document.body.toggleAttribute('data-pa-choice-writing',open&&(choiceWritingTools.has(tool)||tool==='select'));const s=state();ui.setState({open,tool,color,width,canUndo:s.index>0,canRedo:s.index<s.history.length-1,hasMarks:s.marks.length>0});surface.style.pointerEvents='none';surface.style.cursor=({pan:'grab',select:'default',eraser:'cell',text:'text'})[tool]||'crosshair';}
-    function commit(){const s=state(), value=JSON.stringify(s.marks);if(value!==s.history[s.index]){s.history=s.history.slice(0,s.index+1);s.history.push(value);s.index++;}sync();schedule();}
-    function history(delta){finishGesture(true);cancelText();const s=state(), n=s.index+delta;if(n<0||n>=s.history.length)return;s.index=n;s.marks=JSON.parse(s.history[n]);selected=null;sync();schedule();announce(delta<0?'Annotation undone':'Annotation redone');}
+    function commit(){const s=state(), value=JSON.stringify(s.marks);if(value!==s.history[s.index]){s.history=s.history.slice(0,s.index+1);s.history.push(value);s.index++;save();}sync();schedule();}
+    function history(delta){finishGesture(true);cancelText();const s=state(), n=s.index+delta;if(n<0||n>=s.history.length)return;s.index=n;s.marks=JSON.parse(s.history[n]);selected=null;save();sync();schedule();announce(delta<0?'Annotation undone':'Annotation redone');}
     function node(tag,attrs={},text){const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;}
     function selector(el){if(el===document.body||el===document.documentElement)return null;let bits=[];while(el&&el!==document.body){if(el.id){bits.unshift('#'+CSS.escape(el.id));break;}const tag=el.localName;let n=1,p=el.previousElementSibling;while(p){if(p.localName===tag)n++;p=p.previousElementSibling;}bits.unshift(tag+':nth-of-type('+n+')');el=el.parentElement;}return bits.join(' > ');}
     function underneath(x,y){return document.elementsFromPoint(x,y).find(el=>!el.closest('#page-annotation-surface,#page-annotation-ui,.pa-text-editor,.pa-sr-only'))||document.body;}
@@ -113,7 +213,7 @@
         const current=rendered.get(selected),handle=selectionHandleAt(pos.x,pos.y);
         const m=handle!==null?current.mark:hit(pos.x,pos.y);selected=m?.id||null;
         if(m)gesture={id:e.pointerId,type:handle!==null?'resize':'move',before,start:pos,mark:m,original:clone(m),box:rendered.get(m.id).box,handle};schedule();
-      }else{const anchor=anchorAt(pos.x,pos.y),m={id:'pa-'+(++serial),tool,color,width,anchor,points:[point(pos.x,pos.y,anchor)]};if(['line','arrow','rectangle','ellipse'].includes(tool))m.points.push({...m.points[0]});if(tool==='check')m.size=36;state().marks.push(m);gesture={id:e.pointerId,type:'draw',before,mark:m,start:pos};selected=null;schedule();}
+      }else{const anchor=anchorAt(pos.x,pos.y),m={id:'pa-'+(++serial),tool,color,width,anchor,points:[point(pos.x,pos.y,anchor)]};if(shapeTools.has(tool))m.points.push({...m.points[0]});if(tool==='check')m.size=36;state().marks.push(m);gesture={id:e.pointerId,type:'draw',before,mark:m,start:pos};selected=null;schedule();}
       if(gesture)surface.setPointerCapture(e.pointerId);
     }
     surface.addEventListener('pointerdown',e=>beginGesture(e));
@@ -127,7 +227,7 @@
     }
     surface.addEventListener('pointermove',moveGesture);
     function finishGesture(cancel=false){pendingChoice=null;const g=gesture;if(!g)return;gesture=null;if(surface.hasPointerCapture(g.id))surface.releasePointerCapture(g.id);if(cancel&&g.before)state().marks=JSON.parse(g.before);else if(g.type==='draw'){
-        const m=g.mark;if(['line','arrow','rectangle','ellipse'].includes(m.tool)&&Math.hypot((m.points[1].x-m.points[0].x)*m.anchor.baseW,(m.points[1].y-m.points[0].y)*m.anchor.baseH)<3){m.points[1]={x:m.points[0].x+60/m.anchor.baseW,y:m.points[0].y+(m.tool==='line'||m.tool==='arrow'?0:40/m.anchor.baseH)};}
+        const m=g.mark;if(shapeTools.has(m.tool)&&Math.hypot((m.points[1].x-m.points[0].x)*m.anchor.baseW,(m.points[1].y-m.points[0].y)*m.anchor.baseH)<3){m.points[1]={x:m.points[0].x+60/m.anchor.baseW,y:m.points[0].y+(m.tool==='line'||m.tool==='arrow'?0:40/m.anchor.baseH)};}
       }if(g.before&&!cancel)commit();else{sync();schedule();}}
     function endPointer(e,cancel=false){
       if(annotationPointer?.id===e.pointerId){blockedClick={id:e.pointerId,x:e.clientX,y:e.clientY,time:performance.now()};annotationPointer=null;}
@@ -183,13 +283,35 @@
         // Composite captured viewport ink over the text and scientific images.
         const url=URL.createObjectURL(new Blob([frozenInk],{type:'image/svg+xml'}));const image=new Image();await new Promise((resolve,reject)=>{image.onload=resolve;image.onerror=reject;image.src=url;});const composite=canvas.getContext('2d');composite.save();composite.setTransform(1,0,0,1,0,0);composite.drawImage(image,0,0,canvas.width,canvas.height);composite.restore();URL.revokeObjectURL(url);const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw new Error('PNG export failed');const href=URL.createObjectURL(blob),link=document.createElement('a');link.href=href;link.download='biology-'+key.replace(/[^a-z0-9-]/gi,'-')+'-annotated.png';link.click();setTimeout(()=>URL.revokeObjectURL(href),10000);announce('Annotated page view downloaded');
       }catch(e){announce('Could not export this view: '+(e.message||'try again'));}finally{busy=false;selected=prior;schedule();}}
-    function action(type,value){if(type==='open'){open=true;if(tool==='cursor')tool='pen';}else if(type==='close'||type==='collapse'){finishGesture();cancelText();open=false;}else if(type==='tool'&&validTools.has(value)){finishGesture();cancelText();tool=value;selected=null;}else if(type==='color'&&/^#[0-9a-f]{6}$/i.test(value))color=value;else if(type==='width')width=Math.max(1,Math.min(16,Number(value)||3));else if(type==='undo'){history(-1);return;}else if(type==='redo'){history(1);return;}else if(type==='clear'){finishGesture();cancelText();state().marks=[];selected=null;commit();announce('Annotations cleared');return;}else if(type==='download'){download();return;}sync();schedule();}
+    function action(type, value) {
+      const previousTool = tool, previousColor = color, previousWidth = width;
+      if (type === 'open') { open = true; if (tool === 'cursor') tool = defaults.tool; }
+      else if (type === 'close' || type === 'collapse') { finishGesture(); cancelText(); open = false; }
+      else if (type === 'tool' && validTools.has(value)) { finishGesture(); cancelText(); tool = value; selected = null; }
+      else if (type === 'color' && validColor(value)) color = value;
+      else if (type === 'width') width = Math.max(1, Math.min(16, Number(value) || defaults.width));
+      else if (type === 'undo') { history(-1); return; }
+      else if (type === 'redo') { history(1); return; }
+      else if (type === 'clear') { finishGesture(); cancelText(); state().marks = []; selected = null; commit(); announce('Annotations cleared'); return; }
+      else if (type === 'download') { download(); return; }
+      if (tool !== previousTool || color !== previousColor || width !== previousWidth) save();
+      sync();
+      schedule();
+    }
     document.addEventListener('keydown',e=>{if(!open||e.target.closest('input,textarea,[contenteditable="true"]'))return;const modifier=e.ctrlKey||e.metaKey;if(modifier&&e.key.toLowerCase()==='z'){e.preventDefault();history(e.shiftKey?1:-1);}else if(modifier&&e.key.toLowerCase()==='y'){e.preventDefault();history(1);}else if((e.key==='Delete'||e.key==='Backspace')&&selected){e.preventDefault();state().marks=state().marks.filter(m=>m.id!==selected);selected=null;commit();}else if(e.key==='Escape'){e.preventDefault();if(selected){selected=null;schedule();}else action('collapse');}});
     document.addEventListener('scroll',schedule,true);window.addEventListener('resize',schedule,{passive:true});
     new ResizeObserver(schedule).observe(document.body);
     new MutationObserver(records=>{if(records.every(r=>surface.contains(r.target)||ui.element.contains(r.target)||r.target===live||r.target.closest?.('.pa-text-editor')))return;const next=contextKey();if(next!==key){finishGesture(true);cancelText();key=next;selected=null;laser=[];sync();}schedule();}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden','open']});
-    // Mark data is session-local and kept separate from all quiz answer and mark keys.
-    window.PageAnnotations=Object.freeze({getState:()=>Object.freeze({open,tool,color,width,context:key,count:state().marks.length,canUndo:state().index>0,canRedo:state().index<state().history.length-1,selected,busy,markTypes:state().marks.map(m=>m.tool)})});sync();schedule();
+    window.addEventListener('storage', event => {
+      if (event.key === storageKey || event.key === null) refreshSaved();
+    });
+    window.addEventListener('pageshow', event => {
+      if (event.persisted) refreshSaved();
+    });
+    window.PageAnnotations=Object.freeze({clearSaved,getState:()=>Object.freeze({open,tool,color,width,context:key,count:state().marks.length,canUndo:state().index>0,canRedo:state().index<state().history.length-1,selected,busy,markTypes:state().marks.map(m=>m.tool)})});
+    refreshSaved();
+    sync();
+    schedule();
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();

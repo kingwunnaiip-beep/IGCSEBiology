@@ -1,15 +1,26 @@
 (() => {
  'use strict';
- const papers=window.paper6Papers||[],chapters=window.paper6Chapters||[],byId=id=>document.getElementById(id);
+ const papers = [...(window.paper6Papers || [])].sort(comparePapers);
+ const chapters = window.paper6Chapters || [], byId = id => document.getElementById(id);
+ function comparePapers(left, right) {
+  const order = {'F/M': 0, 'M/J': 1, 'O/N': 2};
+  const key = ({code}) => {
+   const [, variant, start, end, year] = code.split('/');
+   return {year: Number(year), session: order[start + '/' + end], variant: Number(variant)};
+  };
+  const a = key(left), b = key(right);
+  return b.year - a.year || b.session - a.session || a.variant - b.variant;
+ }
  const chooser=byId('theory-paper'),chapter=byId('theory-chapter'),questionRoot=byId('theory-question'),title=byId('theory-title'),nav=byId('theory-question-nav');
  const questionOwners=new Map(),partOwners=new Map();
  for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
- const storageKey='igcse0610-paper6-v1';let saved={},paper=null,index=0,scale=1;
- try {const value=JSON.parse(localStorage.getItem(storageKey)||'{}');if(value&&typeof value==='object'&&!Array.isArray(value))saved=value;}
- catch (_) {byId('theory-save-status').textContent='Answers remain available during this visit; this browser could not read saved answers.';}
+ const status = byId('theory-save-status');
+ const storage = window.createTheoryPracticeStorage(6, status);
+ let saved = storage.load();
+ let paper = null, index = 0, scale = 1;
+ document.addEventListener('practice-storage-error', event => { status.textContent = event.detail; });
  function element(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
- function persist(){try{localStorage.setItem(storageKey,JSON.stringify(saved));}catch(_){byId('theory-save-status').textContent='Answers remain available during this visit; this browser could not save them.';}}
  function object(value){return value&&typeof value==='object'&&!Array.isArray(value);}
  function state(part){
   const owner=partOwners.get(part);
@@ -77,6 +88,7 @@
    const s=state(part);
    const input=element('textarea',undefined,'theory-answer'),inputId='answer-'+part.id.replace(/[^\w-]/g,'-');input.id=inputId;input.value=s.answer;input.placeholder='Write your answer, working and units here.';
    let score;
+   const persist = () => storage.savePart(sourcePaper.id, part.id, s);
    function changed(){s.score=null;if(score)score.value='';persist();updateProgress();}
    if(part.options){const choices=element('div',undefined,'theory-choices');choices.setAttribute('role','group');choices.setAttribute('aria-label',`Statements for ${part.label}`);part.options.forEach((option,i)=>{const label=element('label',undefined,'theory-choice'),checkbox=element('input');checkbox.type='checkbox';checkbox.value=String(i);checkbox.checked=s.choices.includes(i);checkbox.addEventListener('change',()=>{s.choices=[...choices.querySelectorAll('input:checked')].map(c=>Number(c.value));changed();});label.append(checkbox,element('span',option));choices.append(label);});section.append(choices);}
    const label=element('label',part.options?'Your working or notes':'Your answer');label.htmlFor=inputId;section.append(label,input);input.addEventListener('input',()=>{s.answer=input.value;changed();});
@@ -101,7 +113,17 @@
   }
   byId('theory-navigation').hidden=false;updateProgress();
  }
- function go(i){index=i;render();title.focus();}
+ function saveView() {
+  const question = paper.questions[index];
+  storage.saveView({
+   paperId: paper.id,
+   chapterId: chapter.value,
+   questionPaperId: questionOwners.get(question).id,
+   questionNumber: question.number,
+   scale,
+  });
+ }
+ function go(i){index=i;render();saveView();title.focus();}
  function renderChapters(){chapter.replaceChildren();const all=element('option',`All chapters (${paper.questions.length} questions)`);all.value='all';chapter.append(all);for(const c of chapters){const count=paper.questions.filter(q=>(q.chapterIds||[]).includes(c.id)).length,option=element('option',`${c.id}. ${c.title} (${count})`);option.value=String(c.id);option.disabled=count===0;chapter.append(option);}chapter.value='all';}
  function pdfPage(url,page){return Number.isInteger(page)&&page>0?url.replace(/#.*$/,'')+'#page='+page:url;}
  function questionSource(source,part){
@@ -112,14 +134,79 @@
   byId('theory-paper-detail').textContent=(paper===allPapers?`All past papers · ${papers.length} papers · ${paper.totalMarks} marks total\nCurrent paper: `:'')+`${source.code} · ${source.session} · ${source.minutes} minutes · ${source.totalMarks} ${source.printedTotalMarks?'assessable marks':'marks'}`+(source.assessmentNote?'\n'+source.assessmentNote:'');
   const links=byId('theory-links');links.replaceChildren();for(const [name,url,pageKey] of [['Question paper',source.questionPaperUrl,'sourcePage'],['Official mark scheme',source.markSchemeUrl,'markSchemePage']]){const page=Math.min(...q.parts.map(part=>part[pageKey]));const a=element('a',name);a.href=pdfPage(url,page);a.setAttribute('aria-label',`${name} · ${source.code}, question ${q.number}, page ${page} (PDF, new tab)`);a.target='_blank';a.rel='noopener';links.append(a);}
  }
- function selectPaper(id){paper=id==='all'?allPapers:papers.find(p=>p.id===id);if(!paper||!paper.questions.length)return;index=0;renderChapters();render();}
+ function selectPaper(id, view = {}) {
+  paper = (id === 'all' ? allPapers : papers.find(item => item.id === id)) || papers[0];
+  if (!paper?.questions.length) return;
+  chooser.value = paper.id;
+  renderChapters();
+  const savedChapter = [...chapter.options].find(option => option.value === view.chapterId && !option.disabled);
+  if (savedChapter) chapter.value = savedChapter.value;
+  const scope = indexes();
+  index = scope.find(i => {
+   const question = paper.questions[i];
+   return question.number === view.questionNumber && questionOwners.get(question).id === view.questionPaperId;
+  }) ?? scope[0];
+  render();
+ }
 
  for(const p of papers){const parts=p.questions.flatMap(q=>q.parts);if(!p.questions.length||parts.reduce((sum,part)=>sum+part.marks,0)!==p.totalMarks||new Set(parts.map(part=>part.id)).size!==parts.length)throw new Error('Paper mark totals or part identifiers do not match.');}
  if(papers.length){chooser.replaceChildren();const option=element('option','All past papers');option.value='all';chooser.append(option);}
- for(const p of papers){const option=element('option',`${p.code} · ${p.session}`);option.value=p.id;chooser.append(option);}
- chooser.addEventListener('change',()=>selectPaper(chooser.value));chapter.addEventListener('change',()=>{const scope=indexes();if(!scope.includes(index))index=scope[0];render();});
+ let yearGroup;
+ for (const p of papers) {
+  const year = '20' + p.code.split('/').at(-1);
+  if (yearGroup?.label !== year) {
+   yearGroup = element('optgroup');
+   yearGroup.label = year;
+   chooser.append(yearGroup);
+  }
+  const option = element('option', `${p.code} · ${p.session}`);
+  option.value = p.id;
+  yearGroup.append(option);
+ }
+ chooser.addEventListener('change', () => { selectPaper(chooser.value); saveView(); });
+ chapter.addEventListener('change', () => {
+  const scope = indexes();
+  if (!scope.includes(index)) index = scope[0];
+  render();
+  saveView();
+ });
  byId('theory-previous').addEventListener('click',()=>{const scope=indexes();go(scope[Math.max(0,scope.indexOf(index)-1)]);});byId('theory-next').addEventListener('click',()=>{const scope=indexes();go(scope[(scope.indexOf(index)+1)%scope.length]);});
  function textSize(value){scale=Math.max(.75,Math.min(2,Math.round(value*100)/100));document.documentElement.style.setProperty('--theory-scale',scale);byId('theory-size').textContent=Math.round(scale*100)+'%';byId('theory-decrease').disabled=scale<=.75;byId('theory-increase').disabled=scale>=2;}
- byId('theory-decrease').addEventListener('click',()=>textSize(scale-.1));byId('theory-increase').addEventListener('click',()=>textSize(scale+.1));byId('theory-reset-size').addEventListener('click',()=>textSize(1));textSize(1);
- if(papers.length){chooser.value=papers[0].id;selectPaper(chooser.value);}else{chooser.disabled=true;byId('theory-paper-detail').textContent='Choose a paper to begin written-answer practice.';}
+ function restoreView() {
+  const view = object(saved._view) ? saved._view : {};
+  textSize(Number.isFinite(view.scale) ? view.scale : 1);
+  if (papers.length) selectPaper(view.paperId, view);
+  else {
+   chooser.disabled = true;
+   byId('theory-paper-detail').textContent = 'Choose a paper to begin written-answer practice.';
+  }
+ }
+ function changeSize(value) {
+  textSize(value);
+  if (paper) saveView();
+ }
+ byId('theory-decrease').addEventListener('click', () => changeSize(scale - .1));
+ byId('theory-increase').addEventListener('click', () => changeSize(scale + .1));
+ byId('theory-reset-size').addEventListener('click', () => changeSize(1));
+ byId('practice-reset-progress').addEventListener('click', () => {
+  if (!window.confirm('Reset Paper 6 saved progress in this browser? This clears its answers, marks, annotations and study settings.')) return;
+  if (!storage.reset()) {
+   status.textContent = 'Paper 6 saved progress could not be reset in this browser.';
+   return;
+  }
+  const annotationsCleared = window.PageAnnotations?.clearSaved() ?? true;
+  saved = {};
+  restoreView();
+  window.scrollTo(0, 0);
+  status.textContent = annotationsCleared
+   ? 'Paper 6 saved progress reset.'
+   : 'Paper 6 practice progress was reset. Saved annotations could not be cleared.';
+ });
+ window.addEventListener('storage', event => {
+  if (event.key === storage.key && event.newValue === null) {
+   saved = storage.load();
+   restoreView();
+  }
+ });
+ restoreView();
 })();

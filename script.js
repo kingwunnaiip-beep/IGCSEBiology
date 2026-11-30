@@ -36,18 +36,29 @@
 		const increaseTextButton = document.querySelector("#increase-text");
 		const resetTextButton = document.querySelector("#reset-text");
 		const textSizeValue = document.querySelector("#text-size-value");
+		const soundToggle = document.querySelector("#sound-toggle");
+		const resetProgressButton = document.querySelector("#practice-reset-progress");
+		const practiceSaveStatus = document.querySelector("#practice-save-status");
+		const practiceStorageKey = "igcse0610-paper2-v1";
+		const pendingAnswers = new Map();
 		const defaultTextScale = 1;
 		let textScale = defaultTextScale;
 		let currentQuestionIndex = 0;
+		let soundEnabled = true;
+		let navigatorVisible = true;
+
+function updateSoundToggle() {
+    soundToggle.setAttribute("aria-pressed", String(soundEnabled));
+    soundToggle.textContent = soundEnabled ? "Sound: On" : "Sound: Off";
+    soundToggle.setAttribute("aria-label", soundEnabled ? "Sound effects on. Turn sound off." : "Sound effects off. Turn sound on.");
+}
 
 // Call only on an explicit answer check. Navigation and answer changes call clearAnswerCue().
 (() => {
     const cue = document.getElementById("answer-cue");
     const icon = document.getElementById("answer-cue-icon");
     const label = document.getElementById("answer-cue-label");
-    const soundToggle = document.getElementById("sound-toggle");
     const activeNotes = new Set();
-    let soundEnabled = true;
     let context = null;
     let cueTimer = 0;
     let sequence = 0;
@@ -148,25 +159,18 @@
         cueTimer = setTimeout(clearAnswerCue, 800);
     }
 
-    function updateSoundToggle() {
-        if (!soundToggle) return;
-        soundToggle.setAttribute("aria-pressed", String(soundEnabled));
-        soundToggle.textContent = soundEnabled ? "Sound: On" : "Sound: Off";
-        soundToggle.setAttribute("aria-label", soundEnabled ? "Sound effects on. Turn sound off." : "Sound effects off. Turn sound on.");
-    }
-
-    soundToggle?.addEventListener("click", () => {
+    soundToggle.addEventListener("click", () => {
         soundEnabled = !soundEnabled;
         if (!soundEnabled) {
             sequence += 1;
             stopAudio();
         }
         updateSoundToggle();
+        persistPractice();
     });
 
     window.showAnswerCue = showAnswerCue;
     window.clearAnswerCue = clearAnswerCue;
-    updateSoundToggle();
 })();
 
 		const questions = [
@@ -1127,6 +1131,7 @@
   },
   {
     "title": "What is the synthetic plant hormone 2,4-D used for?",
+    "practiceId": "standalone:auxin-2-4-d",
     "paperCode": "",
     "paperQuestion": null,
     "paperSession": "",
@@ -17544,6 +17549,7 @@
 ];
 
 const questionStates = questions.map(() => ({ selected: null, checked: false }));
+const questionIds = questions.map((question) => question.practiceId || `${question.paperCode}:Q${question.paperQuestion}`);
 
         // Chapter IDs follow the supplied 20-chapter book guide.
         // Global quiz IDs stay stable; mixed questions can belong to two chapters.
@@ -21981,7 +21987,9 @@ const explanationDiagramDescriptions = {
 			addExplanationDiagram(currentQuestionIndex + 1);
             window.annotateImagePanels?.(feedback);
 			selectionHint.className = `hint ${isCorrect ? "is-correct" : "is-incorrect"}`;
-			selectionHint.textContent = isCorrect ? "✓ Correct" : "✕ Incorrect";
+			const result = isCorrect ? "✓ Correct" : "✕ Incorrect";
+			const scope = getScopeName();
+			selectionHint.textContent = isCurrentScopeComplete() ? `${scope[0].toUpperCase() + scope.slice(1)} complete · ${result}` : result;
 			syncAnswerResultHighlights();
 		}
 
@@ -22119,27 +22127,119 @@ const explanationDiagramDescriptions = {
 			increaseTextButton.disabled = textScale >= 2;
 		}
 
+		function updateNavigatorVisibility() {
+			const label = navigatorVisible ? "Hide questions" : "Show questions";
+			quizLayout.classList.toggle("navigator-hidden", !navigatorVisible);
+			navigatorToggle.setAttribute("aria-expanded", String(navigatorVisible));
+			navigatorToggle.setAttribute("aria-label", label);
+			navigatorToggle.title = label;
+		}
+
+		function readPractice() {
+			try {
+				const saved = JSON.parse(localStorage.getItem(practiceStorageKey));
+				return saved && typeof saved === "object" && !Array.isArray(saved) ? saved : null;
+			} catch (_) {
+				practiceSaveStatus.textContent = "Saved Paper 2 progress could not be read. You can continue practising.";
+				return null;
+			}
+		}
+
+		function persistPractice(changedIndexes = []) {
+			for (const index of changedIndexes) {
+				pendingAnswers.set(questionIds[index], { ...questionStates[index] });
+			}
+			try {
+				const previous = readPractice()?.answers;
+				const answers = previous && typeof previous === "object" && !Array.isArray(previous)
+					? { ...previous }
+					: {};
+				for (const [id, state] of pendingAnswers) {
+					if (state.selected) answers[id] = state;
+					else delete answers[id];
+				}
+				localStorage.setItem(practiceStorageKey, JSON.stringify({
+					currentQuestion: questionIds[currentQuestionIndex],
+					paper: selectedPaper,
+					chapter: selectedChapter,
+					textScale,
+					soundEnabled,
+					navigatorVisible,
+					answers
+				}));
+				pendingAnswers.clear();
+				practiceSaveStatus.textContent = "Progress and annotations are saved in this browser.";
+			} catch (_) {
+				practiceSaveStatus.textContent = "Paper 2 progress could not be saved. Changes are available during this visit.";
+			}
+		}
+
+		function restorePractice(saved) {
+			selectedPaper = questions.some((question) => getQuestionPaperKey(question) === saved?.paper) ? saved.paper : "all";
+			selectedChapter = quizChapters.some(({ id }) => String(id) === saved?.chapter) ? saved.chapter : "all";
+			textScale = Number.isFinite(saved?.textScale) && saved.textScale >= 0.8 && saved.textScale <= 2 ? saved.textScale : defaultTextScale;
+			soundEnabled = saved?.soundEnabled !== false;
+			navigatorVisible = saved?.navigatorVisible !== false;
+			questionStates.forEach((state, index) => {
+				const answer = saved?.answers?.[questionIds[index]];
+				const letter = answer?.selected;
+				const valid = typeof letter === "string" && /^[A-Z]$/.test(letter) && letter.charCodeAt(0) - 65 < questions[index].options.length;
+				state.selected = valid ? letter : null;
+				state.checked = valid && answer.checked === true;
+			});
+			renderPaperFilter();
+			updateTextSize();
+			updateSoundToggle();
+			updateNavigatorVisibility();
+			applyQuestionFilters(questionIds.indexOf(saved?.currentQuestion));
+		}
+
+		resetProgressButton.addEventListener("click", () => {
+			if (!window.confirm("Reset saved progress for Paper 2 only? This clears Paper 2 answers, settings, and annotations from this browser.")) return;
+			let practiceCleared = false;
+			try {
+				localStorage.removeItem(practiceStorageKey);
+				practiceCleared = true;
+			} catch (_) { /* Report failure alongside the annotation result. */ }
+			if (!practiceCleared) {
+				practiceSaveStatus.textContent = "Paper 2 saved progress could not be reset in this browser.";
+				return;
+			}
+			const annotationsCleared = window.PageAnnotations?.clearSaved?.() === true;
+			pendingAnswers.clear();
+			restorePractice(null);
+			practiceSaveStatus.textContent = annotationsCleared
+				? "Saved progress for Paper 2 was reset."
+				: "Paper 2 practice progress was reset. Saved annotations could not be cleared.";
+		});
+		window.addEventListener("storage", (event) => {
+			if (event.key === practiceStorageKey && event.newValue === null) {
+				pendingAnswers.clear();
+				restorePractice(null);
+			}
+		});
+
 		decreaseTextButton.addEventListener("click", () => {
 			textScale = Math.max(0.8, Math.round((textScale - 0.1) * 10) / 10);
 			updateTextSize();
+			persistPractice();
 		});
 
 		increaseTextButton.addEventListener("click", () => {
 			textScale = Math.min(2, Math.round((textScale + 0.1) * 10) / 10);
 			updateTextSize();
+			persistPractice();
 		});
 
 		resetTextButton.addEventListener("click", () => {
 			textScale = defaultTextScale;
 			updateTextSize();
+			persistPractice();
 		});
 
-        renderPaperFilter();
-        renderChapterFilter();
-		updateTextSize();
-		renderQuestion();
+		restorePractice(readPractice());
 
-        function applyQuestionFilters() {
+        function applyQuestionFilters(preferredQuestionIndex) {
             let indexes = getFilteredQuestionIndexes();
             if (!indexes.length) {
                 selectedChapter = "all";
@@ -22151,7 +22251,7 @@ const explanationDiagramDescriptions = {
                 indexes = getFilteredQuestionIndexes();
             }
             renderChapterFilter();
-            currentQuestionIndex = indexes[0];
+            currentQuestionIndex = indexes.includes(preferredQuestionIndex) ? preferredQuestionIndex : indexes[0];
             questionNavList.parentElement.scrollTop = 0;
             renderQuestion();
         }
@@ -22159,18 +22259,18 @@ const explanationDiagramDescriptions = {
         chapterFilter.addEventListener("change", () => {
             selectedChapter = chapterFilter.value;
             applyQuestionFilters();
+            persistPractice();
         });
         paperFilter.addEventListener("change", () => {
             selectedPaper = paperFilter.value;
             applyQuestionFilters();
+            persistPractice();
         });
 
 		navigatorToggle.addEventListener("click", () => {
-			const isExpanded = navigatorToggle.getAttribute("aria-expanded") === "true";
-			quizLayout.classList.toggle("navigator-hidden", isExpanded);
-			navigatorToggle.setAttribute("aria-expanded", String(!isExpanded));
-			navigatorToggle.setAttribute("aria-label", isExpanded ? "Show questions" : "Hide questions");
-			navigatorToggle.title = isExpanded ? "Show questions" : "Hide questions";
+			navigatorVisible = !navigatorVisible;
+			updateNavigatorVisibility();
+			persistPractice();
 		});
 
 		questionNavList.addEventListener("click", (event) => {
@@ -22178,6 +22278,7 @@ const explanationDiagramDescriptions = {
 			if (!button) return;
 			currentQuestionIndex = Number(button.dataset.questionIndex);
 			renderQuestion();
+			persistPractice();
 			questionTitle.focus();
 		});
 
@@ -22207,6 +22308,7 @@ const explanationDiagramDescriptions = {
 			syncAnswerTableSelection();
 			syncAnswerResultHighlights();
 			renderQuestionNavigator();
+			persistPractice([currentQuestionIndex]);
 		});
 
 		form.addEventListener("submit", (event) => {
@@ -22222,12 +22324,12 @@ const explanationDiagramDescriptions = {
 			showQuestionFeedback(question, state);
 			const isCorrect = selected === question.correct;
 			answerAnnouncement.textContent = `${isCorrect ? "Correct." : "Incorrect."} ${feedback.querySelector(".feedback-answer-line").textContent}`;
-            if (isCurrentScopeComplete()) selectionHint.textContent = `${getScopeName()[0].toUpperCase() + getScopeName().slice(1)} complete · ${isCorrect ? "✓ Correct" : "✕ Incorrect"}`;
 			showAnswerCue(isCorrect);
 			checkButton.disabled = true;
 			nextQuestionButton.hidden = false;
             updateNextQuestionLabel();
 			renderQuestionNavigator();
+			persistPractice([currentQuestionIndex]);
 		});
 
 		feedback.addEventListener("input", (event) => {
@@ -22250,12 +22352,14 @@ const explanationDiagramDescriptions = {
         nextQuestionButton.addEventListener("click", () => {
             const indexes = getFilteredQuestionIndexes();
             const position = indexes.indexOf(currentQuestionIndex);
+            let restartedIndexes = [];
             if (position === indexes.length - 1) {
                 if (isCurrentScopeComplete(indexes)) {
                     indexes.forEach((index) => {
                         questionStates[index].selected = null;
                         questionStates[index].checked = false;
                     });
+                    restartedIndexes = indexes;
                     currentQuestionIndex = indexes[0];
                 } else {
                     currentQuestionIndex = indexes.find((index) => !questionStates[index].checked);
@@ -22264,6 +22368,7 @@ const explanationDiagramDescriptions = {
                 currentQuestionIndex = indexes[position + 1];
             }
             renderQuestion();
+            persistPractice(restartedIndexes);
             questionTitle.focus();
         });
 // Question 25: delegated controls keep working when feedback is recreated.

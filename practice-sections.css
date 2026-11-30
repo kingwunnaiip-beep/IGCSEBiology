@@ -34,7 +34,7 @@ body:has(#page-annotation-ui.is-open) .theory-page {
  right:var(--theory-drawer-right);
  bottom:var(--theory-drawer-bottom);
  z-index:1200;
- width:min(20rem, calc(100% - var(--theory-left) - var(--theory-drawer-right)));
+ width:min(26rem, calc(100% - var(--theory-left) - var(--theory-drawer-right)));
  max-height:calc(100vh - var(--theory-drawer-bottom) - var(--theory-drawer-top));
  max-height:calc(100dvh - var(--theory-drawer-bottom) - var(--theory-drawer-top));
  overflow:auto;
@@ -72,6 +72,18 @@ body:has(#page-annotation-ui.is-open) .theory-page {
 
 .theory-bottom[hidden] { display:none; }
 .theory-panel select { min-width:0; }
+.practice-reset-progress {
+ display:block;
+ width:100%;
+ min-height:44px;
+ margin:14px 0 4px;
+ padding:9px 12px;
+ border:1px solid #d8b7ad;
+ color:#813f36;
+ background:var(--white);
+ white-space:normal;
+}
+.practice-reset-progress:not(:disabled):hover { color:#813f36; background:#fff0ed; }
 .theory-source-note { font-size:.8em; color:var(--muted); }
 .theory-choices { display:grid; gap:10px; margin:12px 0 18px; }
 .theory-choice { display:flex; align-items:flex-start; gap:10px; padding:10px; border:1px solid var(--line); border-radius:7px; }

@@ -1463,7 +1463,7 @@
 .question-navigator::-webkit-scrollbar-thumb,
 .question-navigator > nav::-webkit-scrollbar-thumb { border: 2px solid #edf2e8; border-radius: 8px; background: #809779; }
 @media (max-width: 680px) {
-    .question-navigator { max-height: min(22rem, 45vh); max-height: min(22rem, 45dvh); }
+    .question-navigator { max-height: min(30rem, 60vh); max-height: min(30rem, 60dvh); }
 }
 /* On short screens, one panel scrollbar keeps every control reachable. */
 @media (max-height: 480px) {
@@ -1801,7 +1801,7 @@
 
 /* Keep the chapter dropdown usable alongside the independently scrolling list. */
 @media (min-width: 681px) {
-    .quiz-layout:not(.navigator-hidden) { grid-template-columns: minmax(0, 1fr) 260px; }
+    .quiz-layout:not(.navigator-hidden) { grid-template-columns: minmax(0, 1fr) clamp(275px, 30vw, 352px); }
 }
 .question-navigator { min-width: 0; overflow-y: auto; }
 .question-navigator > .chapter-filter-panel {
@@ -1813,6 +1813,15 @@
     gap: .5em;
     font-size: calc(13px * var(--quiz-scale, 1));
 }
+.question-navigator .practice-controls {
+    display: grid;
+    flex: 0 0 auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+.question-navigator .practice-controls .sound-toggle { margin: 0; }
+.question-navigator .practice-save-status { grid-column: 1 / -1; margin: 0; font-size: .8125rem; color: var(--muted); }
 .question-navigator > nav { min-height: 6rem; }
 
 /* Drawing layer for Paper 2 and Paper 6 image panels. */

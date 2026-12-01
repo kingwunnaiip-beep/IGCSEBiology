@@ -14,6 +14,7 @@
  }
  const chooser=byId('theory-paper'),chapter=byId('theory-chapter'),questionRoot=byId('theory-question'),title=byId('theory-title'),nav=byId('theory-question-nav');
  const questionType = byId('theory-question-type');
+ const finishButton = byId('practice-finish');
  const questionOwners=new Map(),partOwners=new Map();
  for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
@@ -49,6 +50,24 @@
    matchesChapter(question) && question.parts.some(matchesType) ? [i] : []
   );
  }
+ function isReviewable(part) { return !part.withdrawn && matchesType(part); }
+ function showReview(completeOnly = false) {
+  const selectedChapter = chapters.find(item => String(item.id) === chapter.value);
+  const selectedType = types.find(item => item.id === questionType.value);
+  const paperLabel = paper === allPapers ? 'All past papers' : paper.code;
+  const scope = ['Paper 6', paperLabel, selectedChapter?.title || 'All chapters', selectedType?.label || 'All question types'].join(' · ');
+  const parts = indexes().flatMap(questionIndex => {
+   const question = paper.questions[questionIndex];
+   const code = paper === allPapers ? questionOwners.get(question).code + ' · ' : '';
+   return question.parts.filter(isReviewable).map(part => ({
+    label: `${code}Question ${part.label}`,
+    marks: part.marks,
+    score: state(part).score,
+    onSelect: () => go(questionIndex, part.id),
+   }));
+  });
+  window.showTheoryPracticeReview({scope, parts, completeOnly});
+ }
  function renderQuestionTypes(selected = 'all') {
   const counts = new Map(types.map(type => [type.id, 0]));
   const parts = paper.questions.filter(matchesChapter)
@@ -69,6 +88,8 @@
  }
  function updateProgress(){
   const parts=paper.questions.flatMap(q=>q.parts).filter(p=>!p.withdrawn),marked=parts.filter(p=>state(p).score!==null),score=marked.reduce((sum,p)=>sum+state(p).score,0),assessed=marked.reduce((sum,p)=>sum+p.marks,0),scope=indexes();
+  const canFinish = scope.some(i => paper.questions[i].parts.some(isReviewable));
+  finishButton.hidden = !canFinish;
   byId('theory-total').textContent=`${paper===allPapers?'All papers':'Whole paper'}: ${score} marks recorded · ${assessed} of ${paper.totalMarks} available marks assessed · ${marked.length} of ${parts.length} parts marked`;
   const current=paper.questions[index],owner=questionOwners.get(current);
   const progress = byId('theory-progress');
@@ -87,7 +108,7 @@
    const q=paper.questions[i],source=questionOwners.get(q);
    if(paper===allPapers&&source!==previousOwner){buttons.push(element('p',source.code,'theory-nav-paper'));previousOwner=source;}
    const b=element('button',String(q.number));b.type='button';b.setAttribute('aria-label',`${paper===allPapers?source.code+' · ':''}Question ${q.number}`);
-   if(i===index)b.setAttribute('aria-current','step');if(q.parts.filter(p=>!p.withdrawn&&matchesType(p)).every(p=>state(p).score!==null))b.classList.add('is-marked');b.addEventListener('click',()=>go(i));buttons.push(b);
+   if(i===index)b.setAttribute('aria-current','step');if(q.parts.filter(isReviewable).every(p=>state(p).score!==null))b.classList.add('is-marked');b.addEventListener('click',()=>go(i));buttons.push(b);
   }
   nav.replaceChildren(...buttons);
   const position=scope.indexOf(index);byId('theory-previous').disabled=position===0;byId('theory-next').textContent=position===scope.length-1?'Back to first question':'Next question';
@@ -169,7 +190,15 @@
    marking.append(element('h4','Mark scheme'));const points=element('ul');for(const point of part.markScheme)points.append(element('li',point));marking.append(points);
    if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages);
    const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);source.target='_blank';source.rel='noopener';marking.append(source);
-   score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);score.addEventListener('change',()=>{s.score=score.value===''?null:Number(score.value);persist();updateProgress();});marking.append(scoreLabel,score);
+   score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);
+   score.addEventListener('change', () => {
+    const wasUnmarked = s.score === null;
+    s.score = score.value === '' ? null : Number(score.value);
+    persist();
+    updateProgress();
+    if (wasUnmarked && s.score !== null && isReviewable(part)) showReview(true);
+   });
+   marking.append(scoreLabel,score);
    let original;
    function sync() {
     marking.hidden = !s.revealed;
@@ -197,7 +226,23 @@
    scale,
   });
  }
- function go(i){index=i;render();saveView();title.focus();}
+ function go(i, partId) {
+  index = i;
+  render();
+  saveView();
+  if (partId) {
+   if (!byId('theory-side-panel').hidden) byId('theory-panel-toggle').click();
+   const part = [...questionRoot.children].find(section => section.dataset.part === partId);
+   const heading = part?.querySelector('h3');
+   if (heading) {
+    heading.tabIndex = -1;
+    heading.focus({preventScroll: true});
+    heading.scrollIntoView({block: 'center'});
+    return;
+   }
+  }
+  title.focus();
+ }
  function renderChapters(){chapter.replaceChildren();const all=element('option',`All chapters (${paper.questions.length} questions)`);all.value='all';chapter.append(all);for(const c of chapters){const count=paper.questions.filter(q=>(q.chapterIds||[]).includes(c.id)).length,option=element('option',`${c.id}. ${c.title} (${count})`);option.value=String(c.id);option.disabled=count===0;chapter.append(option);}chapter.value='all';}
  function pdfPage(url,page){return Number.isInteger(page)&&page>0?url.replace(/#.*$/,'')+'#page='+page:url;}
  function questionSource(source,part){
@@ -257,6 +302,7 @@
  });
  questionType.addEventListener('change', applyFilters);
  byId('theory-previous').addEventListener('click',()=>{const scope=indexes();go(scope[Math.max(0,scope.indexOf(index)-1)]);});byId('theory-next').addEventListener('click',()=>{const scope=indexes();go(scope[(scope.indexOf(index)+1)%scope.length]);});
+ finishButton.addEventListener('click', () => showReview());
  function textSize(value){scale=Math.max(.75,Math.min(2,Math.round(value*100)/100));document.documentElement.style.setProperty('--theory-scale',scale);byId('theory-size').textContent=Math.round(scale*100)+'%';byId('theory-decrease').disabled=scale<=.75;byId('theory-increase').disabled=scale>=2;}
  function restoreView() {
   const view = object(saved._view) ? saved._view : {};

@@ -92,6 +92,7 @@ body:has(#page-annotation-ui.is-open) .theory-page {
 .theory-part summary { cursor:pointer; color:var(--green-dark); font-weight:700; }
 
 .theory-panel[hidden] { display:none; }
+.theory-panel > .practice-finish { width:100%; }
 .theory-panel-toggle {
  position:fixed;
  right:var(--theory-drawer-right);
@@ -110,5 +111,26 @@ body:has(#page-annotation-ui.is-open) .theory-page {
 .theory-menu-icon span { display:block; height:2px; width:100%; border-radius:1px; background:currentColor; }
 
 .theory-nav-paper { grid-column:1 / -1; margin:8px 0 0; font-size:.85em; font-weight:700; overflow-wrap:anywhere; }
+
+.theory-panel #chapter-filter-panel { font-size:calc(1em * var(--quiz-scale, 1)); }
+.theory-panel .sound-toggle {
+ width:100%;
+ min-height:40px;
+ border:1px solid var(--line);
+ color:var(--green-dark);
+ background:var(--white);
+}
+.theory-panel .sound-toggle:not(:disabled):hover { color:var(--green-dark); background:var(--green-pale); }
+#question-nav-list .question-nav-item {
+ min-height:46px;
+ border:0;
+ background:var(--green);
+ color:white;
+}
+#question-nav-list .question-nav-item:hover,
+#question-nav-list .question-nav-item[aria-current="step"] { background:var(--green-dark); }
+#question-nav-list .question-nav-item.is-correct { border:2px solid #91a944; }
+#question-nav-list .question-nav-item.is-wrong { background:#873a34; }
+#question-nav-list .question-nav-number { height:auto; color:inherit; background:transparent; }
 
 .theory-withdrawal { padding:12px; border-left:4px solid #a18425; background:#fff8dd; }

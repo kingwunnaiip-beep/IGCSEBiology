@@ -1858,6 +1858,342 @@ window.paper6QuestionTypes = {
       "w24-62-2biii": [
         "calculations"
       ]
+    },
+    "0610-on21-62": {
+      "w21-62-1ai": [
+        "tables-graphs"
+      ],
+      "w21-62-1aii": [
+        "interpreting"
+      ],
+      "w21-62-1aiii": [
+        "apparatus"
+      ],
+      "w21-62-1aiv": [
+        "planning"
+      ],
+      "w21-62-1bi": [
+        "apparatus",
+        "errors-improvements"
+      ],
+      "w21-62-1bii": [
+        "apparatus"
+      ],
+      "w21-62-1ci": [
+        "tables-graphs",
+        "drawings-measurements",
+        "calculations"
+      ],
+      "w21-62-1cii": [
+        "apparatus",
+        "errors-improvements"
+      ],
+      "w21-62-2ai": [
+        "drawings-measurements"
+      ],
+      "w21-62-2aii": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "w21-62-2bi": [
+        "calculations"
+      ],
+      "w21-62-2bii": [
+        "tables-graphs"
+      ],
+      "w21-62-2biii": [
+        "tables-graphs"
+      ],
+      "w21-62-2biv": [
+        "apparatus"
+      ],
+      "w21-62-2ci": [
+        "planning",
+        "apparatus"
+      ],
+      "w21-62-2cii": [
+        "planning",
+        "apparatus"
+      ]
+    },
+    "0610-on21-63": {
+      "w21-63-1ai": [
+        "tables-graphs",
+        "drawings-measurements",
+        "calculations"
+      ],
+      "w21-63-1aii": [
+        "interpreting"
+      ],
+      "w21-63-1aiii": [
+        "errors-improvements"
+      ],
+      "w21-63-1aiv": [
+        "errors-improvements"
+      ],
+      "w21-63-1av": [
+        "planning"
+      ],
+      "w21-63-1avi": [
+        "planning"
+      ],
+      "w21-63-1avii": [
+        "planning"
+      ],
+      "w21-63-1b": [
+        "apparatus",
+        "calculations"
+      ],
+      "w21-63-1ci": [
+        "apparatus",
+        "tables-graphs",
+        "interpreting"
+      ],
+      "w21-63-1cii": [
+        "apparatus"
+      ],
+      "w21-63-1d": [
+        "planning"
+      ],
+      "w21-63-2a": [
+        "drawings-measurements"
+      ],
+      "w21-63-2bi": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "w21-63-2bii": [
+        "interpreting"
+      ],
+      "w21-63-2ci": [
+        "tables-graphs"
+      ],
+      "w21-63-2cii": [
+        "tables-graphs"
+      ]
+    },
+    "0610-mj21-61": {
+      "s21-61-1ai": [
+        "tables-graphs",
+        "calculations"
+      ],
+      "s21-61-1aii": [
+        "tables-graphs",
+        "drawings-measurements"
+      ],
+      "s21-61-1aiii": [
+        "planning"
+      ],
+      "s21-61-1aiv": [
+        "planning"
+      ],
+      "s21-61-1av": [
+        "errors-improvements"
+      ],
+      "s21-61-1avi": [
+        "planning"
+      ],
+      "s21-61-1b": [
+        "planning",
+        "apparatus"
+      ],
+      "s21-61-1ci": [
+        "apparatus"
+      ],
+      "s21-61-1cii": [
+        "drawings-measurements"
+      ],
+      "s21-61-1ciii": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "s21-61-2ai": [
+        "tables-graphs"
+      ],
+      "s21-61-2aii": [
+        "interpreting"
+      ],
+      "s21-61-2aiii": [
+        "calculations"
+      ],
+      "s21-61-2aiv": [
+        "planning"
+      ],
+      "s21-61-2b": [
+        "interpreting",
+        "errors-improvements"
+      ],
+      "s21-61-2c": [
+        "interpreting"
+      ]
+    },
+    "0610-mj21-62": {
+      "s21-62-1ai": [
+        "calculations",
+        "tables-graphs"
+      ],
+      "s21-62-1aii": [
+        "tables-graphs",
+        "calculations"
+      ],
+      "s21-62-1aiii": [
+        "interpreting"
+      ],
+      "s21-62-1aiv": [
+        "planning"
+      ],
+      "s21-62-1bi": [
+        "calculations"
+      ],
+      "s21-62-1bii": [
+        "errors-improvements"
+      ],
+      "s21-62-1biii": [
+        "planning"
+      ],
+      "s21-62-1c": [
+        "planning",
+        "apparatus"
+      ],
+      "s21-62-1d": [
+        "apparatus"
+      ],
+      "s21-62-2ai": [
+        "drawings-measurements"
+      ],
+      "s21-62-2aii": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "s21-62-2bi": [
+        "calculations"
+      ],
+      "s21-62-2bii": [
+        "planning",
+        "errors-improvements"
+      ],
+      "s21-62-2biii": [
+        "tables-graphs"
+      ],
+      "s21-62-2c": [
+        "drawings-measurements",
+        "interpreting"
+      ],
+      "s21-62-2d": [
+        "apparatus"
+      ]
+    },
+    "0610-mj21-63": {
+      "s21-63-1ai": [
+        "calculations"
+      ],
+      "s21-63-1aii": [
+        "tables-graphs",
+        "calculations"
+      ],
+      "s21-63-1aiii": [
+        "interpreting"
+      ],
+      "s21-63-1aiv": [
+        "errors-improvements"
+      ],
+      "s21-63-1av": [
+        "interpreting"
+      ],
+      "s21-63-1avi": [
+        "errors-improvements"
+      ],
+      "s21-63-1avii": [
+        "planning"
+      ],
+      "s21-63-1b": [
+        "errors-improvements"
+      ],
+      "s21-63-1c": [
+        "apparatus"
+      ],
+      "s21-63-2ai": [
+        "drawings-measurements"
+      ],
+      "s21-63-2aii": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "s21-63-2bi": [
+        "tables-graphs"
+      ],
+      "s21-63-2bii": [
+        "interpreting"
+      ],
+      "s21-63-2biii": [
+        "calculations"
+      ],
+      "s21-63-2biv": [
+        "planning"
+      ],
+      "s21-63-2c": [
+        "planning",
+        "apparatus",
+        "errors-improvements"
+      ]
+    },
+    "0610-fm21-62": {
+      "m21-62-1ai": [
+        "drawings-measurements",
+        "tables-graphs"
+      ],
+      "m21-62-1aii": [
+        "calculations"
+      ],
+      "m21-62-1aiii": [
+        "errors-improvements"
+      ],
+      "m21-62-1aiv": [
+        "interpreting"
+      ],
+      "m21-62-1av": [
+        "planning"
+      ],
+      "m21-62-1avi": [
+        "errors-improvements"
+      ],
+      "m21-62-1b": [
+        "errors-improvements"
+      ],
+      "m21-62-1c": [
+        "apparatus"
+      ],
+      "m21-62-1di": [
+        "planning"
+      ],
+      "m21-62-1dii": [
+        "calculations"
+      ],
+      "m21-62-1diii": [
+        "tables-graphs"
+      ],
+      "m21-62-1div": [
+        "tables-graphs"
+      ],
+      "m21-62-1dv": [
+        "interpreting"
+      ],
+      "m21-62-1e": [
+        "apparatus"
+      ],
+      "m21-62-2ai": [
+        "drawings-measurements"
+      ],
+      "m21-62-2aii": [
+        "apparatus"
+      ],
+      "m21-62-2b": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "m21-62-2c": [
+        "planning"
+      ]
     }
   }
 };

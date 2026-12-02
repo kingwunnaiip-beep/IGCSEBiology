@@ -15,7 +15,7 @@
  --theory-drawer-right: var(--theory-right);
  --theory-toggle-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
  --theory-button-size: 44px;
- --theory-drawer-bottom: calc(var(--theory-toggle-bottom) + var(--theory-button-size) + 10px);
+ --theory-drawer-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
  --theory-drawer-top: max(10px, env(safe-area-inset-top, 0px));
  width:100%;
  padding-left:var(--theory-left);
@@ -40,11 +40,12 @@ body:has(#page-annotation-ui.is-open) .theory-page {
  overflow:auto;
  overflow-wrap:anywhere;
  overscroll-behavior:contain;
- padding:16px;
+ padding:0 16px 16px;
  border:1px solid var(--line);
  border-radius:10px;
  background:var(--white);
  box-shadow:0 10px 30px rgba(20, 35, 27, .2);
+ transform-origin:center;
 }
 .theory-panel select,.theory-answer,.theory-score { width:100%; max-width:100%; padding:12px; border:1px solid #b6c9b8; border-radius:7px; color:var(--ink); background:var(--white); font:inherit; }
 .theory-panel label { display:block; margin:0 0 7px; font-weight:700; }
@@ -93,6 +94,34 @@ body:has(#page-annotation-ui.is-open) .theory-page {
 
 .theory-panel[hidden] { display:none; }
 .theory-panel > .practice-finish { width:100%; }
+.theory-panel-header {
+ position:sticky;
+ top:0;
+ z-index:1;
+ margin:0 -16px 12px;
+ padding:10px 16px;
+ border-bottom:1px solid var(--line);
+ background:var(--white);
+}
+.theory-panel-close {
+ display:grid;
+ place-items:center;
+ width:44px;
+ height:44px;
+ margin:0;
+ padding:0;
+ border:1px solid var(--line);
+ color:var(--green-dark);
+ background:var(--white);
+ font-size:1.75rem;
+ line-height:1;
+ touch-action:manipulation;
+}
+.theory-panel-close:not(:disabled):hover {
+ color:var(--green-dark);
+ background:var(--green-pale);
+ transform:none;
+}
 .theory-panel-toggle {
  position:fixed;
  right:var(--theory-drawer-right);
@@ -105,7 +134,12 @@ body:has(#page-annotation-ui.is-open) .theory-page {
  margin:0;
  padding:0;
  box-shadow:0 4px 14px rgba(20, 35, 27, .2);
+ cursor:grab;
+ touch-action:none;
+ user-select:none;
 }
+.theory-panel-toggle[hidden] { display:none; }
+.theory-panel-toggle.is-dragging { cursor:grabbing; }
 .theory-panel-toggle:not(:disabled):hover { transform:none; }
 .theory-menu-icon { display:flex; flex-direction:column; gap:4px; width:22px; }
 .theory-menu-icon span { display:block; height:2px; width:100%; border-radius:1px; background:currentColor; }

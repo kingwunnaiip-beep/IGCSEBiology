@@ -6,8 +6,9 @@
 	<meta name="theme-color" content="#f4f6ef">
 	<title>IGCSE Biology 0610 Paper 2 Practice</title>
 	<link rel="stylesheet" href="styles.css?v=quiz-1004">
-<link rel="stylesheet" href="practice-sections.css?v=shared-drawer-20261201">
+<link rel="stylesheet" href="practice-sections.css?v=floating-drawer-20261202">
 <link rel="stylesheet" href="practice-review.css?v=shared-drawer-20261201">
+<link rel="stylesheet" href="question-search.css?v=20261202">
 <link rel="stylesheet" href="annotation.css?v=904-writing-links-20261127"><link rel="stylesheet" href="annotation-page.css?v=904-writing-links-20261127"></head>
 <body>
 	<div class="page theory-page">
@@ -58,8 +59,19 @@
 <button id="explanation-next-question-button" type="button" style="margin-top:16px" hidden>Next question</button>
 				</form>
 			</section>
+			<section class="quiz question-search-empty" id="question-search-empty" aria-labelledby="question-search-empty-title" hidden>
+				<h2 id="question-search-empty-title">No matching questions</h2>
+				<p>Use the side panel to change your search or filters.</p>
+			</section>
 			<aside class="theory-panel" id="question-navigator" aria-label="Question navigator" tabindex="-1" hidden>
 				<section id="chapter-filter-panel" aria-label="Practice filters">
+					<div class="question-search">
+						<label for="question-search">Search questions</label>
+						<div class="question-search-controls">
+							<input type="search" id="question-search" maxlength="120" placeholder="Keyword, number or paper code" autocomplete="off" enterkeyhint="search" aria-describedby="chapter-filter-summary">
+							<button id="clear-question-search" type="button" hidden>Clear</button>
+						</div>
+					</div>
 					<label for="paper-filter">Past paper</label>
 					<select id="paper-filter" aria-describedby="chapter-filter-summary chapter-filter-note">
 						<option value="all">All past papers (1104)</option>
@@ -95,8 +107,9 @@
 	</div>
 
 	<script src="annotation-ui.js?v=904-writing-links-20261127"></script><script src="annotation.js?v=local-practice-20261128"></script>
-	<script src="practice-review.js?v=shared-drawer-20261201"></script>
-	<script src="theory-panel.js?v=shared-drawer-20261201"></script>
-	<script src="script.js?v=quiz-1104"></script>
+	<script src="practice-review.js?v=floating-drawer-20261202"></script>
+	<script src="theory-panel.js?v=floating-drawer-20261202"></script>
+	<script src="question-search.js?v=20261202"></script>
+	<script src="script.js?v=floating-drawer-20261202"></script>
 <script src="practice-navigation.js"></script></body>
 </html>

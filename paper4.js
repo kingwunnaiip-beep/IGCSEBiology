@@ -14,6 +14,25 @@
  const storage = window.createTheoryPracticeStorage(4, status);
  let saved = storage.load();
  let paper = null, index = 0, scale = 1;
+ const searchStatus = byId('theory-search-status');
+ const searchEmpty = byId('question-search-empty');
+ const search = window.createQuestionSearch({
+  items: () => allPapers.questions.map(question => {
+   const source = questionOwners.get(question);
+   const topics = (question.chapterIds || []).map(id => chapters.find(chapter => chapter.id === id)?.title);
+   return {
+    id: questionKey(question),
+    number: question.number,
+    paperCode: source.code,
+    paperQuestion: question.number,
+    text: [question.title, question.context, source.session, ...topics, ...question.parts.map(part => part.prompt)].join(' '),
+   };
+  }),
+  onChange: applyFilters,
+  onOpenResult() {
+   if (paper?.questions[index]) title.focus();
+  },
+ });
  document.addEventListener('practice-storage-error', event => { status.textContent = event.detail; });
  function element(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
  function object(value){return value&&typeof value==='object'&&!Array.isArray(value);}
@@ -28,12 +47,18 @@
   s.choices=Array.isArray(s.choices)?s.choices.filter(v=>Number.isInteger(v)&&v>=0&&v<(part.options||[]).length):[];
   return s;
  }
- function indexes(){return paper.questions.reduce((list,q,i)=>{if(chapter.value==='all'||(q.chapterIds||[]).includes(Number(chapter.value)))list.push(i);return list;},[]);}
+ function questionKey(question) { return `${questionOwners.get(question).id}:${question.number}`; }
+ function indexes() {
+  return paper.questions.flatMap((question, i) =>
+   (chapter.value === 'all' || question.chapterIds?.includes(Number(chapter.value))) && search.matches(questionKey(question)) ? [i] : []
+  );
+ }
  function isReviewable(part) { return !part.withdrawn; }
  function showReview(completeOnly = false) {
   const selectedChapter = chapters.find(item => String(item.id) === chapter.value);
   const paperLabel = paper === allPapers ? 'All past papers' : paper.code;
-  const scope = ['Paper 4', paperLabel, selectedChapter?.title || 'All chapters'].join(' · ');
+  const scope = ['Paper 4', paperLabel, selectedChapter?.title || 'All chapters'];
+  if (search.active) scope.push(`Search “${search.value.trim()}”`);
   const parts = indexes().flatMap(questionIndex => {
    const question = paper.questions[questionIndex];
    const code = paper === allPapers ? questionOwners.get(question).code + ' · ' : '';
@@ -44,7 +69,7 @@
     onSelect: () => go(questionIndex, part.id),
    }));
   });
-  window.showTheoryPracticeReview({scope, parts, completeOnly});
+  window.showTheoryPracticeReview({scope: scope.join(' · '), parts, completeOnly});
  }
  function updateProgress(){
   const parts=paper.questions.flatMap(q=>q.parts).filter(p=>!p.withdrawn),marked=parts.filter(p=>state(p).score!==null),score=marked.reduce((sum,p)=>sum+state(p).score,0),assessed=marked.reduce((sum,p)=>sum+p.marks,0),scope=indexes();
@@ -52,7 +77,13 @@
   finishButton.hidden = !canFinish;
   byId('theory-total').textContent=`${paper===allPapers?'All papers':'Whole paper'}: ${score} marks recorded · ${assessed} of ${paper.totalMarks} available marks assessed · ${marked.length} of ${parts.length} parts marked`;
   const current=paper.questions[index],owner=questionOwners.get(current);
-  byId('theory-progress').textContent=`${paper===allPapers?owner.code+' · ':''}Question ${current.number} · ${scope.indexOf(index)+1} of ${scope.length} ${chapter.value==='all'?'questions':'in this chapter'} · ${paper.totalMarks} marks ${paper===allPapers?'across all papers':'in the whole paper'}`;
+  const scopeLabel = search.active ? 'matching questions' : chapter.value === 'all' ? 'questions' : 'in this chapter';
+  byId('theory-progress').textContent = current
+   ? `${paper===allPapers?owner.code+' · ':''}Question ${current.number} · ${scope.indexOf(index)+1} of ${scope.length} ${scopeLabel} · ${paper.totalMarks} marks ${paper===allPapers?'across all papers':'in the whole paper'}`
+   : '';
+  const resultCount = search.active ? `${scope.length} matching ${scope.length === 1 ? 'question' : 'questions'}` : '';
+  searchStatus.hidden = !search.active;
+  if (searchStatus.textContent !== resultCount) searchStatus.textContent = resultCount;
   const buttons=[];let previousOwner=null;
   for(const i of scope){
    const q=paper.questions[i],source=questionOwners.get(q);
@@ -89,7 +120,20 @@
  }
  function appendImages(parent,images){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),sourceFigure(image));parent.append(details);}else parent.append(sourceFigure(image));}}
  function render(){
-  const q=paper.questions[index],sourcePaper=questionOwners.get(q);renderPaperDetails(sourcePaper,q);title.textContent=`Question ${q.number}${q.title?' — '+q.title:''}`;questionRoot.replaceChildren();
+  const q = paper.questions[index];
+  questionRoot.replaceChildren();
+  byId('theory-navigation').hidden = !q;
+  searchEmpty.hidden = Boolean(q) || !search.active;
+  if (!q) {
+   renderPaperDetails(paper === allPapers ? null : paper);
+   title.textContent = 'No matching questions';
+   if (!search.active) questionRoot.append(element('p', 'Choose another chapter or select All past papers.'));
+   updateProgress();
+   return;
+  }
+  const sourcePaper = questionOwners.get(q);
+  renderPaperDetails(sourcePaper, q);
+  title.textContent = `Question ${q.number}${q.title ? ' — ' + q.title : ''}`;
   if(q.context)questionRoot.append(element('p',q.context));appendImages(questionRoot,q.images);
   for(const part of q.parts){
    const section=element('section',undefined,'theory-part'),heading=element('h3',part.withdrawn?`${part.label} [withdrawn · printed ${part.printedMarks} marks]`:`${part.label} [${part.marks} ${part.marks===1?'mark':'marks'}]`);
@@ -139,15 +183,16 @@
    sync();
    section.append(toggle,marking,questionSource(sourcePaper,part));questionRoot.append(section);
   }
-  byId('theory-navigation').hidden=false;updateProgress();
+  updateProgress();
  }
  function saveView() {
   const question = paper.questions[index];
   storage.saveView({
    paperId: paper.id,
    chapterId: chapter.value,
-   questionPaperId: questionOwners.get(question).id,
-   questionNumber: question.number,
+   questionPaperId: questionOwners.get(question)?.id,
+   questionNumber: question?.number,
+   searchQuery: search.value,
    scale,
   });
  }
@@ -156,7 +201,6 @@
   render();
   saveView();
   if (partId) {
-   if (!byId('theory-side-panel').hidden) byId('theory-panel-toggle').click();
    const part = [...questionRoot.children].find(section => section.dataset.part === partId);
    const heading = part?.querySelector('h3');
    if (heading) {
@@ -175,8 +219,14 @@
   link.href=pdfPage(source.questionPaperUrl,part.sourcePage);link.target='_blank';link.rel='noopener';note.append(link);return note;
  }
  function renderPaperDetails(source,q){
-  byId('theory-paper-detail').textContent=(paper===allPapers?`All past papers · ${papers.length} papers · ${paper.totalMarks} marks total\nCurrent paper: `:'')+`${source.code} · ${source.session} · ${source.minutes} minutes · ${source.totalMarks} ${source.printedTotalMarks?'assessable marks':'marks'}`+(source.assessmentNote?'\n'+source.assessmentNote:'');
-  const links=byId('theory-links');links.replaceChildren();for(const [name,url,pageKey] of [['Question paper',source.questionPaperUrl,'sourcePage'],['Official mark scheme',source.markSchemeUrl,'markSchemePage']]){const page=Math.min(...q.parts.map(part=>part[pageKey]));const a=element('a',name);a.href=pdfPage(url,page);a.setAttribute('aria-label',`${name} · ${source.code}, question ${q.number}, page ${page} (PDF, new tab)`);a.target='_blank';a.rel='noopener';links.append(a);}
+  const allSummary = paper === allPapers ? `All past papers · ${papers.length} papers · ${paper.totalMarks} marks total` : '';
+  const sourceSummary = source ? `${source.code} · ${source.session} · ${source.minutes} minutes · ${source.totalMarks} ${source.printedTotalMarks ? 'assessable marks' : 'marks'}` : '';
+  byId('theory-paper-detail').textContent = [
+   allSummary, allSummary && source ? 'Current paper: ' + sourceSummary : sourceSummary, source?.assessmentNote,
+  ].filter(Boolean).join('\n');
+  const links=byId('theory-links');links.replaceChildren();
+  if (!q) return;
+  for(const [name,url,pageKey] of [['Question paper',source.questionPaperUrl,'sourcePage'],['Official mark scheme',source.markSchemeUrl,'markSchemePage']]){const page=Math.min(...q.parts.map(part=>part[pageKey]));const a=element('a',name);a.href=pdfPage(url,page);a.setAttribute('aria-label',`${name} · ${source.code}, question ${q.number}, page ${page} (PDF, new tab)`);a.target='_blank';a.rel='noopener';links.append(a);}
  }
  function selectPaper(id, view = {}) {
   paper = (id === 'all' ? allPapers : papers.find(item => item.id === id)) || papers[0];
@@ -198,18 +248,21 @@
  let yearGroup;
  for(const p of papers){const year=String(paperDate(p).year);if(!yearGroup||yearGroup.label!==year){yearGroup=element('optgroup');yearGroup.label=year;chooser.append(yearGroup);}const option=element('option',`${p.code} · ${p.session}`);option.value=p.id;yearGroup.append(option);}
  chooser.addEventListener('change', () => { selectPaper(chooser.value); saveView(); });
- chapter.addEventListener('change', () => {
+ function applyFilters() {
+  if (!paper) return;
   const scope = indexes();
   if (!scope.includes(index)) index = scope[0];
   render();
   saveView();
- });
+ }
+ chapter.addEventListener('change', applyFilters);
  byId('theory-previous').addEventListener('click',()=>{const scope=indexes();go(scope[Math.max(0,scope.indexOf(index)-1)]);});byId('theory-next').addEventListener('click',()=>{const scope=indexes();go(scope[(scope.indexOf(index)+1)%scope.length]);});
  finishButton.addEventListener('click', () => showReview());
  function textSize(value){scale=Math.max(.75,Math.min(2,Math.round(value*100)/100));document.documentElement.style.setProperty('--theory-scale',scale);byId('theory-size').textContent=Math.round(scale*100)+'%';byId('theory-decrease').disabled=scale<=.75;byId('theory-increase').disabled=scale>=2;}
  function restoreView() {
   const view = object(saved._view) ? saved._view : {};
   textSize(Number.isFinite(view.scale) ? view.scale : 1);
+  search.restore(view.searchQuery);
   if (papers.length) selectPaper(view.paperId, view);
   else {
    chooser.disabled = true;

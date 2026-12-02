@@ -65,7 +65,8 @@
       const target = trigger?.isConnected && trigger !== document.body &&
         !trigger.matches(':disabled') && trigger.getClientRects().length
         ? trigger
-        : (document.querySelector('.theory-panel-toggle') || document.getElementById('practice-finish'));
+        : (document.querySelector('.theory-panel:not([hidden]) .theory-panel-close, .theory-panel-toggle:not([hidden])') ||
+          document.getElementById('practice-finish'));
       target?.focus({ preventScroll: true });
     });
     document.body.append(node);

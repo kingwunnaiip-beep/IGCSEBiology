@@ -22,6 +22,25 @@
  const storage = window.createTheoryPracticeStorage(6, status);
  let saved = storage.load();
  let paper = null, index = 0, scale = 1;
+ const searchStatus = byId('theory-search-status');
+ const searchEmpty = byId('question-search-empty');
+ const search = window.createQuestionSearch({
+  items: () => allPapers.questions.map(question => {
+   const source = questionOwners.get(question);
+   const topics = (question.chapterIds || []).map(id => chapters.find(chapter => chapter.id === id)?.title);
+   return {
+    id: questionKey(question),
+    number: question.number,
+    paperCode: source.code,
+    paperQuestion: question.number,
+    text: [question.title, question.context, source.session, ...topics, ...question.parts.map(part => part.prompt)].join(' '),
+   };
+  }),
+  onChange: applyFilters,
+  onOpenResult() {
+   if (paper?.questions[index]) title.focus();
+  },
+ });
  document.addEventListener('practice-storage-error', event => { status.textContent = event.detail; });
  function element(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
  function object(value){return value&&typeof value==='object'&&!Array.isArray(value);}
@@ -45,9 +64,10 @@
  function matchesType(part) {
   return questionType.value === 'all' || partTypes(part).includes(questionType.value);
  }
+ function questionKey(question) { return `${questionOwners.get(question).id}:${question.number}`; }
  function indexes() {
   return paper.questions.flatMap((question, i) =>
-   matchesChapter(question) && question.parts.some(matchesType) ? [i] : []
+   matchesChapter(question) && question.parts.some(matchesType) && search.matches(questionKey(question)) ? [i] : []
   );
  }
  function isReviewable(part) { return !part.withdrawn && matchesType(part); }
@@ -55,7 +75,8 @@
   const selectedChapter = chapters.find(item => String(item.id) === chapter.value);
   const selectedType = types.find(item => item.id === questionType.value);
   const paperLabel = paper === allPapers ? 'All past papers' : paper.code;
-  const scope = ['Paper 6', paperLabel, selectedChapter?.title || 'All chapters', selectedType?.label || 'All question types'].join(' · ');
+  const scope = ['Paper 6', paperLabel, selectedChapter?.title || 'All chapters', selectedType?.label || 'All question types'];
+  if (search.active) scope.push(`Search “${search.value.trim()}”`);
   const parts = indexes().flatMap(questionIndex => {
    const question = paper.questions[questionIndex];
    const code = paper === allPapers ? questionOwners.get(question).code + ' · ' : '';
@@ -66,7 +87,7 @@
     onSelect: () => go(questionIndex, part.id),
    }));
   });
-  window.showTheoryPracticeReview({scope, parts, completeOnly});
+  window.showTheoryPracticeReview({scope: scope.join(' · '), parts, completeOnly});
  }
  function renderQuestionTypes(selected = 'all') {
   const counts = new Map(types.map(type => [type.id, 0]));
@@ -94,15 +115,18 @@
   const current=paper.questions[index],owner=questionOwners.get(current);
   const progress = byId('theory-progress');
   if (current) {
-   const scopeLabel = questionType.value === 'all'
-    ? (chapter.value === 'all' ? 'questions' : 'in this chapter')
-    : 'matching questions';
+   const scopeLabel = search.active || questionType.value !== 'all'
+    ? 'matching questions'
+    : chapter.value === 'all' ? 'questions' : 'in this chapter';
    const matches = current.parts.filter(matchesType).length;
    const partCount = questionType.value === 'all' ? '' : ` · ${matches} matching ${matches === 1 ? 'part' : 'parts'}`;
    progress.textContent = `${paper === allPapers ? owner.code + ' · ' : ''}Question ${current.number} · ${scope.indexOf(index) + 1} of ${scope.length} ${scopeLabel}${partCount} · ${paper.totalMarks} marks ${paper === allPapers ? 'across all papers' : 'in the whole paper'}`;
   } else {
    progress.textContent = '';
   }
+  const resultCount = search.active ? `${scope.length} matching ${scope.length === 1 ? 'question' : 'questions'}` : '';
+  searchStatus.hidden = !search.active;
+  if (searchStatus.textContent !== resultCount) searchStatus.textContent = resultCount;
   const buttons=[];let previousOwner=null;
   for(const i of scope){
    const q=paper.questions[i],source=questionOwners.get(q);
@@ -142,10 +166,11 @@
   const q = paper.questions[index];
   questionRoot.replaceChildren();
   byId('theory-navigation').hidden = !q;
+  searchEmpty.hidden = Boolean(q) || !search.active;
   if (!q) {
    renderPaperDetails(paper === allPapers ? null : paper);
    title.textContent = 'No matching questions';
-   questionRoot.append(element('p', 'Choose another question type or chapter, or select All past papers.'));
+   if (!search.active) questionRoot.append(element('p', 'Choose another question type or chapter, or select All past papers.'));
    updateProgress();
    return;
   }
@@ -223,6 +248,7 @@
    typeId: questionType.value,
    questionPaperId: questionOwners.get(question)?.id,
    questionNumber: question?.number,
+   searchQuery: search.value,
    scale,
   });
  }
@@ -231,7 +257,6 @@
   render();
   saveView();
   if (partId) {
-   if (!byId('theory-side-panel').hidden) byId('theory-panel-toggle').click();
    const part = [...questionRoot.children].find(section => section.dataset.part === partId);
    const heading = part?.querySelector('h3');
    if (heading) {
@@ -291,6 +316,7 @@
  }
  chooser.addEventListener('change', () => { selectPaper(chooser.value, {typeId: questionType.value}); saveView(); });
  function applyFilters() {
+  if (!paper) return;
   const scope = indexes();
   if (!scope.includes(index)) index = scope[0];
   render();
@@ -307,6 +333,7 @@
  function restoreView() {
   const view = object(saved._view) ? saved._view : {};
   textSize(Number.isFinite(view.scale) ? view.scale : 1);
+  search.restore(view.searchQuery);
   if (papers.length) selectPaper(view.paperId, view);
   else {
    chooser.disabled = true;

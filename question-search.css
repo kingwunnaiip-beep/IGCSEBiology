@@ -1,0 +1,69 @@
+.question-search {
+    margin-bottom: 14px;
+}
+
+.question-search-controls {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.question-search-controls input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #b6c9b8;
+    border-radius: 7px;
+    color: var(--ink);
+    background: var(--white);
+    font: inherit;
+    font-size: max(16px, 1em);
+}
+
+.question-search-controls input:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 2px;
+}
+
+.question-search-controls input::-webkit-search-cancel-button {
+    appearance: none;
+}
+
+.question-search-controls button {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    color: var(--green-dark);
+    background: var(--white);
+}
+
+.question-search-controls button:not(:disabled):hover {
+    color: var(--green-dark);
+    background: var(--green-pale);
+    transform: none;
+}
+
+.question-search-controls button[hidden],
+.question-search-empty[hidden] {
+    display: none;
+}
+
+.question-search-status {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: .875em;
+}
+
+.question-search-empty {
+    padding: clamp(16px, 3vw, 32px);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--white);
+}
+
+.question-search-empty p {
+    color: var(--muted);
+    margin-block: 10px 16px;
+}

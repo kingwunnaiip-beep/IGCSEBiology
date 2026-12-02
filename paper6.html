@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6ef"><title>IGCSE Biology 0610 Paper 6 Practice</title><link rel="stylesheet" href="styles.css?v=local-practice-20261128"><link rel="stylesheet" href="practice-sections.css?v=shared-drawer-20261201"><link rel="stylesheet" href="annotation.css?v=904-writing-links-20261127"><link rel="stylesheet" href="annotation-page.css?v=904-writing-links-20261127"><link rel="stylesheet" href="practice-review.css?v=shared-drawer-20261201"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6ef"><title>IGCSE Biology 0610 Paper 6 Practice</title><link rel="stylesheet" href="styles.css?v=local-practice-20261128"><link rel="stylesheet" href="practice-sections.css?v=floating-drawer-20261202"><link rel="stylesheet" href="annotation.css?v=904-writing-links-20261127"><link rel="stylesheet" href="annotation-page.css?v=904-writing-links-20261127"><link rel="stylesheet" href="practice-review.css?v=shared-drawer-20261201"><link rel="stylesheet" href="question-search.css?v=20261202"></head>
 <body><div class="page theory-page"><header class="topbar"><div class="brand"><img class="brand-logo" src="images/dr-king-wunna-logo.png" alt="Dr King Wunna logo"><span>IGCSE Biology 0610</span></div><select class="practice-section-select" id="practice-section" aria-label="Practice paper"><option value="index.html">Paper 2 Practice</option><option value="paper4.html">Paper 4 Practice</option><option value="paper6.html" selected>Paper 6 Practice</option></select></header>
 <main class="theory-layout">
   <button type="button" id="theory-panel-toggle" class="theory-panel-toggle" aria-label="Show side panel" title="Show side panel" aria-controls="theory-side-panel" aria-expanded="false">
@@ -11,12 +11,23 @@
     <div id="theory-links" class="theory-reference-links"></div>
     <p id="theory-progress" class="theory-status" role="status" aria-live="polite"></p>
     <div id="theory-question"></div>
+    <div id="question-search-empty" class="question-search-empty" hidden>
+      <p>Use the side panel to try a different search or adjust the filters.</p>
+    </div>
     <div class="theory-bottom" id="theory-navigation" hidden>
       <button type="button" id="theory-previous">Previous question</button>
       <button type="button" id="theory-next">Next question</button>
     </div>
   </section>
   <aside class="theory-panel" id="theory-side-panel" aria-label="Paper 6 navigator" tabindex="-1" hidden>
+    <div class="question-search">
+      <label for="question-search">Search questions</label>
+      <div class="question-search-controls">
+        <input id="question-search" type="search" maxlength="120" placeholder="Keyword or paper code" autocomplete="off" enterkeyhint="search" aria-describedby="theory-search-status">
+        <button id="clear-question-search" type="button" hidden>Clear</button>
+      </div>
+      <p id="theory-search-status" class="question-search-status" role="status" aria-live="polite" hidden></p>
+    </div>
     <label for="theory-paper">Past paper</label>
     <select id="theory-paper"><option value="">Choose a paper</option></select>
     <label for="theory-chapter" style="margin-top:14px">Practise by chapter</label>
@@ -50,8 +61,9 @@
 <script src="theory-mark-scheme-crops.js?v=paper6-37-20261130"></script>
 <script src="theory-mark-scheme.js?v=original-ms-20261128"></script>
 <script src="theory-practice-storage.js?v=local-practice-20261128"></script>
-<script src="practice-review.js?v=shared-drawer-20261201"></script>
-<script src="paper6.js?v=shared-drawer-20261201"></script>
-<script src="theory-panel.js?v=shared-drawer-20261201"></script>
+<script src="practice-review.js?v=floating-drawer-20261202"></script>
+<script src="question-search.js?v=20261202"></script>
+<script src="paper6.js?v=floating-drawer-20261202"></script>
+<script src="theory-panel.js?v=floating-drawer-20261202"></script>
 <script src="practice-navigation.js"></script>
 </body></html>

@@ -27,6 +27,7 @@
         const paperFilter = document.querySelector("#paper-filter");
         const chapterFilterSummary = document.querySelector("#chapter-filter-summary");
         const questionChapter = document.querySelector("#question-chapter");
+        const questionSearchEmpty = document.querySelector("#question-search-empty");
 		const graphMeasurements = [
 			{ intensity: 1, oxygen: 2.5, x: 135, y: 234 },
 			{ intensity: 4, oxygen: 7, x: 277, y: 126 },
@@ -49,7 +50,6 @@
 		const navigatorPanel = window.createPracticePanel({
 			toggle: navigatorToggle,
 			panel: questionNavigator,
-			questionNav: questionNavList,
 			onChange: persistPractice
 		});
 
@@ -25478,6 +25478,24 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 };
         let selectedChapter = "all";
         let selectedPaper = "all";
+        const search = window.createQuestionSearch({
+            items: () => questions.map((question, index) => ({
+                id: index,
+                number: index + 1,
+                paperCode: question.paperCode,
+                paperQuestion: question.paperQuestion,
+                text: [question.paperSession, ...(questionChapterMap[index + 1] || []).map(id =>
+                    quizChapters.find(chapter => chapter.id === id).title)].join(" "),
+                html: `${question.title} ${question.context || ""}`,
+            })),
+            onChange() {
+                applyQuestionFilters(currentQuestionIndex);
+                persistPractice();
+            },
+            onOpenResult() {
+                if (!quiz.hidden) goToQuestion(currentQuestionIndex);
+            },
+        });
 
         function getQuestionPaperKey(question) {
             return question.paperCode || "untagged";
@@ -25515,24 +25533,27 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
         }
 
         function getScopeName() {
+            if (search.active) return "search results";
             if (selectedPaper !== "all") return selectedChapter === "all" ? "paper" : "selection";
             return selectedChapter === "all" ? "quiz" : "chapter";
         }
 
         function getScopeDescription() {
+            if (search.active) return "matching questions";
             if (selectedPaper !== "all") return selectedChapter === "all" ? "in this paper" : "matching questions";
             return selectedChapter === "all" ? "questions" : "in this chapter";
         }
 
         function getFilteredQuestionIndexes() {
             return questions.reduce((indexes, question, index) => {
-                if (matchesPaper(question) && (selectedChapter === "all" || (questionChapterMap[index + 1] || []).includes(Number(selectedChapter)))) indexes.push(index);
+                if (matchesPaper(question) && search.matches(index) &&
+                    (selectedChapter === "all" || (questionChapterMap[index + 1] || []).includes(Number(selectedChapter)))) indexes.push(index);
                 return indexes;
             }, []);
         }
 
         function isCurrentScopeComplete(indexes = getFilteredQuestionIndexes()) {
-            return indexes.every((index) => questionStates[index].checked);
+            return indexes.length > 0 && indexes.every((index) => questionStates[index].checked);
         }
 
         function renderChapterFilter() {
@@ -25548,7 +25569,9 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
             const position = indexes.indexOf(currentQuestionIndex) + 1;
             const answered = indexes.filter((index) => questionStates[index].checked).length;
             const scope = getScopeDescription();
-            chapterFilterSummary.textContent = `${position} of ${indexes.length} ${scope} · ${answered} answered`;
+            chapterFilterSummary.textContent = indexes.length
+                ? `${position} of ${indexes.length} ${scope} · ${answered} answered`
+                : "No matching questions";
             questionChapter.textContent = (questionChapterMap[currentQuestionIndex + 1] || []).map((id) => {
                 const chapter = quizChapters.find((item) => item.id === id);
                 return `Chapter ${id}: ${chapter.title}`;
@@ -25569,6 +25592,7 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 		function renderQuestionNavigator() {
             const indexes = getFilteredQuestionIndexes();
             updateChapterFilterSummary(indexes);
+            finishSessionButton.disabled = !indexes.length;
 			questionNavList.innerHTML = indexes.map((index) => {
                 const question = questions[index];
 				const state = questionStates[index];
@@ -27456,6 +27480,7 @@ const explanationDiagramDescriptions = {
 					currentQuestion: questionIds[currentQuestionIndex],
 					paper: selectedPaper,
 					chapter: selectedChapter,
+					searchQuery: search.value,
 					textScale,
 					soundEnabled,
 					navigatorVisible: !questionNavigator.hidden,
@@ -27471,6 +27496,7 @@ const explanationDiagramDescriptions = {
 		function restorePractice(saved) {
 			selectedPaper = questions.some((question) => getQuestionPaperKey(question) === saved?.paper) ? saved.paper : "all";
 			selectedChapter = quizChapters.some(({ id }) => String(id) === saved?.chapter) ? saved.chapter : "all";
+			search.restore(saved?.searchQuery);
 			textScale = Number.isFinite(saved?.textScale) && saved.textScale >= 0.8 && saved.textScale <= 2 ? saved.textScale : defaultTextScale;
 			soundEnabled = saved?.soundEnabled !== false;
 			questionStates.forEach((state, index) => {
@@ -27483,7 +27509,6 @@ const explanationDiagramDescriptions = {
 			renderPaperFilter();
 			updateTextSize();
 			updateSoundToggle();
-			navigatorPanel.setOpen(saved?.navigatorVisible === true);
 			applyQuestionFilters(questionIds.indexOf(saved?.currentQuestion));
 		}
 
@@ -27530,23 +27555,33 @@ const explanationDiagramDescriptions = {
 			persistPractice();
 		});
 
-		restorePractice(readPractice());
+		const savedPractice = readPractice();
+		navigatorPanel.setOpen(savedPractice?.navigatorVisible === true);
+		restorePractice(savedPractice);
 
         function applyQuestionFilters(preferredQuestionIndex) {
             let indexes = getFilteredQuestionIndexes();
-            if (!indexes.length) {
+            if (!indexes.length && !search.active) {
                 selectedChapter = "all";
                 indexes = getFilteredQuestionIndexes();
             }
-            if (!indexes.length) {
+            if (!indexes.length && !search.active) {
                 selectedPaper = "all";
                 paperFilter.value = "all";
                 indexes = getFilteredQuestionIndexes();
             }
             renderChapterFilter();
-            currentQuestionIndex = indexes.includes(preferredQuestionIndex) ? preferredQuestionIndex : indexes[0];
+            quiz.hidden = !indexes.length;
+            questionSearchEmpty.hidden = Boolean(indexes.length);
             questionNavList.parentElement.scrollTop = 0;
-            renderQuestion();
+            if (indexes.length) {
+                currentQuestionIndex = indexes.includes(preferredQuestionIndex) ? preferredQuestionIndex : indexes[0];
+                renderQuestion();
+            } else {
+                clearAnswerCue();
+                if (questions[preferredQuestionIndex]) currentQuestionIndex = preferredQuestionIndex;
+                renderQuestionNavigator();
+            }
         }
 
         chapterFilter.addEventListener("change", () => {
@@ -27561,7 +27596,6 @@ const explanationDiagramDescriptions = {
         });
 
         function goToQuestion(index, changedIndexes = []) {
-            navigatorPanel.setOpen(false);
             currentQuestionIndex = index;
             renderQuestion();
             persistPractice(changedIndexes);
@@ -27577,9 +27611,11 @@ const explanationDiagramDescriptions = {
         }
 
         function showSessionReview(indexes = getFilteredQuestionIndexes()) {
+            if (!indexes.length) return;
             const paper = selectedPaper === "all" ? "All past papers" : getPaperLabel(selectedPaper);
             const chapter = quizChapters.find(({ id }) => id === Number(selectedChapter));
-            const scope = `Paper 2 Practice · ${paper} · ${chapter ? `Chapter ${chapter.id} ${chapter.title}` : "All chapters"}`;
+            const scope = `Paper 2 Practice · ${paper} · ${chapter ? `Chapter ${chapter.id} ${chapter.title}` : "All chapters"}` +
+                (search.active ? ` · Search: ${search.value.trim()}` : "");
             const incorrect = [];
             const unanswered = [];
             let correct = 0;

@@ -19677,6 +19677,2130 @@ function updateSoundToggle() {
     "explanation": "<h3>Step-by-step explanation</h3><ol><li>Paper uses wood, a resource that can be renewed as trees grow. Harvesting removes part of the standing supply.</li><li>Planting replacement trees replenishes the wood supply over time. When harvest is matched to regrowth, the resource can remain available for future use.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1004\"><a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tropical-forest.jpg\" width=\"4032\" height=\"2688\" alt=\"Tropical forest at Mount Lempuyang, Bali.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A forest contains living trees alongside other habitat features. A sustained wood supply depends on giving replacement trees time to grow after harvesting. Image: Vyacheslav Argenberg, <a href=\"https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Tropical_forest,_Bali,_Indonesia.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Captive breeding helps an endangered population recover. The example gives no harvesting and replacement of a resource.</td></tr><tr><th scope=\"row\">B</th><td>Monitoring and protection are conservation measures. This choice does not describe using a resource while replenishing it.</td></tr><tr><th scope=\"row\">C</th><td>Wood is harvested for a product and new trees are planted to replace the wood supply as they grow.</td></tr><tr><th scope=\"row\">D</th><td>Treating sewage limits pollution. Treatment improves the quality of the discharged water.</td></tr></tbody></table><p><strong>Exam tip:</strong> Find the option that names both a resource being used and a way to maintain its supply for later use.</p><p><strong>Final answer: C — planting new trees to replace those that are cut down to make paper</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf#page=16\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/26 question 39, page 16</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
     "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf",
     "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_23.pdf"
+  },
+  {
+    "title": "What is layer X?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "lower epidermis",
+      "palisade mesophyll",
+      "spongy mesophyll",
+      "vascular bundle"
+    ],
+    "correct": "C",
+    "answer": "spongy mesophyll",
+    "paperCode": "0610/23/O/N/20",
+    "paperSession": "October/November 2020",
+    "paperQuestion": 12,
+    "paperPage": 6,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf",
+    "context": "<p>The diagram shows part of a leaf.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1005-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1005-native-figure.png\" alt=\"Original leaf cross-section. Bracket X labels a layer of irregular cells with large gaps, between a layer of tall densely packed cells and a thin bottom layer.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1005-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Find the cells enclosed by bracket X. Their shapes vary, and the cells are separated by large air spaces.</li><li>This is the spongy mesophyll. Its air spaces provide a route for gases to diffuse between the stomata and the photosynthesising cells.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1005\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference cross-section shows spongy mesophyll between palisade mesophyll and the lower epidermis. The open spaces between spongy cells are visible. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The lower epidermis is the thin outer cell layer below the bracket.</td></tr><tr><th scope=\"row\">B</th><td>The palisade mesophyll is the layer above X, with tall, closely packed cells.</td></tr><tr><th scope=\"row\">C</th><td>The cells within X have irregular shapes and conspicuous gaps, identifying spongy mesophyll.</td></tr><tr><th scope=\"row\">D</th><td>A vascular bundle contains xylem and phloem and is found in a leaf vein.</td></tr></tbody></table><p><strong>Exam tip:</strong> Compare the shape and spacing of cells before using their position to confirm which leaf layer they belong to.</p><p><strong>Final answer: C — spongy mesophyll</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf#page=6\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/20 question 12, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is this protection called?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "active immunity",
+      "immunisation",
+      "vaccination",
+      "passive immunity"
+    ],
+    "correct": "D",
+    "answer": "passive immunity",
+    "paperCode": "0610/23/O/N/20",
+    "paperSession": "October/November 2020",
+    "paperQuestion": 19,
+    "paperPage": 8,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf",
+    "context": "<p>A baby acquires protection from pathogens from its mother’s breast milk.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The mother passes ready-made antibodies to the baby in her breast milk.</li><li>These antibodies can help protect the baby while they are present, including at the gut surface. Receiving antibodies made by another individual gives passive immunity.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1006\"><a href=\"images/online-active-passive-immunity.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-active-passive-immunity.png\" width=\"1412\" height=\"525\" alt=\"Chart distinguishing active and passive immunity.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference shows naturally acquired passive immunity from the mother. The transfer of antibodies in breast milk is one example of that route. Image: User:DO11.10, <a href=\"https://commons.wikimedia.org/wiki/File:Immunity.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/2.5/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-active-passive-immunity.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Active immunity develops when the recipient’s own immune system responds and makes antibodies.</td></tr><tr><th scope=\"row\">B</th><td>Immunisation is a broad term for acquiring or providing protection. The specific protection described is passive immunity.</td></tr><tr><th scope=\"row\">C</th><td>Vaccination introduces a vaccine to stimulate an immune response. The question describes antibodies already present in breast milk.</td></tr><tr><th scope=\"row\">D</th><td>The baby receives ready-made maternal antibodies through breast milk, giving passive immunity.</td></tr></tbody></table><p><strong>Exam tip:</strong> Ask who made the protective antibodies. If another individual made them and they were transferred, select passive immunity.</p><p><strong>Final answer: D — passive immunity</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf#page=8\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/20 question 19, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is the definition of fitness?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "artificial selection to improve organisms",
+      "the change in adaptive features of a population over time",
+      "the probability of an organism surviving and reproducing in the environment in which it is found",
+      "the probability of variation in a population"
+    ],
+    "correct": "C",
+    "answer": "the probability of an organism surviving and reproducing in the environment in which it is found",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 36,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf",
+    "context": "<p>Adaptive features are inherited features that increase fitness.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Fitness depends on the environment. A leopard’s spotted coat can help it hunt by breaking up its outline in dappled woodland.</li><li>Consider both outcomes for the individual. Successful hunting helps a leopard survive, and survival gives it opportunities to reproduce and pass on inherited features.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1007\"><a href=\"images/online-amur-leopard.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-amur-leopard.jpg\" width=\"1761\" height=\"1371\" alt=\"Amur leopard.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The Amur leopard’s spotted coat can help camouflage it when hunting in dappled woodland. A heritable trait can increase fitness if it improves the chances of surviving and reproducing in that habitat. Image: Derek Ramsey (Ram-Man), <a href=\"https://commons.wikimedia.org/wiki/File:Amur_Leopard_Panthera_pardus_orientalis_Facing_Forward_1761px.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-amur-leopard.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Artificial selection is breeding organisms for traits chosen by people. Fitness describes the individual’s likelihood of surviving and reproducing.</td></tr><tr><th scope=\"row\">B</th><td>A change in inherited features of a population over generations describes evolution. Fitness is measured in relation to survival and reproduction in a particular environment.</td></tr><tr><th scope=\"row\">C</th><td>This includes survival, reproduction and the environment in which both take place.</td></tr><tr><th scope=\"row\">D</th><td>Variation describes differences among individuals in a population. Those individuals can differ in their chances of surviving and reproducing.</td></tr></tbody></table><p><strong>Exam tip:</strong> Choose the option that includes reproduction as well as survival, and places the organism in its own environment.</p><p><strong>Final answer: C — the probability of an organism surviving and reproducing in the environment in which it is found</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 36, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What is a function of the cornea?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "carries impulses to the brain",
+      "contains light-sensitive receptors",
+      "controls how much light enters the eye",
+      "refracts light"
+    ],
+    "correct": "D",
+    "answer": "refracts light",
+    "paperCode": "0610/23/O/N/20",
+    "paperSession": "October/November 2020",
+    "paperQuestion": 24,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Light enters through the curved, transparent cornea at the front of the eye.</li><li>The change from air to the cornea bends the rays. This refraction helps focus light on the retina, and the lens adjusts the focus.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1008\"><a href=\"images/online-eye-anatomy.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eye-anatomy.jpg\" width=\"1280\" height=\"731\" alt=\"Eye cross-section showing the lens, ciliary body, suspensory ligaments, retina and other structures.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find the clear curved cornea at the front of the eye, the lens behind it and the retina at the back. Light changes direction on entering through the cornea. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:1413_Structure_of_the_Eye.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-eye-anatomy.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The optic nerve carries nerve impulses from the retina to the brain.</td></tr><tr><th scope=\"row\">B</th><td>Light-sensitive receptors are found in the retina.</td></tr><tr><th scope=\"row\">C</th><td>The iris muscles change pupil size, regulating how much light enters.</td></tr><tr><th scope=\"row\">D</th><td>Light bends at the curved cornea as it enters the eye.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace the route of light through the eye and then trace the route of nerve impulses. Refraction happens along the light route.</p><p><strong>Final answer: D — refracts light</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/20 question 24, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row shows the correct increase or decrease of each process?",
+    "legend": "Select a row.",
+    "options": [
+      "increases · decreases · decreases · increases",
+      "increases · decreases · increases · decreases",
+      "decreases · increases · increases · increases",
+      "decreases · increases · decreases · decreases"
+    ],
+    "correct": "B",
+    "answer": "increases · decreases · increases · decreases",
+    "paperCode": "0610/23/O/N/20",
+    "paperSession": "October/November 2020",
+    "paperQuestion": 39,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf",
+    "context": "<p>The table shows some of the processes that occur during eutrophication.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1009 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">nitrate ion availability in the water</th><th scope=\"col\">light availability in the water</th><th scope=\"col\">rate of respiration by decomposers</th><th scope=\"col\">oxygen availability in the water</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: nitrate ion availability in the water: increases; light availability in the water: decreases; rate of respiration by decomposers: decreases; oxygen availability in the water: increases\" aria-pressed=\"false\">A</button></th><td>increases</td><td>decreases</td><td>decreases</td><td>increases</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: nitrate ion availability in the water: increases; light availability in the water: decreases; rate of respiration by decomposers: increases; oxygen availability in the water: decreases\" aria-pressed=\"false\">B</button></th><td>increases</td><td>decreases</td><td>increases</td><td>decreases</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: nitrate ion availability in the water: decreases; light availability in the water: increases; rate of respiration by decomposers: increases; oxygen availability in the water: increases\" aria-pressed=\"false\">C</button></th><td>decreases</td><td>increases</td><td>increases</td><td>increases</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: nitrate ion availability in the water: decreases; light availability in the water: increases; rate of respiration by decomposers: decreases; oxygen availability in the water: decreases\" aria-pressed=\"false\">D</button></th><td>decreases</td><td>increases</td><td>decreases</td><td>decreases</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Nitrate ions carried into the water raise nutrient availability and promote rapid algal growth.</li><li>The bloom shades the water below, so submerged plants receive less light and some die. Dead algae and plant material provide food for decomposers.</li><li>As decomposers respire more, they use more dissolved oxygen. Oxygen availability in the water falls.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1009\"><a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eutrophic-lake.jpg\" width=\"745\" height=\"591\" alt=\"Eutrophic lake with visible excess algal growth.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>An algal bloom covers this lake’s surface. A dense bloom reduces the light reaching the plants below. Image: USGS, <a href=\"https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>More nitrate and less light fit a bloom. Decomposers respire more as organisms die, which uses up dissolved oxygen.</td></tr><tr><th scope=\"row\">B</th><td>More nitrate stimulates a bloom, which reduces light below it. More respiration by decomposers then reduces dissolved oxygen.</td></tr><tr><th scope=\"row\">C</th><td>Nitrate input raises its availability and a bloom blocks some light. Increased respiration by decomposers uses oxygen.</td></tr><tr><th scope=\"row\">D</th><td>Nitrate availability rises and light availability falls. Added dead material also raises the rate of respiration by decomposers.</td></tr></tbody></table><p><strong>Exam tip:</strong> Follow the events in time. Nutrient input starts the process, and oxygen falls later when decomposers respire.</p><p><strong>Final answer: B — increases · decreases · increases · decreases</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/20 question 39, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "If the magnification of the cell is ×500, what is the actual size of the nucleus?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "0.00002 mm",
+      "0.004 mm",
+      "0.04 mm",
+      "250 mm"
+    ],
+    "correct": "B",
+    "answer": "0.004 mm",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 6,
+    "paperPage": 3,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf",
+    "context": "<p>A photograph shows a plant cell nucleus measuring 2 mm across.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The photographed nucleus measures 2 mm across and the magnification is ×500.</li><li>Use actual size = image size ÷ magnification. The nucleus measures 2 ÷ 500 = 0.004 mm, or 4 µm.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1010\"><a href=\"images/online-chlamydomonas-tem.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-chlamydomonas-tem.jpg\" width=\"1280\" height=\"1023\" alt=\"Transmission electron micrograph of Chlamydomonas with a scale bar.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This micrograph of a single-celled alga includes a scale bar. Like the stated magnification in the question, a scale bar lets you relate a feature in the image to its actual dimensions. Image: Dartmouth Electron Microscope Facility, Dartmouth College, <a href=\"https://commons.wikimedia.org/wiki/File:Chlamydomonas_TEM_01.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-chlamydomonas-tem.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A 0.00002 mm nucleus magnified 500 times would appear 0.01 mm wide.</td></tr><tr><th scope=\"row\">B</th><td>0.004 mm × 500 gives the stated image width of 2 mm.</td></tr><tr><th scope=\"row\">C</th><td>A 0.04 mm nucleus at ×500 would appear 20 mm wide.</td></tr><tr><th scope=\"row\">D</th><td>250 mm × 500 would give an image width of 125 000 mm.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep your units through the calculation and multiply your answer by the magnification to check it.</p><p><strong>Final answer: B — 0.004 mm</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 6, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row shows the percentages of the other bases?",
+    "legend": "Select a row.",
+    "options": [
+      "15 · 15 · 35",
+      "15 · 35 · 15",
+      "35 · 15 · 35",
+      "35 · 35 · 15"
+    ],
+    "correct": "B",
+    "answer": "15 · 35 · 15",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 10,
+    "paperPage": 4,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf",
+    "context": "<p>A DNA sample was tested to identify its bases.</p><p>35% of the bases in the DNA were G.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1011 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>percentage of bases</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">A</th><th scope=\"col\">C</th><th scope=\"col\">T</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: A: 15; C: 15; T: 35\" aria-pressed=\"false\">A</button></th><td>15</td><td>15</td><td>35</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: A: 15; C: 35; T: 15\" aria-pressed=\"false\">B</button></th><td>15</td><td>35</td><td>15</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: A: 35; C: 15; T: 35\" aria-pressed=\"false\">C</button></th><td>35</td><td>15</td><td>35</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: A: 35; C: 35; T: 15\" aria-pressed=\"false\">D</button></th><td>35</td><td>35</td><td>15</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>In double-stranded DNA, G pairs with C, so C also accounts for 35%.</li><li>G and C together make up 70% of the bases. That leaves 30% for A and T.</li><li>A pairs with T. They have equal percentages, so divide 30% by two to get 15% each.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1011\"><a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-base-pairing.png\" width=\"500\" height=\"781\" alt=\"Molecular model of complementary DNA base pairs A–T and G–C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find the G–C and A–T pairs in this DNA model. Each pair contributes one of each partner to the total base count. Image: Geometry guy, <a href=\"https://commons.wikimedia.org/wiki/File:Four_nucleobase_pairs_of_DNA.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>C must equal G at 35%, and A must equal T.</td></tr><tr><th scope=\"row\">B</th><td>C matches the given 35% G. A and T split the remaining 30% equally.</td></tr><tr><th scope=\"row\">C</th><td>A and T match each other, but C should equal G at 35%. These three values would also put the total above 100%.</td></tr><tr><th scope=\"row\">D</th><td>C matches G, but A and T have unequal values. The total including G would be 120%.</td></tr></tbody></table><p><strong>Exam tip:</strong> Apply both checks to every row. Pair percentages must match and all four percentages must add to 100%.</p><p><strong>Final answer: B — 15 · 35 · 15</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=4\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 10, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What is the cause of the <strong>start</strong> of dental decay?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Acid dissolves dentine.",
+      "Acid dissolves enamel.",
+      "Sugars dissolve dentine.",
+      "Sugars dissolve enamel."
+    ],
+    "correct": "B",
+    "answer": "Acid dissolves enamel.",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 16,
+    "paperPage": 6,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Bacteria in dental plaque break down sugars and release acid.</li><li>The acid removes minerals from the outer enamel of the crown. Decay can progress into the dentine after the enamel is damaged.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1012\"><a href=\"images/online-tooth-anatomy.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tooth-anatomy.png\" width=\"1280\" height=\"1280\" alt=\"Tooth cross-section showing enamel, dentin, pulp and roots.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The tooth section shows hard enamel on the outside of the crown, with dentine beneath it. The enamel is the layer affected first in the question. Image: BruceBlaus. When using this image in external sources it can be cited as:\n\nBlausen.com staff (2014). &quot;Medical gallery of Blausen Medical 2014&quot;. WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., <a href=\"https://commons.wikimedia.org/wiki/File:Blausen_0863_ToothAnatomy_02.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tooth-anatomy.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Dentine can be affected once decay spreads inward. The process begins with the enamel at the surface.</td></tr><tr><th scope=\"row\">B</th><td>Acid made by plaque bacteria dissolves mineral in the outer enamel, starting decay.</td></tr><tr><th scope=\"row\">C</th><td>Sugars provide a substrate for bacteria, which produce acid. The dentine lies below the enamel.</td></tr><tr><th scope=\"row\">D</th><td>Enamel is the first layer affected, and bacterial acid is what dissolves the mineral.</td></tr></tbody></table><p><strong>Exam tip:</strong> Watch for the word “start”. Follow the tooth layers from the outside in and distinguish the bacteria’s substrate from the acid they make.</p><p><strong>Final answer: B — Acid dissolves enamel.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=6\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 16, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Where is progesterone produced in the late stages of pregnancy?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "ovaries",
+      "pancreas",
+      "placenta",
+      "uterus"
+    ],
+    "correct": "C",
+    "answer": "placenta",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 31,
+    "paperPage": 11,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Early in pregnancy, the corpus luteum in the ovary is an important source of progesterone.</li><li>As pregnancy progresses, the placenta takes over as the main source. Progesterone helps maintain the uterine lining.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1013\"><a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-placenta-exchange.jpg\" width=\"1280\" height=\"664\" alt=\"Placenta diagram showing maternal and fetal blood supplies and exchange.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference identifies the placenta attached to the uterine wall. The placenta also makes progesterone in later pregnancy. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>An ovary supplies progesterone early in pregnancy through the corpus luteum. The placenta takes over later.</td></tr><tr><th scope=\"row\">B</th><td>The pancreas releases hormones such as insulin and glucagon that regulate blood glucose.</td></tr><tr><th scope=\"row\">C</th><td>The placenta is the main source of progesterone in late pregnancy.</td></tr><tr><th scope=\"row\">D</th><td>The lining of the uterus responds to progesterone. The attached placenta is the source in late pregnancy.</td></tr></tbody></table><p><strong>Exam tip:</strong> Underline the stage of pregnancy. The source of progesterone changes from the corpus luteum to the placenta.</p><p><strong>Final answer: C — placenta</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 31, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which energy transfers are shown by the labelled arrows?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "X is heat energy transfer and Z is chemical energy transfer.",
+      "Y is chemical energy transfer and X is light energy transfer.",
+      "X is chemical energy transfer and Y is heat energy transfer.",
+      "Z is heat energy transfer and W is light energy transfer."
+    ],
+    "correct": "A",
+    "answer": "X is heat energy transfer and Z is chemical energy transfer.",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 37,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf",
+    "context": "<p>The diagram shows energy transfer through a food chain. The labelled arrows represent the energy transfers.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1014-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1014-native-figure.png\" alt=\"Food chain with W from Sun to plant, X from plant to air, Y from plant to grasshopper and Z from grasshopper to frog.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1014-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>W goes from the Sun to the plant, so it is light energy captured in photosynthesis. X goes from the plant to the air, which gains thermal energy from the plant.</li><li>Y and Z connect organisms that feed on one another. Both transfers carry chemical energy in food, including from the grasshopper to the frog at Z.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1014\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The energy pyramid shows producers with consumers above them. Moving up by one level corresponds to a transfer of chemical energy in food, such as the transfer from grasshopper to frog. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>X is thermal energy transferred to air. Z is chemical energy transferred when a frog eats a grasshopper.</td></tr><tr><th scope=\"row\">B</th><td>Y is chemical energy in food. X represents heating of the surroundings by the plant.</td></tr><tr><th scope=\"row\">C</th><td>X transfers thermal energy to air. Y transfers chemical energy when the grasshopper eats plant material.</td></tr><tr><th scope=\"row\">D</th><td>W is incoming light. Z is chemical energy transferred in food.</td></tr></tbody></table><p><strong>Exam tip:</strong> Check both ends of each arrow. A feeding arrow transfers chemical energy from the organism being eaten to its consumer.</p><p><strong>Final answer: A — X is heat energy transfer and Z is chemical energy transfer.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 37, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which process provides an organism with the raw materials needed for tissue repair?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "excretion",
+      "growth",
+      "nutrition",
+      "respiration"
+    ],
+    "correct": "C",
+    "answer": "nutrition",
+    "paperCode": "0610/21/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 1,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The question asks where the material to rebuild tissue comes from. Organisms obtain the materials they need by nutrition.</li><li>For example, animals digest proteins from food into amino acids. Cells use those amino acids to make proteins for new or repaired tissue.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1015\"><a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-balanced-diet.jpg\" width=\"960\" height=\"640\" alt=\"Selection of foods from several food groups.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The foods pictured supply different nutrients. Protein-rich foods supply amino acids after digestion, and cells use those amino acids to build new proteins. Image: National Cancer Institute / NIH, <a href=\"https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Excretion removes metabolic waste and substances in excess of requirements.</td></tr><tr><th scope=\"row\">B</th><td>Growth is a permanent increase in size and dry mass. It uses materials already obtained by nutrition.</td></tr><tr><th scope=\"row\">C</th><td>Nutrition supplies nutrients, including the raw materials the organism uses to repair tissue.</td></tr><tr><th scope=\"row\">D</th><td>Respiration releases energy from nutrient molecules. Cells use this energy during repair.</td></tr></tbody></table><p><strong>Exam tip:</strong> Read the distinction between providing a raw material and releasing the energy to use it.</p><p><strong>Final answer: C — nutrition</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/22 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which type of cell carries out the most photosynthesis?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "A",
+    "answer": "palisade mesophyll cell",
+    "paperCode": "0610/21/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 4,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf",
+    "context": "<p>The diagram shows a cross-section of part of a leaf.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1016-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1016-native-figure.png\" alt=\"Leaf cross-section with B pointing to the top row of flat cells, A to the row of tall cells just below, C to a loosely packed cell beneath them, and D to a flat cell at the lower surface.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1016-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Start at the upper surface and follow label A to an elongated palisade mesophyll cell.</li><li>Palisade cells lie close to the illuminated surface and contain many chloroplasts. The chlorophyll in the chloroplasts absorbs light for photosynthesis.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1016\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>In this leaf model, look for the tightly packed column-shaped cells directly below the upper surface. They form the palisade mesophyll. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to a palisade mesophyll cell, where photosynthesis is most active in this section.</td></tr><tr><th scope=\"row\">B</th><td>B points to an upper epidermal cell, which forms part of the protective surface layer.</td></tr><tr><th scope=\"row\">C</th><td>C points to a spongy mesophyll cell. These cells carry out some photosynthesis and sit beside air spaces that allow gases to diffuse.</td></tr><tr><th scope=\"row\">D</th><td>D points to a lower epidermal cell, which forms part of the lower protective surface.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify the cell at the end of the label line and use its position and chloroplasts to infer its function.</p><p><strong>Final answer: A — palisade mesophyll cell</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/22 question 4, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Where is most water absorbed?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "root hair region",
+    "paperCode": "0610/21/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 15,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf",
+    "context": "<p>The diagram shows a bean seedling soon after it has germinated.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1017-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1017-native-figure.png\" alt=\"Bean seedling with A pointing to the shoot tip, B to the large oval seed structure, C to a band of short projections above the root tip, and D to the root tip.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1017-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Locate the fine hairs on the seedling root. Label C marks the region where many root hair cells extend out into the soil.</li><li>Each extension adds surface area for water uptake. Water can enter the root hair cells by osmosis from the surrounding soil solution.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1017\"><a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/root-hairs.jpg\" width=\"2752\" height=\"2208\" alt=\"Fluorescence micrograph showing root hair cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The micrograph shows fine root hairs projecting from the root above the smooth tip. These extensions increase the surface in contact with water in the soil. Image: G Lens Microscopist / Megan Gerber, <a href=\"https://commons.wikimedia.org/wiki/File:Arabidopsis_root_hairs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/root-hairs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to the young shoot, above the root system.</td></tr><tr><th scope=\"row\">B</th><td>B points to a cotyledon, which provides stored food to the developing seedling.</td></tr><tr><th scope=\"row\">C</th><td>C marks the many root hairs that provide a large surface for water uptake.</td></tr><tr><th scope=\"row\">D</th><td>D points to the root tip. The pictured root hairs grow in a region behind that tip.</td></tr></tbody></table><p><strong>Exam tip:</strong> Look for the fuzzy band behind the growing root tip when a seedling diagram shows several root labels.</p><p><strong>Final answer: C — root hair region</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/22 question 15, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row shows processes that all use energy from respiration?",
+    "legend": "Select a row.",
+    "options": [
+      "✗ · ✓ · ✓ · ✓ · ✓ · ✓",
+      "✓ · ✗ · ✓ · ✗ · ✗ · ✗",
+      "✓ · ✗ · ✗ · ✓ · ✗ · ✗",
+      "✗ · ✓ · ✗ · ✓ · ✓ · ✓"
+    ],
+    "correct": "D",
+    "answer": "cell division, muscle contraction, passage of nerve impulses and active transport",
+    "paperCode": "0610/21/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 21,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1018 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">diffusion</th><th scope=\"col\">cell division</th><th scope=\"col\">osmosis</th><th scope=\"col\">muscle contraction</th><th scope=\"col\">passage of nerve impulses</th><th scope=\"col\">active transport</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: diffusion: ✗; cell division: ✓; osmosis: ✓; muscle contraction: ✓; passage of nerve impulses: ✓; active transport: ✓\" aria-pressed=\"false\">A</button></th><td>✗</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: diffusion: ✓; cell division: ✗; osmosis: ✓; muscle contraction: ✗; passage of nerve impulses: ✗; active transport: ✗\" aria-pressed=\"false\">B</button></th><td>✓</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td><td>✗</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: diffusion: ✓; cell division: ✗; osmosis: ✗; muscle contraction: ✓; passage of nerve impulses: ✗; active transport: ✗\" aria-pressed=\"false\">C</button></th><td>✓</td><td>✗</td><td>✗</td><td>✓</td><td>✗</td><td>✗</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: diffusion: ✗; cell division: ✓; osmosis: ✗; muscle contraction: ✓; passage of nerve impulses: ✓; active transport: ✓\" aria-pressed=\"false\">D</button></th><td>✗</td><td>✓</td><td>✗</td><td>✓</td><td>✓</td><td>✓</td></tr></tbody></table></div><p>key<br>✓ = uses energy from respiration<br>✗ = does not use energy from respiration</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Diffusion and osmosis are passive processes. Particles spread down concentration gradients, and water moves down a water potential gradient during osmosis.</li><li>Cells use energy for cell division and muscle contraction. Active transport uses energy to move substances against a concentration gradient.</li><li>Neurones use energy to maintain the ion gradients that make repeated impulses possible. Row D shows these four energy uses.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1018\"><a href=\"images/online-active-transport-pump.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-active-transport-pump.jpg\" width=\"1016\" height=\"500\" alt=\"Sodium-potassium protein pump using ATP to move ions across a cell membrane.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This membrane pump uses ATP to move ions. In neurones, pumps like this help maintain the ion gradients needed for repeated nerve impulses. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:0308_Sodium_Potassium_Pump_labeled.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-active-transport-pump.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This row marks osmosis as using energy from respiration. Water moves passively during osmosis.</td></tr><tr><th scope=\"row\">B</th><td>This row marks both passive processes as using energy and misses cell division, muscle contraction, nerve function and active transport.</td></tr><tr><th scope=\"row\">C</th><td>This row correctly includes muscle contraction, but includes passive diffusion and misses three processes that use energy.</td></tr><tr><th scope=\"row\">D</th><td>This row includes the four processes that use energy and leaves the two passive processes unmarked.</td></tr></tbody></table><p><strong>Exam tip:</strong> Start by crossing out rows that show diffusion or osmosis using energy from respiration.</p><p><strong>Final answer: D — cell division, muscle contraction, passage of nerve impulses and active transport</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/22 question 21, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which structure can reduce how much light enters the eye?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "B",
+    "answer": "iris",
+    "paperCode": "0610/21/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 25,
+    "paperPage": 10,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf",
+    "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1019-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1019-native-figure.png\" alt=\"Eye cross-section with A pointing to a layer at the back, B to a thin structure in front of the lens, C to the lens-shaped structure and D to the front exterior curve.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1019-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Light enters the eye through the pupil, the opening at the centre of the iris.</li><li>Label B points to the iris. In bright light, its circular muscles contract and its radial muscles relax. The pupil becomes smaller and allows less light in.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1019\"><a href=\"images/online-pupil-constriction-dilation.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-pupil-constriction-dilation.jpg\" width=\"960\" height=\"320\" alt=\"Photographs comparing constricted and dilated pupils.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Compare the dark central openings in these two eyes. Changing the width of the pupil changes how much of the incoming light can pass through. Image: Rapidreflex, <a href=\"https://commons.wikimedia.org/wiki/File:Pupillary_light_reflex.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-pupil-constriction-dilation.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to the light-sensitive retina at the back of the eye, where incoming light is detected.</td></tr><tr><th scope=\"row\">B</th><td>B points to the iris, which changes the size of the pupil to control light entry.</td></tr><tr><th scope=\"row\">C</th><td>C points to the lens, which focuses light on the retina.</td></tr><tr><th scope=\"row\">D</th><td>D points to the cornea, which refracts light as it enters the eye.</td></tr></tbody></table><p><strong>Exam tip:</strong> Find the lens first in a cross-section. The iris is immediately in front of it and surrounds the pupil.</p><p><strong>Final answer: B — iris</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf#page=10\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/22 question 25, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statement about sustainable resources is correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "They include fossil fuels.",
+      "They include non-renewable resources.",
+      "Their production rate is equal to their removal rate.",
+      "Their production rate is smaller than their removal rate."
+    ],
+    "correct": "C",
+    "answer": "Their production rate is equal to their removal rate.",
+    "paperCode": "0610/21/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 39,
+    "paperPage": 17,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Compare how much resource is produced and removed over the same period.</li><li>When production equals removal, the stock can stay the same. If removal exceeds the rate of replacement, the stock falls.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1020\"><a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tropical-forest.jpg\" width=\"4032\" height=\"2688\" alt=\"Tropical forest at Mount Lempuyang, Bali.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A forest can continue to supply timber when new growth replaces what is harvested. The photograph shows a forest ecosystem where tree growth is the source of new wood. Image: Vyacheslav Argenberg, <a href=\"https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Tropical_forest,_Bali,_Indonesia.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Fossil fuels take millions of years to form, much longer than the timescale on which they are used.</td></tr><tr><th scope=\"row\">B</th><td>A non-renewable resource is depleted as it is used because it has no effective replacement on a human timescale.</td></tr><tr><th scope=\"row\">C</th><td>Equal rates of production and removal allow the stock of a resource to remain steady.</td></tr><tr><th scope=\"row\">D</th><td>When production is slower than removal, each period ends with less resource in stock.</td></tr></tbody></table><p><strong>Exam tip:</strong> For a resource called renewable, check whether the proposed rate of use is sustainable.</p><p><strong>Final answer: C — Their production rate is equal to their removal rate.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_21.pdf#page=17\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/22 question 39, page 17</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which diagram represents the action of lipase?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "B",
+    "answer": "fat is broken down to fatty acids and glycerol",
+    "paperCode": "0610/23/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 14,
+    "paperPage": 5,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf",
+    "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1021-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1021-native-figure.png\" alt=\"The key identifies a hexagon as enzyme, a circle as substance 1, a triangle as substance 2 and a rectangle as substance 3. A shows two circles plus a hexagon yielding a triangle. B shows a circle yielding three triangles plus a rectangle with the hexagon above the arrow. C shows a circle plus a triangle plus a hexagon yielding a rectangle. D shows a circle plus a hexagon yielding a triangle plus a rectangle with a circle above the arrow.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1021-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Identify the enzyme symbol from the key. A catalyst can be shown above the arrow because it helps the reaction and remains available for reuse.</li><li>Lipase breaks down fats into fatty acids and glycerol. A triglyceride can yield three fatty acids and one glycerol molecule.</li><li>Diagram B shows one substrate splitting into those products, with the enzyme shown above the arrow.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1021\"><a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-digestive-enzymes.png\" width=\"960\" height=\"768\" alt=\"Reference table of digestive enzymes, substrates, release sites and pH.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find lipase in the fat-digestion section of this digestive-enzyme reference. In the exam diagram, lipase is the enzyme symbol above the reaction arrow. Image: Stephaniegrenwood (attributed by Wikimedia Commons), <a href=\"https://commons.wikimedia.org/wiki/File:Major_digestive_enzymes.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-digestive-enzymes.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A shows two substrate symbols forming one product and treats the enzyme as a consumed reactant.</td></tr><tr><th scope=\"row\">B</th><td>B shows one fat molecule splitting into products and puts the enzyme above the arrow.</td></tr><tr><th scope=\"row\">C</th><td>C shows two substrate types joining into one product and leaves the enzyme on the reactant side.</td></tr><tr><th scope=\"row\">D</th><td>D places a substrate symbol above the arrow where the catalyst belongs, and treats the enzyme as a consumed reactant.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the diagram key to find the catalyst first. Then check whether the substrate splits or joins.</p><p><strong>Final answer: B — fat is broken down to fatty acids and glycerol</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf#page=5\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/22 question 14, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "How many molecules of carbon dioxide are produced from the aerobic respiration of three molecules of glucose?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "3",
+      "6",
+      "12",
+      "18"
+    ],
+    "correct": "D",
+    "answer": "18",
+    "paperCode": "0610/23/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 21,
+    "paperPage": 8,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf",
+    "context": "<p>Carbon dioxide is produced by aerobic respiration.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Use the balanced equation for aerobic respiration. One molecule of glucose and six molecules of oxygen yield six molecules of carbon dioxide and six molecules of water.</li><li>Each glucose molecule supplies six carbon atoms, one for each carbon dioxide molecule. For three glucose molecules, multiply 3 × 6 to get 18.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1022\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This cutaway shows a mitochondrion, where the later stages of aerobic respiration take place and carbon dioxide is released. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Three is the number of glucose molecules in the question. Each produces six carbon dioxide molecules.</td></tr><tr><th scope=\"row\">B</th><td>Six is the number of carbon dioxide molecules produced from one glucose molecule.</td></tr><tr><th scope=\"row\">C</th><td>Twelve is the number of carbon dioxide molecules produced from two glucose molecules.</td></tr><tr><th scope=\"row\">D</th><td>Eighteen is the total for three glucose molecules when each produces six carbon dioxide molecules.</td></tr></tbody></table><p><strong>Exam tip:</strong> Balance the equation for one molecule of glucose first. Scale the molecule counts only after that.</p><p><strong>Final answer: D — 18</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf#page=8\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/22 question 21, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statements about this flower are correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1, 2 and 4",
+      "1 and 3",
+      "3 only",
+      "2 and 4 only"
+    ],
+    "correct": "B",
+    "answer": "1 and 3",
+    "paperCode": "0610/23/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 31,
+    "paperPage": 10,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf",
+    "context": "<p>The diagram shows a section of a flower that has been cross-pollinated.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1023-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1023-native-figure.png\" alt=\"Flower section with two anthers, pollen grains resting on the top of the stigma, and petals surrounding the reproductive structures.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1023-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><ol><li>The pollen produced by this flower will be genetically different from the pollen on the stigma.</li><li>The pollen was carried to the stigma by wind.</li><li>This flower is insect-pollinated because the stigma is enclosed by the petals.</li><li>The pollen was produced by another flower on the same plant.</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Cross-pollination transfers pollen between flowers on different plants of the same species. The pollen on the stigma came from another plant, so the question treats it as genetically different from the pollen made by this flower.</li><li>The stigma sits inside the petals, where a visiting insect can brush against it. An exposed, often feathery stigma is a typical adaptation for catching airborne pollen.</li><li>Statements 1 and 3 fit the source description and the position of the stigma.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1023\"><a href=\"images/online-bumblebee.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bumblebee.jpg\" width=\"1280\" height=\"857\" alt=\"Bumblebee visiting a flower.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The bumblebee contacts the flower as it collects food. Its hairy body can pick up pollen from an anther and deposit it on a stigma in the next flower it visits. Image: T137, <a href=\"https://commons.wikimedia.org/wiki/File:Bombus_terrestris_(1).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bumblebee.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Statement 1 fits cross-pollination. Statements 2 and 4 conflict with the floral structure and the pollen source, respectively.</td></tr><tr><th scope=\"row\">B</th><td>Statements 1 and 3 fit the other plant as the pollen source and an insect as the carrier.</td></tr><tr><th scope=\"row\">C</th><td>Statement 3 fits an insect-pollinated flower. This choice leaves out statement 1 about the pollen source.</td></tr><tr><th scope=\"row\">D</th><td>Statement 2 suggests wind transfer, and statement 4 would describe self-pollination within one plant.</td></tr></tbody></table><p><strong>Exam tip:</strong> Separate the source of the pollen from how it moves. Cross-pollination identifies the source, while the flower structure gives clues about the carrier.</p><p><strong>Final answer: B — 1 and 3</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf#page=10\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/22 question 31, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which statement about selective breeding is correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "It does not involve humans.",
+      "It involves a struggle for survival.",
+      "It always involves only one parent.",
+      "It involves parents that possess desirable features."
+    ],
+    "correct": "D",
+    "answer": "It involves parents that possess desirable features.",
+    "paperCode": "0610/23/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 34,
+    "paperPage": 11,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>People identify an inherited feature they want to increase in a population, such as large grain heads in a crop plant.</li><li>They choose parents with desirable features and breed them. Offspring with the target features can be selected as the parents for a later generation.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1024\"><a href=\"images/online-wheat-monoculture.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-wheat-monoculture.jpg\" width=\"640\" height=\"480\" alt=\"Field of ripe wheat grown as a monoculture.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Wheat growers use varieties that have been bred for traits such as high yield or disease resistance. Breeders choose parent plants with the target traits and test the resulting offspring. Image: Zorba the Geek, <a href=\"https://commons.wikimedia.org/wiki/File:A_sea_of_ripe_wheat_-_geograph.org.uk_-_905835.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-wheat-monoculture.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Selective breeding depends on people deciding which individuals will reproduce.</td></tr><tr><th scope=\"row\">B</th><td>A struggle for survival is part of natural selection. In selective breeding, people choose parents for particular traits.</td></tr><tr><th scope=\"row\">C</th><td>Selective breeding commonly crosses two chosen parents, for example by transferring pollen between plants.</td></tr><tr><th scope=\"row\">D</th><td>The breeder selects parents that carry desired inherited features, increasing the chance that the offspring show those features.</td></tr></tbody></table><p><strong>Exam tip:</strong> Ask who selects the parents. A breeder choosing traits is the defining clue for selective breeding.</p><p><strong>Final answer: D — It involves parents that possess desirable features.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/22 question 34, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which tooth is a molar?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "D",
+    "answer": "the molar labelled D",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 13,
+    "paperPage": 6,
+    "markSchemePage": 2,
+    "context": "<p>The diagram shows the teeth in the lower jaw of a human.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1025-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1025-native-figure.png\" alt=\"Top view of the lower teeth. B points to a tooth near the front, C to a pointed tooth at the right corner, A to the tooth immediately behind the pointed tooth on the left, and D to a broad tooth near the back on the right.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1025-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Start at the centre of the lower jaw and work towards the back. The incisors are at the front, followed by a canine, premolars and then molars on each side.</li><li>Molars are the broad back teeth with several cusps. These surfaces grind food during chewing. Label D points to one of them.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1025\"><a href=\"images/online-tooth-anatomy.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tooth-anatomy.png\" width=\"1280\" height=\"1280\" alt=\"Tooth cross-section showing enamel, dentin, pulp and roots.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The cross-section shows the broad crown of a molar. The question paper shows the chewing surfaces from above, where the wide crowns of the back teeth are easy to compare. Image: BruceBlaus. When using this image in external sources it can be cited as:\n\nBlausen.com staff (2014). &quot;Medical gallery of Blausen Medical 2014&quot;. WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., <a href=\"https://commons.wikimedia.org/wiki/File:Blausen_0863_ToothAnatomy_02.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tooth-anatomy.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to a premolar, which is smaller and lies just behind the canine.</td></tr><tr><th scope=\"row\">B</th><td>B points to an incisor at the front of the jaw, where teeth cut pieces from food.</td></tr><tr><th scope=\"row\">C</th><td>C points to a pointed canine at the corner of the jaw. Its shape helps it grip and tear food.</td></tr><tr><th scope=\"row\">D</th><td>D points to a broad, multi-cusped tooth at the back of the jaw. It is a molar.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use both the position and the shape of the chewing surface to distinguish a molar from a premolar.</p><p><strong>Final answer: D — the molar labelled D</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=6\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 13, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf"
+  },
+  {
+    "title": "What is the pathway taken by water in the plant?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1 → 4 → 2 → 3",
+      "1 → 2 → 3 → 4",
+      "3 → 1 → 4 → 2",
+      "3 → 2 → 4 → 1"
+    ],
+    "correct": "D",
+    "answer": "3 → 2 → 4 → 1",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 17,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "context": "<p>Parts of a plant are listed.</p><ol><li>mesophyll cells</li><li>root cortex cells</li><li>root hair cells</li><li>xylem vessels</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Water enters a root hair cell from the soil by osmosis and moves inward through the root cortex to the xylem.</li><li>Water travels up the xylem vessels to the leaf. It then moves from the leaf xylem into the mesophyll.</li><li>Matching those four stages to the list gives 3, then 2, then 4, then 1.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1026\"><a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-transpiration-overview.png\" width=\"960\" height=\"808\" alt=\"Diagram showing water movement through a plant and vapour loss from leaves.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The diagram follows water from the root through the stem to the leaf. Its three magnified regions show the root, conducting tissue and leaf in the order water reaches them. Image: Laurel Jules, <a href=\"https://commons.wikimedia.org/wiki/File:Transpiration_Overview.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This is the reverse route. Water enters the root hair cells first and reaches the mesophyll in the leaf last.</td></tr><tr><th scope=\"row\">B</th><td>This sequence starts in the leaf. In the root, the water reaches the hair cells before the cortex.</td></tr><tr><th scope=\"row\">C</th><td>Water enters a root hair cell first, then passes through the root cortex and up the xylem before reaching the leaf mesophyll.</td></tr><tr><th scope=\"row\">D</th><td>The root hair cell takes in water. Water crosses the cortex, enters the xylem and travels to the leaf mesophyll.</td></tr></tbody></table><p><strong>Exam tip:</strong> Locate the root and leaf tissues first. Place the xylem between uptake in the root and movement into leaf cells.</p><p><strong>Final answer: D — 3 → 2 → 4 → 1</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 17, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf"
+  },
+  {
+    "title": "What is the role of lymphocytes in the blood?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "antibody production",
+      "blood clotting",
+      "phagocytosis",
+      "oxygen transport"
+    ],
+    "correct": "A",
+    "answer": "antibody production",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 19,
+    "paperPage": 8,
+    "markSchemePage": 2,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Lymphocytes are white blood cells. Activated B lymphocytes can develop into plasma cells, which release antibodies.</li><li>An antibody binds to a particular antigen. This helps the immune system deal with material that carries that antigen.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1027\"><a href=\"images/online-primary-secondary-antibody-response.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-primary-secondary-antibody-response.jpg\" width=\"548\" height=\"381\" alt=\"General graph of primary and secondary antibody responses.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The graph shows antibody concentrations rising after exposure to an antigen. Activated B lymphocytes give rise to plasma cells that produce these antibodies. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2223_Primary_and_Secondary_Antibody_Respons_new.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-primary-secondary-antibody-response.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Activated B lymphocytes can develop into plasma cells that secrete specific antibodies.</td></tr><tr><th scope=\"row\">B</th><td>Platelets and clotting proteins help produce a clot that seals a damaged blood vessel.</td></tr><tr><th scope=\"row\">C</th><td>Phagocytes such as neutrophils engulf particles and pathogens during phagocytosis.</td></tr><tr><th scope=\"row\">D</th><td>Haemoglobin in red blood cells carries oxygen.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match each job to the right blood component. Use lymphocytes for antibodies, phagocytes for engulfing, platelets for clotting and red cells for oxygen transport.</p><p><strong>Final answer: A — antibody production</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=8\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 19, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf"
+  },
+  {
+    "title": "What does the family tree show about the allele for polydactyly?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "It is codominant.",
+      "It could be dominant or recessive.",
+      "It is dominant.",
+      "It is recessive."
+    ],
+    "correct": "C",
+    "answer": "It is dominant.",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 32,
+    "paperPage": 12,
+    "markSchemePage": 3,
+    "context": "<p>Polydactyly is a condition that can occur in cats and results in affected individuals having extra toes.</p><p>The diagram shows the inheritance of the condition in a family of cats.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1028-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1028-native-figure.png\" alt=\"Cat pedigree with filled symbols for polydactyly and open symbols for the usual toe number. A filled square and an open circle have two open offspring and a filled square offspring. This filled square and a filled circle have one open circle, one filled square and one filled circle.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1028-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Find the two affected parents in the second generation. They have an unaffected kitten, so each must have passed down an allele for the usual toe number.</li><li>If polydactyly were recessive, both affected parents would have two recessive alleles and all their kittens would be affected.</li><li>One dominant polydactyly allele and one recessive allele for the usual toe number in each affected parent explain the result. Their unaffected kitten inherited the recessive allele from each parent.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1028\"><a href=\"images/online-polydactyl-paw.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-polydactyl-paw.jpg\" width=\"4000\" height=\"3000\" alt=\"Close-up photograph of a tabby cat’s paw with extra toes.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The photograph shows the phenotype in a cat with extra toes on its paw. The family tree gives the evidence about how that phenotype is inherited. Image: Broly0, <a href=\"https://commons.wikimedia.org/wiki/File:Polydactyl_Paw.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a>. Image reused unchanged. <a href=\"images/online-polydactyl-paw.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>In codominance, both alleles show an effect in the heterozygote. The pedigree is explained by a single dominant allele producing the affected phenotype.</td></tr><tr><th scope=\"row\">B</th><td>An unaffected offspring of two affected parents rules out simple recessive inheritance.</td></tr><tr><th scope=\"row\">C</th><td>Two affected heterozygotes can each pass the recessive allele to the same offspring, producing an unaffected kitten.</td></tr><tr><th scope=\"row\">D</th><td>Two parents affected by a recessive allele would pass it to every offspring, producing only affected kittens.</td></tr></tbody></table><p><strong>Exam tip:</strong> Start with the affected pair that has an unaffected kitten. This pairing tells you more than looking at the affected cats one by one.</p><p><strong>Final answer: C — It is dominant.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 32, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf"
+  },
+  {
+    "title": "During eutrophication, what causes the death of fish?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "increased growth of producers",
+      "increased photosynthesis by producers",
+      "decreased concentration of carbon dioxide in the water",
+      "decreased concentration of oxygen in the water"
+    ],
+    "correct": "D",
+    "answer": "decreased concentration of oxygen in the water",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 38,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Extra mineral nutrients can cause a rapid increase in algae. The bloom can shade plants beneath it, and dead plants and algae accumulate.</li><li>Aerobic decomposers use dissolved oxygen as they respire while breaking down the dead material.</li><li>When dissolved oxygen becomes too low, fish cannot get enough oxygen through their gills to sustain aerobic respiration.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1029\"><a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eutrophic-lake.jpg\" width=\"745\" height=\"591\" alt=\"Eutrophic lake with visible excess algal growth.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The green material by the shore shows a stage of eutrophication with excess algal growth. Oxygen depletion develops as decomposers break down the dead organic matter. Image: USGS, <a href=\"https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Increased producer growth is an early stage. The direct cause of fish deaths is the later drop in dissolved oxygen.</td></tr><tr><th scope=\"row\">B</th><td>Photosynthesis releases oxygen. Respiration by decomposers after material dies contributes to the oxygen shortage.</td></tr><tr><th scope=\"row\">C</th><td>Fish need dissolved oxygen to respire aerobically. A decrease in carbon dioxide does not explain their suffocation.</td></tr><tr><th scope=\"row\">D</th><td>The reduced supply of dissolved oxygen limits oxygen uptake through the gills, so fish can die.</td></tr></tbody></table><p><strong>Exam tip:</strong> When the question asks why the fish die, follow the chain beyond the algal bloom to the gas fish need for respiration.</p><p><strong>Final answer: D — decreased concentration of oxygen in the water</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 38, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf"
+  },
+  {
+    "title": "Which words correctly complete the statement?",
+    "legend": "Select a row.",
+    "options": [
+      "down · lower",
+      "down · higher",
+      "up · lower",
+      "up · higher"
+    ],
+    "correct": "D",
+    "answer": "up · higher",
+    "paperCode": "0610/21/M/J/23",
+    "paperSession": "May/June 2023",
+    "paperQuestion": 5,
+    "paperPage": 3,
+    "markSchemePage": 2,
+    "context": "<p>The diagram shows an experiment demonstrating osmosis using a dialysis tubing bag.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1030-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1030-native-figure.png\" alt=\"A glass tube connects to a dialysis tubing bag containing sugar solution. The bag is immersed in a beaker of water. The liquid in the tube starts above the level of water in the beaker.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1030-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p>After 30 minutes, the level of the liquid in the glass tube goes ......1...... because the water had a ......2...... water potential than the sugar solution.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1030 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">1</th><th scope=\"col\">2</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: 1: down; 2: lower\" aria-pressed=\"false\">A</button></th><td>down</td><td>lower</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: 1: down; 2: higher\" aria-pressed=\"false\">B</button></th><td>down</td><td>higher</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: 1: up; 2: lower\" aria-pressed=\"false\">C</button></th><td>up</td><td>lower</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: 1: up; 2: higher\" aria-pressed=\"false\">D</button></th><td>up</td><td>higher</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The surrounding water has a higher water potential than the sugar solution inside the dialysis bag.</li><li>Water moves by osmosis through the partially permeable dialysis tubing, with a net movement into the bag.</li><li>The incoming water increases the volume of liquid inside, so the liquid is pushed farther up the glass tube.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1030\"><a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-osmosis.png\" width=\"500\" height=\"682\" alt=\"Osmosis across a partially permeable membrane between two solutions.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference separates two solutions with a partially permeable membrane. The liquid level rises on the more concentrated side, just as the liquid in the stem rises when water enters the bag. Image: Yassine Mrabet, <a href=\"https://commons.wikimedia.org/wiki/File:Osmosis.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This describes a fall in level if water moved out of the bag. Here the higher water potential is outside, so water moves in.</td></tr><tr><th scope=\"row\">B</th><td>The water potential comparison is correct. The net entry of water raises the level in the tube.</td></tr><tr><th scope=\"row\">C</th><td>The liquid does rise. This happens because the surrounding water starts at a higher water potential.</td></tr><tr><th scope=\"row\">D</th><td>Water moves from the higher water potential outside into the lower water potential solution, pushing the liquid level up.</td></tr></tbody></table><p><strong>Exam tip:</strong> First identify which side has the higher water potential. Then follow the net movement of water and predict the change in volume.</p><p><strong>Final answer: D — up · higher</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/23 question 5, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf"
+  },
+  {
+    "title": "Which substance may be lacking in their diet?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "calcium",
+      "fats",
+      "fibre",
+      "iron"
+    ],
+    "correct": "D",
+    "answer": "iron",
+    "paperCode": "0610/21/M/J/23",
+    "paperSession": "May/June 2023",
+    "paperQuestion": 13,
+    "paperPage": 6,
+    "markSchemePage": 2,
+    "context": "<p>The haemoglobin concentration in the blood of a person is 80 g / dm<sup>3</sup>. The accepted normal concentration is 120 g / dm<sup>3</sup> or above.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The measured haemoglobin concentration, 80 g/dm³, is below the reference value of 120 g/dm³ in the question.</li><li>Haemoglobin has haem groups that contain iron. If the diet provides too little iron, the body can make less haemoglobin.</li><li>Iron is the likely missing nutrient among these choices. Low haemoglobin can also have other causes.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1031\"><a href=\"images/question-30-red-blood-cells.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-30-red-blood-cells.jpg\" width=\"614\" height=\"706\" alt=\"Scanning electron micrograph of red blood cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The micrograph shows red blood cells, which contain haemoglobin. Haemoglobin binds and carries oxygen using its iron-containing haem groups. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:1903_Shape_of_Red_Blood_Cells.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-30-red-blood-cells.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Calcium contributes to bone and tooth mineralisation. The haem groups in haemoglobin contain iron.</td></tr><tr><th scope=\"row\">B</th><td>Fats provide energy and materials for membranes. They do not supply the iron in haem.</td></tr><tr><th scope=\"row\">C</th><td>Dietary fibre aids movement of material through the gut. The mineral needed for haem is iron.</td></tr><tr><th scope=\"row\">D</th><td>Iron is needed to make the haem groups of haemoglobin. Insufficient iron intake can lower haemoglobin concentration.</td></tr></tbody></table><p><strong>Exam tip:</strong> When a question mentions haemoglobin, connect it to iron and oxygen transport in red blood cells.</p><p><strong>Final answer: D — iron</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf#page=6\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/23 question 13, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf"
+  },
+  {
+    "title": "What does X represent?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "amino acid",
+      "fatty acid",
+      "glycerol",
+      "sugar"
+    ],
+    "correct": "A",
+    "answer": "amino acid",
+    "paperCode": "0610/21/M/J/23",
+    "paperSession": "May/June 2023",
+    "paperQuestion": 7,
+    "paperPage": 4,
+    "markSchemePage": 2,
+    "context": "<p>The diagram shows part of a protein molecule.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1032-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1032-native-figure.png\" alt=\"A chain of eight linked shapes. X points to one individual shape, the third from the left.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1032-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>X points to one unit in the chain shown, while the linked shapes together make up part of a protein.</li><li>A protein consists of one or more chains of amino acids. Each amino acid is joined to its neighbour by a peptide bond.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1032\"><a href=\"images/online-protein-synthesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-protein-synthesis.jpg\" width=\"548\" height=\"525\" alt=\"Diagram of transcription in the nucleus and translation in the cytoplasm.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>At the ribosome near the bottom of this reference, the orange beads show successive amino acids in a growing chain. X marks one such unit. Image: OpenStax (2016), <a href=\"https://commons.wikimedia.org/wiki/File:0328_Transcription-translation_Summary.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-protein-synthesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Amino acids are the units that make up the protein chain. X marks one unit.</td></tr><tr><th scope=\"row\">B</th><td>Fatty acids can form part of lipids. Protein chains contain amino acids.</td></tr><tr><th scope=\"row\">C</th><td>Glycerol can combine with fatty acids to form lipids, such as triglycerides.</td></tr><tr><th scope=\"row\">D</th><td>Sugar units can join to form carbohydrates such as starch. The chain here is part of a protein.</td></tr></tbody></table><p><strong>Exam tip:</strong> Check whether the label points to one building block, the bond between blocks or the whole chain.</p><p><strong>Final answer: A — amino acid</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf#page=4\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/23 question 7, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf"
+  },
+  {
+    "title": "How many chromosomes will there be in the cells of the stem, the leaf and the pollen?",
+    "legend": "Select a row.",
+    "options": [
+      "24 · 24 · 12",
+      "24 · 12 · 48",
+      "48 · 12 · 24",
+      "48 · 48 · 12"
+    ],
+    "correct": "A",
+    "answer": "24 · 24 · 12",
+    "paperCode": "0610/21/M/J/23",
+    "paperSession": "May/June 2023",
+    "paperQuestion": 28,
+    "paperPage": 11,
+    "markSchemePage": 2,
+    "context": "<p>Potatoes are stem tubers. A tuber can be placed in the ground to grow into another plant, which can grow many more tubers.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1033-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1033-native-figure.png\" alt=\"A sprouting potato tuber on the left is shown after four months as a leafy potato plant with several new tubers beneath the soil.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1033-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p>The diploid number of the potato plant is 24.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1033 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">stem</th><th scope=\"col\">leaf</th><th scope=\"col\">pollen</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: stem: 24; leaf: 24; pollen: 12\" aria-pressed=\"false\">A</button></th><td>24</td><td>24</td><td>12</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: stem: 24; leaf: 12; pollen: 48\" aria-pressed=\"false\">B</button></th><td>24</td><td>12</td><td>48</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: stem: 48; leaf: 12; pollen: 24\" aria-pressed=\"false\">C</button></th><td>48</td><td>12</td><td>24</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: stem: 48; leaf: 48; pollen: 12\" aria-pressed=\"false\">D</button></th><td>48</td><td>48</td><td>12</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A new potato plant can grow from a tuber through mitosis. Mitosis preserves the chromosome number in its stem and leaf cells.</li><li>Stem and leaf cells are diploid, so each contains 24 chromosomes in this plant.</li><li>When pollen is formed, meiosis halves the chromosome number. The haploid number is 24 ÷ 2 = 12.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1033\"><a href=\"images/online-meiosis-overview.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-meiosis-overview.jpg\" width=\"1118\" height=\"898\" alt=\"Stages of meiosis I and II showing separation of homologous chromosomes and sister chromatids.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The meiosis diagram shows homologous chromosomes separating. In the potato plant described, meiosis produces cells with the haploid number, half of 24. Image: CNX OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:Figure_11_01_04.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-meiosis-overview.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both body tissues have the diploid number, 24. Pollen has the haploid number, 12.</td></tr><tr><th scope=\"row\">B</th><td>The stem value is correct. Leaf cells share its diploid count of 24, and pollen has 12.</td></tr><tr><th scope=\"row\">C</th><td>Stem and leaf cells each contain 24. Pollen carries only one set of 12 chromosomes.</td></tr><tr><th scope=\"row\">D</th><td>Pollen has 12 chromosomes. The stem and leaf cells each have 24, the diploid number given in the question.</td></tr></tbody></table><p><strong>Exam tip:</strong> The word diploid refers to the total in both sets. Use that total for stem and leaf cells and halve it for pollen.</p><p><strong>Final answer: A — 24 · 24 · 12</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/23 question 28, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf"
+  },
+  {
+    "title": "At which time is the oxygen debt being removed?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "5–10 minutes",
+      "5–15 minutes",
+      "15–20 minutes",
+      "20–25 minutes"
+    ],
+    "correct": "C",
+    "answer": "15–20 minutes",
+    "paperCode": "0610/21/M/J/23",
+    "paperSession": "May/June 2023",
+    "paperQuestion": 22,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "context": "<p>A student measured their oxygen consumption before, during and after exercise.</p><p>The results are shown in the graph.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1034-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1034-native-figure.png\" alt=\"Oxygen consumption against time. At rest from 0 to 5 minutes it is about 0.25 cubic decimetres per minute. During exercise from 5 to 15 minutes it rises to 2.5 and stays there until exercise ends. After exercise it drops to the resting level by 20 minutes and stays there until 25 minutes.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1034-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The resting level is the first flat section, at about 0.25 dm³ of oxygen per minute. Exercise ends at 15 minutes.</li><li>After exercise, oxygen consumption stays above that resting level as the body recovers. Extra oxygen is used for processes including the aerobic breakdown of lactate.</li><li>The graph reaches the resting level again at 20 minutes, so the oxygen debt is being removed from 15 to 20 minutes.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1034\"><a href=\"images/online-exercise-oxygen-debt.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-exercise-oxygen-debt.jpg\" width=\"960\" height=\"565\" alt=\"General graph of oxygen consumption during exercise and recovery.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference graph marks excess oxygen consumption during recovery. Compare that shaded period with the interval from 15 to 20 minutes in the question’s graph. Image: Henoktade; crop by Belbury, <a href=\"https://commons.wikimedia.org/wiki/File:Excess_post-oxygen_consumption_%282%29.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-exercise-oxygen-debt.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>5–10 minutes is during exercise. It is the rising part of the exercise section.</td></tr><tr><th scope=\"row\">B</th><td>5–15 minutes covers the whole exercise period. Recovery begins at 15 minutes.</td></tr><tr><th scope=\"row\">C</th><td>From 15 to 20 minutes exercise has stopped, and oxygen consumption remains above the resting value until the end of the interval.</td></tr><tr><th scope=\"row\">D</th><td>From 20 to 25 minutes oxygen consumption has already returned to the resting value.</td></tr></tbody></table><p><strong>Exam tip:</strong> Find the end of exercise, then follow the curve until it returns to the resting baseline.</p><p><strong>Final answer: C — 15–20 minutes</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/23 question 22, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf"
+  },
+  {
+    "title": "Which characteristic of living organisms is this an example of?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "excretion",
+      "growth",
+      "reproduction",
+      "sensitivity"
+    ],
+    "correct": "D",
+    "answer": "sensitivity",
+    "paperCode": "0610/21/M/J/24",
+    "paperSession": "May/June 2024",
+    "paperQuestion": 1,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf",
+    "context": "<p>A person touches a hot object and rapidly moves their hand away from the hot object.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Identify the stimulus. The hot object causes a change detected by receptors in the skin.</li><li>Identify the response. Muscles pull the hand away rapidly in a withdrawal reflex.</li><li>The ability to detect a stimulus and respond to it is sensitivity.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1035\"><a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-chemical-synapse.jpg\" width=\"1005\" height=\"930\" alt=\"Chemical synapse showing vesicles, neurotransmitter, cleft and receptors.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This synapse shows how a signal passes between neurones. Synapses in the spinal cord relay the signal that leads to the hand being withdrawn. Image: Young, Wise, DeSaix, Kruse, Poe, Johnson, Johnson, Korol, Betts and Womble / OpenStax Anatomy and Physiology, <a href=\"https://commons.wikimedia.org/wiki/File:1225_Chemical_Synapse.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-chemical-synapse.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Excretion is removal of metabolic waste, toxic materials or substances in excess of requirements.</td></tr><tr><th scope=\"row\">B</th><td>Growth is a permanent increase in size and dry mass. The hand changes position in this example.</td></tr><tr><th scope=\"row\">C</th><td>Reproduction makes more organisms of the same species.</td></tr><tr><th scope=\"row\">D</th><td>The person detects the heat stimulus and responds by moving their hand.</td></tr></tbody></table><p><strong>Exam tip:</strong> For a sensitivity question, name both the stimulus and the response.</p><p><strong>Final answer: D — sensitivity</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/24 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which labelled part stores bile?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "gall bladder",
+    "paperCode": "0610/21/M/J/24",
+    "paperSession": "May/June 2024",
+    "paperQuestion": 12,
+    "paperPage": 5,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf",
+    "context": "<p>The diagram shows part of the alimentary canal and associated organs.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1036-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1036-native-figure.png\" alt=\"Diagram of part of the alimentary canal with four leader lines labelled A to D.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1036-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Locate the liver first. It is the large organ labelled D, and it makes bile.</li><li>Trace the pointer for C to the small sac under the liver. This is the gall bladder, where bile is stored.</li><li>The gall bladder releases bile through a duct into the duodenum.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1036\"><a href=\"images/online-pancreas-digestive-organs.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-pancreas-digestive-organs.jpg\" width=\"805\" height=\"1002\" alt=\"Anatomy of the liver, pancreas and associated digestive organs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find the gall bladder under the liver in the labelled view. Its duct joins the route by which bile reaches the duodenum. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2422_Accessory_Organs.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-pancreas-digestive-organs.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A points to the stomach. The stomach makes gastric juice.</td></tr><tr><th scope=\"row\">B</th><td>B points to the pancreas, which releases digestive enzymes into the small intestine.</td></tr><tr><th scope=\"row\">C</th><td>C points to the gall bladder, the small sac that stores bile.</td></tr><tr><th scope=\"row\">D</th><td>D points to the liver, which makes bile.</td></tr></tbody></table><p><strong>Exam tip:</strong> Pair each verb with its organ. The liver makes bile and the gall bladder stores it.</p><p><strong>Final answer: C — gall bladder</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf#page=5\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/24 question 12, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "When is the transpiration rate of a well-watered plant highest?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "on a cool, dry, windy day",
+      "on a cool, wet, windy day",
+      "on a hot, dry, windy day",
+      "on a hot, wet, windy day"
+    ],
+    "correct": "C",
+    "answer": "on a hot, dry, windy day",
+    "paperCode": "0610/21/M/J/24",
+    "paperSession": "May/June 2024",
+    "paperQuestion": 17,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Water evaporates from moist mesophyll cell surfaces and diffuses out of the leaf as water vapour through stomata.</li><li>Higher temperature promotes evaporation, and dry air gives a steeper water vapour concentration gradient from leaf to air.</li><li>Wind removes humid air around the leaf. All four choices are windy, so choose the combination of hot and dry conditions.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1037\"><a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-transpiration-overview.png\" width=\"960\" height=\"808\" alt=\"Diagram showing water movement through a plant and vapour loss from leaves.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Follow the arrows from water uptake by the roots to water vapour leaving the leaves. The four options compare conditions outside the leaves. Image: Laurel Jules, <a href=\"https://commons.wikimedia.org/wiki/File:Transpiration_Overview.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Dry air favours water loss. A cool leaf has slower evaporation than a hot leaf in these comparisons.</td></tr><tr><th scope=\"row\">B</th><td>Cool conditions slow evaporation and the wet air reduces the gradient for diffusion.</td></tr><tr><th scope=\"row\">C</th><td>Heat promotes evaporation and dry moving air maintains a steep water vapour gradient.</td></tr><tr><th scope=\"row\">D</th><td>Heat promotes evaporation, but moist air outside the leaf reduces the water vapour gradient.</td></tr></tbody></table><p><strong>Exam tip:</strong> Circle the conditions that change between rows. Wind is the same in every option here.</p><p><strong>Final answer: C — on a hot, dry, windy day</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/24 question 17, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "In healthy people, which substance is completely reabsorbed into the blood from the kidney nephrons?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "glucose",
+      "salts",
+      "urea",
+      "water"
+    ],
+    "correct": "A",
+    "answer": "glucose",
+    "paperCode": "0610/21/M/J/24",
+    "paperSession": "May/June 2024",
+    "paperQuestion": 25,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Glucose molecules are small enough to pass from the blood into the filtrate during filtration at the glomerulus.</li><li>Under normal conditions, all filtered glucose is taken back into the blood from the nephron tubule.</li><li>Urine still contains water and dissolved salts, and it carries urea out of the body.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1038\"><a href=\"images/online-glomerulus.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-glomerulus.jpg\" width=\"1575\" height=\"1171\" alt=\"Kidney micrograph showing a glomerulus and surrounding tubules.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This micrograph shows a glomerulus and tubules. Filtration starts at the glomerulus and reabsorption takes place as the filtrate travels through the tubule. Image: OpenStax Anatomy and Physiology, <a href=\"https://commons.wikimedia.org/wiki/File:2616_Glomerulus.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-glomerulus.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Filtered glucose is completely reabsorbed in healthy people under normal conditions.</td></tr><tr><th scope=\"row\">B</th><td>Some salts are reabsorbed according to the body’s needs. Some remain in urine.</td></tr><tr><th scope=\"row\">C</th><td>The kidneys excrete urea, so it remains a normal component of urine.</td></tr><tr><th scope=\"row\">D</th><td>Much of the filtered water is reabsorbed, and some water leaves in urine.</td></tr></tbody></table><p><strong>Exam tip:</strong> Completely is the deciding word. Compare what enters filtrate with what is still present in normal urine.</p><p><strong>Final answer: A — glucose</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/24 question 25, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What would be the pupil size and lens shape of a person reading a mobile phone text message in a brightly lit room?",
+    "legend": "Select a row.",
+    "options": [
+      "large · fat",
+      "large · thin",
+      "small · fat",
+      "small · thin"
+    ],
+    "correct": "C",
+    "answer": "small · fat",
+    "paperCode": "0610/21/M/J/24",
+    "paperSession": "May/June 2024",
+    "paperQuestion": 26,
+    "paperPage": 10,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1039 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">pupil size</th><th scope=\"col\">lens shape</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: pupil size: large; lens shape: fat\" aria-pressed=\"false\">A</button></th><td>large</td><td>fat</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: pupil size: large; lens shape: thin\" aria-pressed=\"false\">B</button></th><td>large</td><td>thin</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: pupil size: small; lens shape: fat\" aria-pressed=\"false\">C</button></th><td>small</td><td>fat</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: pupil size: small; lens shape: thin\" aria-pressed=\"false\">D</button></th><td>small</td><td>thin</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Decide what the bright light does. Circular muscles in the iris contract, so the pupil becomes small and lets in less light.</li><li>Decide what reading a nearby phone does. The ciliary muscles contract, the suspensory ligaments slacken and the lens becomes fatter.</li><li>A fatter lens refracts the incoming rays more strongly so the nearby text can be focused on the retina.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1039\"><a href=\"images/online-eye-anatomy.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eye-anatomy.jpg\" width=\"1280\" height=\"731\" alt=\"Eye cross-section showing the lens, ciliary body, suspensory ligaments, retina and other structures.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Locate the iris at the front of the eye, then the lens and ciliary body behind it. The iris changes pupil size, and the ciliary muscles change lens shape during focusing. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:1413_Structure_of_the_Eye.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-eye-anatomy.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A fat lens fits near vision. A large pupil is suited to dim light.</td></tr><tr><th scope=\"row\">B</th><td>A large pupil is suited to dim light, and a thin lens focuses on distant objects.</td></tr><tr><th scope=\"row\">C</th><td>Bright light gives a small pupil, and reading nearby text requires a fat lens.</td></tr><tr><th scope=\"row\">D</th><td>A small pupil fits bright light. A thin lens focuses on distant objects.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the light level to work out the pupil size and the object distance to work out the lens shape.</p><p><strong>Final answer: C — small · fat</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_21.pdf#page=10\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/24 question 26, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statement about the rats is correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "The rats belong to the same genus.",
+      "The rats belong to the same species.",
+      "The rats can breed together to produce fertile offspring.",
+      "The rats do not share any of the same features."
+    ],
+    "correct": "A",
+    "answer": "The rats belong to the same genus.",
+    "paperCode": "0610/22/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 1,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf",
+    "context": "<p>The photographs show two different rats.</p><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.75rem\"><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1040-native-rat-norvegicus.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1040-native-rat-norvegicus.png\" alt=\"A rat facing forward with rounded ears, whiskers and a long tail.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><i>Rattus norvegicus</i><br><a href=\"images/q1040-native-rat-norvegicus.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1040-native-rat-rattus.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1040-native-rat-rattus.png\" alt=\"A dark rat crouched among twigs with a rounded ear, whiskers and a pointed snout.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><i>Rattus rattus</i><br><a href=\"images/q1040-native-rat-rattus.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>In a binomial, the first word gives the genus. Both Rattus norvegicus and Rattus rattus begin with Rattus.</li><li>The second word distinguishes species within this genus. Norvegicus and rattus represent different species when paired with Rattus.</li><li>Both photographs show shared features such as fur and whiskers, which are consistent with the rats being related.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1040\"><a href=\"images/online-brown-rat.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-brown-rat.jpg\" width=\"960\" height=\"654\" alt=\"Brown rat with prominent rounded ears standing in grass.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This brown rat is an additional example of Rattus norvegicus. Read Rattus as the genus and norvegicus as the specific name. Image: Dunpharlain, <a href=\"https://commons.wikimedia.org/wiki/File:Brown_Rat_(Rattus_norvegicus).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>. Unchanged Wikimedia Commons 960 px JPEG rendition. No local cropping or edits. <a href=\"images/online-brown-rat.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The first word Rattus is the same in both scientific names, so the two species are in the same genus.</td></tr><tr><th scope=\"row\">B</th><td>The full binomials differ, so the rats represent different species.</td></tr><tr><th scope=\"row\">C</th><td>In the syllabus definition, members of the same species can breed to produce fertile offspring. The two binomials name different species.</td></tr><tr><th scope=\"row\">D</th><td>Both rats share visible features, including fur and whiskers.</td></tr></tbody></table><p><strong>Exam tip:</strong> Read the first word for the genus. Read the two words together for the species name.</p><p><strong>Final answer: A — The rats belong to the same genus.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/25 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which term describes each structure?",
+    "legend": "Select a row.",
+    "options": [
+      "organ · organ · cell",
+      "organ · tissue · cell",
+      "tissue · organ · tissue",
+      "tissue · cell · organ"
+    ],
+    "correct": "A",
+    "answer": "organ · organ · cell",
+    "paperCode": "0610/22/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 4,
+    "paperPage": 3,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1041 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>structure</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">brain</th><th scope=\"col\">liver</th><th scope=\"col\">neurone</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: brain: organ; liver: organ; neurone: cell\" aria-pressed=\"false\">A</button></th><td>organ</td><td>organ</td><td>cell</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: brain: organ; liver: tissue; neurone: cell\" aria-pressed=\"false\">B</button></th><td>organ</td><td>tissue</td><td>cell</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: brain: tissue; liver: organ; neurone: tissue\" aria-pressed=\"false\">C</button></th><td>tissue</td><td>organ</td><td>tissue</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: brain: tissue; liver: cell; neurone: organ\" aria-pressed=\"false\">D</button></th><td>tissue</td><td>cell</td><td>organ</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>An organ is made of different tissues working together. The brain and the liver are both organs.</li><li>A neurone is one specialised nerve cell. Its long axon and branching ends are parts of the same cell.</li><li>Choose the row with organ, organ and cell, in that order.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1041\"><a href=\"images/online-neurone-anatomy.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-neurone-anatomy.jpg\" width=\"825\" height=\"552\" alt=\"Anatomical drawing of a neurone showing its cell body, branching dendrites, axon and myelin.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The cell body, branching dendrites and long axon in this illustration belong to one neurone. Together they form a single specialised cell. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:1206_The_Neuron.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0</a>. Unchanged Wikimedia Commons original JPEG. No local cropping or edits. <a href=\"images/online-neurone-anatomy.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The brain and liver are organs, and a neurone is a cell.</td></tr><tr><th scope=\"row\">B</th><td>The liver consists of several tissues and is organised as an organ.</td></tr><tr><th scope=\"row\">C</th><td>The brain is an organ and a neurone is a single cell.</td></tr><tr><th scope=\"row\">D</th><td>The brain and liver are both organs, and a neurone is a cell.</td></tr></tbody></table><p><strong>Exam tip:</strong> Classify the whole structure named in the column. A brain contains nervous tissue, and a neurone is one cell within such tissue.</p><p><strong>Final answer: A — organ · organ · cell</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/25 question 4, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statement describes the net direction of movement of a substance across the placenta?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Carbon dioxide moves from the mother’s blood to the fetus’s blood.",
+      "Glucose moves from the fetus’s blood to the mother’s blood.",
+      "Glycogen moves from the mother’s blood to the fetus’s blood.",
+      "Urea moves from the fetus’s blood to the mother’s blood."
+    ],
+    "correct": "D",
+    "answer": "Urea moves from the fetus’s blood to the mother’s blood.",
+    "paperCode": "0610/22/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 26,
+    "paperPage": 11,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The fetus receives glucose and oxygen from the mother across the exchange surface of the placenta.</li><li>Fetal waste products, including urea and carbon dioxide, transfer in the other direction into the mother’s blood.</li><li>The mother carries the urea to her kidneys, which remove it from her blood.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1042\"><a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-placenta-exchange.jpg\" width=\"1280\" height=\"664\" alt=\"Placenta diagram showing maternal and fetal blood supplies and exchange.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Follow the separate maternal and fetal blood supplies to the exchange surface. Small dissolved substances can cross between the two supplies. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The fetus produces carbon dioxide during respiration. Its net movement is towards the mother’s blood.</td></tr><tr><th scope=\"row\">B</th><td>Glucose is supplied to the fetus by the mother for energy and growth.</td></tr><tr><th scope=\"row\">C</th><td>Glycogen is a storage carbohydrate. Glucose is the sugar supplied across the placenta.</td></tr><tr><th scope=\"row\">D</th><td>Urea moves from fetal blood to maternal blood for excretion by the mother’s kidneys.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace useful supplies towards the fetus and fetal metabolic wastes towards the mother.</p><p><strong>Final answer: D — Urea moves from the fetus’s blood to the mother’s blood.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/25 question 26, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What would be the expected phenotypic ratio if a speckled chicken was crossed with a chicken with only white feathers?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "all offspring have only white feathers",
+      "all offspring are speckled",
+      "1 white feathers only : 1 speckled",
+      "3 white feathers only : 1 speckled"
+    ],
+    "correct": "C",
+    "answer": "1 white feathers only : 1 speckled",
+    "paperCode": "0610/22/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 32,
+    "paperPage": 12,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf",
+    "context": "<p>The photograph shows a speckled chicken.</p><p>Speckled chickens have white feathers and black feathers.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1043-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1043-native-figure.png\" alt=\"Black-and-white speckled chicken standing on grass, with contrasting feathers visible on its head, body and tail.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1043-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p>When a chicken with only white feathers and a chicken with only black feathers are crossed, all of the offspring are speckled.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Use W for the white allele and B for the black allele. White and black parents produce WB offspring, which express both colours as speckling.</li><li>A speckled parent can pass on W or B. The white parent is WW and can pass on W only.</li><li>The two equally likely offspring genotypes are WW and WB. That gives an expected ratio of one white-only to one speckled.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1043\"><a href=\"images/online-roan-shorthorn.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-roan-shorthorn.jpg\" width=\"2103\" height=\"1503\" alt=\"Roan Shorthorn heifer with intermixed red and white coat hairs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The roan coat shows a comparable pattern in cattle. Red and white hairs are both visible, just as the chicken in the question shows both feather colours. Image: Robert Scarth, <a href=\"https://commons.wikimedia.org/wiki/File:Light_Roan_Shorthorn_Heifer_DSCN1872b.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-roan-shorthorn.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Only offspring receiving W from both parents have white feathers only. The speckled parent also produces gametes carrying B.</td></tr><tr><th scope=\"row\">B</th><td>The speckled parent can also pass on W, producing white-only WW offspring.</td></tr><tr><th scope=\"row\">C</th><td>The white parent always contributes W, with an equal chance of a W or B from the speckled parent.</td></tr><tr><th scope=\"row\">D</th><td>A 3 : 1 ratio often comes from two heterozygous parents with complete dominance. This cross has one homozygous parent and two codominant alleles.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write the gametes for both parents before predicting the phenotypes. Only one type of gamete comes from the white parent.</p><p><strong>Final answer: C — 1 white feathers only : 1 speckled</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/25 question 32, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which process needs microorganisms to break down protein to produce ammonium ions?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "decomposition",
+      "denitrification",
+      "nitrification",
+      "nitrogen fixation"
+    ],
+    "correct": "A",
+    "answer": "decomposition",
+    "paperCode": "0610/22/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 36,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Start with the reactant in the question. Protein contains organic nitrogen in its amino acids.</li><li>Decomposers, including bacteria and fungi, break down proteins in dead material and waste. The organic nitrogen can be released as ammonium ions.</li><li>This release of ammonium is called ammonification. It occurs as part of decomposition.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1044\"><a href=\"images/online-nitrogen-decomposition.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-nitrogen-decomposition.png\" width=\"960\" height=\"720\" alt=\"Nitrogen cycle illustration showing bacteria and fungi releasing ammonium during ammonification.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Follow organic nitrogen to the ammonium stage via ammonification. A separate arrow follows ammonium into nitrification. Image: Johann Dréo, Joanjoc, Drahkrub and Raeky, with Wikimedia Commons contributors, <a href=\"https://commons.wikimedia.org/wiki/File:Nitrogen_Cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Unchanged Wikimedia Commons 960 px PNG rendering. No local cropping or edits. <a href=\"images/online-nitrogen-decomposition.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Decomposers break down organic proteins and release ammonium ions.</td></tr><tr><th scope=\"row\">B</th><td>Denitrification converts nitrate into nitrogen gas.</td></tr><tr><th scope=\"row\">C</th><td>Nitrification oxidises ammonium to nitrite and then nitrate.</td></tr><tr><th scope=\"row\">D</th><td>Nitrogen fixation starts with nitrogen gas. The starting material here is protein.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match the starting substance as well as the product. Both decomposition and nitrogen fixation can lead to ammonium, from different nitrogen sources.</p><p><strong>Final answer: A — decomposition</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/25 question 36, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which characteristic of living things is described as the breakdown of nutrient molecules to release energy?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "excretion",
+      "nutrition",
+      "respiration",
+      "sensitivity"
+    ],
+    "correct": "C",
+    "answer": "respiration",
+    "paperCode": "0610/21/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 1,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Focus on what happens to the nutrient molecules. The cell breaks them down through chemical reactions and releases energy.</li><li>Respiration names those reactions. In an animal cell, glycolysis begins the breakdown of glucose in the cytoplasm, and later aerobic stages occur in mitochondria.</li><li>Some of the energy released is transferred to ATP. Cells use ATP to supply energy for processes such as muscle contraction.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1045\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The folds in this mitochondrion show the inner membrane, where a major stage of aerobic respiration supplies ATP for the cell. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Excretion removes metabolic waste and substances in excess of requirements.</td></tr><tr><th scope=\"row\">B</th><td>Nutrition is the taking in of materials for energy, growth and development. Respiration releases energy from nutrient molecules inside cells.</td></tr><tr><th scope=\"row\">C</th><td>Respiration is the set of chemical reactions in cells that break down nutrient molecules and release energy.</td></tr><tr><th scope=\"row\">D</th><td>Sensitivity is the ability to detect and respond to changes in the environment.</td></tr></tbody></table><p><strong>Exam tip:</strong> If the stem says “breaks down nutrient molecules to release energy”, identify respiration. Look for “takes in materials” when identifying nutrition.</p><p><strong>Final answer: C — respiration</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/26 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "How is this explained?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "There are less frequent collisions between the enzyme and the substrate.",
+      "The kinetic energy of the enzyme molecule is reduced.",
+      "Substrate molecules move faster and effective collisions are less likely.",
+      "The shape of the active site is changed and the substrate will no longer fit into it."
+    ],
+    "correct": "D",
+    "answer": "The shape of the active site is changed and the substrate will no longer fit into it.",
+    "paperCode": "0610/21/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 7,
+    "paperPage": 4,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf",
+    "context": "<p>Increasing temperature above the optimum for an enzyme results in loss of enzyme activity.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The substrate binds when it encounters an active site with a complementary shape.</li><li>At temperatures high enough to denature the enzyme, the protein changes shape and the active site loses its complementary shape.</li><li>The substrate can still collide with the enzyme. As more enzyme molecules denature, fewer collisions form an enzyme–substrate complex.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1046\"><a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-active-site.png\" width=\"1088\" height=\"713\" alt=\"Folded enzyme protein with a labelled active site and substrate.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The illustration shows how a substrate fits the active site of a folded enzyme. A heat-induced change in that fold can spoil the fit. Image: User:Mcy_jerry on EN WP as en:File:Enzymeactivesite.png, <a href=\"https://commons.wikimedia.org/wiki/File:Enzyme_active_site.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Molecules move faster at higher temperatures and can still collide. The altered active site explains the loss of activity.</td></tr><tr><th scope=\"row\">B</th><td>Increasing temperature increases average kinetic energy.</td></tr><tr><th scope=\"row\">C</th><td>Both observations can accompany heating. The change that makes collisions less effective is the loss of the complementary active-site shape.</td></tr><tr><th scope=\"row\">D</th><td>Denaturation changes the active site, so it can no longer bind the substrate correctly.</td></tr></tbody></table><p><strong>Exam tip:</strong> Distinguish the number of collisions from the number that successfully bind the substrate. Loss of the active-site shape explains the fall above the optimum.</p><p><strong>Final answer: D — The shape of the active site is changed and the substrate will no longer fit into it.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf#page=4\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/26 question 7, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is the function of cell X?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "antibody production",
+      "conversion of fibrin to fibrinogen",
+      "oxygen transport",
+      "phagocytosis"
+    ],
+    "correct": "D",
+    "answer": "phagocytosis",
+    "paperCode": "0610/21/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 16,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf",
+    "context": "<p>The photomicrograph shows some blood cells.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1047-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1047-native-figure.png\" alt=\"X points to a larger cell with a dark, lobed structure, among numerous round cells with pale centres.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1047-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Find cell X using the pointer. It is larger than the nearby red blood cells and has a visibly lobed nucleus.</li><li>This appearance identifies a phagocyte. Its membrane surrounds a pathogen and encloses it in a vesicle.</li><li>Enzymes digest the pathogen inside the cell. Engulfment followed by digestion is phagocytosis.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1047\"><a href=\"images/online-phagocytosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phagocytosis.png\" width=\"375\" height=\"485\" alt=\"Diagram showing a cell engulfing a particle by phagocytosis.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference diagram shows how a phagocyte encloses a particle and digests it. Cell X has the lobed nucleus of a type of phagocyte. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:0309_Phagocytosis.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phagocytosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Antibodies are produced by specialised cells derived from B lymphocytes. X has the lobed nucleus of a phagocyte.</td></tr><tr><th scope=\"row\">B</th><td>In clotting, soluble fibrinogen is converted to insoluble fibrin. X is a white blood cell that engulfs pathogens.</td></tr><tr><th scope=\"row\">C</th><td>Red blood cells contain haemoglobin for oxygen transport. They are the smaller cells with pale centres around X.</td></tr><tr><th scope=\"row\">D</th><td>A phagocyte engulfs and digests pathogens. The lobed nucleus is the clue to identifying X.</td></tr></tbody></table><p><strong>Exam tip:</strong> Compare the shape of the nucleus and the size of the labelled cell with those of surrounding cells before choosing its function.</p><p><strong>Final answer: D — phagocytosis</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/26 question 16, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row shows the roles of oestrogen and testosterone in the development of secondary sexual characteristics in humans?",
+    "legend": "Select a row.",
+    "options": [
+      "testosterone · testosterone · oestrogen and testosterone",
+      "testosterone · oestrogen · oestrogen and testosterone",
+      "oestrogen and testosterone · oestrogen · testosterone",
+      "oestrogen and testosterone · oestrogen and testosterone · testosterone"
+    ],
+    "correct": "C",
+    "answer": "oestrogen and testosterone · oestrogen · testosterone",
+    "paperCode": "0610/21/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 27,
+    "paperPage": 13,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1048 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">production of gametes</th><th scope=\"col\">widening of hips</th><th scope=\"col\">widening of shoulders</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: production of gametes: testosterone; widening of hips: testosterone; widening of shoulders: oestrogen and testosterone\" aria-pressed=\"false\">A</button></th><td>testosterone</td><td>testosterone</td><td>oestrogen and testosterone</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: production of gametes: testosterone; widening of hips: oestrogen; widening of shoulders: oestrogen and testosterone\" aria-pressed=\"false\">B</button></th><td>testosterone</td><td>oestrogen</td><td>oestrogen and testosterone</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: production of gametes: oestrogen and testosterone; widening of hips: oestrogen; widening of shoulders: testosterone\" aria-pressed=\"false\">C</button></th><td>oestrogen and testosterone</td><td>oestrogen</td><td>testosterone</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: production of gametes: oestrogen and testosterone; widening of hips: oestrogen and testosterone; widening of shoulders: testosterone\" aria-pressed=\"false\">D</button></th><td>oestrogen and testosterone</td><td>oestrogen and testosterone</td><td>testosterone</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Oestrogen contributes to widening of the hips during female puberty. Testosterone contributes to widening of the shoulders during male puberty.</li><li>For the gamete column, oestrogen participates in the hormonal control of ovarian follicle development and ovulation, and testosterone supports sperm production in the testes.</li><li>Gamete production is a reproductive function. The hip and shoulder changes are secondary sexual characteristics.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1048\"><a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-menstrual-cycle.png\" width=\"500\" height=\"500\" alt=\"General menstrual-cycle diagram showing hormones, ovulation and uterine lining.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The hormone graph shows how oestrogen levels change during the ovarian cycle, when an egg matures and is released. Image: Isometrik, Kaldari; Begoon; Marnanel, <a href=\"https://commons.wikimedia.org/wiki/File:Menstrual_cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This row assigns hip widening to testosterone and leaves oestrogen out of the gamete column.</td></tr><tr><th scope=\"row\">B</th><td>Oestrogen matches hip widening. The shoulder column should show testosterone, and the gamete column should include both hormones.</td></tr><tr><th scope=\"row\">C</th><td>Oestrogen matches hip widening, testosterone matches shoulder widening, and both hormones have roles in the regulation of gamete production.</td></tr><tr><th scope=\"row\">D</th><td>This row gets the gamete and shoulder columns right. The expected entry for hip widening is oestrogen.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match each body change to its hormone first, then compare the remaining rows in the gamete column.</p><p><strong>Final answer: C — oestrogen and testosterone · oestrogen · testosterone</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/26 question 27, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What is an undesirable effect of deforestation?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "habitat creation",
+      "loss of soil",
+      "more species",
+      "reduced carbon dioxide in the atmosphere"
+    ],
+    "correct": "B",
+    "answer": "loss of soil",
+    "paperCode": "0610/21/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 38,
+    "paperPage": 17,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Trees intercept rain and their roots help hold soil in place.</li><li>When a slope is cleared, more rain hits exposed soil and runoff carries loosened topsoil downhill.</li><li>This erosion reduces the amount of soil available to support plant growth.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1049\"><a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tropical-forest.jpg\" width=\"4032\" height=\"2688\" alt=\"Tropical forest at Mount Lempuyang, Bali.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The closed canopy in this forest intercepts rain. Below the canopy, roots and ground cover help keep soil in place. Image: Vyacheslav Argenberg, <a href=\"https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Tropical_forest,_Bali,_Indonesia.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Clearing a forest removes habitat for species that depend on trees and the forest floor.</td></tr><tr><th scope=\"row\">B</th><td>Erosion carries exposed soil away after trees and other protective cover are removed.</td></tr><tr><th scope=\"row\">C</th><td>Loss of habitat tends to reduce local biodiversity.</td></tr><tr><th scope=\"row\">D</th><td>Clearing trees reduces carbon dioxide uptake by photosynthesis. Burning or decay of cleared vegetation can also release carbon dioxide.</td></tr></tbody></table><p><strong>Exam tip:</strong> Connect the missing roots and canopy to rainfall, runoff and erosion when asked about the loss of topsoil.</p><p><strong>Final answer: B — loss of soil</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf#page=17\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/26 question 38, page 17</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "At which arrow is the concentration of fatty acids the highest?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "C",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 11,
+    "paperPage": 6,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "<p>The diagram shows a villus.</p><p>The arrows show the direction of flow within vessels entering and leaving the villus.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1050-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1050-native-figure.png\" alt=\"Finger-shaped villus with a branching vessel network and a single central channel. Arrows A and B point in from the left. Arrows D and C point out on the right.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1050-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Identify the central lacteal in the villus and trace it down to the lower vessel.</li><li>Long-chain fat digestion products enter the epithelial cells and are packaged into particles that pass into the lacteal. The lymph flowing away carries these absorbed fats.</li><li>C is the outward arrow on the vessel connected to the lacteal. The upper outward arrow, D, is on the blood vessel.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1050\"><a href=\"images/question-40-intestine-villi.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-40-intestine-villi.jpg\" width=\"960\" height=\"733\" alt=\"Small intestine folds, villus, blood capillaries, lacteal and microvilli.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find the central lacteal and surrounding blood capillaries in the enlarged villus. Products of fat digestion take the lymph route through the lacteal. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2418_Histology_Small_IntestinesN.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-40-intestine-villi.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A is on the blood vessel entering the villus, upstream of absorption into its capillary network.</td></tr><tr><th scope=\"row\">B</th><td>B points in on the lower vessel. The absorbed fats are carried away by the outgoing lymph.</td></tr><tr><th scope=\"row\">C</th><td>C points out on the vessel draining the lacteal, which carries the absorbed fat products.</td></tr><tr><th scope=\"row\">D</th><td>D points out on the blood vessel, which carries absorbed glucose and amino acids away.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace the central lacteal to the arrow leaving it. Read both the vessel type and the direction of its arrow.</p><p><strong>Final answer: C — C</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=6\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 11, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statement explains why transpiration occurs?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Carbon dioxide enters the leaf only when stomata are open, so water vapour diffuses out.",
+      "Roots constantly absorb water by active transport and this is eliminated by transpiration.",
+      "Transpiration occurs so the xylem can transport amino acids to the growing leaves.",
+      "Water produced during photosynthesis is excreted from leaves during transpiration."
+    ],
+    "correct": "A",
+    "answer": "Carbon dioxide enters the leaf only when stomata are open, so water vapour diffuses out.",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 13,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>When stomata open to admit carbon dioxide for photosynthesis, the pores also connect the air spaces inside the leaf to the outside air.</li><li>Water evaporates from the moist mesophyll cell walls into the air spaces. If the outside air is drier, water vapour diffuses out through the open stomata.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1051\"><a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-transpiration-overview.png\" width=\"960\" height=\"808\" alt=\"Diagram showing water movement through a plant and vapour loss from leaves.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Follow water from the roots through the xylem to a leaf. Water vapour leaves through the stomata at the end of this pathway. Image: Laurel Jules, <a href=\"https://commons.wikimedia.org/wiki/File:Transpiration_Overview.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-transpiration-overview.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>An open stomatal pore permits carbon dioxide to diffuse in and water vapour to diffuse out.</td></tr><tr><th scope=\"row\">B</th><td>Water enters root hair cells by osmosis. Active transport can move mineral ions into roots.</td></tr><tr><th scope=\"row\">C</th><td>Xylem transports water and mineral ions. Phloem carries amino acids to growing tissues.</td></tr><tr><th scope=\"row\">D</th><td>Photosynthesis uses water. The vapour lost in transpiration comes from water evaporating from moist mesophyll cell walls.</td></tr></tbody></table><p><strong>Exam tip:</strong> Keep the two movements in order: evaporation into leaf air spaces, then diffusion out through the stomata.</p><p><strong>Final answer: A — Carbon dioxide enters the leaf only when stomata are open, so water vapour diffuses out.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 13, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is the correct description of the transfer of pollen grains during pollination?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "transfer from a filament to an anther",
+      "transfer from a stigma to an ovary",
+      "transfer from an anther to a stigma",
+      "transfer from an ovary to a filament"
+    ],
+    "correct": "C",
+    "answer": "transfer from an anther to a stigma",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 26,
+    "paperPage": 11,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Locate the anther at the tip of a stamen. The anther produces and releases pollen grains.</li><li>The stigma is the part of the flower that receives the grains. Their transfer from anther to stigma is pollination.</li><li>After a suitable grain lands on a stigma, it can grow a pollen tube towards an ovule. That happens after pollination.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1052\"><a href=\"images/online-bumblebee.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-bumblebee.jpg\" width=\"1280\" height=\"857\" alt=\"Bumblebee visiting a flower.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A bee visiting a flower can pick up pollen from an anther and deposit grains on a stigma during a later contact. Image: T137, <a href=\"https://commons.wikimedia.org/wiki/File:Bombus_terrestris_(1).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-bumblebee.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The filament supports the anther, and pollen grains are produced within the anther.</td></tr><tr><th scope=\"row\">B</th><td>Pollen grains land on the stigma. A pollen tube grows from a grain towards an ovule inside the ovary.</td></tr><tr><th scope=\"row\">C</th><td>The anther supplies the pollen grains and the stigma receives them.</td></tr><tr><th scope=\"row\">D</th><td>The ovary contains ovules. The filament supports the anther and has no pollen-receiving role.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify where the grains start and where they land. Movement of a pollen tube is a later event.</p><p><strong>Final answer: C — transfer from an anther to a stigma</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 26, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row describes the control of the production of proteins in a cell?",
+    "legend": "Select a row.",
+    "options": [
+      "sequence of amino acids · sequence of bases",
+      "sequence of amino acids · sequence of proteins",
+      "sequence of bases · sequence of amino acids",
+      "sequence of bases · sequence of proteins"
+    ],
+    "correct": "C",
+    "answer": "sequence of bases · sequence of amino acids",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 29,
+    "paperPage": 12,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1053 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">what forms the genetic code</th><th scope=\"col\">what DNA codes for</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: what forms the genetic code: sequence of amino acids; what DNA codes for: sequence of bases\" aria-pressed=\"false\">A</button></th><td>sequence of amino acids</td><td>sequence of bases</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: what forms the genetic code: sequence of amino acids; what DNA codes for: sequence of proteins\" aria-pressed=\"false\">B</button></th><td>sequence of amino acids</td><td>sequence of proteins</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: what forms the genetic code: sequence of bases; what DNA codes for: sequence of amino acids\" aria-pressed=\"false\">C</button></th><td>sequence of bases</td><td>sequence of amino acids</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: what forms the genetic code: sequence of bases; what DNA codes for: sequence of proteins\" aria-pressed=\"false\">D</button></th><td>sequence of bases</td><td>sequence of proteins</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Read the first column as a question about where the instructions are stored. The order of bases in DNA carries the genetic information.</li><li>The cell transcribes a gene into mRNA. A ribosome reads its coding bases in groups of three and joins amino acids in the specified order.</li><li>The product of this reading is a polypeptide, a chain with a particular amino acid sequence.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1053\"><a href=\"images/online-protein-synthesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-protein-synthesis.jpg\" width=\"548\" height=\"525\" alt=\"Diagram of transcription in the nucleus and translation in the cytoplasm.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The diagram shows DNA being transcribed into mRNA and a ribosome reading that message to assemble an amino acid chain. Image: OpenStax (2016), <a href=\"https://commons.wikimedia.org/wiki/File:0328_Transcription-translation_Summary.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-protein-synthesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Amino acids are the units being assembled. The order of DNA bases carries the instructions.</td></tr><tr><th scope=\"row\">B</th><td>The first column confuses the amino acid chain with the code. The second should refer to the order of amino acids in a polypeptide.</td></tr><tr><th scope=\"row\">C</th><td>The DNA base sequence determines the order of amino acids in a polypeptide.</td></tr><tr><th scope=\"row\">D</th><td>The first column is correct. The second should name the units arranged within the chain, which are amino acids.</td></tr></tbody></table><p><strong>Exam tip:</strong> Read the relationship in order from DNA bases to amino acids. The two sequences are made from different building blocks.</p><p><strong>Final answer: C — sequence of bases · sequence of amino acids</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 29, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What is the probability of the cat indicated by X having polydactyly?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "0",
+      "0.25",
+      "0.50",
+      "1"
+    ],
+    "correct": "C",
+    "answer": "0.50",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 31,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "<p>Polydactyly is a genetic condition caused by a dominant allele. Cats with the condition have extra toes.</p><p>The pedigree chart shows the inheritance of polydactyly in one family of cats.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1054-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1054-native-figure.png\" alt=\"Three-generation cat pedigree. At the left of the middle row, a shaded square and an unshaded circle have three branches below them. They end in a shaded circle, an unshaded square and X. The key identifies sex by shape and polydactyly by shading.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1054-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Let P be the dominant polydactyly allele and p the other allele. An unshaded cat has genotype pp, so X’s mother is pp.</li><li>X’s shaded father has an unshaded offspring. That offspring must have received p from each parent. The father has polydactyly, so he also has P and must be Pp.</li><li>The mother always contributes p. The father contributes P or p with equal probability, so half of the possible outcomes are Pp, with polydactyly.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1054\"><a href=\"images/online-polydactyl-paw.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-polydactyl-paw.jpg\" width=\"4000\" height=\"3000\" alt=\"Close-up photograph of a tabby cat’s paw with extra toes.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The extra toes in this cat’s paw illustrate the phenotype. Use the family relationships in the pedigree to infer the parents’ alleles and calculate the probability for X. Image: Broly0, <a href=\"https://commons.wikimedia.org/wiki/File:Polydactyl_Paw.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\" target=\"_blank\" rel=\"noopener\">CC0 1.0</a>. Image reused unchanged. <a href=\"images/online-polydactyl-paw.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The father can pass on P, giving an affected offspring.</td></tr><tr><th scope=\"row\">B</th><td>A one-in-four result can occur with two heterozygous parents. Here the unshaded mother is pp and always supplies p.</td></tr><tr><th scope=\"row\">C</th><td>The cross Pp × pp gives two equally likely outcomes, Pp and pp. One gives polydactyly.</td></tr><tr><th scope=\"row\">D</th><td>The father also carries p, so he can have an unaffected offspring.</td></tr></tbody></table><p><strong>Exam tip:</strong> An unaffected offspring can reveal the recessive allele carried by an affected parent. Find the parent genotypes before working out the probability.</p><p><strong>Final answer: C — 0.50</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 31, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What causes water to pass from cell X to cell Y?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "water potential is higher in cell X and active transport occurs",
+      "water potential is higher in cell X and osmosis occurs",
+      "water potential is lower in cell X and active transport occurs",
+      "water potential is lower in cell X and osmosis occurs"
+    ],
+    "correct": "B",
+    "answer": "water potential is higher in cell X and osmosis occurs",
+    "paperCode": "0610/22/M/J/16",
+    "paperSession": "May/June 2016",
+    "paperQuestion": 5,
+    "paperPage": 3,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_ms_22.pdf",
+    "context": "<p>The diagram shows two cells. The net movement of water is from cell X to cell Y.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1055-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1055-native-figure.png\" alt=\"Two touching cells labelled X and Y. An arrow labelled water points from cell X into cell Y.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1055-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Use the arrow to work backwards. Net water movement is from X to Y, so X has the higher water potential.</li><li>Water crosses the partially permeable cell membranes down its water-potential gradient by osmosis.</li></ol><p><strong>Common trap</strong> D gets osmosis right and reverses the water-potential gradient. Follow the stated net direction before comparing the potentials.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1055\"><a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-osmosis.png\" width=\"500\" height=\"682\" alt=\"Osmosis across a partially permeable membrane between two solutions.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The published diagram shows water moving across a partially permeable membrane in both directions. The concentration difference gives greater movement in one direction. Image: Yassine Mrabet, <a href=\"https://commons.wikimedia.org/wiki/File:Osmosis.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The direction of the water-potential gradient is correct. The net water movement across the membranes is by osmosis.</td></tr><tr><th scope=\"row\">B</th><td>Water moves from the cell with higher water potential, X, to the cell with lower water potential, Y, by osmosis.</td></tr><tr><th scope=\"row\">C</th><td>A lower water potential in X would favour net movement into X by osmosis.</td></tr><tr><th scope=\"row\">D</th><td>Osmosis is the right process, but a lower water potential in X would reverse the direction shown.</td></tr></tbody></table><p><strong>Exam tip:</strong> Say “water moves from higher to lower water potential” while following the arrow from its tail to its tip.</p><p><strong>Final answer: B — water potential is higher in cell X and osmosis occurs</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_qp_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/16 question 5, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which diagram has three correct labels?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "C",
+    "paperCode": "0610/23/M/J/16",
+    "paperSession": "May/June 2016",
+    "paperQuestion": 9,
+    "paperPage": 5,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_ms_23.pdf",
+    "context": "<p>The diagrams show a protease enzyme catalysing the breaking of part of a protein molecule into smaller pieces.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1056-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1056-native-figure.png\" alt=\"Four drawings A to D of the same enzyme and protein cleavage, with different labels pointing to the shapes.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1056-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Trace the long, continuous protein chain into the pocket. The whole chain is the substrate and the pocket belongs to the enzyme.</li><li>The pieces that have separated from the chain are the products. Diagram C correctly labels the long chain, the enzyme itself and its binding pocket.</li></ol><p><strong>Common trap</strong> A, B and D each contain two accurate labels. The third misidentifies the bound chain, the incoming chain or the body of the enzyme.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1056\"><a href=\"images/online-enzyme-reaction.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-reaction.png\" width=\"500\" height=\"1186\" alt=\"Diagram of substrate binding, enzyme action and product release.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Follow the substrate as it binds to the active site. The pieces released after the reaction are products and the enzyme can be used again. Image: domdomegg, <a href=\"https://commons.wikimedia.org/wiki/File:Lock_and_key_enzyme_mechanism.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-reaction.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The labels for substrate and enzyme are correct. The arrow called “product” points to the protein that is still bound.</td></tr><tr><th scope=\"row\">B</th><td>The enzyme and active site are correctly labelled. The “product” arrow points to the incoming protein substrate.</td></tr><tr><th scope=\"row\">C</th><td>The substrate arrow points to the intact chain, the enzyme arrow to the catalyst and the active-site arrow to its binding pocket.</td></tr><tr><th scope=\"row\">D</th><td>One detached product and the active site are correctly labelled. The “substrate” arrow points into the body of the enzyme.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace leaders all the way to their tips. Every label in the selected diagram must be correct.</p><p><strong>Final answer: C — C</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_qp_23.pdf#page=5\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/16 question 9, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Breathing out combines which two characteristics of living organisms?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "excretion and movement",
+      "excretion and respiration",
+      "movement and sensitivity",
+      "sensitivity and respiration"
+    ],
+    "correct": "A",
+    "answer": "excretion and movement",
+    "paperCode": "0610/23/O/N/16",
+    "paperSession": "October/November 2016",
+    "paperQuestion": 1,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w16_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w16_ms_23.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>During breathing out, the diaphragm rises and the ribs move down and in. Changes in chest volume result from movement.</li><li>Air leaving the lungs carries carbon dioxide, a waste product made during cellular respiration. Removing it from the body is excretion.</li></ol><p><strong>Common trap</strong> B sounds plausible because exhaled carbon dioxide comes from respiration. The action of breathing out involves movement and removal of that waste.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1057\"><a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-breathing-mechanics.jpg\" width=\"1280\" height=\"946\" alt=\"Diagrams showing diaphragm and rib movement during inspiration and expiration.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Compare the chest and diaphragm movements during breathing in and out. In the expiration panel, these movements help expel air containing carbon dioxide. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2316_Inspiration_and_Expiration.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The breathing structures move and carbon dioxide is removed from the body.</td></tr><tr><th scope=\"row\">B</th><td>Excretion is one of the two characteristics. Respiration produces carbon dioxide in cells, while breathing out expels it.</td></tr><tr><th scope=\"row\">C</th><td>Breathing out involves movement. The removal of carbon dioxide is the second characteristic.</td></tr><tr><th scope=\"row\">D</th><td>Sensitivity is detecting a stimulus. Respiration is a set of reactions in cells. The act described is expelling air carrying waste carbon dioxide.</td></tr></tbody></table><p><strong>Exam tip:</strong> When both terms appear, place respiration in the cells and ventilation at the lungs.</p><p><strong>Final answer: A — excretion and movement</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w16_qp_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/16 question 1, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w16_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "According to this evolutionary tree, which whale has DNA base sequences that are <strong>least</strong> shared with the other whales?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "beaked whale",
+      "fin whale",
+      "humpback whale",
+      "sperm whale"
+    ],
+    "correct": "A",
+    "answer": "beaked whale",
+    "paperCode": "0610/23/O/N/17",
+    "paperSession": "October/November 2017",
+    "paperQuestion": 7,
+    "paperPage": 5,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_23.pdf",
+    "context": "<p>The diagram shows an evolutionary tree based on a computer-generated study of different sea mammals.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1058-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1058-native-figure.png\" alt=\"Evolutionary tree with a common ancestor, branching to six labelled marine mammals.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1058-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Trace the four whale branches back from their endpoints. The fin and humpback whales meet at the most recent fork within that group.</li><li>Going farther back, the sperm whale joins the pair and then the beaked whale joins the group. The beaked whale shares the earliest common ancestor with the other three whales in this tree.</li><li>An earlier shared ancestor generally indicates more time for DNA sequences to diverge. Use the branches as drawn to select the beaked whale.</li></ol><p><strong>Common trap</strong> The sperm whale sits apart from the closest pair, but it still shares a more recent ancestor with them than the beaked whale does.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1058\"><a href=\"images/online-dna-sequence-comparison.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-sequence-comparison.jpg\" width=\"960\" height=\"155\" alt=\"A published alignment compares matching DNA nucleotide positions in seven human gyrovirus sequences, using marks for matching bases\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This published alignment uses a different group of organisms to illustrate how matching bases at equivalent DNA positions can be compared. The exam tree summarises inferred relationships between the six marine mammals. Image: Maggi F et al., <a href=\"https://commons.wikimedia.org/wiki/File:Alignment_of_the_nucleotide_sequences_-Human_Gyrovirus_DNA_genome.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-dna-sequence-comparison.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Of the four whales, this branch splits first on the way from the common ancestor toward the whale endpoints.</td></tr><tr><th scope=\"row\">B</th><td>The fin whale shares the most recent whale fork with the humpback whale.</td></tr><tr><th scope=\"row\">C</th><td>The humpback whale shares that recent fork with the fin whale.</td></tr><tr><th scope=\"row\">D</th><td>The sperm whale joins the fin–humpback pair after the beaked whale lineage has already branched off.</td></tr></tbody></table><p><strong>Exam tip:</strong> Find the branching points by tracing the lines. Page position and the drawn lengths of branches alone give too little information.</p><p><strong>Final answer: A — beaked whale</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_23.pdf#page=5\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/17 question 7, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which characteristic of living organisms is shown in this experiment?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "excretion",
+      "growth",
+      "reproduction",
+      "respiration"
+    ],
+    "correct": "D",
+    "answer": "respiration",
+    "paperCode": "0610/23/O/N/17",
+    "paperSession": "October/November 2017",
+    "paperQuestion": 11,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_23.pdf",
+    "context": "<p>The diagram shows the apparatus at the beginning of an investigation into temperature change during the germination of seeds. The temperature at the start of the investigation was 25 °C in both flasks.</p><p>After two days the temperature in flask 1 is 25 °C. The temperature in flask 2 is 28 °C.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1059-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1059-native-figure.png\" alt=\"Two inverted vacuum flasks with cotton wool and thermometers. Flask 1 contains dead, disinfected seeds. Flask 2 contains living seeds.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1059-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Both flasks start at 25 °C. After two days, the dead-seed control stays at 25 °C and the living-seed flask warms to 28 °C.</li><li>The vacuum flasks reduce heat exchange with the surroundings. The rise in the living-seed flask is evidence of energy transferred as heat during respiration.</li></ol><p><strong>Common trap</strong> Growth is associated with germination and may happen in the flask. The temperature data distinguish heat release from actual measurements of size or mass.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1059\"><a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-seed-germination.jpg\" width=\"1305\" height=\"641\" alt=\"Photographs showing successive stages of seed germination.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The germination photographs show the living seeds beginning to grow. Respiration in germinating cells releases energy for processes including growth, with some released as heat. Image: Alena Kravchenko, <a href=\"https://commons.wikimedia.org/wiki/File:Different_stages_of_seed_germination(Arabidopsis_thaliana).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Excretion removes metabolic waste. The comparison in this experiment measures a change in temperature.</td></tr><tr><th scope=\"row\">B</th><td>Living seeds may grow, but the measurement is temperature. It provides evidence of heat release by respiration.</td></tr><tr><th scope=\"row\">C</th><td>Germination is the development of a seed that has already formed. The experiment measures a temperature change during that development.</td></tr><tr><th scope=\"row\">D</th><td>The living seeds respire and release heat. The dead, disinfected seeds serve as a control and show no similar warming.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify the measurement before choosing a conclusion. Use the unchanged control to help interpret the change in the living sample.</p><p><strong>Final answer: D — respiration</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_23.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/17 question 11, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What happens to the person’s breathing between 12.00 pm and 1.00 pm?",
+    "legend": "Select a row.",
+    "options": [
+      "decreases · decreases",
+      "decreases · increases",
+      "increases · decreases",
+      "increases · increases"
+    ],
+    "correct": "D",
+    "answer": "increases · increases",
+    "paperCode": "0610/21/O/N/17",
+    "paperSession": "October/November 2017",
+    "paperQuestion": 37,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_21.pdf",
+    "context": "<p>The diagrams show the depth and rate of breathing in a person at 12.00 pm and 1.00 pm.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1060-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1060-native-figure.png\" alt=\"Two graphs plot volume against time over 70 seconds, at 12.00 pm and 1.00 pm.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1060-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1060 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">depth of breathing</th><th scope=\"col\">rate of breathing</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: depth of breathing: decreases; rate of breathing: decreases\" aria-pressed=\"false\">A</button></th><td>decreases</td><td>decreases</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: depth of breathing: decreases; rate of breathing: increases\" aria-pressed=\"false\">B</button></th><td>decreases</td><td>increases</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: depth of breathing: increases; rate of breathing: decreases\" aria-pressed=\"false\">C</button></th><td>increases</td><td>decreases</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: depth of breathing: increases; rate of breathing: increases\" aria-pressed=\"false\">D</button></th><td>increases</td><td>increases</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Read depth as the volume change in one breath, from trough to peak. The vertical changes are larger on the 1.00 pm trace.</li><li>Read breathing rate from completed cycles in an equal time interval. In the same 70 seconds the 1.00 pm trace has more cycles, so breathing rate also increases.</li></ol><p><strong>Common trap</strong> B and C each get one measure right. The number of peaks measures rate and the vertical excursion measures depth.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1060\"><a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-breathing-mechanics.jpg\" width=\"1280\" height=\"946\" alt=\"Diagrams showing diaphragm and rib movement during inspiration and expiration.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>One cycle in the volume trace includes inhalation and exhalation. The reference shows the chest and diaphragm changing position during those two parts of the cycle. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2316_Inspiration_and_Expiration.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both measures increase. The 1.00 pm trace has larger vertical changes and more cycles.</td></tr><tr><th scope=\"row\">B</th><td>The higher rate is correct. The larger trough-to-peak changes show increased depth too.</td></tr><tr><th scope=\"row\">C</th><td>The larger depth is correct. The closer peaks show more breaths per second.</td></tr><tr><th scope=\"row\">D</th><td>The changes in volume are larger and the number of breaths in the same time increases.</td></tr></tbody></table><p><strong>Exam tip:</strong> Mark a single trough-to-peak distance for depth, then count complete cycles over the same interval for rate.</p><p><strong>Final answer: D — increases · increases</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_21.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/17 question 37, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which environmental conditions should be kept constant during this investigation?",
+    "legend": "Select a row.",
+    "options": [
+      "✓ · ✓ · ✓ · ✓",
+      "✓ · ✓ · ✗ · ✓",
+      "✗ · ✓ · ✗ · ✓",
+      "✗ · ✗ · ✓ · ✗"
+    ],
+    "correct": "B",
+    "answer": "✓ · ✓ · ✗ · ✓",
+    "paperCode": "0610/22/M/J/18",
+    "paperSession": "May/June 2018",
+    "paperQuestion": 16,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s18_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s18_ms_22.pdf",
+    "context": "<p>A student is investigating the effect of temperature on the rate of transpiration.</p><p>✓ means kept constant. ✗ means varied.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1061 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">humidity</th><th scope=\"col\">light intensity</th><th scope=\"col\">temperature</th><th scope=\"col\">wind speed</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: humidity: ✓; light intensity: ✓; temperature: ✓; wind speed: ✓\" aria-pressed=\"false\">A</button></th><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: humidity: ✓; light intensity: ✓; temperature: ✗; wind speed: ✓\" aria-pressed=\"false\">B</button></th><td>✓</td><td>✓</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: humidity: ✗; light intensity: ✓; temperature: ✗; wind speed: ✓\" aria-pressed=\"false\">C</button></th><td>✗</td><td>✓</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: humidity: ✗; light intensity: ✗; temperature: ✓; wind speed: ✗\" aria-pressed=\"false\">D</button></th><td>✗</td><td>✗</td><td>✓</td><td>✗</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Temperature is the factor being investigated, so compare readings at different temperatures.</li><li>Keep humidity, light intensity and wind speed constant. Each can affect water loss independently, by changing the water-vapour gradient, stomatal opening or the air around the leaf.</li></ol><p><strong>Common trap</strong> A sounds fair because it controls everything, but it removes the temperature comparison the experiment requires.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1061\"><a href=\"images/online-potometer.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-potometer.png\" width=\"960\" height=\"1594\" alt=\"Published diagram of a leafy shoot connected to a graduated potometer with a reservoir\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A potometer follows water uptake by a leafy shoot as an estimate of transpiration. Measurements at different temperatures can be compared when the other environmental conditions stay the same. Image: Benedikt.Seidl, <a href=\"https://commons.wikimedia.org/wiki/File:Potetometer.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Image reused unchanged. <a href=\"images/online-potometer.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Keeping every factor fixed includes keeping temperature fixed, so the investigation supplies no comparison between temperatures.</td></tr><tr><th scope=\"row\">B</th><td>Temperature varies while humidity, light and wind speed are controlled. Differences in rate can be attributed to temperature.</td></tr><tr><th scope=\"row\">C</th><td>Humidity also varies, so it could be responsible for an observed change in transpiration rate.</td></tr><tr><th scope=\"row\">D</th><td>This fixes temperature, while allowing the other three factors to vary.</td></tr></tbody></table><p><strong>Exam tip:</strong> Name the independent variable first. Then keep constant the other factors that can influence your measurement.</p><p><strong>Final answer: B — ✓ · ✓ · ✗ · ✓</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s18_qp_22.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/18 question 16, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s18_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What are the genotypes of the parent’s blood groups?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "I<sup>A</sup>I<sup>A</sup> and I<sup>A</sup>I<sup>B</sup>",
+      "I<sup>A</sup>I<sup>A</sup> and I<sup>o</sup>I<sup>o</sup>",
+      "I<sup>A</sup>I<sup>B</sup> and I<sup>B</sup>I<sup>B</sup>",
+      "I<sup>A</sup>I<sup>B</sup> and I<sup>o</sup>I<sup>o</sup>"
+    ],
+    "correct": "D",
+    "answer": "I<sup>A</sup>I<sup>B</sup> and I<sup>o</sup>I<sup>o</sup>",
+    "paperCode": "0610/21/O/N/18",
+    "paperSession": "October/November 2018",
+    "paperQuestion": 32,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_21.pdf",
+    "context": "<p>A man marries a woman who has a different blood group from him. They have two children. The children have different blood groups from each other and different blood groups from their parents.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Translate each genotype to its possible blood-group phenotype. A and B are codominant, and O is recessive to both.</li><li>An AB parent can pass on A or B. An O parent can only pass on O. The possible children therefore have genotypes A/O and B/O, giving blood groups A and B.</li><li>Those two children can have different blood groups from each other, and both groups differ from the parental groups AB and O.</li></ol><p><strong>Common trap</strong> A and C each allow two different child phenotypes. Those children still match one of the parents, so those crosses fail the second test.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1062\"><a href=\"images/online-abo-codominance.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-abo-codominance.png\" width=\"960\" height=\"956\" alt=\"ABO blood-group inheritance diagram showing codominance.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The inheritance diagram shows the two ABO alleles in each genotype. A and B are both expressed together, and either allele is expressed when paired with O. Image: YassineMrabet, based on an NIH illustration, <a href=\"https://commons.wikimedia.org/wiki/File:ABO_system_codominance.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-abo-codominance.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The children can have group A or AB. Both are groups that the parents already have.</td></tr><tr><th scope=\"row\">B</th><td>All children would have genotype A/O and blood group A, the same group as one parent.</td></tr><tr><th scope=\"row\">C</th><td>The children can have group AB or B. Both are groups that the parents already have.</td></tr><tr><th scope=\"row\">D</th><td>The children can have groups A and B. Both differ from the parents’ groups, AB and O.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write the parents’ phenotypes beside their genotypes, then check each child’s phenotype against both parents.</p><p><strong>Final answer: D — I<sup>A</sup>I<sup>B</sup> and I<sup>o</sup>I<sup>o</sup></strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_21.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/18 question 32, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which statement explains the difference in the leaf shape of the plantlet?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A mutation has occurred in the genes of the plantlet.",
+      "The plantlet inherited the genes from the parent plant.",
+      "The plant was produced by meiosis.",
+      "The plantlet was produced by the fusion of gametes."
+    ],
+    "correct": "A",
+    "answer": "A mutation has occurred in the genes of the plantlet.",
+    "paperCode": "0610/23/O/N/18",
+    "paperSession": "October/November 2018",
+    "paperQuestion": 33,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_23.pdf",
+    "context": "<p>The diagram shows a plant reproducing asexually by growing a plantlet from a runner. The leaves of the plantlet appear different to the leaves of the parent plant.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1063-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1063-native-figure.png\" alt=\"Parent plant joined by a runner to a plantlet. The parent has smooth leaves, and the plantlet has leaves with jagged margins.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1063-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>A runner produces the plantlet by vegetative reproduction. Mitosis ordinarily copies the parent’s DNA, so the new plant is normally a clone.</li><li>A mutation can change DNA in the growing plantlet. If it affects leaf development, the plantlet can grow differently shaped leaves.</li></ol><p><strong>Common trap</strong> B states how a clone receives DNA, but it gives no mechanism for a new inherited feature. A mutation supplies that mechanism.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1063\"><a href=\"images/online-agave-americana.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-agave-americana.jpg\" width=\"960\" height=\"638\" alt=\"Agave americana plants with vegetative offsets.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The agave photograph gives another example of vegetative reproduction. Its young offsets are produced by a single parent, like the runner plantlet in the question. Image: Marc Ryckaert (MJJR), <a href=\"https://commons.wikimedia.org/wiki/File:Agave_americana_R01.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-agave-americana.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A DNA change in the plantlet can alter how its leaves develop.</td></tr><tr><th scope=\"row\">B</th><td>The plantlet receives genes from its parent. Copying the same genes alone supplies no genetic explanation for the different leaf shape.</td></tr><tr><th scope=\"row\">C</th><td>Meiosis makes haploid cells. The runner grows by mitosis.</td></tr><tr><th scope=\"row\">D</th><td>Fusion of gametes is fertilisation in sexual reproduction. The runner is an asexual route from one parent.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the mode of reproduction first. Mutation can introduce genetic differences even when offspring are produced asexually.</p><p><strong>Final answer: A — A mutation has occurred in the genes of the plantlet.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_23.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/18 question 33, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What is most likely to happen if all of tree type X is removed by humans?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "The carbon dioxide concentration in the woodland will decrease.",
+      "The population of hedgehogs will increase.",
+      "The population of hornets will increase.",
+      "The population of sparrows will decrease."
+    ],
+    "correct": "D",
+    "answer": "The population of sparrows will decrease.",
+    "paperCode": "0610/23/O/N/18",
+    "paperSession": "October/November 2018",
+    "paperQuestion": 39,
+    "paperPage": 18,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_23.pdf",
+    "context": "<p>The diagram shows a food web in a woodland.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1064-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1064-native-figure.png\" alt=\"Woodland food web containing tree types X and Y, snails, caterpillars, hedgehogs, blackbirds, sparrows, hornets and hawks.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1064-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Follow arrows out of tree X. It supplies snails and caterpillars. Caterpillars also feed on tree Y, so they lose one of their food sources.</li><li>Fewer caterpillars can leave sparrows with less food. Hornets also eat caterpillars, and hedgehogs depend on snails in the web.</li><li>The question asks what is most likely. A reduction in an important food supply makes a fall in sparrow numbers plausible, even though tree Y is still present.</li></ol><p><strong>Common trap</strong> Tree Y still supports caterpillars. That can buffer losses, but it does not replace the feeding pathway lost when tree X is removed.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1064\"><a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-tropical-forest.jpg\" width=\"4032\" height=\"2688\" alt=\"Tropical forest at Mount Lempuyang, Bali.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Trees supply the producer level in a forest. The exam web isolates pathways showing how removing one tree type can affect animals through reduced food availability. Image: Vyacheslav Argenberg, <a href=\"https://commons.wikimedia.org/wiki/File:Mount_Lempuyang,_Tropical_forest,_Bali,_Indonesia.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-tropical-forest.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Removing photosynthesising trees reduces carbon dioxide uptake. That change alone tends to raise carbon dioxide concentration.</td></tr><tr><th scope=\"row\">B</th><td>Snails lose their only food source shown. Hedgehogs would therefore have less food available.</td></tr><tr><th scope=\"row\">C</th><td>Hornets rely on caterpillars in the diagram. Loss of one of the caterpillars’ food sources gives no basis for expecting more hornets.</td></tr><tr><th scope=\"row\">D</th><td>Tree X supports caterpillars, which feed sparrows. Losing one tree type can therefore reduce the sparrow population.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace the pathway starting at the removed organism. Check which consumers still have an alternative food source before predicting a change.</p><p><strong>Final answer: D — The population of sparrows will decrease.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_23.pdf#page=18\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/18 question 39, page 18</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which processes caused these changes?",
+    "legend": "Select a row.",
+    "options": [
+      "osmosis · diffusion",
+      "active transport · osmosis",
+      "diffusion · active transport",
+      "diffusion · osmosis"
+    ],
+    "correct": "D",
+    "answer": "diffusion of blue ink and osmosis of water",
+    "context": "<p>The apparatus shown was set up.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1065-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1065-native-figure.png\" alt=\"A glass tube ends in a bulb containing sugar solution and blue ink. The bulb has a partially permeable membrane at its base and sits in a beaker of pure water.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1065-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p>Some hours later, the water in the beaker had turned blue, and the liquid in the glass tube had moved upwards.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1065 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">water turned blue</th><th scope=\"col\">liquid in glass tube moved upwards</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: water turned blue: osmosis; liquid in glass tube moved upwards: diffusion\" aria-pressed=\"false\">A</button></th><td>osmosis</td><td>diffusion</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: water turned blue: active transport; liquid in glass tube moved upwards: osmosis\" aria-pressed=\"false\">B</button></th><td>active transport</td><td>osmosis</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: water turned blue: diffusion; liquid in glass tube moved upwards: active transport\" aria-pressed=\"false\">C</button></th><td>diffusion</td><td>active transport</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: water turned blue: diffusion; liquid in glass tube moved upwards: osmosis\" aria-pressed=\"false\">D</button></th><td>diffusion</td><td>osmosis</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The colour comes from ink particles. They spread from the solution in the apparatus, where their concentration is higher, into the beaker, where their concentration is initially zero.</li><li>Pure water in the beaker has a higher water potential than the sugar solution inside. Net water movement through the membrane into the apparatus increases the volume inside and raises the liquid in the glass tube.</li><li>The two movements take place through the same membrane in opposite directions. Track each moving substance independently.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1065\"><a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-osmosis.png\" width=\"500\" height=\"682\" alt=\"Osmosis across a partially permeable membrane between two solutions.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference diagram shows water crossing a partially permeable membrane between solutions of different water potentials. That movement accounts for the rising liquid in the glass tube. Image: Yassine Mrabet, <a href=\"https://commons.wikimedia.org/wiki/File:Osmosis.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> It is tempting to call both changes osmosis because a partially permeable membrane is present. The blue colour tracks solute particles, whose net movement outwards is diffusion.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Osmosis describes net water movement. The colour spreads as dissolved ink particles diffuse.</td></tr><tr><th scope=\"row\">B</th><td>Osmosis explains the rising liquid. The ink spreads down its concentration gradient through the membrane by diffusion.</td></tr><tr><th scope=\"row\">C</th><td>Diffusion explains the blue colour. The rise results from passive water movement through the membrane, which is osmosis.</td></tr><tr><th scope=\"row\">D</th><td>The ink diffuses out and water moves in by osmosis, so the beaker turns blue and the glass tube level rises.</td></tr></tbody></table><p><strong>Exam tip:</strong> Start by identifying what moves to cause each observation. Then use concentration for the ink and water potential for the water.</p><p><strong>Final answer: D — diffusion of blue ink and osmosis of water</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_21.pdf#page=5\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/19 question 7, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/21/M/J/19",
+    "paperSession": "May/June 2019",
+    "paperQuestion": 7,
+    "paperPage": 5,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_21.pdf",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What is the appearance of the shoots after two days?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "A",
+    "answer": "first shoot straight, second and third shoots bending right",
+    "context": "<p>Three plant shoots have their tips removed. Two of the shoots have a piece of agar gel placed on them, as shown in the diagram. The agar gel contains auxin. The shoots are exposed to light coming from one direction.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1066-native-setup.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1066-native-setup.png\" alt=\"Three upright shoots with their tips removed. The first has no agar, the second has auxin agar offset to its left, and the third has auxin agar centred on it. Light comes from the right.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1066-native-setup.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1066-native-options.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1066-native-options.png\" alt=\"A shows straight, right, right. B shows straight, left, right. C shows right, straight, right. D shows right, right, straight. Each set gives the direction of the three shoots in their original order.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1066-native-options.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>With no tip and no auxin agar, the first shoot has no supplied auxin to produce asymmetric elongation in this comparison. It stays straight.</li><li>On the middle shoot, the offset agar supplies more auxin to the left side. In a shoot, auxin promotes elongation. The left side grows longer and the shoot bends to the right.</li><li>In the last treatment, there is auxin available from the centred agar. With light from the right, the question models auxin accumulating on the shaded left side, so the shoot again curves right.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1066\"><a href=\"images/online-phototropism-auxin.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phototropism-auxin.png\" width=\"960\" height=\"505\" alt=\"Diagram of a shoot bending towards light through phototropism.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The diagram shows why the side with more auxin elongates more and becomes the outside of the bend. Apply that geometry to each of the three treatments. Image: MacKhayman, <a href=\"https://commons.wikimedia.org/wiki/File:Phototropism_Diagram.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phototropism-auxin.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> The middle shoot bends away from the side that receives the most auxin. If you put the auxin-rich side on the inside of the curve, you predict the opposite result.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This is the only set with the unsupplied shoot straight and both auxin-treated shoots curving right.</td></tr><tr><th scope=\"row\">B</th><td>The middle shoot is shown bending left. Its auxin-rich left side elongates more, so the bend is to the right.</td></tr><tr><th scope=\"row\">C</th><td>The first shoot is shown bending despite having its tip removed and receiving no auxin agar. The offset agar also gives a reason for the middle shoot to bend.</td></tr><tr><th scope=\"row\">D</th><td>The untreated shoot is shown bending and the centred auxin treatment is shown straight. The setup has light from one side and supplies auxin to the third shoot.</td></tr></tbody></table><p><strong>Exam tip:</strong> Identify the longer side of each shoot first. That side ends up on the outside of the curve.</p><p><strong>Final answer: A — first shoot straight, second and third shoots bending right</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_22.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/19 question 27, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/22/M/J/19",
+    "paperSession": "May/June 2019",
+    "paperQuestion": 27,
+    "paperPage": 12,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_22.pdf"
+  },
+  {
+    "title": "What is the rate of oxygen uptake?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "0.08 cm³ per minute",
+      "8.00 cm³ per minute",
+      "10.8 cm³ per minute",
+      "12.50 cm³ per minute"
+    ],
+    "correct": "A",
+    "answer": "0.08 cm³ per minute",
+    "context": "<p>The volume of oxygen taken up by germinating seeds was measured.</p><p>The graph shows the results.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1067-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1067-native-figure.png\" alt=\"Graph of volume of oxygen taken up in cubic centimetres against time in minutes. The time axis runs 0 to 20 in intervals of 5 and the volume axis 0 to 2.0 in intervals of 0.2. The line starts at the origin and has four equally spaced marked observations.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1067-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The vertical axis is cumulative oxygen volume and the horizontal axis is time. The rate is the line’s gradient.</li><li>Between 5 and 20 minutes, volume changes from 0.4 to 1.6 cm³. That is a change of 1.2 cm³ in 15 minutes.</li><li>Divide volume change by time change. 1.2 ÷ 15 gives 0.08 cm³ per minute. The straight line gives the same rate over any interval.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1067\"><a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-seed-germination.jpg\" width=\"1305\" height=\"641\" alt=\"Photographs showing successive stages of seed germination.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The seedlings show stages of germination. Growing cells respire and take up oxygen, which is the accumulating quantity in the source graph. Image: Alena Kravchenko, <a href=\"https://commons.wikimedia.org/wiki/File:Different_stages_of_seed_germination(Arabidopsis_thaliana).jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-seed-germination.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> Reversing the gradient calculation gives 12.50, which appears as option D. It has units of minutes per cubic centimetre.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Dividing the change in oxygen volume by the change in time gives 0.08 cm³ per minute.</td></tr><tr><th scope=\"row\">B</th><td>This value is 100 times larger than the calculated rate. At 8 cm³ per minute the seeds would take up 160 cm³ in 20 minutes.</td></tr><tr><th scope=\"row\">C</th><td>This is much larger than the whole 20-minute change. Take the vertical difference and divide by the horizontal difference.</td></tr><tr><th scope=\"row\">D</th><td>Dividing 20 minutes by 1.6 cm³ gives 12.50 minutes per cm³. The question asks for volume per minute, so the calculation goes the other way.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write the requested unit first. In cm³ per minute, volume is the numerator and time is the denominator.</p><p><strong>Final answer: A — 0.08 cm³ per minute</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_23.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/19 question 23, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/23/M/J/19",
+    "paperSession": "May/June 2019",
+    "paperQuestion": 23,
+    "paperPage": 12,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_23.pdf"
+  },
+  {
+    "title": "How much energy is transferred from primary consumers to secondary consumers?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "5 kJ",
+      "50 kJ",
+      "500 kJ",
+      "5000 kJ"
+    ],
+    "correct": "C",
+    "answer": "500 kJ",
+    "context": "<p>The diagram shows the energy within the producers in an ecosystem and how much is transferred to primary consumers and eventually lost to the environment.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1068-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1068-native-figure.png\" alt=\"Energy arrows run from the Sun to producers, then to primary and secondary consumers. Producers have 50 000 kJ and lose 45 000 kJ. Primary consumers have 5000 kJ and lose 4500 kJ. The last horizontal arrow has no value.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1068-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Identify which transfer is being asked for. It is the arrow from primary consumers to secondary consumers.</li><li>The primary consumers have 5000 kJ. Their upward arrow shows that 4500 kJ is lost to the environment.</li><li>Subtract that loss from the energy held by primary consumers. 5000 − 4500 leaves 500 kJ for the next trophic level.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1068\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The pyramid shows that the energy available at each higher trophic level is smaller. The question diagram shows the individual transfers and losses that account for that pattern. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> 5000 kJ is printed next to the primary consumers, making it easy to copy as the next transfer. Their separate loss arrow accounts for 4500 kJ.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A transfer of 5 kJ would imply a loss of 4995 kJ from primary consumers. The shown loss is 4500 kJ.</td></tr><tr><th scope=\"row\">B</th><td>A transfer of 50 kJ would imply a loss of 4950 kJ, which differs from the loss arrow.</td></tr><tr><th scope=\"row\">C</th><td>500 kJ is the portion of the 5000 kJ remaining after the stated 4500 kJ loss.</td></tr><tr><th scope=\"row\">D</th><td>5000 kJ is the energy at the primary consumer level. This option ignores how much of it is lost before transfer.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use the arrows beside the trophic level that is sending energy. Trace the route before taking numbers from the diagram.</p><p><strong>Final answer: C — 500 kJ</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_23.pdf#page=17\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/19 question 36, page 17</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperCode": "0610/23/M/J/19",
+    "paperSession": "May/June 2019",
+    "paperQuestion": 36,
+    "paperPage": 17,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_23.pdf"
+  },
+  {
+    "title": "Which parents could produce offspring with blood group O?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "heterozygous father with blood group A and heterozygous mother with blood group B",
+      "heterozygous father with blood group A and homozygous mother with blood group B",
+      "homozygous father with blood group A and heterozygous mother with blood group B",
+      "homozygous father with blood group A and homozygous mother with blood group O"
+    ],
+    "correct": "A",
+    "answer": "heterozygous father with blood group A and heterozygous mother with blood group B",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Work backwards from the child. A child with blood group O has genotype IᴼIᴼ, so each parent must be able to pass on Iᴼ.</li><li>A group A parent can carry Iᴼ when their genotype is IᴬIᴼ. A group B parent can carry it when their genotype is IᴮIᴼ.</li><li>In A both parents are heterozygous and can each contribute Iᴼ. The child can therefore inherit two copies and have group O.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1069\"><a href=\"images/online-abo-codominance.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-abo-codominance.png\" width=\"960\" height=\"956\" alt=\"ABO blood-group inheritance diagram showing codominance.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The inheritance chart links the A, B and O alleles to blood-group phenotypes. Group O requires two O alleles, one from each parent. Image: YassineMrabet, based on an NIH illustration, <a href=\"https://commons.wikimedia.org/wiki/File:ABO_system_codominance.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-abo-codominance.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> A group O parent guarantees one Iᴼ allele. A group O child needs a second copy from the other parent, and the homozygous group A father has no Iᴼ to pass on.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both parents carry Iᴼ and either can pass it to an offspring.</td></tr><tr><th scope=\"row\">B</th><td>The father can contribute Iᴼ. The homozygous group B mother can only contribute Iᴮ.</td></tr><tr><th scope=\"row\">C</th><td>The mother can contribute Iᴼ. The homozygous group A father can only contribute Iᴬ.</td></tr><tr><th scope=\"row\">D</th><td>The group O mother always contributes Iᴼ. The homozygous group A father can only contribute Iᴬ, so this cross produces group A offspring.</td></tr></tbody></table><p><strong>Exam tip:</strong> For a recessive phenotype, start with the two required alleles and check both parents can supply one.</p><p><strong>Final answer: A — heterozygous father with blood group A and heterozygous mother with blood group B</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m19_qp_22.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/19 question 32, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m19_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperCode": "0610/22/F/M/19",
+    "paperSession": "February/March 2019",
+    "paperQuestion": 32,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m19_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m19_ms_22.pdf"
+  },
+  {
+    "title": "What will increase the rate of transpiration in a plant?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "an increase in the humidity of the atmosphere surrounding the leaf",
+      "an increase in the surface area of the cell surfaces inside the leaf",
+      "a decrease in the number of stomata present on the surface of the leaf",
+      "a decrease in the temperature of the atmosphere surrounding the leaf"
+    ],
+    "correct": "B",
+    "answer": "an increase in the surface area of the cell surfaces inside the leaf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Water evaporates from moist mesophyll cell surfaces into air spaces inside the leaf.</li><li>A larger internal surface area allows more evaporation when other conditions are comparable. Water vapour then diffuses through the stomata into the air outside.</li><li>Check each alternative at the relevant stage. A change that slows evaporation or diffusion will generally lower transpiration.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1070\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find the spongy mesophyll and the air spaces around its cells. The moist cell faces along those air spaces are the evaporation surfaces referred to in the question. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> Greater atmospheric humidity means there is more water vapour outside. This weakens the gradient for outward diffusion and slows water loss.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>More humid outside air reduces the water vapour concentration difference between the leaf and the surrounding air.</td></tr><tr><th scope=\"row\">B</th><td>A larger area of moist cells exposed to internal air spaces increases the area available for evaporation.</td></tr><tr><th scope=\"row\">C</th><td>Fewer stomata provide fewer routes through which water vapour can diffuse out.</td></tr><tr><th scope=\"row\">D</th><td>Lower temperature generally slows evaporation and diffusion, reducing the rate.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace water from moist mesophyll surfaces to the air spaces and out through stomata. Test each option at the stage it changes.</p><p><strong>Final answer: B — an increase in the surface area of the cell surfaces inside the leaf</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_21.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/20 question 16, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/21/M/J/20",
+    "paperSession": "May/June 2020",
+    "paperQuestion": 16,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_21.pdf"
+  },
+  {
+    "title": "Which row is correct for blood vessels X and Y?",
+    "legend": "Select a row.",
+    "options": [
+      "aorta · deoxygenated · pulmonary artery · oxygenated",
+      "aorta · oxygenated · pulmonary vein · deoxygenated",
+      "vena cava · deoxygenated · pulmonary vein · oxygenated",
+      "vena cava · oxygenated · pulmonary artery · deoxygenated"
+    ],
+    "correct": "C",
+    "answer": "X is the vena cava carrying deoxygenated blood. Y is the pulmonary vein carrying oxygenated blood.",
+    "context": "<p>The diagram shows some of the blood vessels leaving and returning to the heart.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1071-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1071-native-figure.png\" alt=\"Two circulation loops connect lungs, heart and body. Arrow X points from the body to the heart. Arrow Y points from the lungs to the heart.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1071-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1071 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">name of blood vessel X</th><th scope=\"col\">description of oxygen content of the blood in X</th><th scope=\"col\">name of blood vessel Y</th><th scope=\"col\">description of oxygen content of the blood in Y</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: name of blood vessel X: aorta; description of oxygen content of the blood in X: deoxygenated; name of blood vessel Y: pulmonary artery; description of oxygen content of the blood in Y: oxygenated\" aria-pressed=\"false\">A</button></th><td>aorta</td><td>deoxygenated</td><td>pulmonary artery</td><td>oxygenated</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: name of blood vessel X: aorta; description of oxygen content of the blood in X: oxygenated; name of blood vessel Y: pulmonary vein; description of oxygen content of the blood in Y: deoxygenated\" aria-pressed=\"false\">B</button></th><td>aorta</td><td>oxygenated</td><td>pulmonary vein</td><td>deoxygenated</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: name of blood vessel X: vena cava; description of oxygen content of the blood in X: deoxygenated; name of blood vessel Y: pulmonary vein; description of oxygen content of the blood in Y: oxygenated\" aria-pressed=\"false\">C</button></th><td>vena cava</td><td>deoxygenated</td><td>pulmonary vein</td><td>oxygenated</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: name of blood vessel X: vena cava; description of oxygen content of the blood in X: oxygenated; name of blood vessel Y: pulmonary artery; description of oxygen content of the blood in Y: deoxygenated\" aria-pressed=\"false\">D</button></th><td>vena cava</td><td>oxygenated</td><td>pulmonary artery</td><td>deoxygenated</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Read the arrow directions first. X and Y both lead back to the heart, so both are veins.</li><li>Follow where each starts. X returns from the body through the vena cava. Body tissues have used oxygen, so X carries deoxygenated blood.</li><li>Y returns from the lungs through the pulmonary vein. The blood collected oxygen at the lungs, so Y carries oxygenated blood.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1071\"><a href=\"images/online-cardiac-cycle.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-cardiac-cycle.jpg\" width=\"960\" height=\"1045\" alt=\"Diagram showing stages of the cardiac cycle.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>In the heart reference, look at the veins entering the upper chambers. Blood returning from the body enters the right atrium. Blood returning from the lungs enters the left atrium. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2027_Phases_of_the_Cardiac_Cycle.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-cardiac-cycle.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> A vein can carry oxygenated blood. Y comes from the lungs and returns to the heart, so it is an oxygenated pulmonary vein.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both vessels given here carry blood away from the heart. Both labelled arrows in the diagram point towards it.</td></tr><tr><th scope=\"row\">B</th><td>Y is correctly named as a pulmonary vein. Its blood has gained oxygen in the lungs, and X is a vein returning from the body.</td></tr><tr><th scope=\"row\">C</th><td>The vena cava returns deoxygenated blood from the body. The pulmonary vein brings oxygenated blood from the lungs.</td></tr><tr><th scope=\"row\">D</th><td>X is the vena cava and carries blood that has supplied oxygen to body tissues. Y returns from the lungs through the pulmonary vein.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use flow direction to name the vessel. Use the organ the blood has just passed through to judge its oxygen content.</p><p><strong>Final answer: C — X is the vena cava carrying deoxygenated blood. Y is the pulmonary vein carrying oxygenated blood.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_23.pdf#page=8\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/20 question 18, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/23/M/J/20",
+    "paperSession": "May/June 2020",
+    "paperQuestion": 18,
+    "paperPage": 8,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_23.pdf",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "What are the functions of structures X and Y?",
+    "legend": "Select a row.",
+    "options": [
+      "protein synthesis · digestion of egg cell jelly coat",
+      "releases energy for movement · digestion of egg cell jelly coat",
+      "protein synthesis · energy store",
+      "releases energy for movement · energy store"
+    ],
+    "correct": "B",
+    "answer": "X releases energy for movement. Y digests the egg cell jelly coat.",
+    "context": "<p>The diagram shows the head of a sperm.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1072-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1072-native-figure.png\" alt=\"Sperm head and adjoining midpiece in section. X points to one of several small ovals with internal folds behind the head. Y points to the cap around the tip of the head.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1072-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1072 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">X</th><th scope=\"col\">Y</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: X: protein synthesis; Y: digestion of egg cell jelly coat\" aria-pressed=\"false\">A</button></th><td>protein synthesis</td><td>digestion of egg cell jelly coat</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: X: releases energy for movement; Y: digestion of egg cell jelly coat\" aria-pressed=\"false\">B</button></th><td>releases energy for movement</td><td>digestion of egg cell jelly coat</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: X: protein synthesis; Y: energy store\" aria-pressed=\"false\">C</button></th><td>protein synthesis</td><td>energy store</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: X: releases energy for movement; Y: energy store\" aria-pressed=\"false\">D</button></th><td>releases energy for movement</td><td>energy store</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Follow the leader for X to an oval with internal folds in the midpiece. This is a mitochondrion, which releases usable energy for movement of the tail.</li><li>Follow Y to the small cap at the front of the head. That cap is the acrosome. It contains enzymes involved in digesting the egg’s outer covering during fertilisation.</li><li>Choose the row that correctly pairs the functions of both specific structures.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1072\"><a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitochondrion-structure.png\" width=\"1280\" height=\"878\" alt=\"Mitochondrion structure with cristae and matrix labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Look at the folds of the inner membrane in this mitochondrion. The small oval structures in the sperm midpiece have corresponding folds. Image: Mariana Ruiz Villarreal (LadyofHats), <a href=\"https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_en.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-mitochondrion-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> D recognises the mitochondrion correctly. The front cap is an enzyme-containing acrosome, so the energy-store description makes that row incorrect.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The acrosome’s role is correct. X is a mitochondrion supplying energy for movement.</td></tr><tr><th scope=\"row\">B</th><td>X is a mitochondrion that supplies energy for movement. Y is the acrosome, whose enzymes digest the egg’s outer coat.</td></tr><tr><th scope=\"row\">C</th><td>X supplies energy through respiration and Y contains digestive enzymes. Protein synthesis is a function of ribosomes.</td></tr><tr><th scope=\"row\">D</th><td>The function given for X is correct. Y is the enzyme-containing acrosome at the tip of the head.</td></tr></tbody></table><p><strong>Exam tip:</strong> Check where the label ends. The head cap and the organelles behind the head have different functions.</p><p><strong>Final answer: B — X releases energy for movement. Y digests the egg cell jelly coat.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_23.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/20 question 28, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/23/M/J/20",
+    "paperSession": "May/June 2020",
+    "paperQuestion": 28,
+    "paperPage": 11,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_23.pdf",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "How does the skin react when the body becomes cold?",
+    "legend": "Select a row.",
+    "options": [
+      "constrict · decreases",
+      "dilate · increases",
+      "move towards skin surface · decreases",
+      "move away from skin surface · increases"
+    ],
+    "correct": "A",
+    "answer": "skin arterioles constrict and sweat production decreases",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1073 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">arterioles supplying the skin surface</th><th scope=\"col\">sweat production</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: arterioles supplying the skin surface: constrict; sweat production: decreases\" aria-pressed=\"false\">A</button></th><td>constrict</td><td>decreases</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: arterioles supplying the skin surface: dilate; sweat production: increases\" aria-pressed=\"false\">B</button></th><td>dilate</td><td>increases</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: arterioles supplying the skin surface: move towards skin surface; sweat production: decreases\" aria-pressed=\"false\">C</button></th><td>move towards skin surface</td><td>decreases</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: arterioles supplying the skin surface: move away from skin surface; sweat production: increases\" aria-pressed=\"false\">D</button></th><td>move away from skin surface</td><td>increases</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>When body temperature falls, responses that reduce heat loss help bring it back up.</li><li>Arterioles supplying the surface capillaries constrict. Less warm blood flows close to the skin surface, so less heat is transferred to the environment.</li><li>Sweat production decreases. Less evaporation from the skin removes less heat.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1073\"><a href=\"images/online-thermoregulation.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-thermoregulation.jpg\" width=\"1122\" height=\"494\" alt=\"Comparison of skin blood flow in cold and warm conditions.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Compare the skin circulation in the cold and warm images. The reduced flow near the surface in the cold is controlled by narrowing of the supplying arterioles. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:515_Thermoregulation.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-thermoregulation.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> C gets sweating right. Blood flow changes because the arteriole becomes narrower while staying in place.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Narrower arterioles reduce surface blood flow and lower sweat output reduces evaporative cooling.</td></tr><tr><th scope=\"row\">B</th><td>Arteriole dilation and more sweating promote heat loss and occur when the body is too warm.</td></tr><tr><th scope=\"row\">C</th><td>Sweat production does decrease. The arterioles change diameter in place.</td></tr><tr><th scope=\"row\">D</th><td>The arterioles remain in place and constrict. Increased sweating would increase heat loss.</td></tr></tbody></table><p><strong>Exam tip:</strong> Check that both changes reduce heat loss. Read the arteriole column as a change in vessel diameter.</p><p><strong>Final answer: A — skin arterioles constrict and sweat production decreases</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_22.pdf#page=10\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/20 question 25, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperCode": "0610/22/O/N/20",
+    "paperSession": "October/November 2020",
+    "paperQuestion": 25,
+    "paperPage": 10,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_22.pdf",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statement explains why the hormone FSH is used in fertility treatment?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "It causes the formation of a zygote during in vitro fertilisation (IVF).",
+      "It stimulates ovulation for artificial insemination (AI).",
+      "It stimulates the production of large numbers of eggs for use in in vitro fertilisation (IVF).",
+      "It is used to maintain the uterus wall ready for artificial insemination (AI)."
+    ],
+    "correct": "C",
+    "answer": "It stimulates the production of large numbers of eggs for use in in vitro fertilisation (IVF).",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>FSH is follicle-stimulating hormone. It supports the development of ovarian follicles so that eggs inside them mature.</li><li>In IVF, stimulation can develop several follicles at once. The eggs can then be collected for fertilisation outside the body.</li><li>Follicle development comes before egg release and fertilisation. The LH surge normally triggers ovulation, and the zygote forms when egg and sperm nuclei fuse.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1074\"><a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-menstrual-cycle.png\" width=\"500\" height=\"500\" alt=\"General menstrual-cycle diagram showing hormones, ovulation and uterine lining.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This reference compares hormones and ovarian changes in a menstrual cycle. Look for follicle development before ovulation, the stage that FSH supports. Image: Isometrik, Kaldari; Begoon; Marnanel, <a href=\"https://commons.wikimedia.org/wiki/File:Menstrual_cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><p><strong>Common trap.</strong> Egg maturation and egg release are separate stages. FSH helps the follicle mature, while the LH surge normally triggers release.</p><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Fertilisation forms a zygote. FSH acts earlier during follicle and egg maturation.</td></tr><tr><th scope=\"row\">B</th><td>The hormone associated with triggering ovulation is LH. FSH supports the preceding development of a follicle.</td></tr><tr><th scope=\"row\">C</th><td>FSH promotes development of several follicles so that multiple eggs can mature for collection and use in IVF.</td></tr><tr><th scope=\"row\">D</th><td>Progesterone helps maintain the uterine lining. The relevant role of FSH is in the ovary.</td></tr></tbody></table><p><strong>Exam tip:</strong> Place each option on the timeline from follicle development to fertilisation. FSH acts during the first part of that sequence.</p><p><strong>Final answer: C — It stimulates the production of large numbers of eggs for use in in vitro fertilisation (IVF).</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/20 question 29, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperCode": "0610/23/O/N/20",
+    "paperSession": "October/November 2020",
+    "paperQuestion": 29,
+    "paperPage": 11,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_23.pdf"
+  },
+  {
+    "title": "Which two organisms are the most distantly related to each other?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "W and X",
+      "W and Z",
+      "X and Y",
+      "X and Z"
+    ],
+    "correct": "A",
+    "answer": "W and X",
+    "paperCode": "0610/21/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 2,
+    "paperPage": 2,
+    "markSchemePage": 2,
+    "context": "<p>The table shows a section of DNA taken from four different organisms.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll data table if needed\"><table class=\"comparison-table\"><caption>Source data</caption><thead><tr><th scope=\"col\">organism</th><th scope=\"col\">base sequence</th></tr></thead><tbody><tr><td>W</td><td>C A C A A T C G A A</td></tr><tr><td>X</td><td>G T C A A T G G T G</td></tr><tr><td>Y</td><td>C T C A A T C G T A</td></tr><tr><td>Z</td><td>C T C A T T C G T A</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Align the rows without shifting them. Compare position 1 with position 1, position 2 with position 2, and so on.</li><li>Count the differences for each proposed pair. Their totals are 5 for W–X, 3 for W–Z, 3 for X–Y and 4 for X–Z.</li><li>On this comparison, more differences are evidence of a more distant relationship. W and X have the most.</li></ol><p><strong>Common trap.</strong> W and X differ at five positions. X and Z differ at four, so a comparison that misses one end position could favour D.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1075\"><a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-dna-base-pairing.png\" width=\"500\" height=\"781\" alt=\"Molecular model of complementary DNA base pairs A–T and G–C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This model distinguishes the four DNA bases. In the question, the bases are aligned from different organisms, so a match means the same letter in the same position. Image: Geometry guy, <a href=\"https://commons.wikimedia.org/wiki/File:Four_nucleobase_pairs_of_DNA.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-dna-base-pairing.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>W and X differ at positions 1, 2, 7, 9 and 10. Five is the largest total.</td></tr><tr><th scope=\"row\">B</th><td>W and Z differ at positions 2, 5 and 9, for a total of three.</td></tr><tr><th scope=\"row\">C</th><td>X and Y differ at positions 1, 7 and 10, for a total of three.</td></tr><tr><th scope=\"row\">D</th><td>X and Z differ at positions 1, 5, 7 and 10. Four is one fewer than W and X.</td></tr></tbody></table><p><strong>Exam tip:</strong> Work down aligned columns. A difference at the first or last base counts equally.</p><p><strong>Final answer: A — W and X</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/21 question 2, page 2</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_21.pdf"
+  },
+  {
+    "title": "During transpiration, what describes the movement of water at X and at Y?",
+    "legend": "Select a row.",
+    "options": [
+      "evaporation · diffusion",
+      "evaporation · osmosis",
+      "osmosis · diffusion",
+      "osmosis · osmosis"
+    ],
+    "correct": "A",
+    "answer": "evaporation · diffusion",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 17,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "context": "<p>The diagram shows one of the stomata of a leaf, and some of the cells that are near it.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1076-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1076-native-figure.png\" alt=\"Leaf section showing mesophyll, guard cells and a stoma. X points to the mesophyll surface facing an internal air space. Y points into the pore between the guard cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1076-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1076 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">movement of water at X</th><th scope=\"col\">movement of water at Y</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: movement of water at X: evaporation; movement of water at Y: diffusion\" aria-pressed=\"false\">A</button></th><td>evaporation</td><td>diffusion</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: movement of water at X: evaporation; movement of water at Y: osmosis\" aria-pressed=\"false\">B</button></th><td>evaporation</td><td>osmosis</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: movement of water at X: osmosis; movement of water at Y: diffusion\" aria-pressed=\"false\">C</button></th><td>osmosis</td><td>diffusion</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: movement of water at X: osmosis; movement of water at Y: osmosis\" aria-pressed=\"false\">D</button></th><td>osmosis</td><td>osmosis</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>X points to a moist mesophyll cell surface next to an air space. Liquid water evaporates from that surface into the air space.</li><li>At Y, water is already vapour. It diffuses through the stomatal pore down its concentration gradient to the air outside.</li></ol><p><strong>Common trap.</strong> The wet cell surface can suggest osmosis, but X points to the cell surface next to air and Y to the open stomatal pore.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1076\"><a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-leaf-tissue-structure.png\" width=\"1280\" height=\"854\" alt=\"Leaf tissue structure showing mesophyll, vascular tissues and stomata.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Locate mesophyll cells, internal air spaces and the stomatal pore in the leaf cross-section. Together they form the path that water vapour follows after evaporation. Image: Zephyris, <a href=\"https://commons.wikimedia.org/wiki/File:Leaf_Tissue_Structure.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-leaf-tissue-structure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Water changes from liquid to vapour at X, then water vapour moves through the pore by diffusion at Y.</td></tr><tr><th scope=\"row\">B</th><td>Evaporation is correct at X. Y is an open air passage, so water vapour moves by diffusion.</td></tr><tr><th scope=\"row\">C</th><td>Diffusion is correct at Y. The step from liquid water on the wet cell surface to vapour at X is evaporation.</td></tr><tr><th scope=\"row\">D</th><td>Osmosis involves water crossing a partially permeable membrane. X and Y mark a wet surface facing air and an open pore respectively.</td></tr></tbody></table><p><strong>Exam tip:</strong> Trace the state of the water. Liquid becoming vapour is evaporation. Vapour spreading in air is diffusion.</p><p><strong>Final answer: A — evaporation · diffusion</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 17, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf"
+  },
+  {
+    "title": "Which variety of bacteria should the scientists choose?",
+    "legend": "Select a row.",
+    "options": [
+      "2 · 200 · 10",
+      "2 · 800 · 1",
+      "2 · 100 · 12",
+      "2 · 100 · 6"
+    ],
+    "correct": "A",
+    "answer": "variety A produces the most protein",
+    "paperCode": "0610/23/M/J/21",
+    "paperSession": "May/June 2021",
+    "paperQuestion": 39,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "context": "<p>Scientists wanted to know which one of four different varieties of bacteria, A, B, C or D, would be the best to use to make a protein.</p><p>They grew the bacteria for five days using the same starting mass of each bacterium. They then measured the mass of bacteria and the mass of protein produced per gram of bacteria.</p><p>The results are shown in the table.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1077 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">mass of bacteria at the start / g</th><th scope=\"col\">mass of bacteria after five days / g</th><th scope=\"col\">mass of protein / mg protein per g of bacteria</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: mass of bacteria at the start / g: 2; mass of bacteria after five days / g: 200; mass of protein / mg protein per g of bacteria: 10\" aria-pressed=\"false\">A</button></th><td>2</td><td>200</td><td>10</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: mass of bacteria at the start / g: 2; mass of bacteria after five days / g: 800; mass of protein / mg protein per g of bacteria: 1\" aria-pressed=\"false\">B</button></th><td>2</td><td>800</td><td>1</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: mass of bacteria at the start / g: 2; mass of bacteria after five days / g: 100; mass of protein / mg protein per g of bacteria: 12\" aria-pressed=\"false\">C</button></th><td>2</td><td>100</td><td>12</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: mass of bacteria at the start / g: 2; mass of bacteria after five days / g: 100; mass of protein / mg protein per g of bacteria: 6\" aria-pressed=\"false\">D</button></th><td>2</td><td>100</td><td>6</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Calculate total protein with final mass of bacteria × protein per gram. Grams of bacteria cancel, leaving milligrams of protein.</li><li>A gives 200 × 10 = 2000 mg, B gives 800 × 1 = 800 mg, C gives 100 × 12 = 1200 mg, and D gives 100 × 6 = 600 mg.</li><li>A produces the largest total. The starting mass is the same for all four varieties.</li></ol><p><strong>Common trap.</strong> B has the most bacteria and C has the most protein per gram. Both produce less total protein than A.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1077\"><a href=\"images/online-ecoli-cells.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecoli-cells.jpg\" width=\"2095\" height=\"1515\" alt=\"Colourised scanning electron micrograph of many rod-shaped E. coli cells.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This micrograph shows individual bacterial cells. The question compares the combined mass of cells with how much protein each gram of that mass produces. Image by NIAID. <a href=\"https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(16578744517).jpg\" target=\"_blank\" rel=\"noopener\">Source</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener\">CC BY 2.0</a> · <a href=\"images/online-ecoli-cells.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A produces 2000 mg of protein, the most of the four varieties.</td></tr><tr><th scope=\"row\">B</th><td>B makes the most bacterial biomass, but produces only 1 mg of protein per gram. Its total is 800 mg.</td></tr><tr><th scope=\"row\">C</th><td>C has the highest yield per gram, but it has only 100 g of bacteria. Its total is 1200 mg.</td></tr><tr><th scope=\"row\">D</th><td>D makes as much bacterial mass as C and only half its protein per gram, for a total of 600 mg.</td></tr></tbody></table><p><strong>Exam tip:</strong> When a quantity is given per gram, multiply it by the relevant number of grams before ranking the results.</p><p><strong>Final answer: A — variety A produces the most protein</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/21 question 39, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_23.pdf"
+  },
+  {
+    "title": "How does this adaption help the lily to survive?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "increases the number of chloroplasts for photosynthesis",
+      "makes the leaf buoyant enough to float on water",
+      "provides more space for the xylem and phloem",
+      "speeds up gas exchange between the leaf and water"
+    ],
+    "correct": "B",
+    "answer": "makes the leaf buoyant enough to float on water",
+    "paperCode": "0610/21/O/N/21",
+    "paperSession": "October/November 2021",
+    "paperQuestion": 34,
+    "paperPage": 12,
+    "markSchemePage": 3,
+    "context": "<p>The diagram shows a section through the leaf of a water lily.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1078-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1078-native-figure.png\" alt=\"A cross-section of a water-lily leaf. Many large empty spaces lie between the cells in the lower part of the section.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1078-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p>Water lilies are hydrophytes.</p><p>They have larger air spaces than most other plants.</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The clear spaces in the section are large internal air pockets between cells.</li><li>Air is less dense than water or water-rich tissue. Large air spaces help lower the overall density of the leaf so it can float and keep its upper surface exposed to light and air.</li></ol><p><strong>Common trap.</strong> Air spaces can help gases move within a leaf, but option D places the proposed gas exchange between the leaf and surrounding water. The large air spaces help this leaf float.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1078\"><a href=\"images/online-water-lily-pads.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-water-lily-pads.jpg\" width=\"1600\" height=\"1200\" alt=\"Water-lily pads floating on a pond.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The photograph shows water-lily pads floating at the water surface. In the close-up diagram, air in the tissue lowers the average density of a leaf and contributes to this buoyancy. Image by MargaritaRouki. <a href=\"https://commons.wikimedia.org/wiki/File:Water_lily_leafs_on_pond.jpg\" target=\"_blank\" rel=\"noopener\">Source</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a> · <a href=\"images/online-water-lily-pads.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The air spaces are between cells. Chloroplasts are inside photosynthetic cells.</td></tr><tr><th scope=\"row\">B</th><td>Air-filled spaces lower the leaf’s average density and give it buoyancy.</td></tr><tr><th scope=\"row\">C</th><td>The spaces contain air. Xylem and phloem instead lie in the vascular bundles.</td></tr><tr><th scope=\"row\">D</th><td>The floating upper surface exchanges gases with the air. The feature that the question highlights chiefly helps the leaf stay at the surface.</td></tr></tbody></table><p><strong>Exam tip:</strong> Match the feature to the habitat. Think about how a floating leaf can remain at the water surface.</p><p><strong>Final answer: B — makes the leaf buoyant enough to float on water</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_21.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/21 question 34, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_21.pdf"
+  },
+  {
+    "title": "Which organisms would be most affected if the pH of a river decreased from pH 6.0 to pH 5.5?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "crayfish and mayflies",
+      "frogs and perch",
+      "snails and clams",
+      "trout and salamanders"
+    ],
+    "correct": "C",
+    "answer": "snails and clams",
+    "paperCode": "0610/23/O/N/21",
+    "paperSession": "October/November 2021",
+    "paperQuestion": 39,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "context": "<p>The bar chart shows the tolerance of some river organisms to different levels of pH.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1079-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1079-native-figure.png\" alt=\"Horizontal tolerance bars are shown for nine river organisms. The pH bands decrease to the right from 6.5 to 4.0. Snails and clams end after the 6.0 band. All other bars extend at least through 5.5.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1079-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The pH scale decreases to the right. Follow each bar across the pH 6.0 and pH 5.5 bands.</li><li>Snails and clams have bars at 6.0, but their bars stop before the 5.5 band. All the other organisms have bars that cover 5.5.</li><li>Under the conditions represented, the decrease is therefore most likely to affect snails and clams.</li></ol><p><strong>Common trap.</strong> A bar that extends further right tolerates a lower pH. Crayfish and mayflies still have bars at pH 5.5.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1079\"><a href=\"images/online-common-frog.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-common-frog.jpg\" width=\"1280\" height=\"800\" alt=\"European common frog resting on a log, with exposed skin and no scales visible.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>A frog illustrates one of the animal groups on the chart. The supplied tolerance bars show which river organisms are expected to withstand the specified pH decrease. Image: Richard Bartz, <a href=\"https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 2.5</a>. Image reused unchanged. <a href=\"images/online-common-frog.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The bars for crayfish and mayflies both extend through pH 5.5.</td></tr><tr><th scope=\"row\">B</th><td>Frogs and perch tolerate pH 5.5, and their bars extend into even lower pH bands.</td></tr><tr><th scope=\"row\">C</th><td>Both snails and clams tolerate pH 6.0 but have no bar in the pH 5.5 band.</td></tr><tr><th scope=\"row\">D</th><td>Both bars extend through the pH 5.5 band and the pH 5.0 band.</td></tr></tbody></table><p><strong>Exam tip:</strong> Read the axis direction first, then compare coverage in the two named bands rather than the total bar lengths.</p><p><strong>Final answer: C — snails and clams</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_23.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/21 question 39, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_23.pdf"
+  },
+  {
+    "title": "Which curve on the graph represents the hormone LH?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "curve C, the LH surge",
+    "paperCode": "0610/22/F/M/22",
+    "paperSession": "February/March 2022",
+    "paperQuestion": 31,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "context": "<p>The graph shows the four hormones that control the menstrual cycle.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1080-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1080-native-figure.png\" alt=\"Four hormone curves are labelled A to D. A has a small early rise and a modest sharp peak just before week 2. B rises broadly before week 2 and has a second broad rise near week 3. C has the sharpest spike just before week 2. D has a broad peak after week 3.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1080-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>LH means luteinising hormone. A sharp rise in LH triggers ovulation around the middle of the cycle, close to week 2.</li><li>Look for the sharp surge at that point. Curve C rises quickly and falls quickly, unlike the broad peaks before and after ovulation.</li></ol><p><strong>Common trap.</strong> A has a smaller spike at about the same time, while B reaches its first peak just before C. Identify the distinctive sharp LH surge.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1080\"><a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-menstrual-cycle.png\" width=\"500\" height=\"500\" alt=\"General menstrual-cycle diagram showing hormones, ovulation and uterine lining.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Compare ovulation and the hormone curves in the reference. The narrow mid-cycle peak is characteristic of luteinising hormone. Image: Isometrik, Kaldari; Begoon; Marnanel, <a href=\"https://commons.wikimedia.org/wiki/File:Menstrual_cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A has the lower mid-cycle peak and an early rise, matching follicle-stimulating hormone (FSH).</td></tr><tr><th scope=\"row\">B</th><td>B has a broad pre-ovulation rise and a smaller rise later, matching oestrogen.</td></tr><tr><th scope=\"row\">C</th><td>C shows the sharp surge near week 2 that triggers ovulation. It represents LH.</td></tr><tr><th scope=\"row\">D</th><td>D peaks broadly in the second half of the cycle, after ovulation. This represents progesterone.</td></tr></tbody></table><p><strong>Exam tip:</strong> Compare width and timing together. A sharp surge close to ovulation is a better clue than the tallest value anywhere on the graph.</p><p><strong>Final answer: C — curve C, the LH surge</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/22 question 31, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m22_ms_22.pdf"
+  },
+  {
+    "title": "In which order do these events occur?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1 → 4 → 3 → 2",
+      "4 → 2 → 3 → 1",
+      "4 → 1 → 2 → 3",
+      "1 → 4 → 2 → 3"
+    ],
+    "correct": "D",
+    "answer": "1 → 4 → 2 → 3",
+    "paperCode": "0610/22/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 11,
+    "paperPage": 4,
+    "markSchemePage": 2,
+    "context": "<p>The statements describe some of the events that occur in a plant after light energy is absorbed by chlorophyll.</p><ol><li>converted to chemical energy</li><li>converted to sucrose for translocation</li><li>starch is stored in the roots or seeds</li><li>glucose is produced</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Chlorophyll absorbs light energy. Photosynthesis transfers energy into chemical stores and produces glucose.</li><li>The plant uses some glucose to make sucrose, which it transports in the phloem from photosynthetic tissue to a sink.</li><li>At a root or seed sink, the incoming sugar can be converted into starch for storage. This gives 1, then 4, then 2, then 3.</li></ol><p><strong>Common trap.</strong> Option A starts correctly with energy capture and glucose production, but treats storage as occurring before transport to roots or seeds.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1081\"><a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phloem-source-sink.png\" width=\"960\" height=\"599\" alt=\"Diagram of sucrose translocation from source to sink in phloem.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference shows sucrose moving from a source to a sink in the phloem. The question follows the route earlier, from photosynthetic energy transfer, and later, to starch storage. Image: Alyssa Pham, <a href=\"https://commons.wikimedia.org/wiki/File:Translocation_from_the_source_to_the_sink_within_the_phloem.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Energy is transferred and glucose is produced first. Sucrose then travels to the root or seed before starch is stored there.</td></tr><tr><th scope=\"row\">B</th><td>Conversion of the light energy happens during photosynthesis, before the products can be transported and stored.</td></tr><tr><th scope=\"row\">C</th><td>The pathway first uses energy from absorbed light to produce chemical energy stores. It can then make glucose.</td></tr><tr><th scope=\"row\">D</th><td>Energy transfer precedes glucose production. Sucrose translocation precedes starch storage at the sink.</td></tr></tbody></table><p><strong>Exam tip:</strong> Label each molecule by its role. Glucose is a product of photosynthesis, sucrose is a transport sugar and starch is used for storage.</p><p><strong>Final answer: D — 1 → 4 → 2 → 3</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_22.pdf#page=4\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/22 question 11, page 4</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_22.pdf"
+  },
+  {
+    "title": "What is the chance of the male child being colour-blind?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "0%",
+      "25%",
+      "50%",
+      "100%"
+    ],
+    "correct": "C",
+    "answer": "50%",
+    "paperCode": "0610/23/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 32,
+    "paperPage": 11,
+    "markSchemePage": 3,
+    "context": "<p>A woman with normal colour vision is a carrier for the colour blindness allele (X<sup>B</sup>X<sup>b</sup>). She has a male child with a man who has normal colour vision (X<sup>B</sup>Y).</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The child is male, so he inherited Y from his father. His X chromosome comes from his mother.</li><li>A carrier mother can pass on either Xᴮ or Xᵇ, each with an equal chance. The two possible sons are XᴮY and XᵇY.</li><li>Only XᵇY has the recessive allele expressed. One out of two male outcomes is 50%.</li></ol><p><strong>Common trap.</strong> One out of four total outcomes is a colour-blind son, but the question says the child is male. One out of the two possible male outcomes is colour-blind.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1082\"><a href=\"images/online-x-linked-recessive.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-x-linked-recessive.jpg\" width=\"960\" height=\"727\" alt=\"X-linked recessive inheritance diagram with an unaffected father and carrier mother.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The reference shows the same inheritance pattern for an X-linked recessive allele. In this question, use only the sons when working out the probability. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2928_X-linked_Recessive_Inheritance-new.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-x-linked-recessive.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The carrier mother can pass on Xᵇ to her son. The father’s normal-vision allele is on the X chromosome that he passes to daughters.</td></tr><tr><th scope=\"row\">B</th><td>25% is the chance of a child being both male and colour-blind among all four equally likely outcomes. The child in the question is already known to be male.</td></tr><tr><th scope=\"row\">C</th><td>One of the two equally likely male genotypes is XᵇY, so the chance is 50%.</td></tr><tr><th scope=\"row\">D</th><td>The mother has one normal-vision allele and one colour blindness allele. Either may be inherited.</td></tr></tbody></table><p><strong>Exam tip:</strong> Circle only the outcomes that meet a condition already given in the question before choosing your denominator.</p><p><strong>Final answer: C — 50%</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/22 question 32, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf"
+  },
+  {
+    "title": "Why would the abnormal sperm cell be unable to fertilise an egg?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "It has no acrosome so is unable to digest the jelly coat of the egg.",
+      "It has no mitochondria so lacks energy to swim to the egg.",
+      "It has no flagellum so cannot swim to the egg.",
+      "It has no nucleus so cannot fuse with the egg."
+    ],
+    "correct": "A",
+    "answer": "It has no acrosome so is unable to digest the jelly coat of the egg.",
+    "paperCode": "0610/23/M/J/22",
+    "paperSession": "May/June 2022",
+    "paperQuestion": 28,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "context": "<p>The diagram shows an abnormal sperm cell.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1083-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1083-native-figure.png\" alt=\"Long sperm cell with a dark round structure in its head, a series of small ovals in its midpiece and a long wavy tail. No distinct cap is drawn at the front of the head.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1083-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The original diagram has a nucleus in the head, mitochondria in the middle piece, and a flagellum for swimming.</li><li>At the tip of a typical sperm head, the acrosome contains enzymes that help the sperm penetrate the egg’s outer coating. That cap is missing from the drawing.</li></ol><p><strong>Common trap.</strong> A flagellum and mitochondria would matter for swimming, but the diagram shows a tail and small ovals in the middle piece. The missing structure is the acrosome at the head tip.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1083\"><a href=\"images/online-sperm-acrosome.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-sperm-acrosome.png\" width=\"512\" height=\"384\" alt=\"Diagram of a sperm cell with the acrosome, nucleus, midpiece and tail labelled.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>In this normal sperm, the labelled acrosome caps the front of the head. Compare that cap with the front of the head in the source diagram. Image by Chippolito. <a href=\"https://commons.wikimedia.org/wiki/File:Prefertilization_Sperm_cell.PNG\" target=\"_blank\" rel=\"noopener\">Source</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a> · <a href=\"images/online-sperm-acrosome.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The acrosome is missing. Its enzymes normally help the sperm pass through the coating of the egg.</td></tr><tr><th scope=\"row\">B</th><td>The middle piece contains structures representing mitochondria, which release energy for movement.</td></tr><tr><th scope=\"row\">C</th><td>The long wavy tail is the flagellum. It is present.</td></tr><tr><th scope=\"row\">D</th><td>The darker structure inside the head is the nucleus. It is present.</td></tr></tbody></table><p><strong>Exam tip:</strong> Locate the structures that are present first. Then use the position of the missing part to identify its job.</p><p><strong>Final answer: A — It has no acrosome so is unable to digest the jelly coat of the egg.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/22 question 28, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf"
+  },
+  {
+    "title": "What would the person be at risk of developing if they continued with the same daily intake of these nutrients?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "constipation",
+      "coronary heart disease",
+      "obesity",
+      "scurvy"
+    ],
+    "correct": "D",
+    "answer": "scurvy",
+    "paperCode": "0610/23/O/N/22",
+    "paperSession": "October/November 2022",
+    "paperQuestion": 27,
+    "paperPage": 10,
+    "markSchemePage": 2,
+    "context": "<p>The table shows the recommended daily amounts (RDA) of some nutrients for a person with special dietary requirements, and their actual intake of those nutrients.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll data table if needed\"><table class=\"comparison-table\"><caption>Source data</caption><thead><tr><th scope=\"col\">dietary component</th><th scope=\"col\">RDA for this person</th><th scope=\"col\">actual intake</th></tr></thead><tbody><tr><td>carbohydrate / g</td><td>260</td><td>265</td></tr><tr><td>protein / g</td><td>44</td><td>41</td></tr><tr><td>fat / g</td><td>33</td><td>32</td></tr><tr><td>vitamin C / mg</td><td>60</td><td>5</td></tr><tr><td>vitamin D / µg</td><td>10</td><td>11</td></tr><tr><td>fibre / g</td><td>26</td><td>27</td></tr><tr><td>iron / mg</td><td>15</td><td>15</td></tr><tr><td>calcium / mg</td><td>700</td><td>710</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Compare intake with the RDA separately for each nutrient. Vitamin C is 5 mg against 60 mg recommended, a gap of 55 mg.</li><li>An extended shortage of vitamin C can cause scurvy. The small differences in the other nutrient rows do not support the other answer choices.</li></ol><p><strong>Common trap.</strong> The carbohydrate intake is slightly above its RDA. That one number does not establish an energy surplus. The conspicuous shortfall is 5 mg of vitamin C against 60 mg recommended.</p><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1084\"><a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-balanced-diet.jpg\" width=\"960\" height=\"640\" alt=\"Selection of foods from several food groups.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This photograph shows foods from a range of food groups. Fruit and vegetables can supply vitamin C, the nutrient with the largest relative shortfall in this particular diet. Image: National Cancer Institute / NIH, <a href=\"https://commons.wikimedia.org/wiki/File:Good_Food_Display_-_NCI_Visuals_Online.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-balanced-diet.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Low fibre intake can contribute to constipation. Here the person consumes 27 g of fibre against 26 g recommended.</td></tr><tr><th scope=\"row\">B</th><td>The table does not show an excess of fat. It gives no amounts for the particular dietary fats that could matter for coronary heart disease risk.</td></tr><tr><th scope=\"row\">C</th><td>Obesity relates to a sustained imbalance between energy intake and energy use. A 5 g difference in carbohydrate alone does not show that.</td></tr><tr><th scope=\"row\">D</th><td>The person consumes only 5 mg of vitamin C compared with a recommended 60 mg. A prolonged vitamin C deficiency can cause scurvy.</td></tr></tbody></table><p><strong>Exam tip:</strong> Compare numbers only within the same nutrient row. Link a shortfall to its specific deficiency disease.</p><p><strong>Final answer: D — scurvy</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_23.pdf#page=10\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/22 question 27, page 10</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_23.pdf"
+  },
+  {
+    "title": "What is the correct sequence for these processes?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Q → P → S → R → T",
+      "S → T → P → R → Q",
+      "Q → P → S → T → R",
+      "S → Q → R → P → T"
+    ],
+    "correct": "B",
+    "answer": "S → T → P → R → Q",
+    "paperCode": "0610/21/M/J/23",
+    "paperSession": "May/June 2023",
+    "paperQuestion": 20,
+    "paperPage": 8,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf",
+    "context": "<p>During inspiration, the processes listed take place.</p><ul class=\"source-statement-list\" style=\"list-style:none;padding-inline-start:1.2em\"><li><strong>P</strong> volume of the thorax increases</li><li><strong>Q</strong> air rushes into the lungs</li><li><strong>R</strong> pressure in the thorax decreases</li><li><strong>S</strong> external intercostal muscles contract</li><li><strong>T</strong> diaphragm moves down, ribs move upwards and outwards</li></ul>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Start with muscle action, S. The external intercostal muscles contract to move the ribs up and out. At the same time, the contracting diaphragm flattens and moves down, as described in T.</li><li>These movements enlarge the thorax. P must come before R because increasing the volume reduces the air pressure in the lungs.</li><li>Air flows in once lung pressure falls below atmospheric pressure. Q is the final event.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1085\"><a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-breathing-mechanics.jpg\" width=\"1280\" height=\"946\" alt=\"Diagrams showing diaphragm and rib movement during inspiration and expiration.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The inspiration panel shows the diaphragm moving down and the rib cage moving up and out. These movements increase thoracic volume before air flows in. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2316_Inspiration_and_Expiration.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-breathing-mechanics.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This starts with airflow and puts thoracic expansion before the muscle contraction that causes it.</td></tr><tr><th scope=\"row\">B</th><td>Muscle action first moves the chest walls and diaphragm, increasing volume and lowering pressure before air flows in.</td></tr><tr><th scope=\"row\">C</th><td>This also starts with airflow and puts the increase in volume before the rib and diaphragm movements.</td></tr><tr><th scope=\"row\">D</th><td>It starts with contraction, then jumps straight to airflow. The volume must increase and the pressure must fall before air enters.</td></tr></tbody></table><p><strong>Common trap</strong> D starts with the right event but moves airflow ahead of the volume increase and pressure decrease that drive it.</p><p><strong>Exam tip:</strong> Start with muscle contraction. Then follow movement, volume, pressure and airflow in order.</p><p><strong>Final answer: B — S → T → P → R → Q</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf#page=8\" target=\"_blank\" rel=\"noopener\">0610/21/M/J/23 question 20, page 8</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statement explains what happens?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Dissolved salts enter the cell by diffusion.",
+      "Dissolved salts leave the cell by diffusion.",
+      "Water enters the cell by osmosis.",
+      "Water leaves the cell by osmosis."
+    ],
+    "correct": "C",
+    "answer": "Water enters the cell by osmosis.",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 6,
+    "paperPage": 3,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf",
+    "context": "<p>The diagrams show how a cell appears under the microscope at the start of an experiment and after it has been placed in a dilute solution of salts for 5 minutes.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1086-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1086-native-figure.png\" alt=\"Two plant-cell diagrams. The cell outline is more rounded and the vacuole is larger after five minutes in dilute salt solution.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1086-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Compare the vacuoles. The cell’s fluid-filled vacuole is larger after five minutes, and the outline of the cell is fuller.</li><li>In this experiment the dilute solution has a higher water potential than the cell contents. Net water movement is into the cell across the partially permeable cell membrane.</li><li>Water entering by osmosis increases the volume of the vacuole and makes the cell more turgid.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1086\"><a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-osmosis.png\" width=\"500\" height=\"682\" alt=\"Osmosis across a partially permeable membrane between two solutions.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The model shows net movement of water across a partially permeable membrane towards the solution with lower water potential. The same principle explains the increase in cell volume. Image: Yassine Mrabet, <a href=\"https://commons.wikimedia.org/wiki/File:Osmosis.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-osmosis.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>This names a solute movement, but the visible change is an increase in the volume of the vacuole.</td></tr><tr><th scope=\"row\">B</th><td>The larger vacuole is evidence of net water uptake. The diagrams give no direct evidence of salt loss.</td></tr><tr><th scope=\"row\">C</th><td>Water moves into the cell down a water potential gradient. The vacuole expands.</td></tr><tr><th scope=\"row\">D</th><td>Water loss would shrink the vacuole. The second drawing shows expansion.</td></tr></tbody></table><p><strong>Common trap</strong> The words “solution of salts” point some students towards the solute even though the evidence is an increase in vacuole volume.</p><p><strong>Exam tip:</strong> Compare the inside of the cell before and after. A bigger vacuole indicates net water uptake.</p><p><strong>Final answer: C — Water enters the cell by osmosis.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 6, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statements are correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1 and 2",
+      "1 and 3",
+      "1 only",
+      "2 only"
+    ],
+    "correct": "B",
+    "answer": "1 and 3",
+    "paperCode": "0610/21/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 35,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf",
+    "context": "<p>The graph shows the growth of a population of rabbits in one area.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1087-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1087-native-figure.png\" alt=\"A rabbit population curve rises through X, levels off at Y and then declines. The axes are population and time.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1087-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><ul class=\"source-statement-list\" style=\"list-style:none;padding-inline-start:1.2em\"><li><strong>1</strong> At X, the birth rate is higher than the death rate.</li><li><strong>2</strong> At X, there are no deaths and the population is limited by a lack of food.</li><li><strong>3</strong> At Y, the birth rate and death rate are equal.</li></ul>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Read the slope at X. The population size is rising, so births exceed deaths in the model described by the statements.</li><li>The slope gives the net change. It cannot show that there were zero deaths or identify a particular limitation such as food scarcity.</li><li>The slope at Y is zero. Equal birth and death rates account for a stable population, so statements 1 and 3 are correct.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1087\"><a href=\"images/online-population-growth.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-population-growth.png\" width=\"1280\" height=\"963\" alt=\"General logistic population-growth curve approaching carrying capacity.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This logistic model also rises and levels off. Compare the rising section and the plateau to the slopes at X and Y in the rabbit graph. Image: Nchisick, <a href=\"https://commons.wikimedia.org/wiki/File:Logistic_Carrying_Capacity.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-population-growth.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Statement 1 follows from the rising slope. Statement 2 makes two claims that cannot be inferred from that slope.</td></tr><tr><th scope=\"row\">B</th><td>X is rising, so births exceed deaths. Y is flat, so the birth and death rates balance.</td></tr><tr><th scope=\"row\">C</th><td>This includes statement 1 but misses the correct inference at Y.</td></tr><tr><th scope=\"row\">D</th><td>The graph shows net growth at X. It cannot establish that no rabbits died or identify a specific cause of limited growth.</td></tr></tbody></table><p><strong>Common trap</strong> Statement 2 is an overinterpretation. A rising population can still have deaths and the slope cannot identify food as the limiting factor.</p><p><strong>Exam tip:</strong> Use the slope at each letter. An upward slope shows net growth and a flat line shows no net change.</p><p><strong>Final answer: B — 1 and 3</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/23 question 35, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which plant is <strong>most</strong> likely to be a hydrophytic plant?",
+    "legend": "Select a row.",
+    "options": [
+      "25 · 16",
+      "70 · 88",
+      "460 · 0",
+      "0 · 150"
+    ],
+    "correct": "C",
+    "answer": "460 · 0",
+    "paperCode": "0610/23/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 35,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_23.pdf",
+    "context": "<p>The table shows the number of stomata per mm² on the upper and lower epidermis of four different plants.</p><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1088 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>number of stomata per mm²</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">upper epidermis</th><th scope=\"col\">lower epidermis</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: upper epidermis: 25; lower epidermis: 16\" aria-pressed=\"false\">A</button></th><td>25</td><td>16</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: upper epidermis: 70; lower epidermis: 88\" aria-pressed=\"false\">B</button></th><td>70</td><td>88</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: upper epidermis: 460; lower epidermis: 0\" aria-pressed=\"false\">C</button></th><td>460</td><td>0</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: upper epidermis: 0; lower epidermis: 150\" aria-pressed=\"false\">D</button></th><td>0</td><td>150</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Picture a floating leaf. Its upper epidermis is exposed to air and its lower epidermis is in contact with water.</li><li>Stomata on the upper epidermis allow exchange of gases with the air. A floating leaf can have no stomata on the lower surface.</li><li>Plant C has 460 stomata per mm² on the upper epidermis and zero below, so it fits this pattern best.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1088\"><a href=\"images/online-floating-water-lily-leaves.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-floating-water-lily-leaves.jpg\" width=\"960\" height=\"720\" alt=\"Rounded white water-lily leaves floating on a pond.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The water-lily leaves float with their upper surfaces exposed to the air. This arrangement explains why stomata on the upper epidermis are useful in a floating hydrophyte. Image: MargaritaRouki, <a href=\"https://commons.wikimedia.org/wiki/File:Water_lily_leafs_on_pond.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>. Unchanged Wikimedia Commons 960 px JPEG rendition. <a href=\"images/online-floating-water-lily-leaves.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Both surfaces have stomata. This is a weaker match for a leaf whose lower surface touches water.</td></tr><tr><th scope=\"row\">B</th><td>There are many stomata on both surfaces, with more below. Floating leaves usually have their stomata above.</td></tr><tr><th scope=\"row\">C</th><td>The large upper count and zero lower count match a leaf that floats on water.</td></tr><tr><th scope=\"row\">D</th><td>This is the opposite arrangement. The stomata are on the surface that would be in contact with the water.</td></tr></tbody></table><p><strong>Common trap</strong> D also has a zero in one column, but its stomata are on the side that would touch water in a floating leaf.</p><p><strong>Exam tip:</strong> Look at which side meets the air, then compare the two columns together.</p><p><strong>Final answer: C — 460 · 0</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_23.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/23/O/N/23 question 35, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statement about a pyramid based on this food chain is correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Drawn as a pyramid of biomass, the hawk would have the largest bar size.",
+      "Drawn as a pyramid of energy, the tree would have the largest bar size.",
+      "Drawn as a pyramid of energy, the tree would have the smallest bar size.",
+      "Drawn as a pyramid of numbers, the hawk would have the largest bar size."
+    ],
+    "correct": "B",
+    "answer": "Drawn as a pyramid of energy, the tree would have the largest bar size.",
+    "paperCode": "0610/22/O/N/23",
+    "paperSession": "October/November 2023",
+    "paperQuestion": 36,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_22.pdf",
+    "context": "<p>The diagram shows a food chain.</p><p class=\"source-food-chain\" style=\"text-align:center\">tree → insect → blue tit → hawk</p>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>The chain starts with a producer, the tree, followed by an insect, a blue tit and a hawk.</li><li>An energy pyramid shows the energy available at each trophic level over a period of time. Less energy is available to each next level because energy is used in respiration and some biomass is left uneaten or unassimilated.</li><li>A single tree can support many insects, so the base of a pyramid of numbers can be narrow. In the energy pyramid for this chain the tree forms the widest bar.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1089\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The producer level forms the widest bar in this qualitative energy pyramid. In the exam chain, the producer at the base is the tree. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A biomass bar represents all the living material at that trophic level. The size of an individual hawk cannot make its level the largest in this tree-based chain.</td></tr><tr><th scope=\"row\">B</th><td>The tree is the producer. Available energy decreases along the chain, so the tree gets the largest bar.</td></tr><tr><th scope=\"row\">C</th><td>This gives the producer the least energy. Energy available to higher levels falls after each transfer.</td></tr><tr><th scope=\"row\">D</th><td>It takes many insects and several smaller birds to support a hawk. Counting individuals would give hawks a small bar.</td></tr></tbody></table><p><strong>Common trap</strong> A and D turn the hawk’s position as top consumer into a claim about bar width, which depends on the unit being shown.</p><p><strong>Exam tip:</strong> Identify whether the bar width represents a count, a mass or energy before deciding its size.</p><p><strong>Final answer: B — Drawn as a pyramid of energy, the tree would have the largest bar size.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_22.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/23 question 36, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which statements about the enzyme and substrate at temperatures 1 and 2 are correct?",
+    "legend": "Select a row.",
+    "options": [
+      "The active site fits into the substrate of the enzyme. · The substrate changes shape so that it cannot fit into the active site.",
+      "The enzyme and substrate have the same shape. · The enzyme and substrate have different shapes.",
+      "The enzyme is denatured. · The enzyme and substrate have complementary shapes.",
+      "The substrate fits into the active site of the enzyme. · The active site changes shape so that the substrate cannot fit into it."
+    ],
+    "correct": "D",
+    "answer": "The substrate fits into the active site of the enzyme. · The active site changes shape so that the substrate cannot fit into it.",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 12,
+    "paperPage": 5,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf",
+    "context": "<p>The graph shows the effect of temperature on the activity of an enzyme.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1090-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1090-native-figure.png\" alt=\"Enzyme activity rises with temperature to an optimum before falling steeply. Temperature 1 is at the cool end and temperature 2 is near the hot end.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1090-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1090 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">temperature 1</th><th scope=\"col\">temperature 2</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: temperature 1: The active site fits into the substrate of the enzyme.; temperature 2: The substrate changes shape so that it cannot fit into the active site.\" aria-pressed=\"false\">A</button></th><td>The active site fits into the substrate of the enzyme.</td><td>The substrate changes shape so that it cannot fit into the active site.</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: temperature 1: The enzyme and substrate have the same shape.; temperature 2: The enzyme and substrate have different shapes.\" aria-pressed=\"false\">B</button></th><td>The enzyme and substrate have the same shape.</td><td>The enzyme and substrate have different shapes.</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: temperature 1: The enzyme is denatured.; temperature 2: The enzyme and substrate have complementary shapes.\" aria-pressed=\"false\">C</button></th><td>The enzyme is denatured.</td><td>The enzyme and substrate have complementary shapes.</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: temperature 1: The substrate fits into the active site of the enzyme.; temperature 2: The active site changes shape so that the substrate cannot fit into it.\" aria-pressed=\"false\">D</button></th><td>The substrate fits into the active site of the enzyme.</td><td>The active site changes shape so that the substrate cannot fit into it.</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Locate temperature 1 on the rising side of the graph. The enzyme still has a working active site that is complementary to its substrate. At this relatively low temperature there are fewer effective collisions per second.</li><li>Temperature 2 is beyond the optimum on the hot side. Denaturation changes the shape of the active site, reducing substrate binding.</li><li>Match both mechanisms to the same row. D describes substrate fitting at 1 and a changed active site at 2.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1090\"><a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-enzyme-active-site.png\" width=\"1088\" height=\"713\" alt=\"Folded enzyme protein with a labelled active site and substrate.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The labelled structure shows a substrate fitting into a pocket on the enzyme. The pocket is the active site whose shape can change when the enzyme denatures. Image: User:Mcy_jerry on EN WP as en:File:Enzymeactivesite.png, <a href=\"https://commons.wikimedia.org/wiki/File:Enzyme_active_site.png\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-enzyme-active-site.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The substrate fits into the active site at 1. At 2, the enzyme’s active site changes shape.</td></tr><tr><th scope=\"row\">B</th><td>Only the complementary shapes of the substrate and active site matter for binding. The whole enzyme and substrate have different shapes.</td></tr><tr><th scope=\"row\">C</th><td>This assigns denaturation to the cool side and binding to the hot side. The graph supports the reverse.</td></tr><tr><th scope=\"row\">D</th><td>The active site can bind the substrate at 1. At 2, denaturation changes its shape and the substrate cannot fit.</td></tr></tbody></table><p><strong>Common trap</strong> A identifies a shape change but assigns it to the substrate instead of the enzyme, and reverses which structure fits into which.</p><p><strong>Exam tip:</strong> Check which side of the optimum each label lies on before explaining low activity.</p><p><strong>Final answer: D — The substrate fits into the active site of the enzyme. · The active site changes shape so that the substrate cannot fit into it.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf#page=5\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 12, page 5</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which row shows where the auxin accumulates and the effect of this in the shoot?",
+    "legend": "Select a row.",
+    "options": [
+      "lower surface · inhibits cell elongation",
+      "lower surface · promotes cell elongation",
+      "upper surface · inhibits cell division",
+      "upper surface · promotes cell division"
+    ],
+    "correct": "B",
+    "answer": "lower surface · promotes cell elongation",
+    "paperCode": "0610/22/F/M/24",
+    "paperSession": "February/March 2024",
+    "paperQuestion": 31,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf",
+    "context": "<p>The diagram shows the shoot and root of a seedling, responding to gravity.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1091-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1091-native-figure.png\" alt=\"A seedling stem starts horizontal, with the shoot end curving upwards and the root end curving downwards.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1091-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1091 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">accumulates</th><th scope=\"col\">effect</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: accumulates: lower surface; effect: inhibits cell elongation\" aria-pressed=\"false\">A</button></th><td>lower surface</td><td>inhibits cell elongation</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: accumulates: lower surface; effect: promotes cell elongation\" aria-pressed=\"false\">B</button></th><td>lower surface</td><td>promotes cell elongation</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: accumulates: upper surface; effect: inhibits cell division\" aria-pressed=\"false\">C</button></th><td>upper surface</td><td>inhibits cell division</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: accumulates: upper surface; effect: promotes cell division\" aria-pressed=\"false\">D</button></th><td>upper surface</td><td>promotes cell division</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Focus on the shoot, which curves up in the source diagram. Gravity causes more auxin to accumulate on the lower surface of the horizontal shoot.</li><li>The higher auxin concentration stimulates shoot cell elongation. Cells on the lower side lengthen more than cells on the upper side.</li><li>As the lower side becomes longer, the shoot curves upwards. The question asks about elongation in the shoot.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1091\"><a href=\"images/online-phototropism-auxin.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phototropism-auxin.png\" width=\"960\" height=\"505\" alt=\"Diagram of a shoot bending towards light through phototropism.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>In this figure, light causes an uneven distribution of auxin in a shoot. The same link between higher auxin concentration and faster shoot cell elongation explains its bend in response to gravity. Image: MacKhayman, <a href=\"https://commons.wikimedia.org/wiki/File:Phototropism_Diagram.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phototropism-auxin.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The lower surface is correct. The higher auxin concentration inhibits elongation in the root, while shoot cells elongate faster.</td></tr><tr><th scope=\"row\">B</th><td>Auxin accumulates on the lower surface and promotes cell elongation there, bending the shoot upwards.</td></tr><tr><th scope=\"row\">C</th><td>Auxin accumulates on the lower surface, and the bending depends on unequal elongation of cells.</td></tr><tr><th scope=\"row\">D</th><td>This gives the wrong surface and attributes bending to cell division.</td></tr></tbody></table><p><strong>Common trap</strong> A gives the correct side but swaps the root response into a question about the shoot.</p><p><strong>Exam tip:</strong> Underline shoot or root first. The higher auxin concentration occurs on the lower side in both, with different effects on elongation.</p><p><strong>Final answer: B — lower surface · promotes cell elongation</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_qp_22.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/24 question 31, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m24_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which numbers represent decomposing bacteria and nitrifying bacteria?",
+    "legend": "Select a row.",
+    "options": [
+      "1 · 3",
+      "1 · 4",
+      "2 · 3",
+      "2 · 4"
+    ],
+    "correct": "C",
+    "answer": "2 · 3",
+    "paperCode": "0610/23/M/J/24",
+    "paperSession": "May/June 2024",
+    "paperQuestion": 35,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_23.pdf",
+    "context": "<p>The diagram shows part of the nitrogen cycle.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1092-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1092-native-figure.png\" alt=\"Nitrogen cycle with numbered routes. Dead plant and animal material feeds route 2, and ammonium ions enter route 3 towards nitrates.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1092-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1092 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">decomposing bacteria</th><th scope=\"col\">nitrifying bacteria</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: decomposing bacteria: 1; nitrifying bacteria: 3\" aria-pressed=\"false\">A</button></th><td>1</td><td>3</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: decomposing bacteria: 1; nitrifying bacteria: 4\" aria-pressed=\"false\">B</button></th><td>1</td><td>4</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: decomposing bacteria: 2; nitrifying bacteria: 3\" aria-pressed=\"false\">C</button></th><td>2</td><td>3</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: decomposing bacteria: 2; nitrifying bacteria: 4\" aria-pressed=\"false\">D</button></th><td>2</td><td>4</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Trace the two arrows marked death from the plant and animal. They converge at 2, identifying decomposition of dead organic material.</li><li>Decomposition releases ammonium. The source diagram combines some intermediate steps on the route from dead material to nitrates.</li><li>Follow the separate route from ammonium ions in the soil to nitrates. It passes through 3, where nitrifying bacteria act.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1092\"><a href=\"images/online-nitrogen-decomposition.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-nitrogen-decomposition.png\" width=\"960\" height=\"720\" alt=\"Nitrogen cycle illustration showing decomposers releasing ammonium during ammonification.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This fuller nitrogen cycle shows decomposers releasing ammonium by ammonification. Nitrifying bacteria then convert ammonium to nitrite and nitrate. Image: Johann Dréo, Joanjoc, Drahkrub and Raeky, with Wikimedia Commons contributors, <a href=\"https://commons.wikimedia.org/wiki/File:Nitrogen_Cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>. Unchanged Wikimedia Commons 960 px PNG rendering. <a href=\"images/online-nitrogen-decomposition.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>3 is nitrification. 1 returns nitrogen from soil nitrates to the atmosphere, which is denitrification.</td></tr><tr><th scope=\"row\">B</th><td>1 is denitrification and 4 is fixation from atmospheric nitrogen into nitrogen compounds available to the plant.</td></tr><tr><th scope=\"row\">C</th><td>Dead material enters 2 and ammonium ions enter 3, matching decomposition and nitrification respectively.</td></tr><tr><th scope=\"row\">D</th><td>2 is decomposition. 4 begins with atmospheric nitrogen, so it represents fixation.</td></tr></tbody></table><p><strong>Common trap</strong> Numbers 3 and 4 are near each other and both connect to soil or plants. Only 3 starts with ammonium and leads to nitrate.</p><p><strong>Exam tip:</strong> Read the substance at the tail and head of each arrow. Start decomposition at dead material and nitrification at ammonium.</p><p><strong>Final answer: C — 2 · 3</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_qp_23.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/24 question 35, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s24_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statement about absorption is correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "Amino acids move into X.",
+      "Fatty acids move into X.",
+      "Cellulose moves into Y.",
+      "Maltose moves into Y."
+    ],
+    "correct": "B",
+    "answer": "Fatty acids move into X.",
+    "paperCode": "0610/21/O/N/24",
+    "paperSession": "October/November 2024",
+    "paperQuestion": 14,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_21.pdf",
+    "context": "<p>The diagram shows a villus.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1093-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1093-native-figure.png\" alt=\"A villus with a central vessel X and a network of smaller branching vessels labelled Y.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1093-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Trace the leader line for X. It points to the central lacteal. Y points to the surrounding blood capillary network.</li><li>Products of fat digestion pass through the villus epithelium and are carried away through the lacteal. The question describes that route using fatty acids.</li><li>Amino acids and glucose are carried away by blood capillaries. Maltose is first digested to glucose, and human enzymes cannot digest cellulose.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1093\"><a href=\"images/question-40-intestine-villi.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/question-40-intestine-villi.jpg\" width=\"960\" height=\"733\" alt=\"Small intestine folds, villus, blood capillaries, lacteal and microvilli.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Compare the central lacteal with the branching capillary network around it. Their positions help identify the vessels at X and Y. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2418_Histology_Small_IntestinesN.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/question-40-intestine-villi.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Amino acids enter blood capillaries, which are labelled Y. X is the lacteal.</td></tr><tr><th scope=\"row\">B</th><td>X is the lacteal, the route by which products of fat digestion are carried away.</td></tr><tr><th scope=\"row\">C</th><td>Humans cannot digest cellulose into absorbable sugars. Cellulose stays in the gut as dietary fibre.</td></tr><tr><th scope=\"row\">D</th><td>Maltase breaks maltose down to glucose. Glucose then enters the capillaries at Y.</td></tr></tbody></table><p><strong>Common trap</strong> D pairs a real blood capillary with maltose. The sugar absorbed into blood is glucose after maltase digests maltose.</p><p><strong>Exam tip:</strong> Identify the vessel first, then name the small digestion product that enters it.</p><p><strong>Final answer: B — Fatty acids move into X.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/24 question 14, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_21.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "What is happening at X in the graph?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "the cell is changing from haploid to diploid",
+      "the cell is dividing",
+      "DNA replication",
+      "reduction division"
+    ],
+    "correct": "C",
+    "answer": "DNA replication",
+    "paperCode": "0610/21/O/N/24",
+    "paperSession": "October/November 2024",
+    "paperQuestion": 31,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_21.pdf",
+    "context": "<p>The diagram shows the changes in the mass of DNA in one cell before, during and after mitosis.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1094-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1094-native-figure.png\" alt=\"The mass of DNA per cell stays level, increases along the slope marked X, stays high briefly and then drops back to the initial level.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1094-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><ol><li>Read the y-axis. It measures DNA mass per cell, and the rise at X shows the amount of DNA increasing within the same cell.</li><li>The cell is copying its DNA before it divides. Each chromosome becomes two joined sister chromatids, preserving the number of chromosome sets.</li><li>Later the DNA is divided between two daughter cells, so DNA mass per cell returns to the starting level.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1094\"><a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-mitosis-cytokinesis.jpg\" width=\"1118\" height=\"861\" alt=\"Stages of mitosis and cytokinesis with cell micrographs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>The mitosis images show copied chromosomes being separated into two cells. DNA replication has already occurred before the chromosomes separate. Image: OpenStax, Anatomy and Physiology (2016 edition), <a href=\"https://commons.wikimedia.org/wiki/File:0331_Stages_of_Mitosis_and_Cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-mitosis-cytokinesis.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The copied DNA is arranged as sister chromatids of the same chromosomes. A diploid cell keeps its two chromosome sets during replication.</td></tr><tr><th scope=\"row\">B</th><td>When two daughter cells form, the DNA mass per cell drops. X marks the earlier rise.</td></tr><tr><th scope=\"row\">C</th><td>Copying the DNA makes the mass of DNA in the cell rise before mitosis.</td></tr><tr><th scope=\"row\">D</th><td>Reduction division halves the number of chromosome sets in meiosis I. X shows a rise in DNA content preceding mitosis.</td></tr></tbody></table><p><strong>Common trap</strong> A treats a rise in DNA quantity as a rise in ploidy. Replication creates sister chromatids without making another chromosome set.</p><p><strong>Exam tip:</strong> Use the axis label before interpreting “doubles”. Doubling DNA mass and gaining a chromosome set are different changes.</p><p><strong>Final answer: C — DNA replication</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/24 question 31, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which processes can involve active transport?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1, 2 and 3",
+      "1 and 2 only",
+      "1 and 3 only",
+      "2 and 3 only"
+    ],
+    "correct": "A",
+    "answer": "1, 2 and 3",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 6,
+    "paperPage": 3,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf",
+    "context": "<p>Three processes are listed.</p><ol><li>Molecules or ions are moved across membranes.</li><li>Molecules or ions are moved by protein carriers.</li><li>Ions are taken up by root hairs.</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> A process can involve active transport even if it can also happen by diffusion. Test whether active transport can fit each statement.</p><ol><li>Active transport moves a substance across a cell membrane against its concentration gradient using energy from respiration.</li><li>Membrane transport proteins carry out this process, so both crossing a membrane (1) and being carried by a protein (2) can describe it.</li><li>A root hair can take up mineral ions from the soil even when their concentration is already higher inside the cell. That uptake uses active transport, so statement 3 also fits.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1095\"><a href=\"images/online-active-transport-pump.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-active-transport-pump.jpg\" width=\"1016\" height=\"500\" alt=\"Sodium-potassium protein pump using ATP to move ions across a cell membrane.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>This sodium–potassium pump is a real example of a membrane protein using ATP to move ions against their concentration gradients. The mineral-ion carriers in a root hair are a separate example. Image: OpenStax, <a href=\"https://commons.wikimedia.org/wiki/File:0308_Sodium_Potassium_Pump_labeled.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-active-transport-pump.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>All three can describe active transport, from the membrane and carrier to uptake of ions by a root hair.</td></tr><tr><th scope=\"row\">B</th><td>Statements 1 and 2 fit. Statement 3 also fits when root hairs move mineral ions in against a concentration gradient.</td></tr><tr><th scope=\"row\">C</th><td>Statements 1 and 3 fit. The membrane protein is part of the transport mechanism in statement 2.</td></tr><tr><th scope=\"row\">D</th><td>Statements 2 and 3 fit. The ions cross the cell membrane as stated in statement 1.</td></tr></tbody></table><p><strong>Exam tip:</strong> For a question asking what can happen, one valid circumstance is enough for a statement to count.</p><p><strong>Final answer: A — 1, 2 and 3</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 6, page 3</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which statement correctly describes the effect of a hormone in a human menstrual cycle that lasts for 28 days?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "FSH causes maturation of an egg up to day 21.",
+      "LH stimulates the release of an egg on day 14.",
+      "Oestrogen maintains the uterus lining between days 14 and 28.",
+      "Progesterone causes the repair and thickening of the uterus lining between days 4 to 14."
+    ],
+    "correct": "B",
+    "answer": "LH stimulates the release of an egg on day 14.",
+    "paperCode": "0610/22/F/M/25",
+    "paperSession": "February/March 2025",
+    "paperQuestion": 27,
+    "paperPage": 9,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf",
+    "context": "",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> Check the hormone, the event and the day together. For example, FSH supports follicle maturation, so its option sounds right until you check day 21.</p><ol><li>In a typical 28-day cycle, FSH helps an ovarian follicle mature before ovulation. Oestrogen produced by the growing follicle helps rebuild the uterus lining.</li><li>A sharp rise in LH triggers release of the egg around day 14.</li><li>After ovulation, the corpus luteum produces progesterone, which maintains the uterus lining during the second half of the cycle.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1096\"><a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-menstrual-cycle.png\" width=\"500\" height=\"500\" alt=\"General menstrual-cycle diagram showing hormones, ovulation and uterine lining.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Find the LH peak near the middle of the reference cycle and the later progesterone rise. Compare both with the ovulation marker. Image: Isometrik, Kaldari; Begoon; Marnanel, <a href=\"https://commons.wikimedia.org/wiki/File:Menstrual_cycle.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-menstrual-cycle.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>FSH helps the follicle mature before ovulation, which the 28-day model places around day 14. Day 21 is in the luteal phase.</td></tr><tr><th scope=\"row\">B</th><td>The LH surge triggers ovulation around day 14 in the 28-day model.</td></tr><tr><th scope=\"row\">C</th><td>Progesterone from the corpus luteum is the hormone most directly associated with maintaining the lining after ovulation.</td></tr><tr><th scope=\"row\">D</th><td>Oestrogen promotes repair and thickening of the lining during the first half of the cycle.</td></tr></tbody></table><p><strong>Exam tip:</strong> Use ovulation to divide the cycle. Link FSH and oestrogen with events leading up to it, LH with ovulation and progesterone with the following phase.</p><p><strong>Final answer: B — LH stimulates the release of an egg on day 14.</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_qp_22.pdf#page=9\" target=\"_blank\" rel=\"noopener\">0610/22/F/M/25 question 27, page 9</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m25_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which diagram of a xerophyte is labelled correctly?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "A",
+    "answer": "A",
+    "paperCode": "0610/22/M/J/25",
+    "paperSession": "May/June 2025",
+    "paperQuestion": 34,
+    "paperPage": 14,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_22.pdf",
+    "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1097-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1097-native-figure.png\" alt=\"Four labelled cactus drawings. In A the waxy layer is labelled to stop water evaporation and extensive roots to maximise uptake. In B the waxy layer is labelled to increase evaporation and extensive roots to maximise uptake. In C the waxy layer is labelled to increase evaporation and restricted roots to minimise uptake. In D the waxy layer is labelled to stop evaporation and restricted roots to minimise uptake.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1097-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> A xerophyte must conserve the water it has and make use of water when it is available. Check both the waxy surface and the roots.</p><ol><li>A xerophyte is adapted to dry conditions. A thick waxy surface reduces water loss by evaporation through the outer tissues.</li><li>Extensive roots can take up water from a larger volume of soil. This helps the plant use water when it is available.</li><li>Only diagram A pairs reduced evaporation at the shoot with increased water uptake by the roots.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1097\"><a href=\"images/online-agave-americana.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-agave-americana.jpg\" width=\"960\" height=\"638\" alt=\"Agave americana plants with vegetative offsets.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Agave is another plant adapted to dry conditions. Its thick, waxy leaves help limit water loss. The drawings in the question also compare claims about the roots. Image: Marc Ryckaert (MJJR), <a href=\"https://commons.wikimedia.org/wiki/File:Agave_americana_R01.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-agave-americana.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The waxy layer reduces evaporation and the extensive roots increase the plant’s ability to take up soil water.</td></tr><tr><th scope=\"row\">B</th><td>The root label fits. The waxy layer reduces evaporation from the plant surface.</td></tr><tr><th scope=\"row\">C</th><td>A xerophyte benefits from reduced evaporation and from gathering available water efficiently.</td></tr><tr><th scope=\"row\">D</th><td>The waxy layer label fits. A root system spreading through more soil helps the plant take up more water.</td></tr></tbody></table><p><strong>Exam tip:</strong> Review each label independently. An option with one correct adaptation can still contain a wrong second label.</p><p><strong>Final answer: A — A</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_22.pdf#page=14\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/25 question 34, page 14</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which row is correct when a person views a near object?",
+    "legend": "Select a row.",
+    "options": [
+      "contracts · becomes thinner · pulled less · more",
+      "contracts · becomes thicker · pulled less · more",
+      "relaxes · becomes thinner · pulled less · less",
+      "relaxes · becomes thicker · pulled more · less"
+    ],
+    "correct": "B",
+    "answer": "contracts · becomes thicker · pulled less · more",
+    "paperCode": "0610/23/M/J/25",
+    "paperSession": "May/June 2025",
+    "paperQuestion": 24,
+    "paperPage": 11,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_23.pdf",
+    "context": "<p>The diagram shows a cross-section of an eye.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1098-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1098-native-figure.png\" alt=\"Eye cross-section. E points to a dark oval near the lens, F points into the central oval in front of the large chamber, and G points to thin strands beside that oval.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1098-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1098 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">E</th><th scope=\"col\">F</th><th scope=\"col\">G</th><th scope=\"col\">refraction</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: E: contracts; F: becomes thinner; G: pulled less; refraction: more\" aria-pressed=\"false\">A</button></th><td>contracts</td><td>becomes thinner</td><td>pulled less</td><td>more</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: E: contracts; F: becomes thicker; G: pulled less; refraction: more\" aria-pressed=\"false\">B</button></th><td>contracts</td><td>becomes thicker</td><td>pulled less</td><td>more</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: E: relaxes; F: becomes thinner; G: pulled less; refraction: less\" aria-pressed=\"false\">C</button></th><td>relaxes</td><td>becomes thinner</td><td>pulled less</td><td>less</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: E: relaxes; F: becomes thicker; G: pulled more; refraction: less\" aria-pressed=\"false\">D</button></th><td>relaxes</td><td>becomes thicker</td><td>pulled more</td><td>less</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> Contracting the ciliary muscle reduces tension in the suspensory ligaments. The slackened ligaments let the elastic lens become thicker.</p><ol><li>E is the ciliary muscle, F is the lens and G is the suspensory ligaments.</li><li>For a near object, the ciliary muscle contracts and reduces the tension pulling the lens outward. The lens becomes thicker and more rounded.</li><li>A thicker lens refracts the more divergent rays from the near object more strongly and helps focus them on the retina.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1098\"><a href=\"images/online-eye-anatomy.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eye-anatomy.jpg\" width=\"1280\" height=\"731\" alt=\"Eye cross-section showing the lens, ciliary body, suspensory ligaments, retina and other structures.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Use this anatomy reference to find the ciliary muscle and the suspensory ligaments around the lens. They correspond to E and G in the exam diagram. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:1413_Structure_of_the_Eye.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-eye-anatomy.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>E contracts and G is pulled less. A lens under less outward tension becomes thicker.</td></tr><tr><th scope=\"row\">B</th><td>E contracts, G is pulled less, and F becomes thicker. The thicker lens refracts light more.</td></tr><tr><th scope=\"row\">C</th><td>E contracts for near focus. The lens becomes thicker and the refraction increases.</td></tr><tr><th scope=\"row\">D</th><td>The ciliary muscle contracts and tension on G decreases. A thicker lens also refracts light more.</td></tr></tbody></table><p><strong>Exam tip:</strong> Start with the muscle, then follow the chain through ligament tension, lens shape and refraction.</p><p><strong>Final answer: B — contracts · becomes thicker · pulled less · more</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_23.pdf#page=11\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/25 question 24, page 11</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_23.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which statements about a food chain are correct?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1 and 3",
+      "1 only",
+      "2 and 3",
+      "2 only"
+    ],
+    "correct": "C",
+    "answer": "2 and 3",
+    "paperCode": "0610/21/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 33,
+    "paperPage": 12,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_21.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_21.pdf",
+    "context": "<ol><li>Between trophic level 1 and trophic level 2, energy is passed from a herbivore to a carnivore.</li><li>Between trophic level 2 and trophic level 3, energy is passed from a primary consumer to a secondary consumer.</li><li>Between trophic level 3 and trophic level 4, energy is passed from a secondary consumer to a tertiary consumer.</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> Trophic level 1 is the producer. The primary consumer is the first consumer and occupies trophic level 2.</p><ol><li>Set up the order for a four-level chain: producer, primary consumer, secondary consumer, tertiary consumer.</li><li>The herbivore in this chain is a primary consumer at level 2. Level 1 transfers energy from a producer, so statement 1 is incorrect.</li><li>Energy transfer from primary to secondary consumer is 2 to 3. Transfer from secondary to tertiary consumer is 3 to 4. These match statements 2 and 3.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1099\"><a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-ecological-energy-pyramid.png\" width=\"960\" height=\"724\" alt=\"Qualitative ecological pyramid with producers and consumer levels.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Start at the producers at the base of the pyramid and count upwards. The first consumer level is already trophic level 2. Image: Saric, <a href=\"https://commons.wikimedia.org/wiki/File:Ecological_pyramid.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-ecological-energy-pyramid.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Statement 3 is correct. Level 1 contains producers, so statement 1 is incorrect.</td></tr><tr><th scope=\"row\">B</th><td>Level 1 contains the producer, and both numbered consumer-to-consumer transfers are correct.</td></tr><tr><th scope=\"row\">C</th><td>Level 2 to 3 is primary to secondary consumer. Level 3 to 4 is secondary to tertiary consumer.</td></tr><tr><th scope=\"row\">D</th><td>Statement 2 is correct. Statement 3 also correctly describes the next transfer.</td></tr></tbody></table><p><strong>Exam tip:</strong> Write “1 = producer” before numbering the consumers. Read the arrows as energy transfer from food to feeder.</p><p><strong>Final answer: C — 2 and 3</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_21.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/21/O/N/25 question 33, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_21.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "Which row names the blood vessel containing the highest blood urea concentration and the blood vessel containing the lowest blood urea concentration?",
+    "legend": "Select a row.",
+    "options": [
+      "hepatic artery · hepatic vein",
+      "hepatic vein · renal vein",
+      "hepatic portal vein · renal artery",
+      "renal vein · hepatic portal vein"
+    ],
+    "correct": "B",
+    "answer": "hepatic vein · renal vein",
+    "paperCode": "0610/22/O/N/25",
+    "paperSession": "October/November 2025",
+    "paperQuestion": 14,
+    "paperPage": 6,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1100 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">highest blood urea concentration</th><th scope=\"col\">lowest blood urea concentration</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: highest blood urea concentration: hepatic artery; lowest blood urea concentration: hepatic vein\" aria-pressed=\"false\">A</button></th><td>hepatic artery</td><td>hepatic vein</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: highest blood urea concentration: hepatic vein; lowest blood urea concentration: renal vein\" aria-pressed=\"false\">B</button></th><td>hepatic vein</td><td>renal vein</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: highest blood urea concentration: hepatic portal vein; lowest blood urea concentration: renal artery\" aria-pressed=\"false\">C</button></th><td>hepatic portal vein</td><td>renal artery</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: highest blood urea concentration: renal vein; lowest blood urea concentration: hepatic portal vein\" aria-pressed=\"false\">D</button></th><td>renal vein</td><td>hepatic portal vein</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> Follow what each organ does to urea. The liver makes it and the kidneys remove it, so compare the blood leaving the two organs.</p><ol><li>Deamination takes place in the liver. Urea made there enters the blood leaving the liver in the hepatic vein.</li><li>The kidneys remove urea from the blood and excrete it in urine. Blood leaves each kidney through a renal vein with a lower urea concentration.</li><li>Among the vessels offered, the hepatic vein has the highest concentration and the renal vein the lowest.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1100\"><a href=\"images/online-hepatic-portal-vein.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-hepatic-portal-vein.jpg\" width=\"960\" height=\"619\" alt=\"Liver and blood vessels of the hepatic portal system.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Locate the hepatic vein leaving the liver and compare its direction with the hepatic portal vein entering from the gut. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2138_Hepatic_Portal_Vein_System.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-hepatic-portal-vein.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>The hepatic artery carries blood to the liver. The hepatic vein carries blood away after the liver adds urea.</td></tr><tr><th scope=\"row\">B</th><td>The hepatic vein drains the organ that makes urea. The renal vein drains the organ that removes it.</td></tr><tr><th scope=\"row\">C</th><td>The hepatic portal vein carries blood from the gut to the liver. The renal artery brings blood to the kidney before urea is removed.</td></tr><tr><th scope=\"row\">D</th><td>Urea has already been removed from the blood in the renal vein, so that vessel belongs in the lowest column.</td></tr></tbody></table><p><strong>Exam tip:</strong> Find which vessels enter and leave each organ. Then apply the organ’s effect on the substance named in the question.</p><p><strong>Final answer: B — hepatic vein · renal vein</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf#page=6\" target=\"_blank\" rel=\"noopener\">0610/22/O/N/25 question 14, page 6</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which diagram of translocation is correctly labelled?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correct": "C",
+    "answer": "C",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 14,
+    "paperPage": 7,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "<figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1101-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1101-native-figure.png\" alt=\"Four diagrams show a downward arrow through a vertical phloem tube from an upper box to a lower box. A labels these source then sink with glucose symbols. B labels them sink then source with glucose symbols. C labels them source then sink with sucrose symbols. D labels them sink then source with sucrose symbols. The key shows hexagons for glucose and triangles for sucrose.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1101-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> An arrow drawn downwards can run from source to sink or from sink to source, depending on the labels. Read the arrowhead and use the key to identify the sugar.</p><ol><li>Use the key first. Triangles represent sucrose, the sugar carried in phloem, so the candidate panels are C and D.</li><li>Translocation moves sucrose from a source, where it is loaded into phloem, to a sink, where it is used or stored.</li><li>All four arrows run from the upper box to the lower box. C is the sucrose panel that labels the upper box source and the lower box sink.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1101\"><a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-phloem-source-sink.png\" width=\"960\" height=\"599\" alt=\"Diagram of sucrose translocation from source to sink in phloem.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Trace sucrose from a region where it is loaded into phloem to a region where it is unloaded. The arrow in the exam panels needs to represent this same relationship. Image: Alyssa Pham, <a href=\"https://commons.wikimedia.org/wiki/File:Translocation_from_the_source_to_the_sink_within_the_phloem.svg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-phloem-source-sink.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>A has the correct source-to-sink direction. The symbols in that panel represent glucose.</td></tr><tr><th scope=\"row\">B</th><td>B uses glucose symbols and shows movement from the labelled sink to the labelled source.</td></tr><tr><th scope=\"row\">C</th><td>C uses sucrose symbols and shows the arrow from the source to the sink through phloem.</td></tr><tr><th scope=\"row\">D</th><td>D has the correct sucrose symbol. The arrow starts at its labelled sink and ends at its labelled source.</td></tr></tbody></table><p><strong>Exam tip:</strong> Check the substance, transport tissue and arrow direction as three separate features.</p><p><strong>Final answer: C — C</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=7\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 14, page 7</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>"
+  },
+  {
+    "title": "Which row shows the correct direction and site for the net exchange of gases between the mother’s blood and the fetus’s blood?",
+    "legend": "Select a row.",
+    "options": [
+      "from fetus to mother · from mother to fetus · placenta",
+      "from fetus to mother · from mother to fetus · umbilical cord",
+      "from mother to fetus · from fetus to mother · placenta",
+      "from mother to fetus · from fetus to mother · umbilical cord"
+    ],
+    "correct": "A",
+    "answer": "from fetus to mother · from mother to fetus · placenta",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 28,
+    "paperPage": 12,
+    "markSchemePage": 2,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "<p class=\"energy52-scroll-hint\">Select a row. Scroll inside the table if needed.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Question 1102 answer rows; scroll horizontally if needed\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Select the correct row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">carbon dioxide</th><th scope=\"col\">oxygen</th><th scope=\"col\">site of exchange</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"A\" aria-label=\"Select A: carbon dioxide: from fetus to mother; oxygen: from mother to fetus; site of exchange: placenta\" aria-pressed=\"false\">A</button></th><td>from fetus to mother</td><td>from mother to fetus</td><td>placenta</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"B\" aria-label=\"Select B: carbon dioxide: from fetus to mother; oxygen: from mother to fetus; site of exchange: umbilical cord\" aria-pressed=\"false\">B</button></th><td>from fetus to mother</td><td>from mother to fetus</td><td>umbilical cord</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"C\" aria-label=\"Select C: carbon dioxide: from mother to fetus; oxygen: from fetus to mother; site of exchange: placenta\" aria-pressed=\"false\">C</button></th><td>from mother to fetus</td><td>from fetus to mother</td><td>placenta</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button class=\"answer-table-choice\" type=\"button\" data-answer-choice=\"D\" aria-label=\"Select D: carbon dioxide: from mother to fetus; oxygen: from fetus to mother; site of exchange: umbilical cord\" aria-pressed=\"false\">D</button></th><td>from mother to fetus</td><td>from fetus to mother</td><td>umbilical cord</td></tr></tbody></table></div>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> The umbilical cord transports fetal blood to and from the placenta. Diffusion between the two blood supplies occurs across the placental barrier.</p><ol><li>The fetus uses oxygen in respiration and produces carbon dioxide. Oxygen diffuses from maternal blood to fetal blood and carbon dioxide diffuses the other way.</li><li>The exchange takes place across the placenta where both blood supplies come close together.</li><li>The umbilical cord carries fetal blood between the fetus and the placenta. Its vessels carry the gases to or from the place where diffusion occurs.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1102\"><a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-placenta-exchange.jpg\" width=\"1280\" height=\"664\" alt=\"Placenta diagram showing maternal and fetal blood supplies and exchange.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Locate the adjacent fetal and maternal blood supplies within the placenta. The cord connects the fetal vessels to the fetus. Image: OpenStax College, <a href=\"https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by/3.0\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-placenta-exchange.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Oxygen moves to the fetus, carbon dioxide moves to the mother and the exchange occurs at the placenta.</td></tr><tr><th scope=\"row\">B</th><td>The gas directions are correct. Exchange between the two blood supplies takes place at the placenta.</td></tr><tr><th scope=\"row\">C</th><td>The placenta is correct. Both directions of gas diffusion need to be reversed.</td></tr><tr><th scope=\"row\">D</th><td>Both gas directions are reversed, and the cord transports blood between the fetus and placenta.</td></tr></tbody></table><p><strong>Exam tip:</strong> Connect each gas to respiration in the fetus and trace the fetal vessels to the actual exchange surface.</p><p><strong>Final answer: A — from fetus to mother · from mother to fetus · placenta</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=12\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 28, page 12</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=2\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 2</a>.</p>",
+    "hideAnswerOptions": true
+  },
+  {
+    "title": "Which features of natural selection are also involved in selective breeding by artificial selection?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1, 2 and 3",
+      "1 and 2 only",
+      "1 and 3 only",
+      "2 and 3 only"
+    ],
+    "correct": "D",
+    "answer": "2 and 3 only",
+    "paperCode": "0610/23/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 33,
+    "paperPage": 13,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_23.pdf",
+    "context": "<ol><li>competition between individuals for environmental resources</li><li>presence of genetic variation</li><li>reproduction between individuals of the same species</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> In this comparison humans choose which individuals breed. Competition for environmental resources is a possible natural selection pressure and need not determine the breeder’s choice.</p><ol><li>Both processes begin with variation that can be inherited. Genetic differences can affect which animals reproduce under natural conditions, or which animals a breeder selects.</li><li>Selected individuals reproduce within the species in the breeding process described. They can transmit alleles to their offspring.</li><li>Competition for food or space can influence reproduction in nature. Selective breeding depends on the breeder choosing the parents.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1103\"><a href=\"images/online-roan-shorthorn.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-roan-shorthorn.jpg\" width=\"2103\" height=\"1503\" alt=\"Roan Shorthorn heifer with intermixed red and white coat hairs.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Coat colour in Shorthorn cattle illustrates an inherited trait. Breeders can choose parents using inherited characteristics, which gives them a way to alter the frequency of those traits. Image: Robert Scarth, <a href=\"https://commons.wikimedia.org/wiki/File:Light_Roan_Shorthorn_Heifer_DSCN1872b.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\" target=\"_blank\" rel=\"noopener\">Creative Commons licence</a>. Image reused unchanged. <a href=\"images/online-roan-shorthorn.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Genetic variation and reproduction are shared. Competition for resources is unnecessary to a breeder’s choice.</td></tr><tr><th scope=\"row\">B</th><td>Genetic variation is shared, and reproduction within the species is also involved. Competition is unnecessary for artificial selection.</td></tr><tr><th scope=\"row\">C</th><td>Reproduction is shared. Genetic variation provides the differences both selection processes act on.</td></tr><tr><th scope=\"row\">D</th><td>Both processes involve genetic variation and reproduction within the species. Competition for environmental resources is unnecessary to selective breeding.</td></tr></tbody></table><p><strong>Exam tip:</strong> When asked what two processes share, test each feature in both before choosing the combination.</p><p><strong>Final answer: D — 2 and 3 only</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf#page=13\" target=\"_blank\" rel=\"noopener\">0610/23/M/J/26 question 33, page 13</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_23.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
+  },
+  {
+    "title": "What is the correct order of these processes during eutrophication?",
+    "legend": "Select the correct answer.",
+    "options": [
+      "1 → 2 → 3",
+      "1 → 3 → 2",
+      "3 → 1 → 2",
+      "3 → 2 → 1"
+    ],
+    "correct": "D",
+    "answer": "3 → 2 → 1",
+    "paperCode": "0610/22/M/J/26",
+    "paperSession": "May/June 2026",
+    "paperQuestion": 37,
+    "paperPage": 15,
+    "markSchemePage": 3,
+    "paperUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf",
+    "markSchemeUrl": "https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf",
+    "context": "<p>Three descriptions of the processes that occur during eutrophication are listed.</p><ol><li>decreased aerobic respiration by fish</li><li>increased decomposition of aquatic plant protein to ammonium ions</li><li>increased conversion of nitrate ions to amino acids in aquatic plants</li></ol>",
+    "explanation": "<h3>Step-by-step explanation</h3><p><strong>Common trap</strong> The question describes respiration by fish in statement 1. Decomposers consume oxygen while breaking down dead material, so their respiration increases before fish respiration falls.</p><ol><li>Extra nitrate increases the formation of amino acids and proteins in aquatic producers, supporting rapid growth. This is statement 3.</li><li>Dense surface growth can block light to plants below. As organisms die, decomposers break down their proteins and release ammonium ions. This is statement 2.</li><li>The decomposers consume dissolved oxygen as they respire. With less oxygen available, fish carry out less aerobic respiration. This is statement 1.</li></ol><figure class=\"explanation-photo explanation-visual online-supporting-image\" data-online-image=\"1104\"><a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"images/online-eutrophic-lake.jpg\" width=\"745\" height=\"591\" alt=\"Eutrophic lake with visible excess algal growth.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption>Visible surface growth in this example illustrates what an algal bloom can look like. The bloom can block light, and oxygen can fall as dead material decomposes. Image: USGS, <a href=\"https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg\" target=\"_blank\" rel=\"noopener\">source</a>, <a href=\"https://commons.wikimedia.org/wiki/Commons:Public_domain\" target=\"_blank\" rel=\"noopener\">Public domain</a>. Image reused unchanged. <a href=\"images/online-eutrophic-lake.jpg\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a>.</figcaption></figure><table class=\"comparison-table\"><caption>Check every option</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">Reason</th></tr></thead><tbody><tr><th scope=\"row\">A</th><td>Reduced aerobic respiration of fish is a late consequence. Nitrate assimilation occurs early.</td></tr><tr><th scope=\"row\">B</th><td>Nitrate assimilation supports new growth before decomposition increases. The fish are affected after oxygen is depleted.</td></tr><tr><th scope=\"row\">C</th><td>This correctly starts with nitrate assimilation. Decomposition increases before fish respiration falls.</td></tr><tr><th scope=\"row\">D</th><td>Nitrate assimilation promotes growth, dead plant material is decomposed, and dissolved oxygen falls enough to reduce fish respiration.</td></tr></tbody></table><p><strong>Exam tip:</strong> Translate each description into a stage. Ask which organism is respiring and whether it uses up dissolved oxygen or suffers from the oxygen shortage.</p><p><strong>Final answer: D — 3 → 2 → 1</strong></p><p class=\"source-note\">Source: <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=15\" target=\"_blank\" rel=\"noopener\">0610/22/M/J/26 question 37, page 15</a>; <a href=\"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf#page=3\" target=\"_blank\" rel=\"noopener\">published mark scheme, page 3</a>.</p>"
   }
 ];
 
@@ -23029,6 +25153,327 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
     ],
     "1004": [
         19
+    ],
+    "1005": [
+        6
+    ],
+    "1006": [
+        10
+    ],
+    "1007": [
+        17
+    ],
+    "1008": [
+        12
+    ],
+    "1009": [
+        19
+    ],
+    "1010": [
+        2
+    ],
+    "1011": [
+        4,
+        16
+    ],
+    "1012": [
+        7
+    ],
+    "1013": [
+        15
+    ],
+    "1014": [
+        18
+    ],
+    "1015": [
+        1,
+        7
+    ],
+    "1016": [
+        6
+    ],
+    "1017": [
+        8
+    ],
+    "1018": [
+        3,
+        11
+    ],
+    "1019": [
+        12
+    ],
+    "1020": [
+        19
+    ],
+    "1021": [
+        5,
+        7
+    ],
+    "1022": [
+        11
+    ],
+    "1023": [
+        14
+    ],
+    "1024": [
+        17
+    ],
+    "1025": [
+        7
+    ],
+    "1026": [
+        8
+    ],
+    "1027": [
+        9,
+        10
+    ],
+    "1028": [
+        16
+    ],
+    "1029": [
+        19
+    ],
+    "1030": [
+        3
+    ],
+    "1031": [
+        7,
+        9
+    ],
+    "1032": [
+        4
+    ],
+    "1033": [
+        14,
+        16
+    ],
+    "1034": [
+        11
+    ],
+    "1035": [
+        1
+    ],
+    "1036": [
+        7
+    ],
+    "1037": [
+        8
+    ],
+    "1038": [
+        13
+    ],
+    "1039": [
+        12
+    ],
+    "1040": [
+        1
+    ],
+    "1041": [
+        2
+    ],
+    "1042": [
+        15
+    ],
+    "1043": [
+        16
+    ],
+    "1044": [
+        18
+    ],
+    "1045": [
+        1,
+        11
+    ],
+    "1046": [
+        5
+    ],
+    "1047": [
+        9,
+        10
+    ],
+    "1048": [
+        15
+    ],
+    "1049": [
+        19
+    ],
+    "1050": [
+        7,
+        9
+    ],
+    "1051": [
+        6,
+        8
+    ],
+    "1052": [
+        14
+    ],
+    "1053": [
+        4,
+        16
+    ],
+    "1054": [
+        16
+    ],
+    "1055": [
+        3
+    ],
+    "1056": [
+        5
+    ],
+    "1057": [
+        1,
+        11
+    ],
+    "1058": [
+        1
+    ],
+    "1059": [
+        11
+    ],
+    "1060": [
+        11
+    ],
+    "1061": [
+        8
+    ],
+    "1062": [
+        16
+    ],
+    "1063": [
+        14,
+        17
+    ],
+    "1064": [
+        18,
+        19
+    ],
+    "1065": [
+        3
+    ],
+    "1066": [
+        12
+    ],
+    "1067": [
+        11
+    ],
+    "1068": [
+        18
+    ],
+    "1069": [
+        16
+    ],
+    "1070": [
+        8
+    ],
+    "1071": [
+        9
+    ],
+    "1072": [
+        15
+    ],
+    "1073": [
+        13
+    ],
+    "1074": [
+        15
+    ],
+    "1075": [
+        1,
+        16
+    ],
+    "1076": [
+        8
+    ],
+    "1077": [
+        20
+    ],
+    "1078": [
+        17
+    ],
+    "1079": [
+        18,
+        19
+    ],
+    "1080": [
+        15
+    ],
+    "1081": [
+        6,
+        8
+    ],
+    "1082": [
+        16
+    ],
+    "1083": [
+        15
+    ],
+    "1084": [
+        7
+    ],
+    "1085": [
+        11
+    ],
+    "1086": [
+        3
+    ],
+    "1087": [
+        18
+    ],
+    "1088": [
+        17
+    ],
+    "1089": [
+        18
+    ],
+    "1090": [
+        5
+    ],
+    "1091": [
+        12
+    ],
+    "1092": [
+        18
+    ],
+    "1093": [
+        7
+    ],
+    "1094": [
+        16
+    ],
+    "1095": [
+        3,
+        8
+    ],
+    "1096": [
+        15
+    ],
+    "1097": [
+        8,
+        18
+    ],
+    "1098": [
+        12
+    ],
+    "1099": [
+        18
+    ],
+    "1100": [
+        9,
+        13
+    ],
+    "1101": [
+        8
+    ],
+    "1102": [
+        15
+    ],
+    "1103": [
+        17
+    ],
+    "1104": [
+        19
     ]
 };
         let selectedChapter = "all";
@@ -24145,7 +26590,107 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
     "1001": "Who makes the antibodies?",
     "1002": "Evaporation of sweat cools the skin",
     "1003": "ABO groups are distinct categories",
-    "1004": "Replacing harvested trees renews the wood supply"
+    "1004": "Replacing harvested trees renews the wood supply",
+    "1005": "Air spaces identify spongy mesophyll",
+    "1006": "Maternal antibodies are passed in breast milk",
+    "1007": "Fitness includes survival and reproduction",
+    "1008": "Light bends as it enters the cornea",
+    "1009": "An algal bloom cuts light and dissolved oxygen",
+    "1010": "Use magnification to find the actual nucleus size",
+    "1011": "Complementary DNA bases occur in equal numbers",
+    "1012": "Bacterial acid attacks the outer enamel first",
+    "1013": "The placenta supplies progesterone in late pregnancy",
+    "1014": "Feeding transfers chemical energy",
+    "1015": "Nutrition supplies building materials for repair",
+    "1016": "Palisade cells intercept light near the leaf surface",
+    "1017": "Root hairs give a seedling more surface for water uptake",
+    "1018": "Cellular work uses energy from respiration",
+    "1019": "The iris changes the width of the pupil",
+    "1020": "A sustainable harvest matches replacement",
+    "1021": "Lipase breaks down a triglyceride",
+    "1022": "Three glucose molecules yield 18 carbon dioxide molecules",
+    "1023": "An insect can transfer pollen between plants",
+    "1024": "Breeders choose parents with inherited traits",
+    "1025": "Molars are the broad teeth at the back",
+    "1026": "Water travels from root hair to leaf mesophyll",
+    "1027": "B lymphocytes give rise to antibody-producing cells",
+    "1028": "Two affected cats can have an unaffected kitten",
+    "1029": "Decomposition lowers the dissolved oxygen supply",
+    "1030": "Water entering the bag raises the level in the tube",
+    "1031": "Haemoglobin has iron in each haem group",
+    "1032": "An amino acid is one unit in a protein chain",
+    "1033": "Potato stem and leaf cells have 24 chromosomes",
+    "1034": "Oxygen use stays high for part of recovery",
+    "1035": "The hand responds to a heat stimulus",
+    "1036": "The gall bladder stores bile made by the liver",
+    "1037": "Hot, dry air speeds water loss from a leaf",
+    "1038": "Glucose leaves the filtrate and returns to blood",
+    "1039": "Bright light and nearby text affect different structures",
+    "1040": "Two rat species share the genus Rattus",
+    "1041": "A brain and a liver are organs, and a neurone is a cell",
+    "1042": "Urea moves from fetal blood to maternal blood",
+    "1043": "A speckled and a white chicken are expected to give 1 : 1",
+    "1044": "Decomposers release ammonium from organic nitrogen",
+    "1045": "Respiration releases energy in cells",
+    "1046": "Heat changes an enzyme’s active site",
+    "1047": "A phagocyte engulfs and digests a pathogen",
+    "1048": "Oestrogen and testosterone at puberty",
+    "1049": "Removing trees leaves topsoil exposed",
+    "1050": "Absorbed fat leaves the villus in lymph",
+    "1051": "Open stomata let water vapour escape",
+    "1052": "Pollen moves from anther to stigma",
+    "1053": "A base sequence specifies an amino acid sequence",
+    "1054": "The pedigree gives a Pp × pp cross",
+    "1055": "The net direction reveals the water potential",
+    "1056": "Trace the protein through the protease reaction",
+    "1057": "From cellular respiration to breathing out",
+    "1058": "Branch points show shared ancestry",
+    "1059": "Only the living-seed flask gets warmer",
+    "1060": "Read depth and rate from the same trace",
+    "1061": "Change temperature and control the other factors",
+    "1062": "The AB × O cross can give children with A and B",
+    "1063": "A mutation can change a runner plantlet",
+    "1064": "Removing a producer can affect its predators",
+    "1065": "Ink diffuses out while water enters by osmosis",
+    "1066": "Unequal elongation bends a shoot",
+    "1067": "The slope measures oxygen uptake per minute",
+    "1068": "Only the energy left after loss reaches the next level",
+    "1069": "A group O child needs an O allele from each parent",
+    "1070": "Moist cell surfaces feed water vapour into the leaf",
+    "1071": "Two veins return blood to different sides of the heart",
+    "1072": "The sperm midpiece and acrosome have different roles",
+    "1073": "Cold reduces heat loss through the skin",
+    "1074": "FSH helps several follicles develop in IVF",
+    "1075": "Count DNA mismatches at matching positions",
+    "1076": "Water evaporates inside the leaf and diffuses out",
+    "1077": "Multiply bacterial mass by protein yield per gram",
+    "1078": "Large internal air spaces help a water-lily leaf float",
+    "1079": "Snails and clams lose tolerance at pH 5.5",
+    "1080": "The sharp mid-cycle LH surge triggers ovulation",
+    "1081": "From light absorption in a leaf to starch in a sink",
+    "1082": "A son has a one-in-two chance of inheriting Xᵇ",
+    "1083": "The acrosome sits at the tip of the sperm head",
+    "1084": "Vitamin C is far below the recommended intake",
+    "1085": "Inspiration begins with muscles and ends with airflow",
+    "1086": "Water entering a plant cell enlarges its vacuole",
+    "1087": "Rabbit population slope shows the balance of births and deaths",
+    "1088": "Floating leaves exchange gases through their upper surface",
+    "1089": "Energy bars shrink from tree to hawk",
+    "1090": "Low activity on the cool side and hot side has different causes",
+    "1091": "Auxin makes the lower side of a shoot elongate faster",
+    "1092": "Dead material leads to ammonium, then nitrification to nitrate",
+    "1093": "Fat digestion products leave a villus through its lacteal",
+    "1094": "DNA replication increases DNA mass before the cell divides",
+    "1095": "Active transport moves mineral ions into root hairs",
+    "1096": "The LH surge marks ovulation",
+    "1097": "A xerophyte reduces water loss and captures soil water",
+    "1098": "Near focus needs a thicker lens",
+    "1099": "Trophic levels start with the producer",
+    "1100": "The liver adds urea and the kidneys remove it",
+    "1101": "Phloem carries sucrose from sources to sinks",
+    "1102": "Gases cross the placenta in opposite directions",
+    "1103": "Both types of selection act on inherited variation",
+    "1104": "Eutrophication reduces oxygen available to fish"
 };
 
 const explanationDiagramDescriptions = {
@@ -24598,7 +27143,107 @@ const explanationDiagramDescriptions = {
     "1001": "Infection and vaccination deliver antigens that trigger a recipient’s immune response. A separate maternal transfer example shows antibodies already made by someone else.",
     "1002": "A skin section shows sweat moving from a coiled gland to the skin surface and evaporating, taking thermal energy away.",
     "1003": "Four separated bars show the paper’s population percentages for blood groups A, B, AB and O on a common scale.",
-    "1004": "A managed woodland supplies wood for paper while seedlings replace felled trees and grow into the next crop."
+    "1004": "A managed woodland supplies wood for paper while seedlings replace felled trees and grow into the next crop.",
+    "1005": "A labelled leaf section compares densely packed palisade cells with the irregular spongy mesophyll cells and the air spaces between them.",
+    "1006": "A milk droplet contains maternal antibodies. An enlarged view shows ready-made antibodies binding to targets on the surface of a microbe in the baby’s gut.",
+    "1007": "A leopard’s spotted coat helps it blend into dappled woodland, where it hunts to survive. An adult beside its cub illustrates the second outcome, reproduction.",
+    "1008": "A section through the eye shows initially parallel light rays bending at the clear cornea, bending again at the lens and meeting on the retina.",
+    "1009": "A lake cross-section shows nitrate runoff entering water, an algal bloom shading submerged plants and decomposers using oxygen around dead plant material.",
+    "1010": "A plant cell drawing shows a nucleus with a measured image width of two millimetres. Dividing by five hundred gives its actual width of four micrometres.",
+    "1011": "A double-stranded DNA sample model with 20 bases shows seven G–C pairs and three A–T pairs, giving 35% each for G and C and 15% each for A and T.",
+    "1012": "A tooth section labels enamel and dentine. Plaque bacteria at the crown produce acid, with an arrow to a small area of mineral loss confined to the enamel.",
+    "1013": "A section through the pregnant uterus identifies the placenta, umbilical cord and uterine lining. An arrow shows the placental hormone acting to support the lining.",
+    "1014": "A sun, plant, grasshopper and frog illustrate light transfer to the plant, heat transfer from the plant to air and chemical energy transfer in food.",
+    "1015": "Protein-rich food is digested to amino acids, which are absorbed through the small intestine and used to rebuild proteins at a repair site.",
+    "1016": "A leaf section shows sunlight reaching elongated palisade cells packed with chloroplasts, above the air spaces of the spongy mesophyll.",
+    "1017": "A young seedling root has a band of root hairs above its smooth tip. A magnified root hair extends between soil particles and takes in water by osmosis.",
+    "1018": "A mitochondrion supplies ATP for chromosome separation, a contracting muscle, nerve function and membrane transport. An arrow between groups of particles illustrates passive movement.",
+    "1019": "Two front views of the eye compare the larger pupil in dim light with the smaller pupil in bright light. Arrows show circular iris muscle contraction drawing the pupil edge inward.",
+    "1020": "Two woodland examples compare five tree units growing and five harvested with two growing and five harvested. The first wood supply stays steady and the second falls.",
+    "1021": "A glycerol backbone attached to three fatty acid chains is converted by lipase into glycerol and three separate fatty acids.",
+    "1022": "Three groups each pair one glucose molecule with six carbon dioxide molecules. A mitochondrion shows where the later stages of aerobic respiration take place.",
+    "1023": "A bumblebee takes pollen from an anther on one plant and deposits it on a stigma sheltered inside the petals of a flower on another plant of the same species.",
+    "1024": "A breeder crosses a wheat plant with a large ear and another with a sturdy stem. Among the offspring, a plant with both traits is chosen.",
+    "1025": "An overhead view shows the four tooth types in a lower jaw. A larger view highlights the cusps and grooves of a molar’s chewing surface.",
+    "1026": "A rooted plant and two close-ups show water entering a root hair, crossing the cortex, travelling upwards in xylem and reaching mesophyll cells in a leaf.",
+    "1027": "An activated B lymphocyte develops into a plasma cell. The plasma cell releases Y-shaped antibodies, one of which is shown binding an antigen.",
+    "1028": "The decisive mating in the pedigree is linked to a Punnett square. Two Pp parents can produce a pp kitten with the usual toe number.",
+    "1029": "A lake cross-section shows a surface algal bloom, shaded plants, sinking organic matter and decomposers using oxygen, with a fish in the low-oxygen water.",
+    "1030": "Two dialysis setups compare the initial liquid level with a higher level after 30 minutes. Arrows show the net movement of water from the beaker into the bag.",
+    "1031": "A red blood cell is magnified to show a haemoglobin molecule and one of its iron-containing haem groups. A graph compares the two haemoglobin concentrations from the question.",
+    "1032": "A chain of coloured units shows one amino acid highlighted. A magnifier shows two amino acids joined by a peptide bond.",
+    "1033": "A potato plant has callouts to its stem and leaf, each with 24 chromosomes per cell. A flower and a pollen grain illustrate the reduction to 12 chromosomes.",
+    "1034": "The oxygen consumption graph shows the 15-to-20-minute region above the resting line. A shaded area marks the extra oxygen consumed in that interval.",
+    "1035": "A fingertip touches a hot surface, a signal travels via the spinal cord, and the hand moves away from the surface.",
+    "1036": "A liver and its small underlying gall bladder are drawn above the duodenum. Arrows follow bile from the liver into storage and out through the bile duct.",
+    "1037": "A leaf with a magnified stoma releases water vapour. Heat speeds evaporation inside the leaf, and wind carries water vapour into dry air.",
+    "1038": "A glomerulus filters small molecules into a nephron tubule. Glucose moves from the tubule back to a capillary, while urine still contains water, salts and urea.",
+    "1039": "A front view shows a small pupil in bright light. A side view shows light rays from a nearby phone bending through a thick lens and focusing on the retina.",
+    "1040": "Two illustrated rats are named Rattus norvegicus and Rattus rattus. The shared first word is highlighted in both names, and the different second words are identified.",
+    "1041": "A brain and liver are each drawn as whole structures containing multiple tissues. An enlarged individual neurone shows its cell body, branches and axon.",
+    "1042": "Maternal blood surrounds a fetal placental villus. Separate arrows identify glucose and oxygen entering fetal blood, and urea and carbon dioxide leaving it.",
+    "1043": "Speckled and white parents contribute B or W and W respectively. Two equally likely offspring are illustrated, one white WW and one speckled WB.",
+    "1044": "Dead material and waste supply protein to bacteria and fungi. Ammonium ions released by decomposition enter the soil.",
+    "1045": "A cell contains a mitochondrion with a folded inner membrane. Glucose breakdown begins in the cytoplasm and supplies material for aerobic stages in the mitochondrion, where most ATP is made during aerobic respiration.",
+    "1046": "The same angular substrate is shown beside two enzyme shapes. It fits the active site of the folded enzyme and cannot fit the distorted cavity of the denatured enzyme.",
+    "1047": "Three stages show a white blood cell with a lobed nucleus approaching a pathogen, enclosing it with its membrane and digesting it inside a vesicle.",
+    "1048": "Body outlines show the hips and shoulders where widening occurs. Separate ovary and testis diagrams show that oestrogen participates in the ovarian cycle and testosterone supports sperm production.",
+    "1049": "Two slopes receive rain. Tree canopies and spreading roots protect the soil on one slope. On the cleared slope, water runs downhill with loose topsoil.",
+    "1050": "An enlarged villus distinguishes its surrounding capillary network from its central lacteal. Fat droplets enter the lacteal and follow lymph to the outgoing arrow C.",
+    "1051": "A section of a leaf shows water evaporating into a mesophyll air space and diffusing out through a pore. A separate arrow tracks carbon dioxide entering through the same opening.",
+    "1052": "A flower section shows a filament and its pollen-bearing anther, plus a stigma above the style and ovary. Gold pollen grains and an arrow show transfer from the anther to the stigma.",
+    "1053": "Three groups of bases in a DNA coding strand are shown above matching messenger RNA codons. A ribosome reads the mRNA and adds methionine, phenylalanine and alanine to a growing chain.",
+    "1054": "The affected father and unaffected mother have an unaffected offspring, which must receive p from both parents. A linked Punnett square shows two affected Pp and two unaffected pp outcomes.",
+    "1055": "Two neighbouring cells with labelled membranes exchange water in both directions. A longer arrow from X to Y identifies the net movement down the water-potential gradient.",
+    "1056": "A coloured cross-section shows a protein chain bound to a pocket in a protease. A second drawing shows the smaller product chains after cleavage.",
+    "1057": "A tissue cell sends carbon dioxide through a blood vessel to the lungs. Arrows show the diaphragm rising and carbon dioxide leaving the airways during expiration.",
+    "1058": "A redrawn tree isolates the four whales. The first split marks the beaked whale branch and a highlighted later fork joins the fin and humpback whales.",
+    "1059": "Two insulated flasks hold living and dead seeds with thermometers. Both start at 25 degrees Celsius and only the living flask warms by 3 degrees.",
+    "1060": "Two schematic breathing traces share the same time interval and volume scale. Vertical depth markers and a bracket underneath the traces show what to compare.",
+    "1061": "Two potometer set-ups at different temperatures have the same humidity, lighting and air movement. Each bubble marks water uptake by its shoot.",
+    "1062": "A Punnett square shows the AB parent providing A or B and the O parent always providing O. The two outcomes are group A and group B, different from AB and O.",
+    "1063": "A parent plant and plantlet are joined by a runner. Above the plants, a paired DNA segment shows one schematic substitution, and the plantlet has visibly jagged leaves.",
+    "1064": "Two tree types feed caterpillars, which feed a sparrow. A dashed arrow from the removed tree marks the lost pathway, while the solid arrow from the remaining tree shows the alternate food source.",
+    "1065": "Two beakers show the membrane apparatus before and after. Blue ink spreads into the beaker and water enters the sugar solution, pushing liquid up the tube.",
+    "1066": "Three shoot close-ups compare an untreated cut shoot with one given an offset auxin block and one given centred auxin in directional light. The auxin-treated shoots have longer cells on the left and curve right.",
+    "1067": "A graph marks the oxygen volume at 5 and 20 minutes, with a triangle showing a rise of 1.2 cubic centimetres over a run of 15 minutes. Sprouting seeds sit beside the rate calculation.",
+    "1068": "A leaf, caterpillar and bird represent producers, primary consumers and secondary consumers. A ten-part bar for the caterpillar shows nine parts lost and one part transferred.",
+    "1069": "A diagram follows alleles from two red-blood-cell models representing a group A parent and a group B parent into a Punnett square, highlighting the cell with two O alleles.",
+    "1070": "A leaf section shows many curved mesophyll cell faces bordering an air space. Water evaporates from the exposed faces and then diffuses through a stoma.",
+    "1071": "The vena cava carries deoxygenated blood from the body to the right heart. The pulmonary vein carries oxygenated blood from the lungs to the left heart.",
+    "1072": "The sperm’s midpiece contains mitochondria that supply energy for tail movement. The acrosome is a cap at the tip of the head and releases enzymes that digest the egg’s outer coat.",
+    "1073": "Two skin sections show reduced blood flow near the surface and less sweating in the cold. The arterioles narrow while remaining in the same positions.",
+    "1074": "FSH supports the development of several ovarian follicles so that more eggs can be collected before fertilisation in the laboratory.",
+    "1075": "Four pairs of sequences are compared by ten coloured positions. W and X have five mismatches, the most of any offered pair.",
+    "1076": "A section through the lower leaf shows a wet mesophyll surface beside an air space. It traces vapour from that surface and out through the stomatal pore.",
+    "1077": "A bacterial biomass illustration introduces the two measured quantities. Four calculated totals appear as labelled bars, with variety A highest at 2000 mg.",
+    "1078": "A floating lily pad is shown next to a magnified cross-section. Large air-filled spaces sit among the leaf cells and the upper surface stays above water.",
+    "1079": "Nine tolerance bars compare pH 6.0 with pH 5.5. Snails and clams are highlighted and their bars stop before the second band.",
+    "1080": "Four named hormone curves are drawn over four weeks. The narrow LH spike is highlighted at the time of ovulation.",
+    "1081": "A plant diagram traces light into the leaf, photosynthetic glucose production, sucrose movement through phloem, and starch accumulation in a storage root.",
+    "1082": "A four-cell Punnett square highlights the two cells for sons. One contains XᴮY and the other XᵇY.",
+    "1083": "Normal and abnormal sperm cells are compared. Both show a nucleus, mitochondrial middle piece and flagellum. Only the normal sperm shows the acrosome cap.",
+    "1084": "The measured and recommended vitamin C intakes are compared on one scale. A citrus wedge and a diagram of gums illustrate dietary vitamin C and a sign of scurvy.",
+    "1085": "Before-and-during views show the diaphragm flattening and the ribs moving up and out. A labelled causal sequence follows contraction, movement, larger volume, lower pressure and inward airflow.",
+    "1086": "Before and after cell cross-sections show a larger blue vacuole after water crosses the cell membrane from dilute salt solution.",
+    "1087": "A qualitative population curve has X on the rising section and Y on the plateau. Example rabbit tokens illustrate births exceeding deaths at X and equal numbers at Y.",
+    "1088": "A water-lily leaf floats above the water. A cutaway shows stomata on the exposed upper surface, with 460 per square millimetre above and zero below from row C.",
+    "1089": "A tree, insect, blue tit and hawk align with decreasing bars in an energy pyramid. A separate qualitative numbers pyramid shows how one tree can support many insects.",
+    "1090": "The same substrate fits the cool enzyme’s intact active site but cannot fit the altered active site of a denatured enzyme at high temperature.",
+    "1091": "A horizontal seedling has a downward gravity arrow. Longer cells along the lower side of the shoot show why the shoot curves upwards.",
+    "1092": "A fallen leaf and organic material lead through decomposers to ammonium. A separate microorganism stage converts ammonium through nitrite to nitrate, matching routes 2 and 3.",
+    "1093": "A villus contains a central lacteal marked X and looping blood capillaries marked Y. Arrows show fat digestion products entering X while glucose and amino acids enter Y.",
+    "1094": "A qualitative curve rises at X. Chromosome sketches show DNA copying in one cell and subsequent separation into two daughter cells, each with the original DNA mass.",
+    "1095": "A root hair on a row of epidermal cells is enlarged to show a membrane protein transferring a mineral ion from a lower soil concentration into the more concentrated cell. An ATP label marks the energy required.",
+    "1096": "A qualitative LH curve rises sharply around day 14 and returns to its baseline. The lower timeline places a growing ovarian follicle before ovulation, an egg leaving the follicle at ovulation and a corpus luteum afterwards.",
+    "1097": "A cactus cross-section marks the thick cuticle and short water vapour arrows. The broad spreading roots below the soil take up water from several locations after rain.",
+    "1098": "Paired sections through an eye show a flatter distance-focus lens pulled by taut ligaments and a rounder near-focus lens beside slack ligaments. The thick lens bends diverging rays more strongly towards the retina.",
+    "1099": "Four drawn organisms form an example chain of grass, grasshopper, frog and snake. Arrows point in the direction of energy transfer and the organisms are labelled by trophic level and feeding role.",
+    "1100": "A liver is shown releasing urea into the hepatic vein. A kidney receives urea in the renal artery, removes it in urine and sends blood with less urea away through the renal vein.",
+    "1101": "A plant drawing links a photosynthesising leaf to a fruit and to roots. Sucrose symbols follow arrows in both directions away from the leaf along the phloem, towards the two sinks.",
+    "1102": "A fetal vessel and a maternal blood space lie on opposite sides of a thin placental barrier. Oxygen crosses to the fetal side and carbon dioxide crosses to the maternal side. Two paths continue from the fetal vessel into the umbilical cord.",
+    "1103": "Two groups of light and dark beetles start with the same inherited variation. In one row an environmental pressure favours a beetle that blends into its habitat. In the other a breeder chooses a pair for a desired colour. Both rows lead to offspring.",
+    "1104": "Three pictures show nitrate entering a pond and supporting surface growth, bacteria decomposing dead aquatic plants and releasing ammonium ions, and a fish with less dissolved oxygen for aerobic respiration."
 };
 
         function addExplanationDiagram(questionNumber) {
@@ -24608,7 +27253,7 @@ const explanationDiagramDescriptions = {
             const figure = document.createElement("figure");
             figure.className = "explanation-photo explanation-visual custom-explanation-diagram";
             figure.dataset.explanationDiagram = String(questionNumber);
-            const reviewedDiagram = questionNumber >= 555 && questionNumber <= 1004;
+            const reviewedDiagram = questionNumber >= 555 && questionNumber <= 1104;
             if (reviewedDiagram) figure.classList.add("reviewed-explanation-diagram");
             const link = document.createElement("a");
             link.href = src;

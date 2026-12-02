@@ -10,10 +10,10 @@ The Paper 4 mark schemes were checked against their published PDFs, including ac
 
 Reveal mark scheme in Papers 4 and 6 shows the original Cambridge marking row along with the written criteria and your self-marking controls. Tap the screenshot to see it full size or use its page link to open the source PDF. Use the floating pencil to annotate the page. Tap an answer to select it, or drag over it with an ink tool to write. See `ANNOTATION-GUIDE.md` and `IMAGE-CREDITS.md`.
 
-Open `index.html` and choose Paper 2, Paper 4 or Paper 6 in the practice menu. The site includes 1004 Paper 2 questions, 39 Paper 4 papers and 37 Paper 6 papers.
+Open `index.html` and choose Paper 2, Paper 4 or Paper 6 in the practice menu. The site includes 1104 Paper 2 questions, 39 Paper 4 papers and 37 Paper 6 papers.
 
 Open the practice side panel with the floating menu button. All three papers use a four-column question navigator. Choose **Finish session** below the navigator to review saved results sooner. **Session review** also opens when every question in the current Paper 2 selection has been checked, or every part in the current Paper 4 or 6 selection has been self-marked. The summary follows the paper, chapter and Paper 6 question-type filters. Select an item in the summary to return to its question or part.
 
 Each section saves its answers, marks or results, study position, filters, text size, and annotations in the browser. Open the navigator and choose **Reset saved progress** to clear the current section after confirming. Use the same browser profile and open the quiz from the same address to resume.
 
-Extract the shared drawer update into the existing 1004-question quiz folder with session review and allow file replacement.
+Extract the 1104-question update into the existing 1054-question quiz folder and allow file replacement. Questions 1055–1104 cover every year of Paper 2 Extended multiple choice from 2016 through 2026. The challenge questions focus on interpreting diagrams and data, reasoning across concepts, and avoiding plausible distractors. Each entry includes exact source pages and an illustrated explanation.

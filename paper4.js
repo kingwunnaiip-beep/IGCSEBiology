@@ -7,6 +7,8 @@
  const papers=[...(window.paper4Papers||[])].sort((a,b)=>{const x=paperDate(a),y=paperDate(b);return y.year-x.year||y.session-x.session||x.variant-y.variant;}),chapters=window.paper4Chapters||[],byId=id=>document.getElementById(id);
  const chooser=byId('theory-paper'),chapter=byId('theory-chapter'),questionRoot=byId('theory-question'),title=byId('theory-title'),nav=byId('theory-question-nav');
  const finishButton = byId('practice-finish');
+ const questionActions = byId('practice-question-actions');
+ const flagButton = byId('flag-question'), skipButton = byId('skip-question');
  const questionOwners=new Map(),partOwners=new Map();
  for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
@@ -77,6 +79,14 @@
   finishButton.hidden = !canFinish;
   byId('theory-total').textContent=`${paper===allPapers?'All papers':'Whole paper'}: ${score} marks recorded · ${assessed} of ${paper.totalMarks} available marks assessed · ${marked.length} of ${parts.length} parts marked`;
   const current=paper.questions[index],owner=questionOwners.get(current);
+  questionActions.hidden = !current;
+  if (current) {
+   const {status, flagged} = storage.questionStatus(owner.id, current);
+   flagButton.textContent = flagged ? 'Remove flag' : 'Flag question';
+   flagButton.setAttribute('aria-pressed', String(flagged));
+   skipButton.textContent = status === 'skipped' ? 'Mark unfinished' : 'Skip question';
+   skipButton.disabled = status === 'correct' || status === 'wrong';
+  }
   const scopeLabel = search.active ? 'matching questions' : chapter.value === 'all' ? 'questions' : 'in this chapter';
   byId('theory-progress').textContent = current
    ? `${paper===allPapers?owner.code+' · ':''}Question ${current.number} · ${scope.indexOf(index)+1} of ${scope.length} ${scopeLabel} · ${paper.totalMarks} marks ${paper===allPapers?'across all papers':'in the whole paper'}`
@@ -88,8 +98,19 @@
   for(const i of scope){
    const q=paper.questions[i],source=questionOwners.get(q);
    if(paper===allPapers&&source!==previousOwner){buttons.push(element('p',source.code,'theory-nav-paper'));previousOwner=source;}
-   const b=element('button',String(q.number));b.type='button';b.setAttribute('aria-label',`${paper===allPapers?source.code+' · ':''}Question ${q.number}`);
-   if(i===index)b.setAttribute('aria-current','step');if(q.parts.filter(p=>!p.withdrawn).every(p=>state(p).score!==null))b.classList.add('is-marked');b.addEventListener('click',()=>go(i));buttons.push(b);
+   const {status, flagged} = storage.questionStatus(source.id, q);
+   const b = element('button', String(q.number));
+   b.type = 'button';
+   b.dataset.questionStatus = status;
+   b.setAttribute('aria-label', `${paper === allPapers ? source.code + ' · ' : ''}Question ${q.number}: ${status}${flagged ? ', flagged' : ''}`);
+   if (i === index) b.setAttribute('aria-current', 'step');
+   if (flagged) {
+    const star = element('span', '★', 'question-nav-flag');
+    star.setAttribute('aria-hidden', 'true');
+    b.append(star);
+   }
+   b.addEventListener('click', () => go(i));
+   buttons.push(b);
   }
   nav.replaceChildren(...buttons);
   const position=scope.indexOf(index);byId('theory-previous').disabled=position===0;byId('theory-next').textContent=position===scope.length-1?'Back to first question':'Next question';
@@ -150,12 +171,13 @@
     const link=element('a',`Official withdrawal notice · mark scheme page ${part.markSchemePage}`);link.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);link.target='_blank';link.rel='noopener';section.append(link,questionSource(sourcePaper,part));questionRoot.append(section);continue;
    }
    const s=state(part);
-   const input=element('textarea',undefined,'theory-answer'),inputId='answer-'+part.id.replace(/[^\w-]/g,'-');input.id=inputId;input.value=s.answer;input.placeholder='Write your answer, working and units here.';
    let score;
-   const persist = () => storage.savePart(sourcePaper.id, part.id, s);
+   const persist = () => storage.savePart(sourcePaper.id, part.id, s, q);
    function changed(){s.score=null;if(score)score.value='';persist();updateProgress();}
    if(part.options){const choices=element('div',undefined,'theory-choices');choices.setAttribute('role','group');choices.setAttribute('aria-label',`Statements for ${part.label}`);part.options.forEach((option,i)=>{const label=element('label',undefined,'theory-choice'),checkbox=element('input');checkbox.type='checkbox';checkbox.value=String(i);checkbox.checked=s.choices.includes(i);checkbox.addEventListener('change',()=>{s.choices=[...choices.querySelectorAll('input:checked')].map(c=>Number(c.value));changed();});label.append(checkbox,element('span',option));choices.append(label);});section.append(choices);}
-   const label=element('label',part.options?'Your working or notes':'Your answer');label.htmlFor=inputId;section.append(label,input);input.addEventListener('input',()=>{s.answer=input.value;changed();});
+   section.append(window.createTheoryAnswerSheet(part, s.answer, () => {
+    if (s.score !== null) changed();
+   }));
    const toggle=element('button'),marking=element('div',undefined,'theory-marking'),markId='mark-'+part.id.replace(/[^\w-]/g,'-');toggle.type='button';toggle.className='theory-reveal';marking.id=markId;marking.setAttribute('role','region');marking.setAttribute('aria-label',`Mark scheme for ${part.label}`);toggle.setAttribute('aria-controls',markId);
    marking.append(element('h4','Mark scheme'));const points=element('ul');for(const point of part.markScheme)points.append(element('li',point));marking.append(points);
    if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages);
@@ -256,6 +278,25 @@
   saveView();
  }
  chapter.addEventListener('change', applyFilters);
+ flagButton.addEventListener('click', () => {
+  const question = paper?.questions[index];
+  if (!question) return;
+  const {id} = questionOwners.get(question);
+  const {flagged} = storage.questionStatus(id, question);
+  storage.saveQuestionMarker(id, question.number, {flagged: !flagged});
+  updateProgress();
+ });
+ skipButton.addEventListener('click', () => {
+  const question = paper?.questions[index];
+  if (!question || skipButton.disabled) return;
+  const {id} = questionOwners.get(question);
+  const skipped = storage.questionStatus(id, question).status === 'skipped';
+  storage.saveQuestionMarker(id, question.number, {skipped: !skipped});
+  const scope = indexes();
+  const next = scope[scope.indexOf(index) + 1];
+  if (!skipped && next !== undefined) go(next);
+  else updateProgress();
+ });
  byId('theory-previous').addEventListener('click',()=>{const scope=indexes();go(scope[Math.max(0,scope.indexOf(index)-1)]);});byId('theory-next').addEventListener('click',()=>{const scope=indexes();go(scope[(scope.indexOf(index)+1)%scope.length]);});
  finishButton.addEventListener('click', () => showReview());
  function textSize(value){scale=Math.max(.75,Math.min(2,Math.round(value*100)/100));document.documentElement.style.setProperty('--theory-scale',scale);byId('theory-size').textContent=Math.round(scale*100)+'%';byId('theory-decrease').disabled=scale<=.75;byId('theory-increase').disabled=scale>=2;}

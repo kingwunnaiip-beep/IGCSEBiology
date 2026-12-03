@@ -16,12 +16,21 @@
     const section = questionCount ? 'paper2' : page === 'paper6.html' ? 'paper6' : 'paper4';
     const storageKey = `igcse0610-${section}-annotations-v1`;
     const defaults = {tool: 'pen', color: '#ef4444', width: 3};
+    const cursorTips = {
+      pen: [3, 21], highlighter: [4, 21], line: [4, 20], arrow: [4, 20],
+      rectangle: [4, 5], ellipse: [3, 5], text: [12, 5, 'text'],
+    };
+    const cursorImages = new Map();
     let {tool, color, width} = defaults;
     let knownStorage;
     let open=false,selected=null,gesture=null,frame=0,serial=0,busy=false,editor=null,laser=[],annotationPointer=null,blockedClick=null,pendingChoice=null;
     const surface=document.createElementNS(NS,'svg');surface.id='page-annotation-surface';surface.setAttribute('aria-label','Whole-page annotation layer');surface.setAttribute('role','img');surface.setAttribute('data-page-annotation','true');
+    const touchCursor = document.createElement('div');
+    touchCursor.className = 'pa-touch-cursor';
+    touchCursor.hidden = true;
+    touchCursor.setAttribute('aria-hidden', 'true');
     const live=document.createElement('span');live.className='pa-sr-only';live.setAttribute('role','status');live.setAttribute('aria-live','polite');
-    document.body.append(surface,live);
+    document.body.append(surface,touchCursor,live);
     const ui=window.PageAnnotationToolbar.create(action);document.body.append(ui.element);
     function contextKey() {
       if(questionCount)return 'paper2:'+((questionCount.textContent.match(/Question\s+(\d+)/i)||[])[1]||'1');
@@ -124,13 +133,104 @@
     }
     function clone(value){return JSON.parse(JSON.stringify(value));}
     function announce(message){live.textContent=message;}
-    function sync(){document.body.toggleAttribute('data-pa-choice-writing',open&&(choiceWritingTools.has(tool)||tool==='select'));const s=state();ui.setState({open,tool,color,width,canUndo:s.index>0,canRedo:s.index<s.history.length-1,hasMarks:s.marks.length>0});surface.style.pointerEvents='none';surface.style.cursor=({pan:'grab',select:'default',eraser:'cell',text:'text'})[tool]||'crosshair';}
-    function commit(){const s=state(), value=JSON.stringify(s.marks);if(value!==s.history[s.index]){s.history=s.history.slice(0,s.index+1);s.history.push(value);s.index++;save();}sync();schedule();}
-    function history(delta){finishGesture(true);cancelText();const s=state(), n=s.index+delta;if(n<0||n>=s.history.length)return;s.index=n;s.marks=JSON.parse(s.history[n]);selected=null;save();sync();schedule();announce(delta<0?'Annotation undone':'Annotation redone');}
+    function toolImage(name) {
+      if (cursorImages.has(name)) return cursorImages.get(name);
+      const icon = ui.element.querySelector(`button[data-tool="${name}"] svg`);
+      if (!icon) return '';
+      const svg = node('svg', {viewBox: '0 0 24 24', width: 24, height: 24});
+      const outline = node('g', {
+        fill: 'none', stroke: '#fff', 'stroke-width': 4,
+        'stroke-linecap': 'round', 'stroke-linejoin': 'round',
+      });
+      outline.append(...[...icon.children].map(child => child.cloneNode(true)));
+      const foreground = outline.cloneNode(true);
+      foreground.setAttribute('stroke', '#173b31');
+      foreground.setAttribute('stroke-width', '1.75');
+      svg.append(outline, foreground);
+      const image = `url("data:image/svg+xml,${encodeURIComponent(new XMLSerializer().serializeToString(svg))}")`;
+      cursorImages.set(name, image);
+      return image;
+    }
+    function activeCursor() {
+      if (!open || tool === 'cursor') return 'auto';
+      if (tool === 'pan') return gesture?.type === 'pan' ? 'grabbing' : 'grab';
+      const [x, y, fallback = 'crosshair'] = cursorTips[tool] || [12, 12];
+      const image = toolImage(tool);
+      return image ? `${image} ${x} ${y}, ${fallback}` : fallback;
+    }
+    function positionTouchCursor({x, y}) {
+      touchCursor.style.left = `${Math.max(4, Math.min(x + 14, innerWidth - 28))}px`;
+      touchCursor.style.top = `${Math.max(4, Math.min(y - 34, innerHeight - 28))}px`;
+    }
+    function showTouchCursor(event, pos) {
+      if (event.pointerType !== 'touch' && event.pointerType !== 'pen') return;
+      const image = toolImage(tool);
+      if (!image) return;
+      touchCursor.style.backgroundImage = image;
+      positionTouchCursor(pos);
+      touchCursor.hidden = false;
+      surface.classList.add('pa-touch-active');
+    }
+    function hideTouchCursor() {
+      if (touchCursor.hidden) return;
+      touchCursor.hidden = true;
+      surface.classList.remove('pa-touch-active');
+    }
+    function sync(){document.body.toggleAttribute('data-pa-choice-writing',open&&(choiceWritingTools.has(tool)||tool==='select'));const s=state();ui.setState({open,tool,color,width,canUndo:s.index>0,canRedo:s.index<s.history.length-1,hasMarks:s.marks.length>0});surface.style.pointerEvents='none';surface.style.cursor=activeCursor();}
+    function notifySheetChanges(previous, current) {
+      if (questionCount) return;
+      const sheets = new Map();
+      for (const sheet of document.querySelectorAll('[data-annotation-sheet][id]')) {
+        sheets.set('#' + CSS.escape(sheet.id), {sheet, previous: [], current: []});
+      }
+      if (!sheets.size) return;
+      for (const [phase, snapshot] of [['previous', previous], ['current', current]]) {
+        for (const mark of JSON.parse(snapshot)) sheets.get(mark.anchor.selector)?.[phase].push(mark);
+      }
+      for (const ink of sheets.values()) {
+        if (JSON.stringify(ink.previous) !== JSON.stringify(ink.current)) {
+          ink.sheet.dispatchEvent(new Event('practice-answer-ink-change', {bubbles: true}));
+        }
+      }
+    }
+    function commit() {
+      const s = state(), previous = s.history[s.index], current = JSON.stringify(s.marks);
+      if (current !== previous) {
+        s.history = s.history.slice(0, s.index + 1);
+        s.history.push(current);
+        s.index++;
+        save();
+        if (state() === s) notifySheetChanges(previous, current);
+      }
+      sync();
+      schedule();
+    }
+    function history(delta) {
+      finishGesture(true);
+      cancelText();
+      const s = state(), next = s.index + delta;
+      if (next < 0 || next >= s.history.length) return;
+      const previous = s.history[s.index], current = s.history[next];
+      s.index = next;
+      s.marks = JSON.parse(current);
+      selected = null;
+      save();
+      if (state() === s) notifySheetChanges(previous, current);
+      sync();
+      schedule();
+      announce(delta < 0 ? 'Annotation undone' : 'Annotation redone');
+    }
     function node(tag,attrs={},text){const el=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;}
     function selector(el){if(el===document.body||el===document.documentElement)return null;let bits=[];while(el&&el!==document.body){if(el.id){bits.unshift('#'+CSS.escape(el.id));break;}const tag=el.localName;let n=1,p=el.previousElementSibling;while(p){if(p.localName===tag)n++;p=p.previousElementSibling;}bits.unshift(tag+':nth-of-type('+n+')');el=el.parentElement;}return bits.join(' > ');}
     function underneath(x,y){return document.elementsFromPoint(x,y).find(el=>!el.closest('#page-annotation-surface,#page-annotation-ui,.pa-text-editor,.pa-sr-only'))||document.body;}
-    function anchorAt(x,y){let el=underneath(x,y);el=el.closest('img,svg,textarea,select,td,th,li,p,h1,h2,h3,h4,label,button,a,span')||el;const r=el.getBoundingClientRect();if(!r.width||!r.height||el===document.body||el===document.documentElement)return {selector:null,baseW:1,baseH:1};return {selector:selector(el),baseW:r.width,baseH:r.height};}
+    function anchorAt(x, y) {
+      const hit = underneath(x, y);
+      const el = hit.closest('[data-annotation-sheet][id]') ||
+        hit.closest('img,svg,textarea,select,td,th,li,p,h1,h2,h3,h4,label,button,a,span') || hit;
+      const r = el.getBoundingClientRect();
+      if (!r.width || !r.height || el === document.body || el === document.documentElement) return {selector: null, baseW: 1, baseH: 1};
+      return {selector: selector(el), baseW: r.width, baseH: r.height};
+    }
     function geometry(anchor){if(!anchor.selector)return {x:-scrollX,y:-scrollY,w:1,h:1,el:document.documentElement};let el;try{el=document.querySelector(anchor.selector);}catch(_){return null;}if(!el||!el.getClientRects().length)return null;const r=el.getBoundingClientRect();if(!r.width||!r.height)return null;return {x:r.left,y:r.top,w:r.width,h:r.height,el};}
     function point(x,y,a){const g=geometry(a);return g?{x:(x-g.x)/g.w,y:(y-g.y)/g.h}:{x:x+scrollX,y:y+scrollY};}
     function project(p,g){return {x:g.x+p.x*g.w,y:g.y+p.y*g.h};}
@@ -214,10 +314,14 @@
         const m=handle!==null?current.mark:hit(pos.x,pos.y);selected=m?.id||null;
         if(m)gesture={id:e.pointerId,type:handle!==null?'resize':'move',before,start:pos,mark:m,original:clone(m),box:rendered.get(m.id).box,handle};schedule();
       }else{const anchor=anchorAt(pos.x,pos.y),m={id:'pa-'+(++serial),tool,color,width,anchor,points:[point(pos.x,pos.y,anchor)]};if(shapeTools.has(tool))m.points.push({...m.points[0]});if(tool==='check')m.size=36;state().marks.push(m);gesture={id:e.pointerId,type:'draw',before,mark:m,start:pos};selected=null;schedule();}
-      if(gesture)surface.setPointerCapture(e.pointerId);
+      if (gesture) {
+        surface.setPointerCapture(e.pointerId);
+        showTouchCursor(e, {x: e.clientX, y: e.clientY});
+      }
     }
     surface.addEventListener('pointerdown',e=>beginGesture(e));
     function moveGesture(e){if(!gesture||gesture.id!==e.pointerId)return;e.preventDefault();const p={x:e.clientX,y:e.clientY},g=gesture;
+      if (!touchCursor.hidden) positionTouchCursor(p);
       if(g.type==='pan'){g.target.scrollBy(g.last.x-p.x,g.last.y-p.y);g.last=p;schedule();}
       else if(g.type==='laser'){laser.push({...p,time:performance.now()});schedule();}
       else if(g.type==='erase')removeAt(p.x,p.y);
@@ -226,7 +330,7 @@
       else if(g.type==='resize'){const b=g.box,opposite=[[b.x+b.w,b.y+b.h],[b.x,b.y+b.h],[b.x+b.w,b.y],[b.x,b.y]][g.handle],nb={x:Math.min(p.x,opposite[0]),y:Math.min(p.y,opposite[1]),w:Math.max(8,Math.abs(p.x-opposite[0])),h:Math.max(8,Math.abs(p.y-opposite[1]))},geo=geometry(g.mark.anchor);if(!geo)return;g.mark.points=g.original.points.map(q=>{const qp=project(q,geo);return point(nb.x+(qp.x-b.x)*nb.w/b.w,nb.y+(qp.y-b.y)*nb.h/b.h,g.mark.anchor);});if(g.mark.tool==='text')g.mark.fontSize=Math.max(8,Math.min(120,g.original.fontSize*nb.h/b.h));if(g.mark.tool==='check')g.mark.size=g.original.size*nb.w/b.w;schedule();}
     }
     surface.addEventListener('pointermove',moveGesture);
-    function finishGesture(cancel=false){pendingChoice=null;const g=gesture;if(!g)return;gesture=null;if(surface.hasPointerCapture(g.id))surface.releasePointerCapture(g.id);if(cancel&&g.before)state().marks=JSON.parse(g.before);else if(g.type==='draw'){
+    function finishGesture(cancel=false){pendingChoice=null;hideTouchCursor();const g=gesture;if(!g)return;gesture=null;if(surface.hasPointerCapture(g.id))surface.releasePointerCapture(g.id);if(cancel&&g.before)state().marks=JSON.parse(g.before);else if(g.type==='draw'){
         const m=g.mark;if(shapeTools.has(m.tool)&&Math.hypot((m.points[1].x-m.points[0].x)*m.anchor.baseW,(m.points[1].y-m.points[0].y)*m.anchor.baseH)<3){m.points[1]={x:m.points[0].x+60/m.anchor.baseW,y:m.points[0].y+(m.tool==='line'||m.tool==='arrow'?0:40/m.anchor.baseH)};}
       }if(g.before&&!cancel)commit();else{sync();schedule();}}
     function endPointer(e,cancel=false){
@@ -286,6 +390,7 @@
     function action(type, value) {
       const previousTool = tool, previousColor = color, previousWidth = width;
       if (type === 'open') { open = true; if (tool === 'cursor') tool = defaults.tool; }
+      else if (type === 'write') { finishGesture(); cancelText(); open = true; tool = 'pen'; selected = null; }
       else if (type === 'close' || type === 'collapse') { finishGesture(); cancelText(); open = false; }
       else if (type === 'tool' && validTools.has(value)) { finishGesture(); cancelText(); tool = value; selected = null; }
       else if (type === 'color' && validColor(value)) color = value;
@@ -301,14 +406,14 @@
     document.addEventListener('keydown',e=>{if(!open||e.target.closest('input,textarea,[contenteditable="true"]'))return;const modifier=e.ctrlKey||e.metaKey;if(modifier&&e.key.toLowerCase()==='z'){e.preventDefault();history(e.shiftKey?1:-1);}else if(modifier&&e.key.toLowerCase()==='y'){e.preventDefault();history(1);}else if((e.key==='Delete'||e.key==='Backspace')&&selected){e.preventDefault();state().marks=state().marks.filter(m=>m.id!==selected);selected=null;commit();}else if(e.key==='Escape'){e.preventDefault();if(selected){selected=null;schedule();}else action('collapse');}});
     document.addEventListener('scroll',schedule,true);window.addEventListener('resize',schedule,{passive:true});
     new ResizeObserver(schedule).observe(document.body);
-    new MutationObserver(records=>{if(records.every(r=>surface.contains(r.target)||ui.element.contains(r.target)||r.target===live||r.target.closest?.('.pa-text-editor')))return;const next=contextKey();if(next!==key){finishGesture(true);cancelText();key=next;selected=null;laser=[];sync();}schedule();}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden','open']});
+    new MutationObserver(records=>{if(records.every(r=>surface.contains(r.target)||ui.element.contains(r.target)||r.target===live||r.target===touchCursor||r.target.closest?.('.pa-text-editor')))return;const next=contextKey();if(next!==key){finishGesture(true);cancelText();key=next;selected=null;laser=[];sync();}schedule();}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden','open']});
     window.addEventListener('storage', event => {
       if (event.key === storageKey || event.key === null) refreshSaved();
     });
     window.addEventListener('pageshow', event => {
       if (event.persisted) refreshSaved();
     });
-    window.PageAnnotations=Object.freeze({clearSaved,getState:()=>Object.freeze({open,tool,color,width,context:key,count:state().marks.length,canUndo:state().index>0,canRedo:state().index<state().history.length-1,selected,busy,markTypes:state().marks.map(m=>m.tool)})});
+    window.PageAnnotations=Object.freeze({clearSaved,startWriting:()=>action('write'),getState:()=>Object.freeze({open,tool,color,width,context:key,count:state().marks.length,canUndo:state().index>0,canRedo:state().index<state().history.length-1,selected,busy,markTypes:state().marks.map(m=>m.tool)})});
     refreshSaved();
     sync();
     schedule();

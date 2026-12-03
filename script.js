@@ -28,6 +28,9 @@
         const chapterFilterSummary = document.querySelector("#chapter-filter-summary");
         const questionChapter = document.querySelector("#question-chapter");
         const questionSearchEmpty = document.querySelector("#question-search-empty");
+        const practiceQuestionActions = document.querySelector("#practice-question-actions");
+        const flagQuestionButton = document.querySelector("#flag-question");
+        const skipQuestionButton = document.querySelector("#skip-question");
 		const graphMeasurements = [
 			{ intensity: 1, oxygen: 2.5, x: 135, y: 234 },
 			{ intensity: 4, oxygen: 7, x: 277, y: 126 },
@@ -21804,7 +21807,7 @@ function updateSoundToggle() {
   }
 ];
 
-const questionStates = questions.map(() => ({ selected: null, checked: false }));
+const questionStates = questions.map(() => ({ selected: null, checked: false, flagged: false, skipped: false }));
 const questionIds = questions.map((question) => question.practiceId || `${question.paperCode}:Q${question.paperQuestion}`);
 
         // Chapter IDs follow the supplied 20-chapter book guide.
@@ -25593,16 +25596,26 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
             const indexes = getFilteredQuestionIndexes();
             updateChapterFilterSummary(indexes);
             finishSessionButton.disabled = !indexes.length;
+            practiceQuestionActions.hidden = !indexes.length;
+            const current = questionStates[currentQuestionIndex];
+            flagQuestionButton.textContent = current.flagged ? "Remove flag" : "Flag question";
+            flagQuestionButton.setAttribute("aria-pressed", String(current.flagged));
+            skipQuestionButton.textContent = current.skipped ? "Mark unfinished" : "Skip question";
+            skipQuestionButton.disabled = current.checked;
+            const statusLabels = { unfinished: "Unfinished", skipped: "Skipped", correct: "Correct", wrong: "Incorrect" };
+
 			questionNavList.innerHTML = indexes.map((index) => {
                 const question = questions[index];
 				const state = questionStates[index];
 				const status = state.checked
-					? state.selected === question.correct ? "Correct" : "Incorrect"
-					: state.selected ? "Selected" : "Not started";
-				const resultClass = state.checked ? state.selected === question.correct ? " is-correct" : " is-wrong" : "";
-				return `<button class="question-nav-item${resultClass}" type="button" data-question-index="${index}" aria-label="Question ${index + 1}: ${status}" title="Question ${index + 1}: ${status}"${index === currentQuestionIndex ? ' aria-current="step"' : ""}>
+					? state.selected === question.correct ? "correct" : "wrong"
+					: state.skipped ? "skipped" : "unfinished";
+				const resultClass = state.checked ? ` is-${status}` : "";
+				const label = `Question ${index + 1}: ${statusLabels[status]}${state.flagged ? ", Flagged" : ""}`;
+				return `<button class="question-nav-item${resultClass}" type="button" data-question-index="${index}" data-question-status="${status}" aria-label="${label}" title="${label}"${index === currentQuestionIndex ? ' aria-current="step"' : ""}>
 					<span class="question-nav-number" aria-hidden="true">${index + 1}</span>
-					${state.checked ? `<span class="question-nav-status" aria-hidden="true">${state.selected === question.correct ? "✓" : "✕"}</span>` : ""}
+					${state.checked ? `<span class="question-nav-status" aria-hidden="true">${status === "correct" ? "✓" : "✕"}</span>` : ""}
+					${state.flagged ? '<span class="question-nav-flag" aria-hidden="true">★</span>' : ""}
 				</button>`;
 			}).join("");
 		}
@@ -27463,17 +27476,22 @@ const explanationDiagramDescriptions = {
 			}
 		}
 
-		function persistPractice(changedIndexes = []) {
+		function persistPractice(changedIndexes = [], fields = ["selected", "checked", "skipped"]) {
 			for (const index of changedIndexes) {
-				pendingAnswers.set(questionIds[index], { ...questionStates[index] });
+				const id = questionIds[index];
+				const pending = pendingAnswers.get(id) || {};
+				for (const field of fields) pending[field] = questionStates[index][field];
+				pendingAnswers.set(id, pending);
 			}
 			try {
 				const previous = readPractice()?.answers;
 				const answers = previous && typeof previous === "object" && !Array.isArray(previous)
 					? { ...previous }
 					: {};
-				for (const [id, state] of pendingAnswers) {
-					if (state.selected) answers[id] = state;
+				for (const [id, pending] of pendingAnswers) {
+					const state = { ...answers[id], ...pending };
+					if (state.checked === true) state.skipped = false;
+					if (state.selected || state.flagged || state.skipped) answers[id] = state;
 					else delete answers[id];
 				}
 				localStorage.setItem(practiceStorageKey, JSON.stringify({
@@ -27505,6 +27523,8 @@ const explanationDiagramDescriptions = {
 				const valid = typeof letter === "string" && /^[A-Z]$/.test(letter) && letter.charCodeAt(0) - 65 < questions[index].options.length;
 				state.selected = valid ? letter : null;
 				state.checked = valid && answer.checked === true;
+				state.flagged = answer?.flagged === true;
+				state.skipped = !state.checked && answer?.skipped === true;
 			});
 			renderPaperFilter();
 			updateTextSize();
@@ -27513,7 +27533,7 @@ const explanationDiagramDescriptions = {
 		}
 
 		resetProgressButton.addEventListener("click", () => {
-			if (!window.confirm("Reset saved progress for Paper 2 only? This clears Paper 2 answers, settings, and annotations from this browser.")) return;
+			if (!window.confirm("Reset saved progress for Paper 2 only? This clears Paper 2 answers, flags, skipped questions, settings, and annotations from this browser.")) return;
 			let practiceCleared = false;
 			try {
 				localStorage.removeItem(practiceStorageKey);
@@ -27595,17 +27615,40 @@ const explanationDiagramDescriptions = {
             persistPractice();
         });
 
-        function goToQuestion(index, changedIndexes = []) {
+        function goToQuestion(index, changedIndexes = [], fields) {
             currentQuestionIndex = index;
             renderQuestion();
-            persistPractice(changedIndexes);
+            persistPractice(changedIndexes, fields);
             questionTitle.focus();
         }
+
+        flagQuestionButton.addEventListener("click", () => {
+            const state = questionStates[currentQuestionIndex];
+            state.flagged = !state.flagged;
+            renderQuestionNavigator();
+            persistPractice([currentQuestionIndex], ["flagged"]);
+        });
+
+        skipQuestionButton.addEventListener("click", () => {
+            const index = currentQuestionIndex;
+            const state = questionStates[index];
+            if (state.checked) return;
+            state.skipped = !state.skipped;
+            const indexes = getFilteredQuestionIndexes();
+            const next = indexes[indexes.indexOf(index) + 1];
+            if (state.skipped && next !== undefined) {
+                goToQuestion(next, [index], ["skipped"]);
+            } else {
+                renderQuestionNavigator();
+                persistPractice([index], ["skipped"]);
+            }
+        });
 
         function restartScope(indexes) {
             for (const index of indexes) {
                 questionStates[index].selected = null;
                 questionStates[index].checked = false;
+                questionStates[index].skipped = false;
             }
             goToQuestion(indexes[0], indexes);
         }
@@ -27684,7 +27727,7 @@ const explanationDiagramDescriptions = {
 			syncAnswerTableSelection();
 			syncAnswerResultHighlights();
 			renderQuestionNavigator();
-			persistPractice([currentQuestionIndex]);
+			persistPractice([currentQuestionIndex], ["selected", "checked"]);
 		});
 
 		form.addEventListener("submit", (event) => {
@@ -27697,6 +27740,7 @@ const explanationDiagramDescriptions = {
 			if (state.checked) return;
 			state.selected = selected;
 			state.checked = true;
+			state.skipped = false;
 			showQuestionFeedback(question, state);
 			const isCorrect = selected === question.correct;
 			answerAnnouncement.textContent = `${isCorrect ? "Correct." : "Incorrect."} ${feedback.querySelector(".feedback-answer-line").textContent}`;

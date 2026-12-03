@@ -27318,11 +27318,55 @@ const explanationDiagramDescriptions = {
             feedback.querySelector(".feedback-summary").after(figure);
         }
 
+		function simplifyPastPaperCaptions(container) {
+			const sourceCopy = [
+				/^(?:(?:Complete )?(?:unannotated )?Original\b|(?:Figure|Diagram) from\b|Cambridge IGCSE Biology\b).*\b0610\//i,
+				/^©\s*(?:UCLES|Cambridge University Press)\b/i,
+				/^Original examination figure, © UCLES \d{4}\.$|^0610\/\d{2}\/(?:F\/M|M\/J|O\/N)\/\d{2}\s+Q\d+, page \d+\.$/i,
+				/^(?:All rights reserved|No Creative Commons licen[cs]e(?: is)? claimed)\.$/i,
+				/^(?:(?:Direct[, ]+)?(?:unannotated )?(?:PDF|source|source-paper)(?: (?:raster|crop)){1,2}|Rasterised source crop|Existing (?:credited raster|source (?:crop|raster)) reused unchanged)\b/i,
+				/^(?:(?:All (?:four )?|Complete |Full |The )?(?:original|source) (?:labels\b|pyramid outlines\b|[A-Z]–[A-Z] labels\b))[^;]*\bretained\.$/i,
+				/^Entire flower figure retained, including pollen grains on the stigma and the ovules in the ovary\.$/i,
+				/^(?:Select the image to open it full size|Click the image to enlarge)\.$/i
+			];
+
+			container.querySelectorAll("figure figcaption").forEach((caption) => {
+				const text = caption.textContent.replace(/\s+/g, " ").trim();
+				if (!/(?:\bUCLES\b|Cambridge (?:IGCSE Biology|University Press))/.test(text)) return;
+				// Preserve captions with inline formatting or credit links to other publishers.
+				if (Array.from(caption.children).some((child) => !child.matches("a[href]"))) return;
+				const links = Array.from(caption.querySelectorAll("a[href]"));
+				const isPaperLink = (link) => /\/0610_[msw]\d{2}_(?:qp|ms)_\d{2}\.pdf$/i.test(link.pathname);
+				const isImageLink = (link) => /^Open full size/i.test(link.textContent.trim());
+				if (links.some((link) => !isPaperLink(link) && !isImageLink(link))) return;
+
+				const linkLabels = links.map((link) => link.textContent.trim());
+				const descriptions = text.split(/(?<=[.!?])\s+/).filter((sentence) => {
+					const labelOnly = sentence.replace(/\.$/, "").split(/\s*·\s*/).every((label) => linkLabels.includes(label));
+					return !labelOnly && !sourceCopy.some((pattern) => pattern.test(sentence));
+				});
+				const imageLink = caption.closest("figure").querySelector("a[href] img")?.closest("a");
+				const remainingLinks = links.filter((link) => (
+					isPaperLink(link) ? link.href !== paperCode.href && link.href !== paperMarkScheme.href : link.href !== imageLink?.href
+				));
+				if (!descriptions.length && !remainingLinks.length) {
+					caption.remove();
+					return;
+				}
+				caption.replaceChildren(descriptions.join(" "));
+				remainingLinks.forEach((link) => {
+					if (caption.textContent) caption.append(" ");
+					caption.append(link);
+				});
+			});
+		}
+
 		function showQuestionFeedback(question, state) {
 			const isCorrect = state.selected === question.correct;
 			feedback.className = `feedback visible ${isCorrect ? "correct" : "incorrect"}`;
 			const answerLine = isCorrect ? `Correct answer: ${question.answer}` : `Your answer: ${state.selected}. Correct answer: ${question.answer}`;
 			feedback.innerHTML = `<div class="feedback-summary"><span class="feedback-result-icon" aria-hidden="true">${isCorrect ? "✓" : "✕"}</span><div class="feedback-summary-copy"><strong class="feedback-title">${isCorrect ? "Correct!" : "Incorrect"}</strong><p class="feedback-answer-line">${answerLine}</p></div></div>${question.explanation}`;
+			simplifyPastPaperCaptions(feedback);
 			addExplanationDiagram(currentQuestionIndex + 1);
             window.annotateImagePanels?.(feedback);
 			selectionHint.className = `hint ${isCorrect ? "is-correct" : "is-incorrect"}`;
@@ -27432,6 +27476,7 @@ const explanationDiagramDescriptions = {
             progressValue.style.width = `${(filteredPosition / filteredIndexes.length) * 100}%`;
 			questionTitle.innerHTML = question.title;
 			questionContext.innerHTML = question.context || "";
+			simplifyPastPaperCaptions(questionContext);
             window.annotateImagePanels?.(questionContext);
 			syncAnswerTableSelection();
 			questionLegend.textContent = question.legend;

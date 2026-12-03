@@ -115,31 +115,7 @@
   nav.replaceChildren(...buttons);
   const position=scope.indexOf(index);byId('theory-previous').disabled=position===0;byId('theory-next').textContent=position===scope.length-1?'Back to first question':'Next question';
  }
- function sourceFigure(image){
-  const figure=element('figure',undefined,'theory-original');
-  const fullSize=element('a');
-  fullSize.href=image.src;
-  fullSize.target='_blank';
-  fullSize.rel='noopener';
-  fullSize.setAttribute('aria-label',`Open ${image.label||'figure'} at full size`);
-  const img=element('img');
-  img.src=image.src;
-  img.alt=image.alt;
-  img.loading='lazy';
-  fullSize.append(img);
-  const caption=element('figcaption',image.caption||'Original question figure. Open image for full size.');
-  if(image.sourcePageUrl){
-   const source=element('a','Open source PDF page');
-   source.href=image.sourcePageUrl;
-   source.target='_blank';
-   source.rel='noopener';
-   caption.append(' ',source);
-  }
-  figure.append(fullSize,caption);
-  window.annotateImageFigure?.(figure);
-  return figure;
- }
- function appendImages(parent,images){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),sourceFigure(image));parent.append(details);}else parent.append(sourceFigure(image));}}
+ function appendImages(parent,images,sourcePaper){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),window.createTheorySourceFigure(image,sourcePaper));parent.append(details);}else parent.append(window.createTheorySourceFigure(image,sourcePaper));}}
  function render(){
   const q = paper.questions[index];
   questionRoot.replaceChildren();
@@ -155,10 +131,10 @@
   const sourcePaper = questionOwners.get(q);
   renderPaperDetails(sourcePaper, q);
   title.textContent = `Question ${q.number}${q.title ? ' — ' + q.title : ''}`;
-  if(q.context)questionRoot.append(element('p',q.context));appendImages(questionRoot,q.images);
+  if(q.context)questionRoot.append(element('p',q.context));appendImages(questionRoot,q.images,sourcePaper);
   for(const part of q.parts){
    const section=element('section',undefined,'theory-part'),heading=element('h3',part.withdrawn?`${part.label} [withdrawn · printed ${part.printedMarks} marks]`:`${part.label} [${part.marks} ${part.marks===1?'mark':'marks'}]`);
-   section.dataset.part=part.id;section.append(heading,element('p',part.prompt,'theory-prompt'));appendImages(section,part.images);
+   section.dataset.part=part.id;section.append(heading,element('p',part.prompt,'theory-prompt'));appendImages(section,part.images,sourcePaper);
    if(part.withdrawn){
     section.classList.add('theory-withdrawn');
     const notice=element('p','This part was withdrawn in the official mark scheme. It is shown for reference and excluded from self-marking.','theory-withdrawal');notice.setAttribute('role','note');section.insertBefore(notice,heading.nextSibling);
@@ -180,7 +156,7 @@
    }));
    const toggle=element('button'),marking=element('div',undefined,'theory-marking'),markId='mark-'+part.id.replace(/[^\w-]/g,'-');toggle.type='button';toggle.className='theory-reveal';marking.id=markId;marking.setAttribute('role','region');marking.setAttribute('aria-label',`Mark scheme for ${part.label}`);toggle.setAttribute('aria-controls',markId);
    marking.append(element('h4','Mark scheme'));const points=element('ul');for(const point of part.markScheme)points.append(element('li',point));marking.append(points);
-   if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages);
+   if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages,sourcePaper);
    const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);source.target='_blank';source.rel='noopener';marking.append(source);
    score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);
    score.addEventListener('change', () => {

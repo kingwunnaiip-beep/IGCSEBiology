@@ -93,12 +93,32 @@ window.paper6Papers = [
     assessmentNote: "Paper 6 Alternative to Practical. Answer all questions; show working and units.",
     questions: [
       {
-        number: 1, title: "Beetroot pigment diffusion and a beet leaf", chapterIds: [2,3,5,6],
-        context: "Cells from beetroot contain a red pigment. A student investigates how cutting identical beetroot cylinders into 1, 2, 4 and 8 pieces affects diffusion into hot water.",
+        number: 1, title: "Beetroot pigment diffusion and a beet leaf", chapterIds: [2,3],
+        context: [
+          "Beetroot cells contain a red pigment. A student investigates how surface area affects diffusion of the pigment out of beetroot tissue. The student has four identical 4 cm cylinders of beetroot and a beaker of water at 60 °C.",
+          "",
+          "Step 1 — Label four test-tubes 1, 2, 4 and 8.",
+          "Step 2 — Place one beetroot cylinder in test-tube 1.",
+          "Step 3 — Add 10 cm³ of hot water to test-tube 1 and close it with a bung.",
+          "Step 4 — Start the stop-clock and shake test-tube 1 for two minutes.",
+          "Step 5 — Stop the clock after two minutes.",
+          "Step 6 — Remove and discard the beetroot from test-tube 1, leaving only the liquid.",
+          "Step 7 — Use a scalpel and ruler to cut a second cylinder into two equal lengths, as shown in Figure 1.1. Put both pieces in test-tube 2.",
+          "Step 8 — Add 10 cm³ of hot water to test-tube 2 and close it with a bung.",
+          "Step 9 — Start the stop-clock. Shake test-tube 2 until its liquid matches the colour of the liquid in test-tube 1. Stop the clock and record the time.",
+          "Step 10 — Cut the third cylinder into four equal lengths and put them into test-tube 4.",
+          "Step 11 — Repeat steps 8 and 9 with test-tube 4.",
+          "Step 12 — Cut the fourth cylinder into eight equal lengths and put them into test-tube 8.",
+          "Step 13 — Repeat steps 8 and 9 with test-tube 8.",
+          "Step 14 — Measure and record the final temperature of the hot water in the beaker.",
+          "",
+          "Figures 1.2 and 1.3 show the final thermometer and stop-clock readings. Figure 1.4 shows a leaf from a beet plant."
+        ].join("\n"),
         images: [
           {src:"images/paper6-s26-fig1-1.png",label:"Figure 1.1",alt:"Beetroot cylinder cut into two equal pieces",caption:"Original Figure 1.1 · 0610/61/M/J/26, question-paper page 3. © Cambridge University Press & Assessment 2026."},
           {src:"images/paper6-s26-fig1-2.png",label:"Figure 1.2",alt:"Part of a thermometer showing the final water temperature",caption:"Original Figure 1.2 · 0610/61/M/J/26, question-paper page 4. © Cambridge University Press & Assessment 2026."},
-          {src:"images/paper6-s26-fig1-3.png",label:"Figure 1.3",alt:"Three stop-clocks showing times for test-tubes 2, 4 and 8",caption:"Original Figure 1.3 · 0610/61/M/J/26, question-paper page 4. © Cambridge University Press & Assessment 2026."}
+          {src:"images/paper6-s26-fig1-3.png",label:"Figure 1.3",alt:"Three stop-clocks showing times for test-tubes 2, 4 and 8",caption:"Original Figure 1.3 · 0610/61/M/J/26, question-paper page 4. © Cambridge University Press & Assessment 2026."},
+          {src:"images/paper6-s26-fig1-4.png",label:"Figure 1.4",alt:"Photograph of a beet leaf with line PQ across its maximum width, at magnification ×0.82",caption:"Original Figure 1.4 · 0610/61/M/J/26, question-paper page 8. © Cambridge University Press & Assessment 2026."}
         ],
         parts: [
           {id:"s26-61-1ai",label:"1(a)(i)",marks:1,prompt:"Record the temperature shown on the thermometer in Figure 1.2.",markScheme:["46 °C (accept 46.0 °C)."],guidance:["Read the meniscus against the scale and include the unit."],sourcePage:4,markSchemePage:8},
@@ -106,9 +126,9 @@ window.paper6Papers = [
           {id:"s26-61-1aiii",label:"1(a)(iii)",marks:1,prompt:"State a conclusion for the results.",markScheme:["The greater the surface area, the faster the diffusion / the less time needed for the liquid to match test-tube 1."],guidance:["Compare the number of pieces with the time taken."],sourcePage:5,markSchemePage:8},
           {id:"s26-61-1aiv",label:"1(a)(iv)",marks:2,prompt:"State the independent variable and the dependent variable.",markScheme:["Independent variable: surface area of beetroot; dependent variable: time for the liquid to become the same colour as test-tube 1."],guidance:["The changed factor is the number of pieces/surface area; the measured outcome is time."],sourcePage:5,markSchemePage:8},
           {id:"s26-61-1av",label:"1(a)(v)",marks:1,prompt:"Suggest one improvement to reduce the error caused by the decreasing water temperature.",markScheme:["Use a thermostatically controlled water-bath; insulate; or monitor and reheat/replace the hot water."],guidance:["Keep temperature constant for all test-tubes."],sourcePage:6,markSchemePage:8},
-          {id:"s26-61-1avi",label:"1(a)(vi)",marks:2,prompt:"State two possible sources of error for the method used in step 9.",markScheme:["Any two valid sources, such as inconsistent shaking, inaccurate timing, subjective colour matching, or different cylinder sizes."],guidance:["Identify uncontrolled variation in shaking, timing, volume, temperature or judging the endpoint."],sourcePage:6,markSchemePage:8},
-          {id:"s26-61-1avii",label:"1(a)(vii)",marks:1,prompt:"State one safety precaution when cutting the beetroot cylinder with a scalpel.",markScheme:["Cut away from the body/fingers and cut down onto a firm surface such as a white tile."],guidance:["A scalpel is sharp: control its direction and use a suitable cutting surface."],sourcePage:7,markSchemePage:9},
-          {id:"s26-61-1bi",label:"1(b)(i)",marks:4,prompt:"Draw a large diagram of the beet leaf in Figure 1.4.",markScheme:["Single clear outline; sufficiently large; include the V-shaped notch and step; draw a double midrib continuing into the petiole and at least two pairs of offset veins touching the midrib."],guidance:["Use clear biological drawing conventions: single lines, no shading, accurate outline, midrib, petiole and veins."],sourcePage:8,markSchemePage:9,images:[{src:"images/paper6-s26-fig1-4.png",label:"Figure 1.4",alt:"Photograph of a beet leaf with line PQ",caption:"Original Figure 1.4 · 0610/61/M/J/26, question-paper page 8. © Cambridge University Press & Assessment 2026."}]},
+          {id:"s26-61-1avi",label:"1(a)(vi)",marks:2,prompt:"State two possible sources of error for the method used in step 9.",markScheme:["Award one mark each for any two of the following.","The intensity of shaking or mixing may vary.","Judging whether the two liquid colours match is subjective.","Beetroot remains in the test tubes being timed, while test-tube 1 contains only liquid."],guidance:["Compare how the reference liquid is prepared in step 6 with the contents of the tubes being shaken and timed in step 9."],sourcePage:6,markSchemePage:8},
+          {id:"s26-61-1avii",label:"1(a)(vii)",marks:1,prompt:"State one safety precaution when cutting the beetroot cylinder with a scalpel.",markScheme:["Award one mark for either precaution.","Cut away from the body, hand or fingers.","Cut down onto a white tile or another flat, hard surface."],sourcePage:7,markSchemePage:9},
+          {id:"s26-61-1bi",label:"1(b)(i)",marks:4,prompt:"Draw a large diagram of the beet leaf in Figure 1.4.",markScheme:["Outline (1 mark) — Draw a single, clear line with no shading, stippling or hatching. Allow up to two minor errors and an open petiole. Large gaps or the use of a ruler or compass lose this mark.","Size (1 mark) — The drawing must be at least 110 mm long. A drawing that touches or encloses print, or goes off the page, loses this mark.","Detail (1 mark) — Show the V-shaped notch and the distinct step at the wide part of the leaf.","Detail (1 mark) — Draw a double-line midrib that connects to the petiole, and at least two pairs of offset veins. Each vein must touch the midrib. Open ends are accepted, and a double-line vein may meet the midrib with just one of its lines."],guidance:["Follow the contour of the leaf and draw the midrib, petiole and vein connections as shown in Figure 1.4."],sourcePage:8,markSchemePage:9},
           {id:"s26-61-1bii",label:"1(b)(ii)",marks:3,prompt:"Measure PQ and calculate the actual width of the beet leaf using magnification ×0.82. Give the answer to one decimal place.",markScheme:["PQ = 61 ± 1 mm; actual width = PQ ÷ 0.82; 74.4 mm for 61 mm."],guidance:["Measure the printed line in millimetres, divide by 0.82, and round to one decimal place."],sourcePage:9,markSchemePage:10}
         ]
       },
@@ -118,12 +138,12 @@ window.paper6Papers = [
         ]
       },
       {
-        number:3,title:"Food tests and fertiliser effects on potato yield",chapterIds:[4,6,7,18],context:"Potatoes are sources of starch and vitamin C. Scientists also investigate how fertiliser mass affects potato crop yield.",images:[{src:"images/paper6-s26-table3-1.png",label:"Table 3.1",alt:"Fertiliser mass and potato crop yield data",caption:"Original Table 3.1 · 0610/61/M/J/26, question-paper page 12. © Cambridge University Press & Assessment 2026."}],parts:[
+        number:3,title:"Food tests and fertiliser effects on potato yield",chapterIds:[4,6,7,18],context:"Potatoes are sources of starch and vitamin C. Scientists investigated how the mass of fertiliser affects the potato yield in six fields. They used the same variety of seed potato and planted the same number per square metre in each field. At the end of the growing period they measured the yield from each field.",images:[{src:"images/paper6-s26-table3-1.png",label:"Table 3.1",alt:"Fertiliser mass in kg per hectare and matching potato yields in tonnes per hectare: 60, 32.5; 115, 40.0; 170, 43.5; 230, 45.0; 285, 44.5; 340, 44.0.",caption:"Original Table 3.1 · 0610/61/M/J/26, question-paper page 12. © Cambridge University Press & Assessment 2026."}],parts:[
           {id:"s26-61-3ai",label:"3(a)(i)",marks:1,prompt:"Name the solution used to test a food sample for vitamin C.",markScheme:["DCPIP."],guidance:["DCPIP is decolourised by vitamin C."],sourcePage:11,markSchemePage:12},
           {id:"s26-61-3aii",label:"3(a)(ii)",marks:1,prompt:"State the positive result for a starch test using iodine solution.",markScheme:["Blue-black."],guidance:["Iodine changes from orange-brown to blue-black when starch is present."],sourcePage:11,markSchemePage:12},
           {id:"s26-61-3bi",label:"3(b)(i)",marks:2,prompt:"State two variables kept constant in the fertiliser investigation.",markScheme:["Any two: variety of potato, number planted per m²/planting density, growing period."],guidance:["Constants ensure yield differences are attributed to fertiliser mass."],sourcePage:11,markSchemePage:12},
-          {id:"s26-61-3bii",label:"3(b)(ii)",marks:4,prompt:"Plot a line graph of the data in Table 3.1.",markScheme:["Correct labelled axes with units; suitable scales; six accurate points; suitable line."],guidance:["Use mass of fertiliser / kg per hectare on the x-axis and yield / tonnes per hectare on the y-axis."],sourcePage:12,markSchemePage:12,images:[{src:"images/paper6-s26-table3-1.png",label:"Table 3.1",alt:"Source data for the graph",caption:"Original data table · 0610/61/M/J/26, question-paper page 12. © Cambridge University Press & Assessment 2026."}]},
-          {id:"s26-61-3biii",label:"3(b)(iii)",marks:1,prompt:"Describe the effect on crop yield of increasing fertiliser mass.",markScheme:["Yield increases to a maximum/peak at about 230 kg per hectare, then decreases."],guidance:["Describe both the initial increase and the later decline."],sourcePage:13,markSchemePage:12},
+          {id:"s26-61-3bii",label:"3(b)(ii)",marks:4,prompt:"Plot a line graph on the grid using the data in Table 3.1.",markScheme:["Axes (1 mark) — Label the x-axis mass of fertiliser / kg per hectare and the y-axis yield / tonnes per hectare. Equivalent hectare notation is accepted.","Scale (1 mark) — Use suitable linear scales so that the data occupy at least half the grid in both directions.","Points (1 mark) — Plot all six points within half a small square. The marks for the plotted points must each be no larger than one small square.","Line (1 mark) — With dot-to-dot, use a ruler to join each point within half a small square. With a smooth line, pass within half a small square of each point and allow no sag greater than one small square. For either line, extend no more than half a small square past either endpoint and avoid feathered lines or thickness over half a small square."],guidance:["Choose regular intervals that make the most of the supplied grid, then plot the yield for each fertiliser mass."],sourcePage:12,markSchemePage:12,images:[{src:"images/paper6-s26-graph-grid-3bii.png",label:"Graph grid for 3(b)(ii)",alt:"Blank graph grid for plotting potato crop yield against fertiliser mass",caption:"Graph grid for 3(b)(ii) · 0610/61/M/J/26, question-paper page 12. © Cambridge University Press & Assessment 2026."}]},
+          {id:"s26-61-3biii",label:"3(b)(iii)",marks:1,prompt:"Describe the effect on crop yield of increasing fertiliser mass.",markScheme:["As fertiliser mass increased, potato yield increased and then decreased slightly or became constant."],guidance:["Describe the initial increase and what happened at higher fertiliser masses."],sourcePage:13,markSchemePage:12},
           {id:"s26-61-3biv",label:"3(b)(iv)",marks:2,prompt:"Estimate the yield when 90 kg of fertiliser per hectare is used.",markScheme:["Indicate the intercept on your graph at 90 kg per hectare.","Give a yield consistent with the intercept on your graph, within half a small square."],guidance:["Read the yield where the graph crosses the vertical line at 90 kg per hectare."],sourcePage:13,markSchemePage:12},
           {id:"s26-61-3bv",label:"3(b)(v)",marks:3,prompt:"Calculate the percentage change in yield when fertiliser increases from 60 to 285 kg per hectare. Give three significant figures.",markScheme:["(44.5 − 32.5) ÷ 32.5 × 100 = 36.9%."],guidance:["Use the initial value 32.5 as the denominator and the change 12.0 as the numerator."],sourcePage:13,markSchemePage:13},
           {id:"s26-61-3c",label:"3(c)",marks:1,prompt:"Name the solution used to test a food sample for protein.",markScheme:["Biuret solution."],guidance:["Biuret gives a lilac/purple result with protein."],sourcePage:13,markSchemePage:13}
@@ -13215,6 +13235,680 @@ window.paper6Papers = [
             ],
             "sourcePage": 12,
             "markSchemePage": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-on21-61",
+    "code": "0610/61/O/N/21",
+    "session": "October/November 2021",
+    "minutes": 60,
+    "totalMarks": 40,
+    "questionPaperUrl": "papers/0610_w21_qp_61.pdf",
+    "markSchemeUrl": "papers/0610_w21_ms_61.pdf",
+    "assessmentNote": "Paper 6 Alternative to Practical. Answer all questions. Show your working and use appropriate units.",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Dialysis tubing, food tests and amylase",
+        "chapterIds": [
+          3,
+          4,
+          5
+        ],
+        "context": "Dialysis tubing acts as a partially permeable membrane. Some soluble molecules are small enough to diffuse through its microscopic holes. A student investigates which substances can pass through the tubing.\n\nStep 1 — Soak a piece of dialysis tubing in water and knot one end to make a bag.\nStep 2 — Open the other end and add 20 cm³ of solution M.\nStep 3 — Rinse the outside of the bag with distilled water.\nStep 4 — Place the bag inside a large test-tube. Fold the open end over the top of the test-tube and secure it with an elastic band, as shown in Figure 1.1.\nStep 5 — Fill the large test-tube with distilled water around the bag.\nStep 6 — Leave the test-tube in a rack for 15 minutes.\nStep 7 — Remove the bag and empty its contents into beaker M. Use separate 2 cm³ samples to test for reducing sugars, protein and starch.\nStep 8 — Empty the liquid left in the test-tube into beaker T. Repeat the three tests on separate 2 cm³ samples.\n\nFigure 1.2 shows the student's food-test results.",
+        "images": [
+          {
+            "label": "Figure 1.1",
+            "alt": "A large test-tube holds distilled water and a dialysis tubing bag filled with solution M. The bottom of the bag is knotted and its open end folds over the top of the test-tube under an elastic band.",
+            "src": "assets/paper6/w21-61/figure-1-1-dialysis-apparatus.webp",
+            "sourcePageUrl": "papers/0610_w21_qp_61.pdf#page=2",
+            "caption": "Figure 1.1 · 0610/61/O/N/21, question-paper page 2. © UCLES 2021."
+          },
+          {
+            "label": "Figure 1.2",
+            "alt": "Solution M gave orange for reducing sugars, purple for protein and blue-black for starch. Liquid T gave orange for reducing sugars, blue for protein and brown for starch.",
+            "src": "assets/paper6/w21-61/figure-1-2-food-test-results.webp",
+            "sourcePageUrl": "papers/0610_w21_qp_61.pdf#page=3",
+            "caption": "Figure 1.2 · 0610/61/O/N/21, question-paper page 3. © UCLES 2021."
+          }
+        ],
+        "parts": [
+          {
+            "label": "1(a)(i)",
+            "sourcePage": 3,
+            "prompt": "Prepare a table to record the results in Figure 1.2.",
+            "markScheme": [
+              "Draw a table with at least three columns and a line separating the header from the body.",
+              "Label both the rows and the columns.",
+              "Record all six colours: M gave orange, purple and blue-black. T gave orange, blue and brown. In each case the order is reducing sugar, protein and starch."
+            ],
+            "guidance": [
+              "Give each test its own row and compare the colours for M and T in two labelled columns."
+            ],
+            "id": "w21-61-1ai",
+            "marks": 3,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(ii)",
+            "sourcePage": 3,
+            "prompt": "Name the reagents used to test for reducing sugars, protein and starch.",
+            "markScheme": [
+              "Reducing sugars — Benedict's solution.",
+              "Protein — biuret solution.",
+              "Starch — iodine solution."
+            ],
+            "id": "w21-61-1aii",
+            "marks": 3,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(iii)",
+            "sourcePage": 4,
+            "prompt": "Which of the tested substances are present in solution M?",
+            "markScheme": [
+              "Reducing sugars, protein and starch are all present."
+            ],
+            "id": "w21-61-1aiii",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(iv)",
+            "sourcePage": 4,
+            "prompt": "Use the results to say whether a substance in M diffused through the dialysis tubing. Give evidence for your conclusion.",
+            "markScheme": [
+              "Reducing sugars diffused through the tubing. Liquid T, recovered from outside the bag, tested positive for reducing sugars and turned orange."
+            ],
+            "id": "w21-61-1aiv",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(b)",
+            "sourcePage": 4,
+            "prompt": "Explain why it was important to rinse the outside of the dialysis tubing bag in step 3.",
+            "markScheme": [
+              "Rinsing removes any solution M spilled on the outside of the bag. This avoids contaminating the distilled water and giving a false indication that a substance passed through the tubing."
+            ],
+            "id": "w21-61-1b",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(c)",
+            "sourcePage": 4,
+            "prompt": "Identify one hazard in the investigation and a precaution that reduces its risk.",
+            "markScheme": [
+              "Give one hazard and a precaution that addresses it.",
+              "Food-testing reagents can harm the skin or eyes. Wear gloves, goggles or other eye protection.",
+              "Hot water, a flame or heat during the Benedict's test is a hazard. Use a water bath, heatproof gloves or tongs, or stand while working."
+            ],
+            "id": "w21-61-1c",
+            "marks": 2,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(d)",
+            "sourcePage": 5,
+            "prompt": "Amylase catalyses the breakdown of starch into reducing sugars. Plan an investigation to find how pH affects the activity of amylase.",
+            "markScheme": [
+              "Use at least two pH values.",
+              "Award up to two marks for distinct control variables, for example concentration, volume or type of amylase, concentration or volume of starch, size of the potato sample, temperature, or timing.",
+              "Use an appropriate reagent to test for starch or reducing sugar. A spotting tile with iodine or heating Benedict's solution can each credit a method point where appropriate.",
+              "Use a buffer and describe a method for keeping temperature constant.",
+              "Repeat the whole investigation at least twice more, giving at least three trials."
+            ],
+            "guidance": [
+              "One approach is to time how long it takes for samples to stop turning iodine blue-black. Sample at fixed intervals and use a water bath to keep the temperature constant."
+            ],
+            "id": "w21-61-1d",
+            "marks": 6,
+            "markSchemePage": 6
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Photosynthesis at different temperatures and an aquatic flower",
+        "chapterIds": [
+          6,
+          14
+        ],
+        "context": "A student uses an aquatic plant to investigate how temperature affects the rate of photosynthesis. Figure 2.1 shows the apparatus. The lamp is 10 cm away and sodium hydrogencarbonate in the water provides carbon dioxide. At each of six temperatures, the student collects the gas produced in 20 minutes. Table 2.1 shows the volumes and rates.\n\nFigure 2.2 shows a flower of the aquatic plant Cabomba caroliniana.",
+        "images": [
+          {
+            "label": "Figure 2.1",
+            "alt": "A lamp is 10 cm from a beaker of water. Gas from an aquatic plant under a funnel collects in an inverted measuring cylinder containing water.",
+            "src": "assets/paper6/w21-61/figure-2-1-photosynthesis-apparatus.webp",
+            "sourcePageUrl": "papers/0610_w21_qp_61.pdf#page=7",
+            "caption": "Figure 2.1 · 0610/61/O/N/21, question-paper page 7. © UCLES 2021."
+          },
+          {
+            "label": "Table 2.1",
+            "alt": "Each row lists temperature in degrees Celsius, gas volume in 20 minutes in cubic centimetres, and photosynthesis rate in cubic centimetres per minute. The six rows are 5, 5.0, 0.25; 10, 7.8, 0.39; 15, 12.0, 0.60; 20, 22.8, 1.14; 25, 21.0, 1.05; and 30, 16.0, 0.80.",
+            "src": "assets/paper6/w21-61/table-2-1-photosynthesis-results.webp",
+            "sourcePageUrl": "papers/0610_w21_qp_61.pdf#page=8",
+            "caption": "Table 2.1 · 0610/61/O/N/21, question-paper page 8. © UCLES 2021."
+          },
+          {
+            "label": "Figure 2.2",
+            "alt": "Photograph of a Cabomba caroliniana flower with the stigma labelled and a line XY indicating its width. Magnification is ×6.",
+            "src": "assets/paper6/w21-61/figure-2-2-aquatic-flower.webp",
+            "sourcePageUrl": "papers/0610_w21_qp_61.pdf#page=10",
+            "caption": "Figure 2.2 · 0610/61/O/N/21, question-paper page 10. © UCLES 2021."
+          }
+        ],
+        "parts": [
+          {
+            "label": "2(a)(i)",
+            "sourcePage": 7,
+            "prompt": "State the independent variable in the photosynthesis investigation.",
+            "markScheme": [
+              "Temperature."
+            ],
+            "id": "w21-61-2ai",
+            "marks": 1,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(a)(ii)",
+            "sourcePage": 7,
+            "prompt": "State two variables the student should keep constant.",
+            "markScheme": [
+              "Give any two distinct controls: light intensity, distance from the lamp or bulb wattage; colour or wavelength of the light; collection or equilibration time; the same plant or its type, species, size, mass or age; amount, mass or concentration of sodium hydrogencarbonate or carbon dioxide added."
+            ],
+            "id": "w21-61-2aii",
+            "marks": 2,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(a)(iii)",
+            "sourcePage": 7,
+            "prompt": "The student collected one set of results. Explain why repeating the investigation two more times improves the method.",
+            "markScheme": [
+              "Repeated measurements help identify anomalous results."
+            ],
+            "id": "w21-61-2aiii",
+            "marks": 1,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(b)(i)",
+            "sourcePage": 8,
+            "prompt": "Calculate the percentage increase in gas volume from 10 °C to 15 °C using Table 2.1. Give two significant figures.",
+            "markScheme": [
+              "Select 7.8 and 12.0 cm³ from the table.",
+              "Calculate (12.0 − 7.8) ÷ 7.8 × 100.",
+              "Round to two significant figures: 54%. Carry earlier numerical errors forward when judging calculation and rounding."
+            ],
+            "id": "w21-61-2bi",
+            "marks": 3,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(b)(ii)",
+            "sourcePage": 9,
+            "prompt": "Use Table 2.1 to plot a line graph on the grid showing the effect of temperature on the rate of photosynthesis.",
+            "markScheme": [
+              "Label the axes with units: temperature / °C on the horizontal axis and rate of photosynthesis / cm³ per minute on the vertical axis.",
+              "Use even scales and make the data occupy at least half the grid in both directions.",
+              "Plot all six data points within half a small square.",
+              "Draw a suitable line."
+            ],
+            "images": [
+              {
+                "label": "Graph grid for 2(b)(ii)",
+                "alt": "Blank graph grid provided for plotting temperature against rate of photosynthesis.",
+                "src": "assets/paper6/w21-61/graph-grid-2bii.webp",
+                "sourcePageUrl": "papers/0610_w21_qp_61.pdf#page=9",
+                "caption": "Graph grid for 2(b)(ii) · 0610/61/O/N/21, question-paper page 9. © UCLES 2021."
+              }
+            ],
+            "id": "w21-61-2bii",
+            "marks": 4,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(b)(iii)",
+            "sourcePage": 9,
+            "prompt": "Describe the pattern shown by the data in your graph.",
+            "markScheme": [
+              "The rate of photosynthesis (or the volume of gas) increases as temperature rises and then decreases.",
+              "Quote data to support the pattern, for example, the rate reaches 1.14 cm³ per minute at 20 °C, then falls to 0.80 cm³ per minute at 30 °C."
+            ],
+            "id": "w21-61-2biii",
+            "marks": 2,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(b)(iv)",
+            "sourcePage": 9,
+            "prompt": "Use your graph to estimate the photosynthesis rate at 17 °C in cm³ per minute. Show where you took your readings.",
+            "markScheme": [
+              "Show on the graph that the reading was taken at 17 °C.",
+              "Give the correct rate for that reading on your own graph."
+            ],
+            "id": "w21-61-2biv",
+            "marks": 2,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(c)(i)",
+            "sourcePage": 10,
+            "prompt": "Make a large drawing of the flower in Figure 2.2 and label its stigma.",
+            "markScheme": [
+              "Use clear single outlines without shading.",
+              "The drawing must occupy at least half the available drawing space.",
+              "Show five anthers.",
+              "Show seven petals.",
+              "Label the stigma."
+            ],
+            "id": "w21-61-2ci",
+            "marks": 5,
+            "markSchemePage": 7
+          },
+          {
+            "label": "2(c)(ii)",
+            "sourcePage": 11,
+            "prompt": "Measure line XY in Figure 2.2 in millimetres. Use the figure's magnification and your measurement to calculate the actual width of the flower. Include the unit.",
+            "markScheme": [
+              "On the original paper, XY measures 90 mm, with a tolerance of 1 mm.",
+              "Actual width = the measured length of XY ÷ 6. Using 90 mm gives 15 mm. Carry forward an incorrect measurement when assessing the calculation.",
+              "Give the correct unit for the calculated value."
+            ],
+            "guidance": [
+              "Use the original question-paper page when measuring a physical length, so the answer is unaffected by screen scaling."
+            ],
+            "id": "w21-61-2cii",
+            "marks": 3,
+            "markSchemePage": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0610-on22-61",
+    "code": "0610/61/O/N/22",
+    "session": "October/November 2022",
+    "minutes": 60,
+    "totalMarks": 40,
+    "questionPaperUrl": "papers/0610_w22_qp_61.pdf",
+    "markSchemeUrl": "papers/0610_w22_ms_61.pdf",
+    "assessmentNote": "Paper 6 Alternative to Practical. Answer all questions. Show your working and use appropriate units.",
+    "questions": [
+      {
+        "number": 1,
+        "title": "Vitamin C in health drinks",
+        "chapterIds": [
+          4,
+          7
+        ],
+        "context": "For part (a), a student compares the vitamin C concentration in health drinks A, B and C. The student adds iodine solution one drop at a time until the sample stays blue-black. More iodine solution is needed when the sample has a higher vitamin C concentration.\n\nStep 1  Label three test-tubes A, B and C.\nStep 2  Use a syringe to add 1 cm³ of starch suspension to each test-tube.\nSteps 3–5  Use a clean syringe to add 3 cm³ of each health drink to its matching test-tube.\nStep 6  Add one drop of iodine solution to test-tube A using a dropping pipette. Shake the tube gently.\nStep 7  Keep adding individual drops and mixing. Count the drops until the blue-black colour remains after mixing.\nStep 8  Record the total number of drops of iodine solution added to test-tube A.\nStep 9  Repeat steps 6–8 for B and C. Refill the dropping pipette with iodine solution as needed.\nStep 10  Empty the test-tubes into a waste container and rinse them with clean water. Repeat steps 2–9.\nStep 11  Repeat step 10 again to obtain a third set of results. Figure 1.1 shows all three sets.\n\nFor part (b), a student adds drops of iodine solution to six solutions of different known vitamin C concentrations until each remains blue-black. The student carries out three trials per concentration and calculates the average number of drops. The results are in Table 1.1.",
+        "images": [
+          {
+            "label": "Figure 1.1. Drops of iodine solution for drinks A, B and C",
+            "alt": "Number of drops across three trials. A: 5, 4 and 6. B: 17, 19 and 15. C: 3, 2 and 1.",
+            "src": "assets/paper6/w22-61/results-fig1-1.webp",
+            "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=2",
+            "caption": "Figure 1.1. Drops of iodine solution for drinks A, B and C · 0610/61/O/N/22, question-paper page 2. © UCLES 2022."
+          },
+          {
+            "label": "Table 1.1. Vitamin C concentration and iodine drops",
+            "alt": "For each vitamin C concentration, the entries are the three trial drop counts followed by their average. 0.000%: 1, 1, 1, average 1. 0.025%: 3, 3, 3, average 3. 0.050%: 4, 19, 6, average 5. 0.100%: 11, 10, 12, average 11. 0.200%: 20, 16, 18, average 18. 0.400%: 38, 36, 40, average 38.",
+            "src": "assets/paper6/w22-61/results-table1-1.webp",
+            "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=4",
+            "caption": "Table 1.1. Vitamin C concentration and iodine drops · 0610/61/O/N/22, question-paper page 4. © UCLES 2022."
+          }
+        ],
+        "parts": [
+          {
+            "label": "1(a)(i)",
+            "sourcePage": 3,
+            "prompt": "Draw a table to record the results in Figure 1.1. Calculate the average number of drops of iodine solution for each health drink and add the averages to your table.",
+            "markScheme": [
+              "Draw a table with at least two rows or columns and a line separating the headings from the data.",
+              "Give each row or column an appropriate heading.",
+              "Record all nine drop counts correctly. A: 5, 4, 6. B: 17, 19, 15. C: 3, 2, 1.",
+              "Include the correct averages of 5 drops for A, 17 drops for B and 2 drops for C."
+            ],
+            "guidance": [
+              "You could use columns for the health drink, the number of drops in each of the three trials, and the average number of drops. Divide each drink’s total by three."
+            ],
+            "id": "w22-61-1ai",
+            "marks": 4,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(ii)",
+            "sourcePage": 3,
+            "prompt": "Suggest why the student added starch suspension to each test-tube.",
+            "markScheme": [
+              "The starch acts as an indicator. It reacts with iodine to produce a visible blue-black colour."
+            ],
+            "guidance": [
+              "The blue-black colour shows that there is iodine available to react with the starch."
+            ],
+            "id": "w22-61-1aii",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(iii)",
+            "sourcePage": 3,
+            "prompt": "Which drink, A, B or C, has the highest vitamin C concentration? Give a reason for your answer.",
+            "markScheme": [
+              "B, because it needed the most iodine drops or the largest volume of iodine solution to stay blue-black."
+            ],
+            "guidance": [
+              "A greater average number of drops indicates a higher vitamin C concentration under these test conditions."
+            ],
+            "id": "w22-61-1aiii",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(iv)",
+            "sourcePage": 3,
+            "prompt": "Identify the dependent variable in this investigation.",
+            "markScheme": [
+              "The number of drops of iodine solution added."
+            ],
+            "guidance": [
+              "This is the quantity the student recorded for each health drink."
+            ],
+            "id": "w22-61-1aiv",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(v)",
+            "sourcePage": 4,
+            "prompt": "Explain why the student used a clean syringe in steps 3, 4 and 5.",
+            "markScheme": [
+              "A clean syringe prevents contamination by stopping one health drink from mixing with another."
+            ],
+            "guidance": [
+              "Residue in a syringe can carry vitamin C from a previous sample into the next test-tube."
+            ],
+            "id": "w22-61-1av",
+            "marks": 1,
+            "markSchemePage": 5
+          },
+          {
+            "label": "1(a)(vi)",
+            "sourcePage": 4,
+            "prompt": "Identify one possible source of error in steps 6 and 7. Suggest an improvement that would reduce the effect of that error.",
+            "markScheme": [
+              "Identify a plausible error, such as inconsistent drop size, subjective judgement of the endpoint, inconsistent mixing speed or inconsistent mixing time.",
+              "Match the improvement to the error. Measure iodine volume using graduated apparatus, use a colour standard or colorimeter, mix at a fixed speed or use a mechanical stirrer, or mix for a fixed time, respectively."
+            ],
+            "guidance": [
+              "For example, replace the dropping pipette with a burette or graduated pipette if the difficulty is judging the volume of iodine added."
+            ],
+            "id": "w22-61-1avi",
+            "marks": 2,
+            "markSchemePage": 6
+          },
+          {
+            "label": "1(b)(i)",
+            "sourcePage": 4,
+            "prompt": "The student decided that trial 2 for the 0.050% vitamin C solution was anomalous. State what is meant by an anomalous result.",
+            "markScheme": [
+              "A result that falls outside the pattern or range of the other results, or differs markedly from the other repeat measurements."
+            ],
+            "guidance": [
+              "Here the drop count of 19 is much higher than the other two counts for the same concentration, 4 and 6."
+            ],
+            "id": "w22-61-1bi",
+            "marks": 1,
+            "markSchemePage": 7
+          },
+          {
+            "label": "1(b)(ii)",
+            "sourcePage": 5,
+            "prompt": "State how the student dealt with the anomalous result when calculating the average for the 0.050% vitamin C solution.",
+            "markScheme": [
+              "The student excluded the anomalous trial and averaged just the other two results."
+            ],
+            "guidance": [
+              "The mean of 4 and 6 drops is 5 drops."
+            ],
+            "id": "w22-61-1bii",
+            "marks": 1,
+            "markSchemePage": 7
+          },
+          {
+            "label": "1(b)(iii)",
+            "sourcePage": 5,
+            "prompt": "Use Table 1.1 to plot a line graph of percentage vitamin C concentration against the average number of drops of iodine solution added.",
+            "markScheme": [
+              "Label both axes with the quantities and units in Table 1.1.",
+              "Use linear scales and occupy at least half the grid in both directions.",
+              "Plot all six points accurately to within half a small square.",
+              "Draw a suitable line through the data."
+            ],
+            "guidance": [
+              "Use the average number of iodine drops on the x-axis and vitamin C concentration (%) on the y-axis. Plot the average column rather than individual trial counts."
+            ],
+            "images": [
+              {
+                "label": "Original graph grid for 1(b)(iii) and 1(b)(iv)",
+                "alt": "Blank rectangular graph grid for plotting the six pairs of results in Table 1.1.",
+                "src": "assets/paper6/w22-61/graph-grid-1biii.webp",
+                "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=5",
+                "caption": "Original graph grid for 1(b)(iii) and 1(b)(iv) · 0610/61/O/N/22, question-paper page 5. © UCLES 2022."
+              }
+            ],
+            "id": "w22-61-1biii",
+            "marks": 4,
+            "markSchemePage": 7
+          },
+          {
+            "label": "1(b)(iv)",
+            "sourcePage": 5,
+            "prompt": "Health drink D took seven drops of iodine solution to turn blue-black. Use your graph to estimate its vitamin C concentration as a percentage. Show on the graph how you obtained the estimate.",
+            "markScheme": [
+              "Show on the graph how the reading was taken at seven drops.",
+              "Give the value obtained from your graph to within half a small square."
+            ],
+            "guidance": [
+              "Find seven drops, draw a guide up to your plotted line and read across to the concentration axis. A straight line between five and eleven drops gives approximately 0.067%. Your estimate comes from your own plotted line."
+            ],
+            "id": "w22-61-1biv",
+            "marks": 2,
+            "markSchemePage": 7
+          },
+          {
+            "label": "1(b)(v)",
+            "sourcePage": 6,
+            "prompt": "Describe one difference between the methods for testing a substance with Benedict’s solution and with biuret solution.",
+            "markScheme": [
+              "The Benedict’s test requires heating."
+            ],
+            "guidance": [
+              "Heat the sample with Benedict’s solution, usually with a hot water bath. The biuret test is performed without heating."
+            ],
+            "id": "w22-61-1bv",
+            "marks": 1,
+            "markSchemePage": 7
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Queen Alexandra’s birdwing and caterpillar development",
+        "chapterIds": [
+          1
+        ],
+        "context": "Queen Alexandra’s birdwing is the world’s largest butterfly. Figures 2.1–2.4 show a butterfly, a wing and two caterpillars.\n\nFor part (c), a scientist investigated how temperature affects the time it takes for caterpillars to pupate and become butterflies. The scientist collected 120 caterpillars of one species, all the same age. They put 30 in each of four glasshouses kept at different temperatures. Each group received the same mass of food. The scientist recorded the number of caterpillars remaining at each temperature after 30 and 60 days. The results are in Table 2.1.",
+        "images": [
+          {
+            "label": "Table 2.1. Caterpillars remaining at 30 and 60 days",
+            "alt": "At 15 °C, 26 caterpillars remained at 30 days and 25 at 60 days. At 20 °C, 9 and 2 remained. At 25 °C, 5 and 0 remained. At 30 °C, 24 and 22 remained.",
+            "src": "assets/paper6/w22-61/results-table2-1.webp",
+            "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=10",
+            "caption": "Table 2.1. Caterpillars remaining at 30 and 60 days · 0610/61/O/N/22, question-paper page 10. © UCLES 2022."
+          }
+        ],
+        "parts": [
+          {
+            "label": "2(a)(i)",
+            "sourcePage": 7,
+            "prompt": "Measure the length of line EF in Figure 2.1 in millimetres. The magnification is the length of line EF divided by the actual wingspan. Calculate the actual wingspan in millimetres using your measurement and the magnification of ×0.3. Give your answer to two significant figures.",
+            "markScheme": [
+              "Measure EF as 70 mm, with a tolerance of 1 mm.",
+              "Divide the measured length by 0.3 to obtain the actual wingspan. For 70 mm this is 233.33… mm.",
+              "Round your calculated result to two significant figures. For 70 mm, give 230 mm. For a measurement of 71 mm, 240 mm is accepted."
+            ],
+            "guidance": [
+              "Measure line EF on the original paper printed at actual size. An image resized to fit the browser may have a different physical scale."
+            ],
+            "images": [
+              {
+                "label": "Figure 2.1. Queen Alexandra’s birdwing butterfly",
+                "alt": "A butterfly with its wings open. A horizontal line labelled E and F marks the wingspan, and the photograph is labelled magnification ×0.3.",
+                "src": "assets/paper6/w22-61/butterfly-fig2-1.webp",
+                "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=7",
+                "caption": "Figure 2.1. Queen Alexandra’s birdwing butterfly · 0610/61/O/N/22, question-paper page 7. © UCLES 2022."
+              }
+            ],
+            "id": "w22-61-2ai",
+            "marks": 3,
+            "markSchemePage": 8
+          },
+          {
+            "label": "2(a)(ii)",
+            "sourcePage": 8,
+            "prompt": "Draw a large diagram of the Queen Alexandra’s birdwing butterfly wing shown in Figure 2.2.",
+            "markScheme": [
+              "Draw the outline with a single clear unbroken line.",
+              "Make the drawing at least 70 mm long.",
+              "Show 8–10 segments.",
+              "Show the thicker dark lines near the top of the wing."
+            ],
+            "guidance": [
+              "Use distinct outlines and show the visible divisions between regions. Use line thickness to represent the thicker portions."
+            ],
+            "images": [
+              {
+                "label": "Figure 2.2. Queen Alexandra’s birdwing wing",
+                "alt": "A single pale butterfly wing with a curved outer edge and dark veins dividing its surface into regions. The dark veins are thicker towards the upper end of the photograph.",
+                "src": "assets/paper6/w22-61/wing-fig2-2.webp",
+                "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=8",
+                "caption": "Figure 2.2. Queen Alexandra’s birdwing wing · 0610/61/O/N/22, question-paper page 8. © UCLES 2022."
+              }
+            ],
+            "id": "w22-61-2aii",
+            "marks": 4,
+            "markSchemePage": 8
+          },
+          {
+            "label": "2(b)",
+            "sourcePage": 9,
+            "prompt": "Identify two differences between the Queen Alexandra’s birdwing caterpillar in Figure 2.3 and the monarch butterfly caterpillar in Figure 2.4.",
+            "markScheme": [
+              "Credit one mark for each of two valid visible differences. The monarch has many stripes, long antenna-like projections, rounded prolegs or a visible head. The birdwing has a single conspicuous stripe, pointed legs or a less visible head.",
+              "Also accept a comparison of the birdwing’s numerous spiny segments with the smoother monarch, or that the birdwing is much darker."
+            ],
+            "guidance": [
+              "Name the caterpillar each feature belongs to. Compare the same feature directly where possible, for example many contrasting stripes on the monarch and a single conspicuous pale band on the birdwing."
+            ],
+            "images": [
+              {
+                "label": "Figure 2.3. Queen Alexandra’s birdwing caterpillar",
+                "alt": "A very dark caterpillar with a pale band near its middle and short pointed projections on many segments, resting on a plant stem.",
+                "src": "assets/paper6/w22-61/birdwing-caterpillar-fig2-3.webp",
+                "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=9",
+                "caption": "Figure 2.3. Queen Alexandra’s birdwing caterpillar · 0610/61/O/N/22, question-paper page 9. © UCLES 2022."
+              },
+              {
+                "label": "Figure 2.4. Monarch butterfly caterpillar",
+                "alt": "A caterpillar on a leaf with numerous alternating dark and pale stripes, rounded prolegs, a visible rounded head and long thin projections near both ends.",
+                "src": "assets/paper6/w22-61/monarch-caterpillar-fig2-4.webp",
+                "sourcePageUrl": "papers/0610_w22_qp_61.pdf#page=9",
+                "caption": "Figure 2.4. Monarch butterfly caterpillar · 0610/61/O/N/22, question-paper page 9. © UCLES 2022."
+              }
+            ],
+            "id": "w22-61-2b",
+            "marks": 2,
+            "markSchemePage": 8
+          },
+          {
+            "label": "2(c)(i)",
+            "sourcePage": 10,
+            "prompt": "State two variables the scientist kept constant in the glasshouse investigation.",
+            "markScheme": [
+              "Give any two of the following, for one mark each: caterpillar species, age, food mass, starting number per group, keeping all groups in glasshouses, or the recording intervals or times."
+            ],
+            "guidance": [
+              "The temperature was the variable the scientist deliberately changed."
+            ],
+            "id": "w22-61-2ci",
+            "marks": 2,
+            "markSchemePage": 8
+          },
+          {
+            "label": "2(c)(ii)",
+            "sourcePage": 10,
+            "prompt": "Calculate the percentage change in the number of caterpillars remaining between 30 and 60 days at 15 °C. Give your answer to one decimal place and show your working.",
+            "markScheme": [
+              "Select the counts of 26 caterpillars at 30 days and 25 at 60 days.",
+              "Divide the change of one caterpillar by the starting count of 26 and multiply by 100 to obtain about 3.846%.",
+              "Round to one decimal place. The number decreased by 3.8%. The published scheme accepts either 3.8% or −3.8%."
+            ],
+            "guidance": [
+              "The percentage change uses the earlier value at 30 days as its denominator. Express the direction as a negative change or as a percentage decrease."
+            ],
+            "id": "w22-61-2cii",
+            "marks": 3,
+            "markSchemePage": 8
+          },
+          {
+            "label": "2(c)(iii)",
+            "sourcePage": 11,
+            "prompt": "Use Table 2.1 to suggest the optimum temperature for a caterpillar to develop into a butterfly.",
+            "markScheme": [
+              "25 °C."
+            ],
+            "guidance": [
+              "Of the temperatures tested, 25 °C had the fewest caterpillars remaining after both 30 and 60 days."
+            ],
+            "id": "w22-61-2ciii",
+            "marks": 1,
+            "markSchemePage": 9
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Temperature and photosynthesis in an aquatic plant",
+        "chapterIds": [
+          6
+        ],
+        "context": "",
+        "parts": [
+          {
+            "label": "3",
+            "sourcePage": 11,
+            "prompt": "Plan an investigation to determine how temperature affects the rate of photosynthesis in an aquatic plant.",
+            "markScheme": [
+              "Test or state at least two different temperatures.",
+              "Measure photosynthesis by counting gas bubbles or measuring gas volume evolved. A suitable measurement of oxygen, carbon dioxide or hydrogencarbonate indicator colour is also acceptable.",
+              "Credit up to three controls: measuring time, plant species, plant size or amount, plant age, carbon dioxide or hydrogencarbonate concentration, light intensity, pH, water nutrient content or water volume.",
+              "Credit up to two practical method points: gas syringe, upturned measuring cylinder or test-tube, temperature control, fixed lamp distance, heat shield, equilibration time, oxygen probe or another valid point.",
+              "Repeat the investigation at least twice or use at least two replicates. The question awards six marks in total."
+            ],
+            "guidance": [
+              "For example, use water baths at different temperatures and give an equal length of the same pondweed time to equilibrate. Keep lamp distance and dissolved hydrogencarbonate concentration constant. Collect oxygen in an inverted measuring cylinder for a fixed time, repeat at each temperature and compare mean oxygen volume per minute."
+            ],
+            "id": "w22-61-3",
+            "marks": 6,
+            "markSchemePage": 9
           }
         ]
       }

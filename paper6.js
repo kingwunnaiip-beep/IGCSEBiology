@@ -17,8 +17,24 @@
  const finishButton = byId('practice-finish');
  const questionActions = byId('practice-question-actions');
  const flagButton = byId('flag-question'), skipButton = byId('skip-question');
- const questionOwners=new Map(),partOwners=new Map();
- for(const source of papers)for(const q of source.questions){questionOwners.set(q,source);for(const part of q.parts)partOwners.set(part,source);}
+ function plotGrid(part) {
+  const image = part.images?.find(item => /\b(?:graph|plotting|bar[- ]chart|histogram) grid\b/i.test(item.label));
+  return image ? {id: 'answer-grid-' + part.id.replace(/[^\w-]/g, '-'), src: image.src} : null;
+ }
+ const questionOwners = new Map(), partOwners = new Map(), sheetOwners = new Map();
+ for (const source of papers) {
+  for (const question of source.questions) {
+   questionOwners.set(question, source);
+   for (const part of question.parts) {
+    partOwners.set(part, source);
+    const sheetId = 'answer-' + part.id.replace(/[^\w-]/g, '-');
+    sheetOwners.set('#' + CSS.escape(sheetId), {part, question});
+    const grid = plotGrid(part);
+    if (grid) sheetOwners.set('#' + CSS.escape(grid.id), {part, question});
+   }
+  }
+ }
+ const currentPartUpdates = new Map();
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
  const status = byId('theory-save-status');
  const storage = window.createTheoryPracticeStorage(6, status);
@@ -38,24 +54,38 @@
     text: [question.title, question.context, source.session, ...topics, ...question.parts.map(part => part.prompt)].join(' '),
    };
   }),
-  onChange: applyFilters,
+  onChange() {
+   if (!paper) return;
+   renderQuestionTypes(questionType.value);
+   applyFilters();
+  },
   onOpenResult() {
    if (paper?.questions[index]) title.focus();
   },
  });
- document.addEventListener('practice-storage-error', event => { status.textContent = event.detail; });
+ document.addEventListener('practice-annotation-storage', event => storage.setAnnotationError(event.detail));
+ document.addEventListener('practice-offscreen-ink-saved', event => {
+  const owner = sheetOwners.get(event.detail);
+  if (owner) invalidateScore(owner.part, owner.question);
+ });
  function element(tag,text,className){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(className)e.className=className;return e;}
  function object(value){return value&&typeof value==='object'&&!Array.isArray(value);}
  function state(part){
-  const owner=partOwners.get(part);
-  if(!object(saved[owner.id]))saved[owner.id]={};
-  if(!object(saved[owner.id][part.id]))saved[owner.id][part.id]={};
-  const s=saved[owner.id][part.id];
-  if(typeof s.answer!=='string')s.answer='';
-  if(!Number.isInteger(s.score)||s.score<0||s.score>part.marks)s.score=null;
-  if(typeof s.revealed!=='boolean')s.revealed=false;
-  s.choices=Array.isArray(s.choices)?s.choices.filter(v=>Number.isInteger(v)&&v>=0&&v<(part.options||[]).length):[];
-  return s;
+  const s = saved[partOwners.get(part).id]?.[part.id];
+  return {
+   answer: typeof s?.answer === 'string' ? s.answer : '',
+   score: Number.isInteger(s?.score) && s.score >= 0 && s.score <= part.marks ? s.score : null,
+   revealed: s?.revealed === true,
+   choices: Array.isArray(s?.choices) ? s.choices.filter(v => Number.isInteger(v) && v >= 0 && v < (part.options || []).length) : [],
+  };
+ }
+ function applySaved(record) {
+  saved = record;
+  for (const [part, sync] of currentPartUpdates) sync(state(part));
+  if (paper) updateProgress();
+ }
+ function invalidateScore(part, question) {
+  applySaved(storage.invalidateScore(partOwners.get(part).id, part.id, question));
  }
  function matchesChapter(question) {
   return chapter.value === 'all' || question.chapterIds?.includes(Number(chapter.value));
@@ -93,7 +123,7 @@
  }
  function renderQuestionTypes(selected = 'all') {
   const counts = new Map(types.map(type => [type.id, 0]));
-  const parts = paper.questions.filter(matchesChapter)
+  const parts = paper.questions.filter(question => matchesChapter(question) && search.matches(questionKey(question)))
    .flatMap(question => question.parts).filter(part => !part.withdrawn);
   for (const part of parts) {
    for (const id of partTypes(part)) counts.set(id, counts.get(id) + 1);
@@ -161,6 +191,7 @@
  function appendImages(parent,images,sourcePaper){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),window.createTheorySourceFigure(image,sourcePaper));parent.append(details);}else parent.append(window.createTheorySourceFigure(image,sourcePaper));}}
  function render(){
   const q = paper.questions[index];
+  currentPartUpdates.clear();
   questionRoot.replaceChildren();
   byId('theory-navigation').hidden = !q;
   searchEmpty.hidden = Boolean(q) || !search.active;
@@ -201,29 +232,58 @@
     const notice=element('p','This part was withdrawn in the official mark scheme. It is shown for reference and excluded from self-marking.','theory-withdrawal');notice.setAttribute('role','note');section.insertBefore(notice,heading.nextSibling);
     const link=element('a',`Official withdrawal notice · mark scheme page ${part.markSchemePage}`);link.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);link.target='_blank';link.rel='noopener';section.append(link,questionSource(sourcePaper,part));questionRoot.append(section);continue;
    }
-   const s=state(part);
-   let score;
-   const persist = () => storage.savePart(sourcePaper.id, part.id, s, q);
-   function changed(){s.score=null;if(score)score.value='';persist();updateProgress();}
-   if(part.options){const choices=element('div',undefined,'theory-choices');choices.setAttribute('role','group');choices.setAttribute('aria-label',`Statements for ${part.label}`);part.options.forEach((option,i)=>{const label=element('label',undefined,'theory-choice'),checkbox=element('input');checkbox.type='checkbox';checkbox.value=String(i);checkbox.checked=s.choices.includes(i);checkbox.addEventListener('change',()=>{s.choices=[...choices.querySelectorAll('input:checked')].map(c=>Number(c.value));changed();});label.append(checkbox,element('span',option));choices.append(label);});section.append(choices);}
-   section.append(window.createTheoryAnswerSheet(part, s.answer, () => {
-    if (s.score !== null) changed();
-   }));
+   const persist = update => applySaved(storage.savePart(sourcePaper.id, part.id, update, q));
+   const choices = [];
+   if (part.options) {
+    const group = element('div', undefined, 'theory-choices');
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', `Statements for ${part.label}`);
+    part.options.forEach((option, i) => {
+     const label = element('label', undefined, 'theory-choice');
+     const checkbox = element('input');
+     checkbox.type = 'checkbox';
+     checkbox.value = String(i);
+     checkbox.addEventListener('change', () => persist({
+      choices: choices.flatMap((choice, position) => choice.checked ? [position] : []),
+      score: null,
+     }));
+     choices.push(checkbox);
+     label.append(checkbox, element('span', option));
+     group.append(label);
+    });
+    section.append(group);
+   }
+   section.append(window.createTheoryAnswerSheet(
+    part, state(part).answer, () => invalidateScore(part, q), value => persist({answer: value, score: null})
+   ));
+   const gridSource = plotGrid(part);
+   if (gridSource) {
+    const grid = [...section.querySelectorAll('.theory-original img')].find(image => image.getAttribute('src') === gridSource.src);
+    if (grid) {
+     grid.id = gridSource.id;
+     grid.setAttribute('data-annotation-sheet', '');
+     grid.addEventListener('practice-answer-ink-change', () => invalidateScore(part, q));
+    }
+   }
+   const typed = section.querySelector('.theory-typed-answer textarea');
+   typed?.addEventListener('blur', () => { typed.value = state(part).answer; });
    const toggle=element('button'),marking=element('div',undefined,'theory-marking'),markId='mark-'+part.id.replace(/[^\w-]/g,'-');toggle.type='button';toggle.className='theory-reveal';marking.id=markId;marking.setAttribute('role','region');marking.setAttribute('aria-label',`Mark scheme for ${part.label}`);toggle.setAttribute('aria-controls',markId);
    marking.append(element('h4','Mark scheme'));const points=element('ul');for(const point of part.markScheme)points.append(element('li',point));marking.append(points);
    if(part.guidance){marking.append(element('h4','How to approach it'));for(const step of part.guidance)marking.append(element('p',step));}appendImages(marking,part.markSchemeImages,sourcePaper);
    const source=element('a',`Official mark scheme · page ${part.markSchemePage}`);source.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);source.target='_blank';source.rel='noopener';marking.append(source);
-   score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}score.value=s.score===null?'':String(s.score);
+   const score=element('select',undefined,'theory-score');const scoreId='score-'+part.id.replace(/[^\w-]/g,'-'),scoreLabel=element('label','Your mark');score.id=scoreId;scoreLabel.htmlFor=scoreId;const unset=element('option','Not marked');unset.value='';score.append(unset);for(let m=0;m<=part.marks;m++){const option=element('option',`${m} / ${part.marks}`);option.value=String(m);score.append(option);}
    score.addEventListener('change', () => {
-    const wasUnmarked = s.score === null;
-    s.score = score.value === '' ? null : Number(score.value);
-    persist();
-    updateProgress();
-    if (wasUnmarked && s.score !== null && isReviewable(part)) showReview(true);
+    const wasUnmarked = state(part).score === null;
+    const mark = score.value === '' ? null : Number(score.value);
+    persist({score: mark});
+    if (wasUnmarked && mark !== null && isReviewable(part)) showReview(true);
    });
    marking.append(scoreLabel,score);
    let original;
-   function sync() {
+   function sync(s) {
+    score.value = s.score === null ? '' : String(s.score);
+    choices.forEach((choice, position) => { choice.checked = s.choices.includes(position); });
+    if (typed && typed !== document.activeElement && typed.value !== s.answer) typed.value = s.answer;
     marking.hidden = !s.revealed;
     toggle.textContent = s.revealed ? 'Hide mark scheme' : 'Reveal mark scheme';
     toggle.setAttribute('aria-expanded', String(s.revealed));
@@ -232,15 +292,16 @@
      if (original) marking.firstElementChild.after(original);
     }
    }
-   toggle.addEventListener('click', () => { s.revealed = !s.revealed; persist(); sync(); });
-   sync();
+   toggle.addEventListener('click', () => persist({revealed: !state(part).revealed}));
+   currentPartUpdates.set(part, sync);
+   sync(state(part));
    section.append(toggle,marking,questionSource(sourcePaper,part));questionRoot.append(section);
   }
   updateProgress();
  }
  function saveView() {
   const question = paper.questions[index];
-  storage.saveView({
+  saved = storage.saveView({
    paperId: paper.id,
    chapterId: chapter.value,
    typeId: questionType.value,
@@ -267,7 +328,7 @@
   title.focus();
  }
  function renderChapters(){chapter.replaceChildren();const all=element('option',`All chapters (${paper.questions.length} questions)`);all.value='all';chapter.append(all);for(const c of chapters){const count=paper.questions.filter(q=>(q.chapterIds||[]).includes(c.id)).length,option=element('option',`${c.id}. ${c.title} (${count})`);option.value=String(c.id);option.disabled=count===0;chapter.append(option);}chapter.value='all';}
- function pdfPage(url,page){return Number.isInteger(page)&&page>0?url.replace(/#.*$/,'')+'#page='+page:url;}
+ function pdfPage(url,page){return window.localExamLink(Number.isInteger(page)&&page>0?url.replace(/#.*$/,'')+'#page='+page:url);}
  function questionSource(source,part){
   const note=element('p',undefined,'theory-source-note'),link=element('a',`${source.code} · Question paper page ${part.sourcePage}`);
   link.href=pdfPage(source.questionPaperUrl,part.sourcePage);link.target='_blank';link.rel='noopener';note.append(link);return note;
@@ -330,19 +391,17 @@
   if (!question) return;
   const {id} = questionOwners.get(question);
   const {flagged} = storage.questionStatus(id, question);
-  storage.saveQuestionMarker(id, question.number, {flagged: !flagged});
-  updateProgress();
+  applySaved(storage.saveQuestionMarker(id, question.number, {flagged: !flagged}));
  });
  skipButton.addEventListener('click', () => {
   const question = paper?.questions[index];
   if (!question || skipButton.disabled) return;
   const {id} = questionOwners.get(question);
   const skipped = storage.questionStatus(id, question).status === 'skipped';
-  storage.saveQuestionMarker(id, question.number, {skipped: !skipped});
+  applySaved(storage.saveQuestionMarker(id, question.number, {skipped: !skipped}));
   const scope = indexes();
   const next = scope[scope.indexOf(index) + 1];
   if (!skipped && next !== undefined) go(next);
-  else updateProgress();
  });
  byId('theory-previous').addEventListener('click',()=>{const scope=indexes();go(scope[Math.max(0,scope.indexOf(index)-1)]);});byId('theory-next').addEventListener('click',()=>{const scope=indexes();go(scope[(scope.indexOf(index)+1)%scope.length]);});
  finishButton.addEventListener('click', () => showReview());
@@ -379,9 +438,13 @@
    : 'Paper 6 practice progress was reset. Saved annotations could not be cleared.';
  });
  window.addEventListener('storage', event => {
-  if (event.key === storage.key && event.newValue === null) {
+  if (event.storageArea !== localStorage || (event.key !== storage.key && event.key !== null)) return;
+  if (event.newValue === null && localStorage.getItem(storage.key) === null) {
+   storage.forgetPending();
    saved = storage.load();
    restoreView();
+  } else {
+   applySaved(storage.load());
   }
  });
  restoreView();

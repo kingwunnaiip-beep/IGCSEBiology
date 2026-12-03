@@ -21,9 +21,12 @@
       rectangle: [4, 5], ellipse: [3, 5], text: [12, 5, 'text'],
     };
     const cursorImages = new Map();
+    const pendingInk = new Map();
+    let pendingSettings = {};
     let {tool, color, width} = defaults;
     let knownStorage;
-    let open=false,selected=null,gesture=null,frame=0,serial=0,busy=false,editor=null,laser=[],annotationPointer=null,blockedClick=null,pendingChoice=null;
+    let storageMessage = '', retry;
+    let open=false,selected=null,gesture=null,frame=0,busy=false,editor=null,laser=[],annotationPointer=null,blockedClick=null,pendingChoice=null;
     const surface=document.createElementNS(NS,'svg');surface.id='page-annotation-surface';surface.setAttribute('aria-label','Whole-page annotation layer');surface.setAttribute('role','img');surface.setAttribute('data-page-annotation','true');
     const touchCursor = document.createElement('div');
     touchCursor.className = 'pa-touch-cursor';
@@ -33,6 +36,9 @@
     document.body.append(surface,touchCursor,live);
     const ui=window.PageAnnotationToolbar.create(action);document.body.append(ui.element);
     function contextKey() {
+      if (document.querySelector('#question-search-empty:not([hidden]), #theory-navigation[hidden]')) {
+        return `${questionCount ? 'paper2' : page}:no-question`;
+      }
       if(questionCount)return 'paper2:'+((questionCount.textContent.match(/Question\s+(\d+)/i)||[])[1]||'1');
       const title=document.querySelector('#theory-title')?.textContent||'', detail=document.querySelector('#theory-paper-detail')?.textContent||'';
       return page+':'+((detail.match(/0610\/\d{2}\/(?:F\/M|M\/J|O\/N)\/\d{2}/)||[])[0]||'paper')+':'+((title.match(/Question\s+(\d+)/i)||[])[1]||'1');
@@ -51,6 +57,10 @@
     function positiveNumber(value) {
       return Number.isFinite(value) && value > 0;
     }
+    function newMarkId() {
+      const [upper, lower] = crypto.getRandomValues(new Uint32Array(2));
+      return 'pa-' + ((upper * 256 + (lower & 255)) % 1e12);
+    }
     function validMark(mark) {
       if (!mark || typeof mark.id !== 'string' || !/^pa-\d{1,12}$/.test(mark.id) ||
           !markTools.has(mark.tool) || !validColor(mark.color) || !validWidth(mark.width)) return false;
@@ -63,20 +73,27 @@
       if (mark.tool === 'check') return positiveNumber(mark.size);
       return true;
     }
-    function storageError() {
-      document.dispatchEvent(new CustomEvent('practice-storage-error', {
-        detail: 'Annotations could not be saved in this browser.'
-      }));
+    function reportStorage(message) {
+      if (message === storageMessage) return;
+      storageMessage = message;
+      document.dispatchEvent(new CustomEvent('practice-annotation-storage', {detail: message}));
+      if (message) announce(message);
     }
-    function restoreSaved(raw) {
-      let saved;
-      try { saved = JSON.parse(raw); } catch (_) { storageError(); }
+    function readSaved(raw) {
+      try {
+        const saved = JSON.parse(raw);
+        if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+      } catch (_) {
+        reportStorage('Saved annotations could not be read in this browser.');
+      }
+      return {};
+    }
+    function restoreSaved(saved) {
       finishGesture(true);
       cancelText();
       selected = annotationPointer = blockedClick = null;
       laser = [];
       contexts.clear();
-      serial = 0;
       tool = validTools.has(saved?.tool) ? saved.tool : defaults.tool;
       color = validColor(saved?.color) ? saved.color : defaults.color;
       width = validWidth(saved?.width) ? saved.width : defaults.width;
@@ -86,7 +103,6 @@
         const valid = marks.filter(mark => {
           if (!validMark(mark) || ids.has(mark.id)) return false;
           ids.add(mark.id);
-          serial = Math.max(serial, Number(mark.id.slice(3)));
           return true;
         });
         if (valid.length) contexts.set(context, newContext(valid));
@@ -98,36 +114,98 @@
       try {
         const raw = localStorage.getItem(storageKey);
         if (raw === knownStorage) return;
-        knownStorage = raw;
-        restoreSaved(raw);
-      } catch (_) { storageError(); }
-    }
-    function save() {
-      try {
-        const raw = localStorage.getItem(storageKey);
-        // Honor an update from another tab even before its storage event arrives.
-        if (raw !== knownStorage) {
-          knownStorage = raw;
-          restoreSaved(raw);
+        if (raw === null) discardPending();
+        else if (hasPending()) {
+          save();
           return;
         }
-        const notes = {};
-        for (const [context, {history, index}] of contexts) {
-          if (history[index] !== '[]') notes[context] = JSON.parse(history[index]);
+        knownStorage = raw;
+        reportStorage('');
+        restoreSaved(readSaved(raw));
+      } catch (_) {
+        reportStorage('Saved annotations could not be read in this browser.');
+      }
+    }
+    function hasPending() {
+      return pendingInk.size || Object.keys(pendingSettings).length;
+    }
+    function discardPending() {
+      pendingInk.clear();
+      pendingSettings = {};
+      clearTimeout(retry);
+    }
+    function queueInk(previous, current) {
+      const base = pendingInk.get(key)?.base ?? previous;
+      if (base === current) pendingInk.delete(key);
+      else pendingInk.set(key, {base, current});
+      save();
+    }
+    function mergeInk(latest, {base, current}) {
+      const before = new Map(JSON.parse(base).map(mark => [mark.id, mark]));
+      const after = new Map(JSON.parse(current).map(mark => [mark.id, mark]));
+      const merged = new Map(latest.map(mark => [mark.id, mark]));
+      for (const id of before.keys()) {
+        if (!after.has(id)) merged.delete(id);
+      }
+      for (const [id, mark] of after) {
+        if (!before.has(id) || (merged.has(id) && JSON.stringify(mark) !== JSON.stringify(before.get(id)))) {
+          merged.set(id, mark);
         }
-        const next = JSON.stringify({tool, color, width, notes});
+      }
+      return [...merged.values()];
+    }
+    function save() {
+      if (!hasPending()) {
+        clearTimeout(retry);
+        reportStorage('');
+        return;
+      }
+      const savedInkChanges = [];
+      try {
+        const raw = localStorage.getItem(storageKey);
+        if (raw === null && knownStorage) {
+          // An external reset also discards changes awaiting a retry.
+          discardPending();
+          knownStorage = null;
+          restoreSaved({});
+          reportStorage('');
+          return;
+        }
+        const saved = readSaved(raw);
+        const notes = {...saved.notes};
+        for (const [context, pending] of pendingInk) {
+          const previous = Array.isArray(notes[context]) ? notes[context].filter(validMark) : [];
+          const current = mergeInk(previous, pending);
+          if (current.length) notes[context] = current;
+          else delete notes[context];
+          savedInkChanges.push({previous, current});
+        }
+        const record = {...defaults, ...saved, ...pendingSettings, notes};
+        const next = JSON.stringify(record);
         localStorage.setItem(storageKey, next);
+        const changedElsewhere = raw !== knownStorage;
         knownStorage = next;
-      } catch (_) { storageError(); }
+        discardPending();
+        if (changedElsewhere) restoreSaved(record);
+        reportStorage('');
+      } catch (_) {
+        reportStorage('Annotations could not be saved in this browser. Changes are available in this tab and will retry automatically.');
+        clearTimeout(retry);
+        retry = setTimeout(save, 2000);
+        return;
+      }
+      for (const {previous, current} of savedInkChanges) notifySheetChanges(previous, current);
     }
     function clearSaved() {
-      restoreSaved(null);
       try {
         localStorage.removeItem(storageKey);
         knownStorage = null;
+        discardPending();
+        restoreSaved({});
+        reportStorage('');
         return true;
       } catch (_) {
-        storageError();
+        reportStorage('Saved annotations could not be cleared in this browser.');
         return false;
       }
     }
@@ -180,16 +258,22 @@
     function notifySheetChanges(previous, current) {
       if (questionCount) return;
       const sheets = new Map();
-      for (const sheet of document.querySelectorAll('[data-annotation-sheet][id]')) {
-        sheets.set('#' + CSS.escape(sheet.id), {sheet, previous: [], current: []});
+      for (const [phase, marks] of [['previous', previous], ['current', current]]) {
+        for (const mark of marks) {
+          const selector = mark.anchor.selector;
+          if (!selector?.startsWith('#answer-')) continue;
+          if (!sheets.has(selector)) sheets.set(selector, {previous: [], current: []});
+          sheets.get(selector)[phase].push(mark);
+        }
       }
-      if (!sheets.size) return;
-      for (const [phase, snapshot] of [['previous', previous], ['current', current]]) {
-        for (const mark of JSON.parse(snapshot)) sheets.get(mark.anchor.selector)?.[phase].push(mark);
-      }
-      for (const ink of sheets.values()) {
+      for (const [selector, ink] of sheets) {
         if (JSON.stringify(ink.previous) !== JSON.stringify(ink.current)) {
-          ink.sheet.dispatchEvent(new Event('practice-answer-ink-change', {bubbles: true}));
+          const sheet = document.getElementById(selector.slice(1));
+          if (sheet?.hasAttribute('data-annotation-sheet')) {
+            sheet.dispatchEvent(new Event('practice-answer-ink-change', {bubbles: true}));
+          } else {
+            document.dispatchEvent(new CustomEvent('practice-offscreen-ink-saved', {detail: selector}));
+          }
         }
       }
     }
@@ -199,8 +283,7 @@
         s.history = s.history.slice(0, s.index + 1);
         s.history.push(current);
         s.index++;
-        save();
-        if (state() === s) notifySheetChanges(previous, current);
+        queueInk(previous, current);
       }
       sync();
       schedule();
@@ -214,8 +297,7 @@
       s.index = next;
       s.marks = JSON.parse(current);
       selected = null;
-      save();
-      if (state() === s) notifySheetChanges(previous, current);
+      queueInk(previous, current);
       sync();
       schedule();
       announce(delta < 0 ? 'Annotation undone' : 'Annotation redone');
@@ -313,7 +395,7 @@
         const current=rendered.get(selected),handle=selectionHandleAt(pos.x,pos.y);
         const m=handle!==null?current.mark:hit(pos.x,pos.y);selected=m?.id||null;
         if(m)gesture={id:e.pointerId,type:handle!==null?'resize':'move',before,start:pos,mark:m,original:clone(m),box:rendered.get(m.id).box,handle};schedule();
-      }else{const anchor=anchorAt(pos.x,pos.y),m={id:'pa-'+(++serial),tool,color,width,anchor,points:[point(pos.x,pos.y,anchor)]};if(shapeTools.has(tool))m.points.push({...m.points[0]});if(tool==='check')m.size=36;state().marks.push(m);gesture={id:e.pointerId,type:'draw',before,mark:m,start:pos};selected=null;schedule();}
+      }else{const anchor=anchorAt(pos.x,pos.y),m={id:newMarkId(),tool,color,width,anchor,points:[point(pos.x,pos.y,anchor)]};if(shapeTools.has(tool))m.points.push({...m.points[0]});if(tool==='check')m.size=36;state().marks.push(m);gesture={id:e.pointerId,type:'draw',before,mark:m,start:pos};selected=null;schedule();}
       if (gesture) {
         surface.setPointerCapture(e.pointerId);
         showTouchCursor(e, {x: e.clientX, y: e.clientY});
@@ -375,7 +457,7 @@
     surface.addEventListener('dblclick',e=>{if(tool!=='select')return;const m=hit(e.clientX,e.clientY);if(m?.tool==='text')openText(m.anchor,{x:e.clientX,y:e.clientY},m);});
     function cancelText(){if(editor){editor.remove();editor=null;}}
     function openText(anchor,pos,existing){cancelText();const root=document.createElement('div');root.className='pa-text-editor';root.setAttribute('data-annotation-editor','true');root.style.left=Math.max(8,Math.min(pos.x,innerWidth-240))+'px';root.style.top=Math.max(8,Math.min(pos.y,innerHeight-145))+'px';const input=document.createElement('textarea');input.setAttribute('aria-label','Annotation text');input.placeholder='Type a note';input.value=existing?.text||'';input.style.color=color;const save=document.createElement('button'),cancel=document.createElement('button');save.type=cancel.type='button';save.textContent='✓';save.title='Save text';save.setAttribute('aria-label','Save annotation text');cancel.textContent='×';cancel.title='Cancel text';cancel.setAttribute('aria-label','Cancel annotation text');root.append(input,save,cancel);document.body.append(root);editor=root;
-      function accept(){const text=input.value.trim();if(text){if(existing)existing.text=text;else state().marks.push({id:'pa-'+(++serial),tool:'text',color,width,anchor,points:[point(pos.x,pos.y,anchor)],fontSize:Math.max(16,width*5+8),text});commit();}cancelText();}
+      function accept(){const text=input.value.trim();if(text){if(existing)existing.text=text;else state().marks.push({id:newMarkId(),tool:'text',color,width,anchor,points:[point(pos.x,pos.y,anchor)],fontSize:Math.max(16,width*5+8),text});commit();}cancelText();}
       save.addEventListener('click',accept);cancel.addEventListener('click',cancelText);input.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();accept();}else if(e.key==='Escape'){e.preventDefault();cancelText();}});requestAnimationFrame(()=>input.focus());
     }
     let capturePromise;
@@ -399,7 +481,10 @@
       else if (type === 'redo') { history(1); return; }
       else if (type === 'clear') { finishGesture(); cancelText(); state().marks = []; selected = null; commit(); announce('Annotations cleared'); return; }
       else if (type === 'download') { download(); return; }
-      if (tool !== previousTool || color !== previousColor || width !== previousWidth) save();
+      if (tool !== previousTool) pendingSettings.tool = tool;
+      if (color !== previousColor) pendingSettings.color = color;
+      if (width !== previousWidth) pendingSettings.width = width;
+      if (hasPending()) save();
       sync();
       schedule();
     }
@@ -408,7 +493,9 @@
     new ResizeObserver(schedule).observe(document.body);
     new MutationObserver(records=>{if(records.every(r=>surface.contains(r.target)||ui.element.contains(r.target)||r.target===live||r.target===touchCursor||r.target.closest?.('.pa-text-editor')))return;const next=contextKey();if(next!==key){finishGesture(true);cancelText();key=next;selected=null;laser=[];sync();}schedule();}).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','style','hidden','open']});
     window.addEventListener('storage', event => {
+      if (event.storageArea !== localStorage) return;
       if (event.key === storageKey || event.key === null) refreshSaved();
+      else if (hasPending()) save();
     });
     window.addEventListener('pageshow', event => {
       if (event.persisted) refreshSaved();

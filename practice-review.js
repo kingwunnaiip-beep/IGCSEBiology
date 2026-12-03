@@ -73,10 +73,14 @@
     return node;
   }
 
-  window.showPracticeReview = ({ scope, stats, groups, successMessage, restart }) => {
+  window.showPracticeReview = ({ scope, stats, groups, successMessage, restart, refresh = false }) => {
     dialog ??= createDialog();
-    if (dialog.open) return;
-    trigger = document.activeElement;
+    const wasOpen = dialog.open;
+    if (wasOpen && !refresh) return;
+    const focusedText = wasOpen && dialog.contains(document.activeElement)
+      ? document.activeElement.textContent
+      : null;
+    if (!wasOpen) trigger = document.activeElement;
 
     const header = element('header', undefined, 'practice-review-header');
     const heading = element('h2', 'Session review');
@@ -108,8 +112,10 @@
     }
     actions.append(button('Back to practice', () => dialog.close()));
     dialog.replaceChildren(header, content, actions);
-    dialog.showModal();
-    heading.focus();
+    if (!wasOpen) dialog.showModal();
+    const matchingButton = focusedText && [...dialog.querySelectorAll('button')]
+      .find(button => button.textContent === focusedText);
+    (matchingButton || heading).focus({preventScroll: true});
   };
 
   window.showTheoryPracticeReview = ({ scope, parts, completeOnly = false }) => {

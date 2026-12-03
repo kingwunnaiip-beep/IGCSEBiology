@@ -28,7 +28,7 @@
 
       const caption = document.createElement('figcaption');
       const sourceLink = document.createElement('a');
-      sourceLink.href = paper.markSchemeUrl.replace(/#.*$/, '') + '#page=' + crop.page;
+      sourceLink.href = window.localExamLink(paper.markSchemeUrl.replace(/#.*$/, '') + '#page=' + crop.page);
       sourceLink.target = '_blank';
       sourceLink.rel = 'noopener';
       sourceLink.textContent = `PDF page ${crop.page}`;

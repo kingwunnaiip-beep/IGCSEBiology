@@ -28,9 +28,10 @@ body:has(#page-annotation-ui.is-open) .theory-page {
 }
 body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
 .theory-main { min-width:0; overflow-wrap:anywhere; font-size:calc(16px * var(--theory-scale,1)); }
-.theory-main h1 { font-size:1.6em; }
+.theory-main #theory-title { margin-block:.67em; font-size:1.6em; font-weight:bold; line-height:normal; }
 .theory-main p { line-height:1.65; white-space:pre-line; }
 .theory-panel {
+ --muted:#384f44;
  position:fixed;
  right:var(--theory-drawer-right);
  bottom:var(--theory-drawer-bottom);
@@ -54,6 +55,7 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
  transform-origin:center;
 }
 .theory-panel select,.theory-score { width:100%; max-width:100%; padding:12px; border:1px solid #b6c9b8; border-radius:7px; color:var(--ink); background:var(--white); font:inherit; }
+.theory-panel:has(.practice-question-actions:not([hidden])) { scroll-padding-top:126px; }
 .theory-panel label { display:block; margin:0 0 7px; font-weight:700; }
 .theory-paper-detail { color:var(--muted); line-height:1.6; }
 .theory-part { margin:22px 0; padding:20px; border:1px solid var(--line); border-radius:10px; background:rgba(255,254,250,.85); }
@@ -130,6 +132,20 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
 .theory-choice input { flex:0 0 auto; width:20px; height:20px; margin:3px 0; accent-color:var(--green); }
 .theory-part details { margin:12px 0; }
 .theory-part summary { cursor:pointer; color:var(--green-dark); font-weight:700; }
+.theory-part .theory-typed-answer { margin:0 0 12px; }
+.theory-typed-answer textarea {
+ display:block;
+ width:100%;
+ max-width:100%;
+ margin-block-start:8px;
+ padding:8px 10px;
+ resize:vertical;
+ border:1px solid #829f8e;
+ border-radius:7px;
+ color:var(--ink);
+ background:var(--white);
+ font:inherit;
+}
 
 .theory-panel[hidden] { display:none; }
 .theory-panel > .practice-finish { width:100%; }
@@ -137,7 +153,8 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
  position:sticky;
  top:0;
  z-index:1;
- display:flex;
+ display:grid;
+ grid-template-columns:44px minmax(0, 1fr);
  gap:8px;
  margin:0 -16px 12px;
  padding:10px 16px;
@@ -146,10 +163,15 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
  -webkit-backdrop-filter:blur(5px);
  backdrop-filter:blur(5px);
 }
+.theory-panel-header .practice-question-actions {
+ grid-column:1 / -1;
+ flex-wrap:nowrap;
+ margin:0;
+}
+.theory-panel-header .practice-question-actions button { flex:1 1 0; }
 .theory-panel-close {
  display:grid;
  place-items:center;
- flex:0 0 44px;
  width:44px;
  height:44px;
  margin:0;
@@ -169,7 +191,6 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
 .theory-panel-drag {
  display:grid;
  place-items:center;
- flex:1;
  min-width:0;
  padding:0;
  border:0;

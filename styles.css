@@ -2,7 +2,7 @@
 		:root {
 			color-scheme: light;
 			--ink: #193b34;
-			--muted: #61766c;
+			--muted: #586d63;
 			--green: #1e654f;
 			--green-dark: #174a3b;
 			--paper: #f4f6ef;
@@ -70,6 +70,7 @@
 			right: max(14px, env(safe-area-inset-right));
 			bottom: max(14px, env(safe-area-inset-bottom));
 			z-index: 20;
+			pointer-events: none;
 			display: flex;
 			align-items: center;
 			gap: 11px;

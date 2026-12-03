@@ -2194,6 +2194,125 @@ window.paper6QuestionTypes = {
       "m21-62-2c": [
         "planning"
       ]
+    },
+    "0610-on21-61": {
+      "w21-61-1ai": [
+        "tables-graphs"
+      ],
+      "w21-61-1aii": [
+        "apparatus"
+      ],
+      "w21-61-1aiii": [
+        "interpreting",
+        "apparatus"
+      ],
+      "w21-61-1aiv": [
+        "interpreting"
+      ],
+      "w21-61-1b": [
+        "errors-improvements",
+        "planning"
+      ],
+      "w21-61-1c": [
+        "planning",
+        "apparatus"
+      ],
+      "w21-61-1d": [
+        "planning",
+        "apparatus"
+      ],
+      "w21-61-2ai": [
+        "planning"
+      ],
+      "w21-61-2aii": [
+        "planning"
+      ],
+      "w21-61-2aiii": [
+        "errors-improvements"
+      ],
+      "w21-61-2bi": [
+        "calculations"
+      ],
+      "w21-61-2bii": [
+        "tables-graphs"
+      ],
+      "w21-61-2biii": [
+        "interpreting",
+        "tables-graphs"
+      ],
+      "w21-61-2biv": [
+        "tables-graphs",
+        "interpreting"
+      ],
+      "w21-61-2ci": [
+        "drawings-measurements"
+      ],
+      "w21-61-2cii": [
+        "drawings-measurements",
+        "calculations"
+      ]
+    },
+    "0610-on22-61": {
+      "w22-61-1ai": [
+        "tables-graphs",
+        "calculations"
+      ],
+      "w22-61-1aii": [
+        "apparatus"
+      ],
+      "w22-61-1aiii": [
+        "interpreting"
+      ],
+      "w22-61-1aiv": [
+        "planning"
+      ],
+      "w22-61-1av": [
+        "errors-improvements"
+      ],
+      "w22-61-1avi": [
+        "errors-improvements",
+        "apparatus"
+      ],
+      "w22-61-1bi": [
+        "interpreting"
+      ],
+      "w22-61-1bii": [
+        "interpreting",
+        "calculations"
+      ],
+      "w22-61-1biii": [
+        "tables-graphs"
+      ],
+      "w22-61-1biv": [
+        "tables-graphs",
+        "interpreting"
+      ],
+      "w22-61-1bv": [
+        "apparatus"
+      ],
+      "w22-61-2ai": [
+        "drawings-measurements",
+        "calculations"
+      ],
+      "w22-61-2aii": [
+        "drawings-measurements"
+      ],
+      "w22-61-2b": [
+        "interpreting"
+      ],
+      "w22-61-2ci": [
+        "planning"
+      ],
+      "w22-61-2cii": [
+        "calculations"
+      ],
+      "w22-61-2ciii": [
+        "interpreting"
+      ],
+      "w22-61-3": [
+        "planning",
+        "apparatus"
+      ]
     }
   }
 };

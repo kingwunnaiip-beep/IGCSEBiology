@@ -4161,3 +4161,39 @@ Source figures are from the Cambridge question papers. Explanations contain orig
 - Q1102 matches [0610/22/M/J/26 Q28, page 12](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=12). © UCLES 2026. `q1102-explanation.svg` is an original teaching illustration. Supporting image by OpenStax College. [Source](https://commons.wikimedia.org/wiki/File:2910_The_Placenta-02.jpg) · [Licence](https://creativecommons.org/licenses/by/3.0). 
 - Q1103 matches [0610/23/M/J/26 Q33, page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf#page=13). © UCLES 2026. `q1103-explanation.svg` is an original teaching illustration. Supporting image by Robert Scarth. [Source](https://commons.wikimedia.org/wiki/File:Light_Roan_Shorthorn_Heifer_DSCN1872b.jpg) · [Licence](https://creativecommons.org/licenses/by-sa/2.0/). 
 - Q1104 matches [0610/22/M/J/26 Q37, page 15](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf#page=15). © UCLES 2026. `q1104-explanation.svg` is an original teaching illustration. Supporting image by USGS. [Source](https://commons.wikimedia.org/wiki/File:A_eutrophic_lake,_with_excess_algal_growth.jpg) · [Public domain](https://commons.wikimedia.org/wiki/Commons:Public_domain). 
+
+## Paper 2 figures restored from examination pages
+
+These figures are direct crops of published Cambridge IGCSE Biology question papers. Copyright belongs to Cambridge University Press & Assessment.
+
+- `images/question-5.png` — [0610/23/M/J/26 Q3, PDF page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf#page=2).
+- `images/question-11.png` — [0610/21/O/N/18 Q14, PDF page 7](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_21.pdf#page=7).
+- `images/question-15.png` — [0610/22/O/N/24 Q9, PDF page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_22.pdf#page=4).
+- `images/question-17.png` — [0610/22/O/N/24 Q15, PDF page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_22.pdf#page=6).
+- `images/question-18.png` — [0610/21/M/J/26 Q15, PDF page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf#page=8).
+- `images/question-19.png` — [0610/23/M/J/26 Q15, PDF page 7](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf#page=7).
+- `images/question-20.png` — [0610/22/F/M/21 Q20, PDF page 9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf#page=9).
+- `images/question-21.png` — [0610/11/M/J/15 Q18, PDF page 9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s15_qp_11.pdf#page=9).
+- `images/question-23.png` — [0610/21/O/N/24 Q17, PDF page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf#page=8).
+- `images/question-24.png` — [0610/23/M/J/21 Q14, PDF page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_23.pdf#page=6).
+- `images/question-26.png` — [0610/23/O/N/24 Q12, PDF page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_23.pdf#page=6).
+- `images/question-27.png` — [0610/23/O/N/23 Q10, PDF page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_23.pdf#page=4).
+- `images/question-28.png` — [0610/23/O/N/23 Q12, PDF page 5](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_23.pdf#page=5).
+- `images/question-40.png` — [0610/21/O/N/23 Q9, PDF page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_21.pdf#page=4).
+- `images/question-59.png` — [0610/21/M/J/25 Q23, PDF page 9](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_21.pdf#page=9).
+- `images/q755-audited-figure.png` — [0610/22/F/M/20 Q10, PDF page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf#page=4).
+- `images/q757-audited-figure.png` — [0610/22/F/M/20 Q20, PDF page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf#page=8).
+- `images/q758-audited-figure.png` — [0610/22/F/M/20 Q30, PDF page 11](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m20_qp_22.pdf#page=11).
+- `images/q762-audited-figure.png` — [0610/22/F/M/21 Q1, PDF page 2](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf#page=2).
+- `images/q763-audited-figure.png` — [0610/22/F/M/21 Q6, PDF page 3](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf#page=3).
+- `images/q764-audited-figure.png` — [0610/22/F/M/21 Q7, PDF page 4](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m21_qp_22.pdf#page=4).
+- `images/q345-exam-plant.png` — [0610/22/M/J/18 Q4, PDF page 3](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s18_qp_22.pdf#page=3).
+- `images/q352-exam-genetic-cross.png` — [0610/22/M/J/18 Q33, PDF page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s18_qp_22.pdf#page=13).
+- `images/q476-exam-starch-apparatus.png` — [0610/22/O/N/18 Q9, PDF page 5](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=5).
+- `images/q477-exam-leaf-cells.png` — [0610/22/O/N/18 Q12, PDF page 6](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=6).
+- `images/q478-exam-seasons.png` — [0610/22/O/N/18 Q16, PDF page 8](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=8).
+- `images/q479-exam-resting-trace.png` — [0610/22/O/N/18 Q20, PDF page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=10).
+- `images/q479-exam-answer-traces.png` — [0610/22/O/N/18 Q20, PDF page 10](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=10).
+- `images/q482-exam-mrsa-graph.png` — [0610/22/O/N/18 Q26, PDF page 13](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=13).
+- `images/q483-exam-fermenter.png` — [0610/22/O/N/18 Q37, PDF page 17](https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf#page=17).
+

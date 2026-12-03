@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  window.createTheoryAnswerSheet = (part, savedAnswer, onInkChange) => {
+  window.createTheoryAnswerSheet = (part, savedAnswer, onInkChange, onTextChange) => {
     const area = document.createDocumentFragment();
     const heading = document.createElement('div');
     heading.className = 'theory-answer-heading';
@@ -37,6 +37,20 @@
     sheet.style.setProperty('--answer-line-count', 2 * part.marks);
     sheet.addEventListener('practice-answer-ink-change', onInkChange);
     area.append(sheet);
+
+    if (onTextChange) {
+      const typed = document.createElement('details');
+      typed.className = 'theory-typed-answer';
+      const summary = document.createElement('summary');
+      summary.textContent = 'Type an answer';
+      const editor = document.createElement('textarea');
+      editor.setAttribute('aria-label', `Typed answer for ${part.label}`);
+      editor.rows = 3;
+      editor.value = savedAnswer;
+      editor.addEventListener('input', () => onTextChange(editor.value));
+      typed.append(summary, editor);
+      area.append(typed);
+    }
     return area;
   };
 })();

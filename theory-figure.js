@@ -40,7 +40,7 @@
       if (sourcePageUrl) {
         const source = document.createElement('a');
         const page = sourcePageUrl.match(/#page=(\d+)$/)?.[1];
-        source.href = sourcePageUrl;
+        source.href = window.localExamLink(sourcePageUrl);
         source.target = '_blank';
         source.rel = 'noopener';
         source.textContent = page ? `Source PDF page ${page}` : 'Source PDF';

@@ -9,12 +9,15 @@
     const label = document.createElement('span');
     label.textContent = part.options ? 'Your working or notes' : 'Your answer';
 
+    const actions = document.createElement('div');
+    actions.className = 'theory-answer-actions';
     const write = document.createElement('button');
     write.type = 'button';
     write.textContent = 'Write on sheet';
     write.setAttribute('aria-label', `Write on sheet for ${part.label}`);
     write.addEventListener('click', () => window.PageAnnotations?.startWriting?.());
-    heading.append(label, write);
+    actions.append(write);
+    heading.append(label, actions);
     area.append(heading);
 
     if (savedAnswer.trim()) {
@@ -39,17 +42,37 @@
     area.append(sheet);
 
     if (onTextChange) {
-      const typed = document.createElement('details');
+      const typed = document.createElement('div');
       typed.className = 'theory-typed-answer';
-      const summary = document.createElement('summary');
-      summary.textContent = 'Type an answer';
+      typed.id = `${sheet.id}-typed`;
+      typed.hidden = true;
       const editor = document.createElement('textarea');
       editor.setAttribute('aria-label', `Typed answer for ${part.label}`);
       editor.rows = 3;
       editor.value = savedAnswer;
       editor.addEventListener('input', () => onTextChange(editor.value));
-      typed.append(summary, editor);
-      area.append(typed);
+
+      const type = document.createElement('button');
+      type.type = 'button';
+      type.textContent = 'Type an answer';
+      type.setAttribute('aria-label', `Type an answer for ${part.label}`);
+      type.setAttribute('aria-controls', typed.id);
+      type.setAttribute('aria-expanded', 'false');
+      function setEditorOpen(open) {
+        typed.hidden = !open;
+        type.setAttribute('aria-expanded', String(open));
+        if (open) editor.focus();
+      }
+      type.addEventListener('click', () => setEditorOpen(typed.hidden));
+      editor.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || event.isComposing) return;
+        event.preventDefault();
+        setEditorOpen(false);
+        type.focus();
+      });
+      actions.append(type);
+      typed.append(editor);
+      area.insertBefore(typed, sheet);
     }
     return area;
   };

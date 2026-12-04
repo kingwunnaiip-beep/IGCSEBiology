@@ -8,7 +8,7 @@
  const chooser=byId('theory-paper'),chapter=byId('theory-chapter'),questionRoot=byId('theory-question'),title=byId('theory-title'),nav=byId('theory-question-nav');
  const finishButton = byId('practice-finish');
  const questionActions = byId('practice-question-actions');
- const flagButton = byId('flag-question'), skipButton = byId('skip-question');
+ const skipButton = byId('skip-question');
  const questionOwners = new Map(), partOwners = new Map(), sheetOwners = new Map();
  for (const source of papers) {
   for (const question of source.questions) {
@@ -23,7 +23,7 @@
  const currentPartUpdates = new Map();
  const allPapers={id:'all',questions:papers.flatMap(p=>p.questions),totalMarks:papers.reduce((sum,p)=>sum+p.totalMarks,0)};
  const status = byId('theory-save-status');
- const storage = window.createTheoryPracticeStorage(4, status);
+ const storage = window.createTheoryPracticeStorage(4, status, papers);
  let saved = storage.load();
  let paper = null, index = 0, scale = 1;
  const searchStatus = byId('theory-search-status');
@@ -58,6 +58,7 @@
    answer: typeof s?.answer === 'string' ? s.answer : '',
    score: Number.isInteger(s?.score) && s.score >= 0 && s.score <= part.marks ? s.score : null,
    revealed: s?.revealed === true,
+   flagged: s?.flagged === true,
    choices: Array.isArray(s?.choices) ? s.choices.filter(v => Number.isInteger(v) && v >= 0 && v < (part.options || []).length) : [],
   };
  }
@@ -101,9 +102,7 @@
   const current=paper.questions[index],owner=questionOwners.get(current);
   questionActions.hidden = !current;
   if (current) {
-   const {status, flagged} = storage.questionStatus(owner.id, current);
-   flagButton.textContent = flagged ? 'Remove flag' : 'Flag question';
-   flagButton.setAttribute('aria-pressed', String(flagged));
+   const {status} = storage.questionStatus(owner.id, current);
    skipButton.textContent = status === 'skipped' ? 'Mark unfinished' : 'Skip question';
    skipButton.disabled = status === 'correct' || status === 'wrong';
   }
@@ -155,8 +154,12 @@
   if(q.context)questionRoot.append(element('p',q.context));appendImages(questionRoot,q.images,sourcePaper);
   for(const part of q.parts){
    const section=element('section',undefined,'theory-part'),heading=element('h3',part.withdrawn?`${part.label} [withdrawn · printed ${part.printedMarks} marks]`:`${part.label} [${part.marks} ${part.marks===1?'mark':'marks'}]`);
-   section.dataset.part=part.id;section.append(heading,element('p',part.prompt,'theory-prompt'));appendImages(section,part.images,sourcePaper);
+   const persist = update => applySaved(storage.savePart(sourcePaper.id, part.id, update, q));
+   const flag = window.createTheoryPartFlag(part.label, state(part).flagged, () => persist({flagged: !state(part).flagged}));
+   const syncFlag = s => flag.setAttribute('aria-pressed', String(s.flagged));
+   section.dataset.part=part.id;section.append(heading,flag,element('p',part.prompt,'theory-prompt'));appendImages(section,part.images,sourcePaper);
    if(part.withdrawn){
+    currentPartUpdates.set(part, syncFlag);
     section.classList.add('theory-withdrawn');
     const notice=element('p','This part was withdrawn in the official mark scheme. It is shown for reference and excluded from self-marking.','theory-withdrawal');notice.setAttribute('role','note');section.insertBefore(notice,heading.nextSibling);
     const original = window.createOriginalMarkScheme?.(sourcePaper, part);
@@ -167,7 +170,6 @@
     }
     const link=element('a',`Official withdrawal notice · mark scheme page ${part.markSchemePage}`);link.href=pdfPage(sourcePaper.markSchemeUrl,part.markSchemePage);link.target='_blank';link.rel='noopener';section.append(link,questionSource(sourcePaper,part));questionRoot.append(section);continue;
    }
-   const persist = update => applySaved(storage.savePart(sourcePaper.id, part.id, update, q));
    const choices = [];
    if (part.options) {
     const group = element('div', undefined, 'theory-choices');
@@ -207,6 +209,7 @@
    marking.append(scoreLabel,score);
    let original;
    function sync(s) {
+    syncFlag(s);
     score.value = s.score === null ? '' : String(s.score);
     choices.forEach((choice, position) => { choice.checked = s.choices.includes(position); });
     if (typed && typed !== document.activeElement && typed.value !== s.answer) typed.value = s.answer;
@@ -296,13 +299,6 @@
   saveView();
  }
  chapter.addEventListener('change', applyFilters);
- flagButton.addEventListener('click', () => {
-  const question = paper?.questions[index];
-  if (!question) return;
-  const {id} = questionOwners.get(question);
-  const {flagged} = storage.questionStatus(id, question);
-  applySaved(storage.saveQuestionMarker(id, question.number, {flagged: !flagged}));
- });
  skipButton.addEventListener('click', () => {
   const question = paper?.questions[index];
   if (!question || skipButton.disabled) return;

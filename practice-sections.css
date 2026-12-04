@@ -58,8 +58,25 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
 .theory-panel:has(.practice-question-actions:not([hidden])) { scroll-padding-top:126px; }
 .theory-panel label { display:block; margin:0 0 7px; font-weight:700; }
 .theory-paper-detail { color:var(--muted); line-height:1.6; }
-.theory-part { margin:22px 0; padding:20px; border:1px solid var(--line); border-radius:10px; background:rgba(255,254,250,.85); }
-.theory-part h3 { margin:0 0 12px; }
+.theory-part { position:relative; margin:22px 0; padding:20px; border:1px solid var(--line); border-radius:10px; background:rgba(255,254,250,.85); }
+.theory-part h3 { min-block-size:32px; margin:0 0 12px; padding-inline-end:44px; }
+.theory-part-flag {
+ position:absolute;
+ inset-block-start:8px;
+ inset-inline-end:8px;
+ display:grid;
+ place-items:center;
+ inline-size:44px;
+ block-size:44px;
+ min-height:0;
+ padding:0;
+ color:#526860;
+ background:transparent;
+}
+.theory-part-flag svg { width:23px; height:23px; fill:none; }
+.theory-part-flag[aria-pressed="true"] { color:#175bb5; }
+.theory-part-flag[aria-pressed="true"] svg { fill:currentColor; }
+.theory-part-flag:not(:disabled):hover { background:#e8f1ff; transform:none; }
 .theory-prompt { white-space:pre-line; overflow-wrap:anywhere; }
 .theory-answer-heading {
  display:flex;
@@ -69,6 +86,7 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
  margin-block:12px 8px;
  font-weight:700;
 }
+.theory-answer-actions { display:flex; flex-wrap:wrap; gap:8px; }
 .theory-answer-heading button {
  min-height:36px;
  padding:7px 12px;
@@ -132,12 +150,11 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
 .theory-choice input { flex:0 0 auto; width:20px; height:20px; margin:3px 0; accent-color:var(--green); }
 .theory-part details { margin:12px 0; }
 .theory-part summary { cursor:pointer; color:var(--green-dark); font-weight:700; }
-.theory-part .theory-typed-answer { margin:0 0 12px; }
+.theory-typed-answer { margin-bottom:12px; }
 .theory-typed-answer textarea {
  display:block;
  width:100%;
  max-width:100%;
- margin-block-start:8px;
  padding:8px 10px;
  resize:vertical;
  border:1px solid #829f8e;

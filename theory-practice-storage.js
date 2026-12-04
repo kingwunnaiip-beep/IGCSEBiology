@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  window.createTheoryPracticeStorage = (paperNumber, status) => {
+  window.createTheoryPracticeStorage = (paperNumber, status, papers = []) => {
     const key = `igcse0610-paper${paperNumber}-v1`;
     const pendingParts = new Map();
     const pendingMarkers = new Map();
@@ -38,6 +38,24 @@
       }
     }
 
+    function migrateQuestionFlags(record) {
+      for (const { id: paperId, questions } of papers) {
+        if (!record._questionMarkers?.[paperId]) continue;
+        for (const { number, parts } of questions) {
+          if (getMarker(record, paperId, number)?.flagged !== true || !parts.length) continue;
+          if (!isRecord(record[paperId])) record[paperId] = {};
+          const paperProgress = record[paperId];
+          for (const { id: partId } of parts) {
+            const previous = paperProgress[partId];
+            if (typeof previous?.flagged === 'boolean') continue;
+            paperProgress[partId] = { ...(isRecord(previous) ? previous : {}), flagged: true };
+          }
+          updateMarker(record, paperId, number, { flagged: false });
+        }
+      }
+      return record;
+    }
+
     function marksStatus(paperProgress, question) {
       let hasMarkablePart = false;
       let fullMarks = true;
@@ -62,7 +80,7 @@
       hadSavedRecord = raw !== null;
       try {
         const record = JSON.parse(raw ?? '{}');
-        if (isRecord(record)) return record;
+        if (isRecord(record)) return migrateQuestionFlags(record);
       } catch (_) { /* A new change can replace malformed saved data. */ }
       practiceError = 'Saved practice data could not be read. You can continue practising.';
       updateStatus();
@@ -75,13 +93,21 @@
       }
       for (const {paperId, partId, update, question, invalidate} of pendingParts.values()) {
         const previous = record[paperId]?.[partId];
-        if (invalidate && !Object.keys(update).length && !Number.isInteger(previous?.score)) continue;
+        const updateFields = Object.keys(update);
+        if (invalidate && !updateFields.length && !Number.isInteger(previous?.score)) continue;
         if (!isRecord(record[paperId])) record[paperId] = {};
         const part = { ...(isRecord(previous) ? previous : {}), ...update };
         if (invalidate) part.score = null;
         if (omitUnmarked && part.score === null && (invalidate || update.score === null)) delete part.score;
-        record[paperId][partId] = part;
-        if (question && getMarker(record, paperId, question.number)?.skipped === true &&
+        if (Object.hasOwn(update, 'flagged') && part.flagged !== true) delete part.flagged;
+        if (Object.keys(part).length) {
+          record[paperId][partId] = part;
+        } else {
+          delete record[paperId][partId];
+          if (!Object.keys(record[paperId]).length) delete record[paperId];
+        }
+        const flagOnly = updateFields.length === 1 && updateFields[0] === 'flagged';
+        if (!flagOnly && question && getMarker(record, paperId, question.number)?.skipped === true &&
             marksStatus(record[paperId], question) !== 'unfinished') {
           updateMarker(record, paperId, question.number, { skipped: false });
         }
@@ -181,7 +207,7 @@
         const marks = marksStatus(memory[paperId], question);
         return {
           status: marks === 'unfinished' && marker?.skipped === true ? 'skipped' : marks,
-          flagged: marker?.flagged === true,
+          flagged: marker?.flagged === true || question.parts.some(part => memory[paperId]?.[part.id]?.flagged === true),
         };
       },
       saveQuestionMarker(paperId, number, update) {

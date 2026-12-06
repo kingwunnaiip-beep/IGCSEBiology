@@ -24,7 +24,7 @@
             if (!requests.has(batch)) {
                 const request = new Promise((resolve, reject) => {
                     const script = document.createElement('script');
-                    script.src = `explanations/feedback-${batch}.js?v=audit-repair-20261203`;
+                    script.src = `explanations/feedback-${batch}.js?v=quiz-1204`;
                     script.onload = () => {
                         script.remove();
                         if (loaded.has(batch)) resolve();

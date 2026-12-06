@@ -48,6 +48,7 @@
     root.className = 'pac-ui';
     root.setAttribute('data-annotation-ui', 'true');
     const state = {open: false, tool: 'pen', color: '#ef4444', width: 3, canUndo: false, canRedo: false, hasMarks: false};
+    const landscape = window.matchMedia('(orientation: landscape)');
     const launcher = document.createElement('button');
     launcher.type = 'button'; launcher.className = 'pac-launcher';
     launcher.title = 'Annotate page — drag to move';
@@ -58,7 +59,6 @@
     const panel = document.createElement('div');
     panel.id = 'page-annotation-toolbar'; panel.className = 'pac-toolbar'; panel.hidden = true;
     panel.setAttribute('role', 'toolbar'); panel.setAttribute('aria-label', 'Page annotation tools');
-    panel.setAttribute('aria-orientation', 'vertical');
     const buttons = {};
     function button(action, title, name, value) {
       const b = document.createElement('button');
@@ -93,15 +93,17 @@
     widthControl.className = 'pac-width-control'; widthControl.hidden = true;
     const widthInput = document.createElement('input'); widthInput.type = 'range'; widthInput.min = '1'; widthInput.max = '16'; widthInput.step = '1';
     widthInput.value = String(state.width); widthInput.setAttribute('aria-label', 'Annotation stroke width');
-    widthInput.setAttribute('aria-orientation', 'vertical');
     widthInput.addEventListener('input', () => callback('width', Number(widthInput.value)));
     widthControl.append(widthInput); scroll.append(widthButton, widthControl);
     widthButton.addEventListener('click', e => {
       e.stopPropagation(); widthControl.hidden = !widthControl.hidden;
       widthButton.setAttribute('aria-expanded', String(!widthControl.hidden));
       widthButton.classList.toggle('is-active', !widthControl.hidden);
-      if (!widthControl.hidden) { widthInput.focus(); widthControl.scrollIntoView({block: 'nearest'}); }
       clamp();
+      if (!widthControl.hidden) {
+        widthInput.focus({preventScroll: true});
+        reveal(widthControl);
+      }
     });
     const undo = button('undo', 'Undo', 'undo'), redo = button('redo', 'Redo', 'redo');
     const clear = button('clear', 'Clear annotations', 'clear'), download = button('download', 'Download annotations', 'download');
@@ -111,18 +113,38 @@
     const close = button('close', 'Close annotation mode', 'close'); close.classList.add('pac-close'); footer.append(collapse, close); panel.append(footer);
     const announcement = document.createElement('span'); announcement.className = 'pac-sr-only'; announcement.setAttribute('role', 'status');
     root.append(launcher, panel, announcement);
-    let x = Math.max(8, window.innerWidth - 68), y = Math.min(110, Math.max(8, window.innerHeight - 60));
+    let x, y, position;
     try {
       const old = JSON.parse(localStorage.getItem(POSITION_KEY) || 'null');
-      if (old && Number.isFinite(old.x) && Number.isFinite(old.y)) { x = old.x; y = old.y; }
+      if (old && Number.isFinite(old.x) && Number.isFinite(old.y)) position = old;
     } catch (_) { /* A blocked storage API leaves this visit functional. */ }
-    function clamp() {
+    function clamp(target = position) {
       const width = root.offsetWidth || 48, height = root.offsetHeight || 48;
-      x = Math.max(8, Math.min(x, Math.max(8, window.innerWidth - width - 8)));
-      y = Math.max(8, Math.min(y, Math.max(8, window.innerHeight - height - 8)));
+      const requestedX = target?.x ?? window.innerWidth - 68;
+      const requestedY = target?.y ?? Math.min(110, window.innerHeight - 60);
+      x = Math.max(8, Math.min(requestedX, window.innerWidth - width - 8));
+      y = Math.max(8, Math.min(requestedY, window.innerHeight - height - 8));
       root.style.left = `${Math.round(x)}px`; root.style.top = `${Math.round(y)}px`;
     }
-    function persistPosition() { try { localStorage.setItem(POSITION_KEY, JSON.stringify({x, y})); } catch (_) {} }
+    function persistPosition() {
+      position = {x, y};
+      try { localStorage.setItem(POSITION_KEY, JSON.stringify(position)); } catch (_) {}
+    }
+    function reveal(control) {
+      control.scrollIntoView({block: 'nearest', inline: 'nearest'});
+    }
+    function focusControl(control) {
+      control.focus({preventScroll: true});
+      reveal(control);
+    }
+    function syncViewport() {
+      const orientation = landscape.matches ? 'horizontal' : 'vertical';
+      const changed = panel.getAttribute('aria-orientation') !== orientation;
+      panel.setAttribute('aria-orientation', orientation);
+      widthInput.setAttribute('aria-orientation', orientation);
+      clamp();
+      if (changed && panel.contains(document.activeElement)) reveal(document.activeElement);
+    }
     let drag = null, suppressLauncherClick = false;
     function startDrag(e) {
       if (e.button !== 0 || e.isPrimary === false) return;
@@ -136,7 +158,7 @@
       if (Math.hypot(dx, dy) > 5) drag.moved = true;
       if (!drag.moved) return;
       e.preventDefault(); e.stopPropagation();
-      x = drag.x + dx; y = drag.y + dy; root.classList.add('is-dragging'); clamp();
+      root.classList.add('is-dragging'); clamp({x: drag.x + dx, y: drag.y + dy});
     }
     function stopDrag(e) {
       if (!drag || drag.id !== e.pointerId) return;
@@ -155,23 +177,38 @@
         e.preventDefault(); e.stopPropagation(); const step = e.shiftKey ? 40 : 12;
         if (e.key === 'ArrowLeft') x -= step; if (e.key === 'ArrowRight') x += step;
         if (e.key === 'ArrowUp') y -= step; if (e.key === 'ArrowDown') y += step;
-        clamp(); persistPosition();
+        clamp({x, y}); persistPosition();
       });
     }
-    launcher.addEventListener('click', e => { e.stopPropagation(); if (!suppressLauncherClick) callback('open'); });
+    launcher.addEventListener('click', e => {
+      e.stopPropagation();
+      if (suppressLauncherClick) return;
+      callback('open');
+      if (e.detail === 0 && state.open) focusControl(buttons[state.tool] || buttons.pen);
+    });
     // The drag handle is intentionally not a drawing command.
     handle.addEventListener('click', e => e.stopPropagation());
     root.addEventListener('pointerdown', e => e.stopPropagation());
     root.addEventListener('wheel', e => e.stopPropagation(), {passive: true});
+    scroll.addEventListener('wheel', e => {
+      if (!landscape.matches || e.ctrlKey || Math.abs(e.deltaX) >= Math.abs(e.deltaY) || scroll.scrollWidth <= scroll.clientWidth) return;
+      let distance = e.deltaY;
+      if (e.deltaMode === WheelEvent.DOM_DELTA_LINE) distance *= 44;
+      if (e.deltaMode === WheelEvent.DOM_DELTA_PAGE) distance *= scroll.clientWidth;
+      e.preventDefault();
+      scroll.scrollLeft += distance;
+    }, {passive: false});
     root.addEventListener('keydown', e => {
       if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); callback('close'); return; }
-      if (!state.open || !e.target.matches('button.pac-button') || e.target === handle) return;
-      if (!['ArrowUp', 'ArrowDown', 'Home', 'End'].includes(e.key)) return;
-      const choices = [...panel.querySelectorAll('button:not(:disabled)')].filter(b => b !== handle && b.offsetHeight > 0);
+      if (!state.open || e.target === handle || !e.target.matches('button.pac-button, input[type="color"]')) return;
+      const previous = landscape.matches ? 'ArrowLeft' : 'ArrowUp';
+      const following = landscape.matches ? 'ArrowRight' : 'ArrowDown';
+      if (![previous, following, 'Home', 'End'].includes(e.key)) return;
+      const choices = [...panel.querySelectorAll('button:not(:disabled), input[type="color"]')].filter(control => control !== handle);
       const i = choices.indexOf(e.target); if (i < 0) return;
       e.preventDefault(); e.stopPropagation();
-      const next = e.key === 'Home' ? choices[0] : e.key === 'End' ? choices.at(-1) : choices[(i + (e.key === 'ArrowDown' ? 1 : choices.length - 1)) % choices.length];
-      next.focus({preventScroll: true}); next.scrollIntoView({block: 'nearest'});
+      const next = e.key === 'Home' ? choices[0] : e.key === 'End' ? choices.at(-1) : choices[(i + (e.key === following ? 1 : choices.length - 1)) % choices.length];
+      focusControl(next);
     });
     function setState(next) {
       const wasOpen = state.open; Object.assign(state, next || {}); state.open = Boolean(state.open);
@@ -187,10 +224,11 @@
       clamp();
       if (wasOpen && !state.open && root.isConnected) launcher.focus({preventScroll: true});
     }
-    window.addEventListener('resize', clamp, {passive: true});
+    window.addEventListener('resize', syncViewport, {passive: true});
     setState(state);
-    requestAnimationFrame(clamp);
-    return {element: root, setState, destroy() { window.removeEventListener('resize', clamp); root.remove(); }};
+    syncViewport();
+    requestAnimationFrame(() => clamp());
+    return {element: root, setState, destroy() { window.removeEventListener('resize', syncViewport); root.remove(); }};
   }
   window.PageAnnotationToolbar = Object.freeze({create});
 })();

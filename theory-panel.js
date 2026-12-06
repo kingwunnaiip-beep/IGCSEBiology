@@ -112,9 +112,6 @@
 
   window.createPracticePanel = ({ toggle, panel, onChange }) => {
     const badge = document.querySelector('.teacher-badge');
-    const questionActions = document.getElementById('practice-question-actions');
-    const questionActionsHome = document.createComment('Current question actions');
-    questionActions?.before(questionActionsHome);
     const header = document.createElement('div');
     header.className = 'theory-panel-header';
     const close = document.createElement('button');
@@ -208,10 +205,6 @@
 
     function setOpen(open) {
       if (!open) opening?.cancel();
-      if (questionActions) {
-        if (open) header.append(questionActions);
-        else if (questionActions.parentElement === header) questionActionsHome.after(questionActions);
-      }
       panel.hidden = !open;
       toggle.hidden = open;
       toggle.setAttribute('aria-expanded', String(open));

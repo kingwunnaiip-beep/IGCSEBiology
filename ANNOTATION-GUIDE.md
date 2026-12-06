@@ -1,8 +1,8 @@
 # Whole-page annotation
 
-Click the floating pencil icon to expand the translucent vertical toolbar. Drag the pencil icon or the toolbar’s top move handle to reposition it. The position is remembered on this device. Move handles also support arrow keys.
+Click the floating pencil icon to expand the translucent toolbar. The tools form a vertical column in portrait and a horizontal row in landscape. Drag the pencil icon or the move handle at the start of the toolbar to reposition it. The position is remembered on this device. Move handles also support arrow keys.
 
-The tools work across question text, scientific images, tables, answer sheets, page space and side panels in Paper 2, Paper 4 and Paper 6. The pointer shows the selected tool over areas you can annotate. Quiz controls remain usable during annotation, including answer choices, navigation, mark schemes and filters. Tap an answer option or table row to select it. Drag with an ink tool to write over the same area. A drawing stroke keeps control of the gesture until you lift the pointer. Use Cursor for ordinary page interactions, or Pan page to drag the underlying page or scroll panel. Scroll the toolbar to reach every tool on a short screen.
+The tools work across question text, scientific images, tables, answer sheets, page space and side panels in Paper 2, Paper 4 and Paper 6. The pointer shows the selected tool over areas you can annotate. Quiz controls remain usable during annotation, including answer choices, navigation, mark schemes and filters. Tap an answer option or table row to select it. Drag with an ink tool to write over the same area. A drawing stroke keeps control of the gesture until you lift the pointer. Use Cursor for ordinary page interactions, or Pan page to drag the underlying page or scroll panel. Scroll along the toolbar to reach every tool on a small screen.
 
 Choose **Write on sheet** in Paper 4 or 6 to start the pen. Write on the lines with a mouse, stylus or finger. Editing the ink on a sheet clears that part’s self-mark and keeps the other parts’ marks. Use **Previous typed answer** to read answers saved in older versions.
 

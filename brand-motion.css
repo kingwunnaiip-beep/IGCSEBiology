@@ -1,0 +1,37 @@
+/* Keep the page gradient inside the body so figures can blend with it. */
+html {
+    background-color: var(--paper);
+}
+
+body:has(> .theory-page) {
+    isolation: isolate;
+}
+
+#question-context img {
+    background-color: transparent;
+    mix-blend-mode: darken;
+}
+
+.theory-page::before {
+    content: "";
+    position: fixed;
+    inset: 3%;
+    z-index: -1;
+    background: url("images/dr-king-wunna-logo.png") center / contain no-repeat;
+    mix-blend-mode: multiply;
+    opacity: .05;
+    /* Lighten the logo's darker tones while keeping white neutral for multiply. */
+    filter: invert(1) brightness(.65) invert(1);
+    pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .theory-page .brand-logo {
+        animation: brand-float 5s ease-in-out infinite;
+    }
+}
+
+@keyframes brand-float {
+    from, to { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}

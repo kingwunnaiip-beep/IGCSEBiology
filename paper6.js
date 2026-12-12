@@ -406,16 +406,20 @@
  byId('theory-decrease').addEventListener('click', () => changeSize(scale - .1));
  byId('theory-increase').addEventListener('click', () => changeSize(scale + .1));
  byId('theory-reset-size').addEventListener('click', () => changeSize(1));
- byId('practice-reset-progress').addEventListener('click', () => {
+ byId('practice-reset-progress').addEventListener('click', async event => {
+  const button = event.currentTarget;
   if (!window.confirm('Reset Paper 6 saved progress in this browser? This clears its answers, marks, annotations and study settings.')) return;
   if (!storage.reset()) {
    status.textContent = 'Paper 6 saved progress could not be reset in this browser.';
    return;
   }
-  const annotationsCleared = window.PageAnnotations?.clearSaved() ?? true;
+  button.disabled = true;
+  const annotationReset = window.PageAnnotations?.clearSaved();
   saved = {};
   restoreView();
   window.scrollTo(0, 0);
+  const annotationsCleared = (await annotationReset) ?? true;
+  button.disabled = false;
   status.textContent = annotationsCleared
    ? 'Paper 6 saved progress reset.'
    : 'Paper 6 practice progress was reset. Saved annotations could not be cleared.';

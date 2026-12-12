@@ -1,0 +1,86 @@
+.practice-filter {
+    margin-block: 0 10px;
+    border: 1px solid #b6c9b8;
+    border-radius: 7px;
+    background: var(--white);
+}
+
+.practice-filter summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 10px;
+    min-height: 44px;
+    padding: 8px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.practice-filter summary::-webkit-details-marker { display: none; }
+
+.practice-filter summary::after {
+    content: '';
+    grid-column: 2;
+    grid-row: 1 / 3;
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.practice-filter[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.practice-filter summary:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.practice-filter-title { font-weight: 700; }
+.practice-filter-selection { color: var(--muted); font-size: .875em; }
+
+.practice-filter-choices { border-block-start: 1px solid var(--line); }
+
+.practice-filter-all {
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 11px;
+    border-radius: 0;
+    color: var(--green-dark);
+    background: var(--green-pale);
+    font: inherit;
+    font-weight: 700;
+    text-align: start;
+}
+
+.practice-filter-all:not(:disabled):hover { color: var(--white); background: var(--green-dark); transform: none; }
+
+.practice-filter-options {
+    max-height: min(15rem, 38vh);
+    max-height: min(15rem, 38dvh);
+    overflow-y: auto;
+}
+
+.practice-filter-year {
+    margin: 0;
+    padding: 7px 11px;
+    border-block-start: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font-size: .875em;
+    font-weight: 700;
+}
+
+.theory-panel .practice-filter-option {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    margin: 0;
+    padding: 7px 11px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.practice-filter-option + .practice-filter-option { border-block-start: 1px solid var(--line); }
+.practice-filter-option:has(:checked) { background: var(--green-pale); }
+.practice-filter-option:has(:disabled) { color: var(--muted); cursor: default; }
+.practice-filter-option:has(:focus-visible) { outline: 2px solid var(--green); outline-offset: -2px; }
+.practice-filter-option input { width: 1.1em; height: 1.1em; margin: 0; accent-color: var(--green); }

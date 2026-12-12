@@ -26,6 +26,14 @@
  const storage = window.createTheoryPracticeStorage(4, status, papers);
  let saved = storage.load();
  let paper = null, index = 0, scale = 1;
+ const filters = window.createTheoryPracticeFilters({
+  paperMenu: chooser,
+  chapterMenu: chapter,
+  papers,
+  chapters,
+  allPapers,
+  onChange: updateSelection,
+ });
  const searchStatus = byId('theory-search-status');
  const searchEmpty = byId('question-search-empty');
  const search = window.createQuestionSearch({
@@ -73,18 +81,16 @@
  function questionKey(question) { return `${questionOwners.get(question).id}:${question.number}`; }
  function indexes() {
   return paper.questions.flatMap((question, i) =>
-   (chapter.value === 'all' || question.chapterIds?.includes(Number(chapter.value))) && search.matches(questionKey(question)) ? [i] : []
+   filters.matchesChapter(question) && search.matches(questionKey(question)) ? [i] : []
   );
  }
  function isReviewable(part) { return !part.withdrawn; }
  function showReview(completeOnly = false) {
-  const selectedChapter = chapters.find(item => String(item.id) === chapter.value);
-  const paperLabel = paper === allPapers ? 'All past papers' : paper.code;
-  const scope = ['Paper 4', paperLabel, selectedChapter?.title || 'All chapters'];
+  const scope = ['Paper 4', filters.paperLabel, filters.chapterLabel];
   if (search.active) scope.push(`Search “${search.value.trim()}”`);
   const parts = indexes().flatMap(questionIndex => {
    const question = paper.questions[questionIndex];
-   const code = paper === allPapers ? questionOwners.get(question).code + ' · ' : '';
+   const code = paper.id === 'all' ? questionOwners.get(question).code + ' · ' : '';
    return question.parts.filter(isReviewable).map(part => ({
     label: `${code}Question ${part.label}`,
     marks: part.marks,
@@ -96,9 +102,11 @@
  }
  function updateProgress(){
   const parts=paper.questions.flatMap(q=>q.parts).filter(p=>!p.withdrawn),marked=parts.filter(p=>state(p).score!==null),score=marked.reduce((sum,p)=>sum+state(p).score,0),assessed=marked.reduce((sum,p)=>sum+p.marks,0),scope=indexes();
+  const grouped = paper.id === 'all';
   const canFinish = scope.some(i => paper.questions[i].parts.some(isReviewable));
   finishButton.hidden = !canFinish;
-  byId('theory-total').textContent=`${paper===allPapers?'All papers':'Whole paper'}: ${score} marks recorded · ${assessed} of ${paper.totalMarks} available marks assessed · ${marked.length} of ${parts.length} parts marked`;
+  const totalLabel = paper === allPapers ? 'All papers' : grouped ? 'Selected papers' : 'Whole paper';
+  byId('theory-total').textContent=`${totalLabel}: ${score} marks recorded · ${assessed} of ${paper.totalMarks} available marks assessed · ${marked.length} of ${parts.length} parts marked`;
   const current=paper.questions[index],owner=questionOwners.get(current);
   questionActions.hidden = !current;
   if (current) {
@@ -106,9 +114,11 @@
    skipButton.textContent = status === 'skipped' ? 'Mark unfinished' : 'Skip question';
    skipButton.disabled = status === 'correct' || status === 'wrong';
   }
-  const scopeLabel = search.active ? 'matching questions' : chapter.value === 'all' ? 'questions' : 'in this chapter';
+  const scopeLabel = search.active || filters.chapterIds.length > 1 ? 'matching questions'
+   : filters.chapterIds.length ? 'in this chapter' : 'questions';
+  const marksScope = paper === allPapers ? 'across all papers' : grouped ? 'across selected papers' : 'in the whole paper';
   byId('theory-progress').textContent = current
-   ? `${paper===allPapers?owner.code+' · ':''}Question ${current.number} · ${scope.indexOf(index)+1} of ${scope.length} ${scopeLabel} · ${paper.totalMarks} marks ${paper===allPapers?'across all papers':'in the whole paper'}`
+   ? `${grouped ? owner.code + ' · ' : ''}Question ${current.number} · ${scope.indexOf(index)+1} of ${scope.length} ${scopeLabel} · ${paper.totalMarks} marks ${marksScope}`
    : '';
   const resultCount = search.active ? `${scope.length} matching ${scope.length === 1 ? 'question' : 'questions'}` : '';
   searchStatus.hidden = !search.active;
@@ -116,12 +126,12 @@
   const buttons=[];let previousOwner=null;
   for(const i of scope){
    const q=paper.questions[i],source=questionOwners.get(q);
-   if(paper===allPapers&&source!==previousOwner){buttons.push(element('p',source.code,'theory-nav-paper'));previousOwner=source;}
+   if(grouped&&source!==previousOwner){buttons.push(element('p',source.code,'theory-nav-paper'));previousOwner=source;}
    const {status, flagged} = storage.questionStatus(source.id, q);
    const b = element('button', String(q.number));
    b.type = 'button';
    b.dataset.questionStatus = status;
-   b.setAttribute('aria-label', `${paper === allPapers ? source.code + ' · ' : ''}Question ${q.number}: ${status}${flagged ? ', flagged' : ''}`);
+   b.setAttribute('aria-label', `${grouped ? source.code + ' · ' : ''}Question ${q.number}: ${status}${flagged ? ', flagged' : ''}`);
    if (i === index) b.setAttribute('aria-current', 'step');
    if (flagged) {
     const star = element('span', '★', 'question-nav-flag');
@@ -142,9 +152,9 @@
   byId('theory-navigation').hidden = !q;
   searchEmpty.hidden = Boolean(q) || !search.active;
   if (!q) {
-   renderPaperDetails(paper === allPapers ? null : paper);
+   renderPaperDetails(paper.id === 'all' ? null : paper);
    title.textContent = 'No matching questions';
-   if (!search.active) questionRoot.append(element('p', 'Choose another chapter or select All past papers.'));
+   if (!search.active) questionRoot.append(element('p', 'Use the side panel to change your paper or chapter selections.'));
    updateProgress();
    return;
   }
@@ -231,8 +241,8 @@
  function saveView() {
   const question = paper.questions[index];
   saved = storage.saveView({
-   paperId: paper.id,
-   chapterId: chapter.value,
+   paperIds: filters.paperIds,
+   chapterIds: filters.chapterIds,
    questionPaperId: questionOwners.get(question)?.id,
    questionNumber: question?.number,
    searchQuery: search.value,
@@ -255,42 +265,29 @@
   }
   title.focus();
  }
- function renderChapters(){chapter.replaceChildren();const all=element('option',`All chapters (${paper.questions.length} questions)`);all.value='all';chapter.append(all);for(const c of chapters){const count=paper.questions.filter(q=>(q.chapterIds||[]).includes(c.id)).length,option=element('option',`${c.id}. ${c.title} (${count})`);option.value=String(c.id);option.disabled=count===0;chapter.append(option);}chapter.value='all';}
  function pdfPage(url,page){return window.localExamLink(Number.isInteger(page)&&page>0?url.replace(/#.*$/,'')+'#page='+page:url);}
  function questionSource(source,part){
   const note=element('p',undefined,'theory-source-note'),link=element('a',`${source.code} · Question paper page ${part.sourcePage}`);
   link.href=pdfPage(source.questionPaperUrl,part.sourcePage);link.target='_blank';link.rel='noopener';note.append(link);return note;
  }
  function renderPaperDetails(source,q){
-  const allSummary = paper === allPapers ? `All past papers · ${papers.length} papers · ${paper.totalMarks} marks total` : '';
+  const collectionLabel = paper === allPapers ? `All past papers · ${filters.selectedPaperCount} papers` : filters.paperLabel;
+  const collectionSummary = paper.id === 'all' ? `${collectionLabel} · ${paper.totalMarks} marks total` : '';
   const sourceSummary = source ? `${source.code} · ${source.session} · ${source.minutes} minutes · ${source.totalMarks} ${source.printedTotalMarks ? 'assessable marks' : 'marks'}` : '';
   byId('theory-paper-detail').textContent = [
-   allSummary, allSummary && source ? 'Current paper: ' + sourceSummary : sourceSummary, source?.assessmentNote,
+   collectionSummary, collectionSummary && source ? 'Current paper: ' + sourceSummary : sourceSummary, source?.assessmentNote,
   ].filter(Boolean).join('\n');
   const links=byId('theory-links');links.replaceChildren();
   if (!q) return;
   for(const [name,url,pageKey] of [['Question paper',source.questionPaperUrl,'sourcePage'],['Official mark scheme',source.markSchemeUrl,'markSchemePage']]){const page=Math.min(...q.parts.map(part=>part[pageKey]));const a=element('a',name);a.href=pdfPage(url,page);a.setAttribute('aria-label',`${name} · ${source.code}, question ${q.number}, page ${page} (PDF, new tab)`);a.target='_blank';a.rel='noopener';links.append(a);}
  }
- function selectPaper(id, view = {}) {
-  paper = (id === 'all' ? allPapers : papers.find(item => item.id === id)) || papers[0];
-  if (!paper?.questions.length) return;
-  chooser.value = paper.id;
-  renderChapters();
-  const savedChapter = [...chapter.options].find(option => option.value === view.chapterId && !option.disabled);
-  if (savedChapter) chapter.value = savedChapter.value;
-  const scope = indexes();
-  index = scope.find(i => {
-   const question = paper.questions[i];
-   return question.number === view.questionNumber && questionOwners.get(question).id === view.questionPaperId;
-  }) ?? scope[0];
-  render();
- }
-
  for(const p of papers){const parts=p.questions.flatMap(q=>q.parts);if(!p.questions.length||parts.reduce((sum,part)=>sum+part.marks,0)!==p.totalMarks||new Set(parts.map(part=>part.id)).size!==parts.length)throw new Error('Paper mark totals or part identifiers do not match.');}
- if(papers.length){chooser.replaceChildren();const option=element('option','All past papers');option.value='all';chooser.append(option);}
- let yearGroup;
- for(const p of papers){const year=String(paperDate(p).year);if(!yearGroup||yearGroup.label!==year){yearGroup=element('optgroup');yearGroup.label=year;chooser.append(yearGroup);}const option=element('option',`${p.code} · ${p.session}`);option.value=p.id;yearGroup.append(option);}
- chooser.addEventListener('change', () => { selectPaper(chooser.value); saveView(); });
+ function updateSelection() {
+  const current = paper?.questions[index];
+  paper = filters.paper;
+  index = paper.questions.indexOf(current);
+  applyFilters();
+ }
  function applyFilters() {
   if (!paper) return;
   const scope = indexes();
@@ -298,7 +295,6 @@
   render();
   saveView();
  }
- chapter.addEventListener('change', applyFilters);
  skipButton.addEventListener('click', () => {
   const question = paper?.questions[index];
   if (!question || skipButton.disabled) return;
@@ -316,9 +312,17 @@
   const view = object(saved._view) ? saved._view : {};
   textSize(Number.isFinite(view.scale) ? view.scale : 1);
   search.restore(view.searchQuery);
-  if (papers.length) selectPaper(view.paperId, view);
-  else {
-   chooser.disabled = true;
+  if (papers.length) {
+   filters.restore(view);
+   paper = filters.paper;
+   const sourceId = view.questionPaperId ?? view.sourcePaperId ?? view.paperId;
+   const scope = indexes();
+   index = scope.find(i => questionOwners.get(paper.questions[i]).id === sourceId &&
+    paper.questions[i].number === view.questionNumber) ?? scope[0];
+   render();
+  } else {
+   chooser.hidden = true;
+   chapter.hidden = true;
    byId('theory-paper-detail').textContent = 'Choose a paper to begin written-answer practice.';
   }
  }

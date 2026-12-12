@@ -84,6 +84,16 @@ body:has(.theory-panel) #page-annotation-ui:not(.is-open) { z-index:1199; }
 }
 .paper2-question-heading #question-title { margin-block-start:0; }
 .paper2-question-heading .paper2-question-star { position:static; }
+.practice-session-controls {
+ display:flex;
+ flex-wrap:wrap;
+ gap:8px;
+}
+.practice-session-controls button {
+ flex:1 1 9rem;
+ min-height:44px;
+ padding:8px 12px;
+}
 .theory-prompt { white-space:pre-line; overflow-wrap:anywhere; }
 .theory-answer-heading {
  display:flex;

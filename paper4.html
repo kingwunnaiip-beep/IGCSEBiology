@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f6ef"><title>IGCSE Biology 0610 Paper 4 Practice</title><link rel="stylesheet" href="styles.css?v=audit-repair-20261203"><link rel="stylesheet" href="practice-sections.css?v=responsive-controls-20261204"><link rel="stylesheet" href="annotation.css?v=responsive-controls-20261204"><link rel="stylesheet" href="annotation-page.css?v=audit-repair-20261203"><link rel="stylesheet" href="practice-review.css?v=audit-repair-20261203"><link rel="stylesheet" href="question-search.css?v=audit-repair-20261203">
 <link rel="stylesheet" href="brand-motion.css?v=blended-background-20261205">
+<link rel="stylesheet" href="practice-filters.css?v=2">
 </head>
 <body><div class="page theory-page"><header class="topbar"><div class="brand"><img class="brand-logo" src="images/dr-king-wunna-logo.png" alt="Dr King Wunna logo"><span>IGCSE Biology 0610</span></div><select class="practice-section-select" id="practice-section" aria-label="Practice paper"><option value="index.html">Paper 2 Practice</option><option value="paper4.html" selected>Paper 4 Practice</option><option value="paper6.html">Paper 6 Practice</option></select></header>
 <main class="theory-layout">
@@ -34,11 +35,27 @@
       </div>
       <p id="theory-search-status" class="question-search-status" role="status" aria-live="polite" hidden></p>
     </div>
-    <label for="theory-paper">Past paper</label>
-    <select id="theory-paper"><option value="">Choose a paper</option></select>
-    <label for="theory-chapter" style="margin-top:14px">Practise by chapter</label>
-    <select id="theory-chapter"></select>
-    <p class="theory-paper-detail">Mixed-topic questions appear in each relevant chapter.</p>
+    <details id="theory-paper" class="practice-filter">
+      <summary>
+        <span id="theory-paper-filter-title" class="practice-filter-title">Past papers</span>
+        <span class="practice-filter-selection">All past papers</span>
+      </summary>
+      <div class="practice-filter-choices" role="group" aria-labelledby="theory-paper-filter-title">
+        <button class="practice-filter-all" type="button">All past papers</button>
+        <div class="practice-filter-options"></div>
+      </div>
+    </details>
+    <details id="theory-chapter" class="practice-filter">
+      <summary aria-describedby="theory-chapter-filter-note">
+        <span id="theory-chapter-filter-title" class="practice-filter-title">Practise by chapter</span>
+        <span class="practice-filter-selection">All chapters</span>
+      </summary>
+      <div class="practice-filter-choices" role="group" aria-labelledby="theory-chapter-filter-title">
+        <button class="practice-filter-all" type="button">All chapters</button>
+        <div class="practice-filter-options"></div>
+      </div>
+    </details>
+    <p id="theory-chapter-filter-note" class="theory-paper-detail">Mixed-topic questions appear in each relevant chapter.</p>
     <div class="text-size-controls" role="group" aria-label="Paper 4 text size">
       <button type="button" id="theory-decrease" aria-label="Decrease text size">A−</button>
       <output id="theory-size">100%</output>
@@ -73,7 +90,9 @@
 <script src="theory-answer-sheet.js?v=type-answer-button-20261203"></script>
 <script src="theory-figure.js?v=audit-repair-20261203"></script>
 <script src="theory-part-flag.js?v=responsive-controls-20261204"></script>
-<script src="paper4.js?v=part-stars-20261203"></script>
+<script src="practice-filters.js?v=2"></script>
+<script src="theory-practice-filters.js?v=1"></script>
+<script src="paper4.js?v=multiselect-20261211"></script>
 <script src="theory-panel.js?v=responsive-controls-20261204"></script>
 <script src="practice-navigation.js?v=audit-repair-20261203"></script>
 </body></html>

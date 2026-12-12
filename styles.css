@@ -264,7 +264,7 @@
 		.comparison-table.answer-selection-table.statement-table th:first-child { width: 70px; }
 		.comparison-table.villus-choice-table th:first-child { width: 70px; }
 		.answer-selection-table tbody tr { cursor: pointer; transition: background-color 120ms ease; }
-		.answer-selection-table tbody tr:hover { background: #f0f4eb; }
+		:where(.quiz:not([data-answer-locked])) .answer-selection-table tbody tr:hover { background: #f0f4eb; }
 		.answer-selection-table tbody tr.is-selected { background: #eaf2e7; box-shadow: inset 3px 0 var(--green); }
 		.answer-table-choice { min-width: 34px; min-height: 34px; padding: 3px 8px; border: 1px solid var(--line); color: var(--green-dark); background: var(--white); }
 		.answer-table-choice[aria-pressed="true"] { border-color: var(--green); color: white; background: var(--green); }
@@ -437,7 +437,7 @@
 			transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
 		}
 
-		.answer:hover { border-color: #8da99a; transform: translateY(-1px); }
+		:where(.quiz:not([data-answer-locked])) .answer:hover { border-color: #8da99a; transform: translateY(-1px); }
 
 		.answer:has(input:checked) {
 			border-color: var(--green);
@@ -770,6 +770,7 @@
 .question-nav-item.is-wrong .question-nav-status { background: #a63d38; }
 .answer-body { display: grid; flex: 1 1 0; min-width: 0; gap: 6px; }
 .answer-text { min-width: 0; overflow-wrap: anywhere; }
+.quiz[data-answer-locked] :is(.answer, .answer-selection-table tbody tr, .answer-table-choice) { cursor: default; }
 .answer-status { display: inline-flex; width: fit-content; max-width: 100%; padding: 4px 8px; border-radius: 5px; font-size: .75em; font-weight: 800; line-height: 1.4; overflow-wrap: anywhere; }
 .answer-status[hidden] { display: none; }
 .answer.answer-correct, .answer.answer-correct:has(input:checked) { border: 2px solid #1e654f; background: #eaf4e8; box-shadow: 0 0 0 1px #1e654f; }
@@ -1514,7 +1515,7 @@
 .breath65-mechanics .breath65-volume, .breath65-mechanics .breath65-air { font-weight: 800; }
 @media (max-width: 680px) { .breath65-mechanics { grid-template-columns: minmax(0, 1fr); } }
 
-.breath65-options .answer-table-choice:hover { color: white; background: var(--green); transform: none; }
+.breath65-options .answer-table-choice:enabled:hover { color: white; background: var(--green); transform: none; }
 
 /* Question 66: urea-production/removal model and qualified table answer. */
 .urea66-question { min-width: 0; }
@@ -1524,7 +1525,7 @@
 .urea66-table-scroll th, .urea66-table-scroll td { overflow-wrap: anywhere; }
 .urea66-options td { text-align: center; }
 .urea66-options .answer-table-choice { min-width: 42px; min-height: 44px; }
-.urea66-options .answer-table-choice:hover { color: white; background: var(--green); transform: none; }
+.urea66-options .answer-table-choice:enabled:hover { color: white; background: var(--green); transform: none; }
 .urea66-organs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; min-width: 0; margin: 1.2em 0; }
 .urea66-organs section { min-width: 0; padding: 1em; border: 1px solid #b9cdb1; border-radius: .6em; background: var(--green-pale); overflow-wrap: anywhere; }
 .urea66-organs .urea66-kidney { border-color: #bacbd9; background: #eaf2f8; }
@@ -1683,6 +1684,23 @@
 @media (max-width: 600px) {
     .quiz:has(.daynight71-question) .answer { flex-wrap: wrap; gap: 8px; }
     .quiz:has(.daynight71-question) .answer-body { flex-basis: 100%; }
+}
+
+/* Question 212: keep the four root cross-sections compact enough to compare. */
+#answer-options:has(img[src^="images/question-212-root-"]) {
+    max-inline-size: 44rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+}
+#answer-options:has(img[src^="images/question-212-root-"]) .answer {
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+}
+#answer-options img[src^="images/question-212-root-"] {
+    width: min(100%, calc(280px * var(--quiz-scale, 1)));
+    min-width: calc(200px * var(--quiz-scale, 1));
+    height: auto;
+    margin-inline: auto;
 }
 
 /* Question 72: DNA mass per cell and an explicitly illustrative distribution model. */

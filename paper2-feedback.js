@@ -5,12 +5,20 @@
     const loaded = new Map();
     const requests = new Map();
 
-    function batchFor(number) {
-        return Math.floor((number - 1) / batchSize);
+    function locate(number) {
+        if (number >= 1205 && number <= 1254) {
+            return { batch: "1205-1254", index: number - 1205, version: "quiz-1254" };
+        }
+        return {
+            batch: Math.floor((number - 1) / batchSize),
+            index: (number - 1) % batchSize,
+            version: "quiz-1204",
+        };
     }
 
     function get(number) {
-        return loaded.get(batchFor(number))?.[(number - 1) % batchSize];
+        const {batch, index} = locate(number);
+        return loaded.get(batch)?.[index];
     }
 
     window.paper2Explanations = {
@@ -19,12 +27,12 @@
             loaded.set(batch, entries);
         },
         load(number) {
-            const batch = batchFor(number);
+            const {batch, version} = locate(number);
             if (get(number)) return Promise.resolve(get(number));
             if (!requests.has(batch)) {
                 const request = new Promise((resolve, reject) => {
                     const script = document.createElement('script');
-                    script.src = `explanations/feedback-${batch}.js?v=quiz-1204`;
+                    script.src = `explanations/feedback-${batch}.js?v=${version}`;
                     script.onload = () => {
                         script.remove();
                         if (loaded.has(batch)) resolve();

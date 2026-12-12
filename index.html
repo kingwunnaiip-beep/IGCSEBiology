@@ -5,10 +5,11 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f4f6ef">
 	<title>IGCSE Biology 0610 Paper 2 Practice</title>
-	<link rel="stylesheet" href="styles.css?v=audit-repair-20261203">
-<link rel="stylesheet" href="practice-sections.css?v=responsive-controls-20261204">
+	<link rel="stylesheet" href="styles.css?v=paper2-session-20261210">
+<link rel="stylesheet" href="practice-sections.css?v=paper2-session-20261210">
 <link rel="stylesheet" href="practice-review.css?v=audit-repair-20261203">
 <link rel="stylesheet" href="question-search.css?v=audit-repair-20261203">
+<link rel="stylesheet" href="practice-filters.css?v=1">
 <link rel="stylesheet" href="annotation.css?v=responsive-controls-20261204"><link rel="stylesheet" href="annotation-page.css?v=audit-repair-20261203">
 <link rel="stylesheet" href="brand-motion.css?v=blended-background-20261205">
 </head>
@@ -30,7 +31,7 @@
 			<section class="quiz" aria-labelledby="question-title">
 				<div class="question-header">
 					<div class="question-info-row" tabindex="0" role="group" aria-label="Question number and past-paper source">
-						<span id="question-count">Question 1 of 1204</span>
+						<span id="question-count">Question 1 of 1254</span>
 						<div class="question-paper" id="question-paper" hidden>
 							<span class="paper-label visually-hidden">Past paper</span>
 							<a class="paper-code" id="paper-code" target="_blank" rel="noopener noreferrer"></a>
@@ -39,7 +40,7 @@
 						</div>
 					</div>
 				</div>
-				<div class="progress-track" id="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="1204" aria-valuenow="1">
+				<div class="progress-track" id="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="1254" aria-valuenow="1">
 					<div class="progress-value" id="progress-value" style="width: 0.12%"></div>
 				</div>
 				<p class="question-chapter" id="question-chapter"></p>
@@ -80,14 +81,26 @@
 							<button id="clear-question-search" type="button" hidden>Clear</button>
 						</div>
 					</div>
-					<label for="paper-filter">Past paper</label>
-					<select id="paper-filter" aria-describedby="chapter-filter-summary chapter-filter-note">
-						<option value="all">All past papers (1204)</option>
-					</select>
-					<label for="chapter-filter" style="margin-top:14px">Practise by chapter</label>
-					<select id="chapter-filter" aria-describedby="chapter-filter-summary chapter-filter-note">
-						<option value="all">All chapters (1204)</option>
-					</select>
+					<details id="paper-filter" class="practice-filter">
+						<summary aria-describedby="chapter-filter-summary">
+							<span id="paper-filter-title" class="practice-filter-title">Past papers</span>
+							<span class="practice-filter-selection">All past papers</span>
+						</summary>
+						<div class="practice-filter-choices" role="group" aria-labelledby="paper-filter-title">
+							<button class="practice-filter-all" type="button">All past papers</button>
+							<div class="practice-filter-options"></div>
+						</div>
+					</details>
+					<details id="chapter-filter" class="practice-filter">
+						<summary aria-describedby="chapter-filter-summary chapter-filter-note">
+							<span id="chapter-filter-title" class="practice-filter-title">Practise by chapter</span>
+							<span class="practice-filter-selection">All chapters</span>
+						</summary>
+						<div class="practice-filter-choices" role="group" aria-labelledby="chapter-filter-title">
+							<button class="practice-filter-all" type="button">All chapters</button>
+							<div class="practice-filter-options"></div>
+						</div>
+					</details>
 					<p id="chapter-filter-note" class="theory-paper-detail">Mixed-topic questions appear in each relevant chapter.</p>
 				</section>
 				<div class="text-size-controls" role="group" aria-label="Quiz text size">
@@ -96,10 +109,13 @@
 					<button id="increase-text" type="button" aria-label="Increase quiz text size">A+</button>
 					<button id="reset-text" type="button">Reset</button>
 				</div>
-				<p id="chapter-filter-summary" class="theory-score-total" role="status" aria-live="polite">1 of 1204 questions · 0 answered</p>
+				<p id="chapter-filter-summary" class="theory-score-total" role="status" aria-live="polite">1 of 1254 questions · 0 answered</p>
 				<button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Turn answer sounds off">Sound: On</button>
-				<button class="practice-reset-progress" id="practice-reset-progress" type="button">Reset saved progress</button>
 				<p class="theory-status" id="practice-save-status" role="status">Progress and annotations are saved in this browser.</p>
+				<div class="practice-session-controls" role="group" aria-label="Session controls">
+					<button id="practice-shuffle" type="button" disabled>Shuffle questions</button>
+					<button id="practice-reset-session" type="button" disabled>Reset current session</button>
+				</div>
 				<nav class="theory-question-nav" id="question-nav-list" aria-label="Quiz questions"></nav>
 				<button class="practice-finish" id="practice-finish" type="button" aria-haspopup="dialog">Finish session</button>
 			</aside>
@@ -122,8 +138,9 @@
 	<script src="practice-review.js?v=audit-repair-20261203"></script>
 	<script src="theory-panel.js?v=responsive-controls-20261204"></script>
 	<script src="question-search.js?v=audit-repair-20261203"></script>
+	<script src="practice-filters.js?v=1"></script>
 	<script src="theory-part-flag.js?v=responsive-controls-20261204"></script>
-	<script src="paper2-feedback.js?v=quiz-1204"></script>
-<script src="script.js?v=quiz-1204"></script>
+	<script src="paper2-feedback.js?v=quiz-1254"></script>
+<script src="script.js?v=quiz-1254"></script>
 <script src="practice-navigation.js?v=audit-repair-20261203"></script></body>
 </html>

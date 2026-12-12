@@ -21,6 +21,8 @@
 		const answerOptions = document.querySelector("#answer-options");
 		const nextQuestionButton = document.querySelector("#next-question-button");
         const finishSessionButton = document.querySelector("#practice-finish");
+        const shuffleButton = document.querySelector("#practice-shuffle");
+        const resetSessionButton = document.querySelector("#practice-reset-session");
         const explanationNextQuestionButton = document.querySelector("#explanation-next-question-button");
         const chapterFilterPanel = document.querySelector("#chapter-filter-panel");
         const chapterFilter = document.querySelector("#chapter-filter");
@@ -45,10 +47,10 @@
 		const resetTextButton = document.querySelector("#reset-text");
 		const textSizeValue = document.querySelector("#text-size-value");
 		const soundToggle = document.querySelector("#sound-toggle");
-		const resetProgressButton = document.querySelector("#practice-reset-progress");
 		const practiceSaveStatus = document.querySelector("#practice-save-status");
 		const practiceStorageKey = "igcse0610-paper2-v1";
 		const pendingAnswers = new Map();
+		const pendingResets = new Set();
 		const defaultTextScale = 1;
 		let textScale = defaultTextScale;
 		let currentQuestionIndex = 0;
@@ -1389,11 +1391,62 @@ function updateSoundToggle() {
 {"title":"What is the actual size of the specimen?","legend":"Select the correct answer.","options":["0.25 μm","4 μm","250 μm","4000 μm"],"correct":"C","answer":"250 μm","paperCode":"0610/21/M/J/26","paperSession":"May/June 2026","paperQuestion":4,"paperPage":3,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf","context":"<p>A specimen is viewed under a microscope.</p><p>The magnification is ×200.</p><p>The image size of the specimen is 50 mm.</p>"},
 {"title":"Which statement explains why?","legend":"Select the correct answer.","options":["Carbon dioxide needs to be transported from the lungs to the liver.","Glucose needs to be transported from the muscles to the liver.","Lactic acid needs to be transported from the muscles to the liver.","Oxygen needs to be transported from the liver to the lungs."],"correct":"C","answer":"Lactic acid needs to be transported from the muscles to the liver.","paperCode":"0610/21/M/J/26","paperSession":"May/June 2026","paperQuestion":19,"paperPage":10,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf","context":"<p>The heart rate in humans remains high for a period of time after exercise.</p>"},
 {"title":"Which statement about enzyme action is correct?","legend":"Select the correct answer.","options":["Above the optimum temperature, the kinetic energy of the enzyme and substrate decreases.","The enzyme maltase has a complementary shape to starch.","The enzyme pepsin denatures in all acidic pH values.","The frequency of effective collisions between the enzyme and substrate is greatest at the optimum temperature."],"correct":"D","answer":"The frequency of effective collisions between the enzyme and substrate is greatest at the optimum temperature.","paperCode":"0610/22/M/J/26","paperSession":"May/June 2026","paperQuestion":7,"paperPage":4,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf","context":""},
-{"title":"What is shown by the blue circles in the cut sections of celery stalk?","legend":"Select the correct answer.","options":["position of the cortex cells","position of the palisade cells","position of the phloem cells","position of the xylem vessels"],"correct":"D","answer":"position of the xylem vessels","paperCode":"0610/22/O/N/25","paperSession":"October/November 2025","paperQuestion":10,"paperPage":5,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf","context":"<p>A student cut one stalk of celery from a celery plant.</p><p>They put the celery stalk into a beaker of blue dye.</p><p>The celery stalk was removed from the blue dye after two hours and was cut into sections.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1204-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1204-native-figure.png\" alt=\"A celery stalk stands in blue dye. After two hours, dots around the outer part of a cross-section mark the circles of dye.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1204-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"}
+{"title":"What is shown by the blue circles in the cut sections of celery stalk?","legend":"Select the correct answer.","options":["position of the cortex cells","position of the palisade cells","position of the phloem cells","position of the xylem vessels"],"correct":"D","answer":"position of the xylem vessels","paperCode":"0610/22/O/N/25","paperSession":"October/November 2025","paperQuestion":10,"paperPage":5,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf","context":"<p>A student cut one stalk of celery from a celery plant.</p><p>They put the celery stalk into a beaker of blue dye.</p><p>The celery stalk was removed from the blue dye after two hours and was cut into sections.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1204-native-figure.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1204-native-figure.png\" alt=\"A celery stalk stands in blue dye. After two hours, dots around the outer part of a cross-section mark the circles of dye.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1204-native-figure.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"What are advantages of sexual and asexual reproduction?","legend":"Select an answer row.","options":["less population growth, only one parent required","more energy efficient, gametes can be transferred by environment","more genetic variation, faster","no transfer of gametes needed, does not compete with the parent for nutrients"],"correct":"C","answer":"C. more genetic variation, faster","paperCode":"0610/21/M/J/16","paperSession":"May/June 2016","paperQuestion":29,"paperPage":12,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s16_ms_21.pdf","context":"<div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">advantage of sexual reproduction</th><th scope=\"col\">advantage of asexual reproduction</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: advantage of sexual reproduction less population growth, advantage of asexual reproduction only one parent required\">A</button></th><td>less population growth</td><td>only one parent required</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: advantage of sexual reproduction more energy efficient, advantage of asexual reproduction gametes can be transferred by environment\">B</button></th><td>more energy efficient</td><td>gametes can be transferred by environment</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: advantage of sexual reproduction more genetic variation, advantage of asexual reproduction faster\">C</button></th><td>more genetic variation</td><td>faster</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: advantage of sexual reproduction no transfer of gametes needed, advantage of asexual reproduction does not compete with the parent for nutrients\">D</button></th><td>no transfer of gametes needed</td><td>does not compete with the parent for nutrients</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which row correctly matches a genotype to its phenotype?","legend":"Select an answer row.","options":["Hbᴬ Hbᴬ, ✗, ✓","Hbˢ Hbᴬ, ✓, ✗","Hbˢ Hbᴬ, ✗, ✓","Hbˢ Hbˢ, ✗, ✗"],"correct":"C","answer":"C. Hbˢ Hbᴬ, ✗, ✓","paperCode":"0610/21/O/N/16","paperSession":"October/November 2016","paperQuestion":32,"paperPage":14,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w16_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w16_ms_21.pdf","context":"<p>Hbᴬ is the allele for normal haemoglobin and Hbˢ is the allele for abnormal haemoglobin that causes sickle-shaped red blood cells.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">genotype</th><th scope=\"col\">person has sickle-cell anaemia</th><th scope=\"col\">person has resistance to malaria</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: genotype Hbᴬ Hbᴬ, person has sickle-cell anaemia ✗, person has resistance to malaria ✓\">A</button></th><td>Hbᴬ Hbᴬ</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: genotype Hbˢ Hbᴬ, person has sickle-cell anaemia ✓, person has resistance to malaria ✗\">B</button></th><td>Hbˢ Hbᴬ</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: genotype Hbˢ Hbᴬ, person has sickle-cell anaemia ✗, person has resistance to malaria ✓\">C</button></th><td>Hbˢ Hbᴬ</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: genotype Hbˢ Hbˢ, person has sickle-cell anaemia ✗, person has resistance to malaria ✗\">D</button></th><td>Hbˢ Hbˢ</td><td>✗</td><td>✗</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which diagram shows a section of DNA from the organism that is most closely related to the chimpanzee?","legend":"Select the correct answer.","options":["A G C T A C A G A T","A G C T A C A G T T","A T C A A C A G T T","A T C T A C A G T T"],"correct":"A","answer":"A. A G C T A C A G A T","paperCode":"0610/21/O/N/17","paperSession":"October/November 2017","paperQuestion":2,"paperPage":2,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_21.pdf","context":"<p>The diagram shows a section of DNA from a chimpanzee.</p><p>A G C T A C A G A G</p>"},
+{"title":"Which row represents changes to factors that will increase the rate of diffusion?","legend":"Select an answer row.","options":["decrease, decrease, increase, increase","decrease, increase, increase, decrease","increase, decrease, increase, increase","increase, increase, decrease, decrease"],"correct":"C","answer":"C. increase, decrease, increase, increase","paperCode":"0610/21/O/N/17","paperSession":"October/November 2017","paperQuestion":5,"paperPage":3,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_21.pdf","context":"<p>Different factors affect the rate of diffusion of molecules across a membrane.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">concentration gradient across a membrane</th><th scope=\"col\">thickness of membrane</th><th scope=\"col\">surface area of membrane</th><th scope=\"col\">temperature</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: concentration gradient across a membrane decrease, thickness of membrane decrease, surface area of membrane increase, temperature increase\">A</button></th><td>decrease</td><td>decrease</td><td>increase</td><td>increase</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: concentration gradient across a membrane decrease, thickness of membrane increase, surface area of membrane increase, temperature decrease\">B</button></th><td>decrease</td><td>increase</td><td>increase</td><td>decrease</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: concentration gradient across a membrane increase, thickness of membrane decrease, surface area of membrane increase, temperature increase\">C</button></th><td>increase</td><td>decrease</td><td>increase</td><td>increase</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: concentration gradient across a membrane increase, thickness of membrane increase, surface area of membrane decrease, temperature decrease\">D</button></th><td>increase</td><td>increase</td><td>decrease</td><td>decrease</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which is the lymph vessel?","legend":"Select the correct answer.","options":["A","B","C","D"],"correct":"B","answer":"B","paperCode":"0610/21/O/N/17","paperSession":"October/November 2017","paperQuestion":17,"paperPage":8,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_21.pdf","context":"<p>The diagram shows the vessels associated with the flow of fluids to and from body cells.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1209-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1209-native-figure-1.png\" width=\"387\" height=\"596\" alt=\"Fluid leaves blood capillary D near A, moves around body cells, and enters the one-way vessel B; blood flows out through C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1209-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>","letterOnlyOptions":true},
+{"title":"Which characteristics of living organisms are involved?","legend":"Select the correct answer.","options":["excretion, growth, nutrition","movement, excretion, nutrition","movement, sensitivity, growth","movement, sensitivity, nutrition"],"correct":"D","answer":"D. movement, sensitivity, nutrition","paperCode":"0610/23/O/N/18","paperSession":"October/November 2018","paperQuestion":1,"paperPage":2,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_23.pdf","context":"<p>The Venus flytrap is a plant that feeds on insects. When a fly lands on the leaf, the leaf folds very quickly and traps the fly. The leaves produce enzymes which digest the fly.</p>"},
+{"title":"Which functions are specific to mitosis?","legend":"Select the correct answer.","options":["1, 2, 3 and 4","1, 2, 4 and 5","2, 3 and 4 only","3, 4 and 5 only"],"correct":"B","answer":"B. 1, 2, 4 and 5","paperCode":"0610/22/F/M/18","paperSession":"February/March 2018","paperQuestion":27,"paperPage":11,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m18_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_m18_ms_22.pdf","context":"<p>Cell division has the following functions.</p><ol><li>asexual reproduction</li><li>growth</li><li>production of gametes</li><li>repair of damaged tissue</li><li>replacement of cells</li></ol>"},
+{"title":"What will happen to each cell?","legend":"Select an answer row.","options":["bursts, bursts","bursts, gains mass","loses mass, gains mass","loses mass, loses mass"],"correct":"B","answer":"B. bursts, gains mass","paperCode":"0610/21/O/N/17","paperSession":"October/November 2017","paperQuestion":6,"paperPage":4,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w17_ms_21.pdf","context":"<p>A red blood cell and a palisade mesophyll cell are placed in a solution which has a higher water potential than the cells.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">red blood cell</th><th scope=\"col\">palisade mesophyll cell</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: red blood cell bursts, palisade mesophyll cell bursts\">A</button></th><td>bursts</td><td>bursts</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: red blood cell bursts, palisade mesophyll cell gains mass\">B</button></th><td>bursts</td><td>gains mass</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: red blood cell loses mass, palisade mesophyll cell gains mass\">C</button></th><td>loses mass</td><td>gains mass</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: red blood cell loses mass, palisade mesophyll cell loses mass\">D</button></th><td>loses mass</td><td>loses mass</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"From the graph, what is the optimum pH for the protease enzyme?","legend":"Select the correct answer.","options":["2.0","3.5","7.0","8.0"],"correct":"A","answer":"A. 2.0","paperCode":"0610/23/O/N/18","paperSession":"October/November 2018","paperQuestion":14,"paperPage":7,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_23.pdf","context":"<p>The diagram shows the activity of salivary amylase, pancreatic lipase and stomach protease at different pH levels.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1213-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1213-native-figure-1.png\" width=\"675\" height=\"424\" alt=\"Enzyme activity versus pH. Unlabelled curves peak at pH 2, 7 and 8.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1213-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which row shows a food chain in this food web?","legend":"Select an answer row.","options":["hedgehog, caterpillar, robin","cabbage plant, greenfly, beetle","cabbage plant, beetle, robin","rose plant, hedgehog, greenfly"],"correct":"B","answer":"B. cabbage plant, greenfly, beetle","paperCode":"0610/22/O/N/18","paperSession":"October/November 2018","paperQuestion":35,"paperPage":16,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w18_ms_22.pdf","context":"<p>The diagram shows a food web.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1214-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1214-native-figure-1.png\" width=\"461\" height=\"325\" alt=\"Food web linking rose and cabbage plants, caterpillar, greenfly, beetle, hedgehog and robin with feeding arrows.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1214-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">producer</th><th scope=\"col\">primary consumer</th><th scope=\"col\">secondary consumer</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: producer hedgehog, primary consumer caterpillar, secondary consumer robin\">A</button></th><td>hedgehog</td><td>caterpillar</td><td>robin</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: producer cabbage plant, primary consumer greenfly, secondary consumer beetle\">B</button></th><td>cabbage plant</td><td>greenfly</td><td>beetle</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: producer cabbage plant, primary consumer beetle, secondary consumer robin\">C</button></th><td>cabbage plant</td><td>beetle</td><td>robin</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: producer rose plant, primary consumer hedgehog, secondary consumer greenfly\">D</button></th><td>rose plant</td><td>hedgehog</td><td>greenfly</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which row about tissues Y and Z in the diagram is correct?","legend":"Select an answer row.","options":["phloem, mineral ions &amp; water, xylem, sucrose","phloem, sucrose, xylem, mineral ions &amp; water","xylem, mineral ions &amp; water, phloem, sucrose","xylem, sucrose, phloem, mineral ions &amp; water"],"correct":"C","answer":"C. xylem, mineral ions &amp; water, phloem, sucrose","paperCode":"0610/21/M/J/19","paperSession":"May/June 2019","paperQuestion":18,"paperPage":10,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_21.pdf","context":"<p>The diagram shows some of the transport tissues in a plant root.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1215-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1215-native-figure-1.png\" width=\"718\" height=\"420\" alt=\"A root cross-section with Y pointing into the large, central cross-shaped tissue and Z pointing into a region between its arms.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1215-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">tissue Y name</th><th scope=\"col\">tissue Y transports</th><th scope=\"col\">tissue Z name</th><th scope=\"col\">tissue Z transports</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: tissue Y name phloem, tissue Y transports mineral ions &amp; water, tissue Z name xylem, tissue Z transports sucrose\">A</button></th><td>phloem</td><td>mineral ions &amp; water</td><td>xylem</td><td>sucrose</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: tissue Y name phloem, tissue Y transports sucrose, tissue Z name xylem, tissue Z transports mineral ions &amp; water\">B</button></th><td>phloem</td><td>sucrose</td><td>xylem</td><td>mineral ions &amp; water</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: tissue Y name xylem, tissue Y transports mineral ions &amp; water, tissue Z name phloem, tissue Z transports sucrose\">C</button></th><td>xylem</td><td>mineral ions &amp; water</td><td>phloem</td><td>sucrose</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: tissue Y name xylem, tissue Y transports sucrose, tissue Z name phloem, tissue Z transports mineral ions &amp; water\">D</button></th><td>xylem</td><td>sucrose</td><td>phloem</td><td>mineral ions &amp; water</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which pair of structures both produce digestive enzymes?","legend":"Select the correct answer.","options":["1 and 2","1 and 3","2 and 4","3 and 5"],"correct":"B","answer":"B. 1 and 3","paperCode":"0610/23/M/J/19","paperSession":"May/June 2019","paperQuestion":13,"paperPage":7,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_23.pdf","context":"<p>The diagram shows the human alimentary canal.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1216-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1216-native-figure-1.png\" width=\"459\" height=\"597\" alt=\"Human alimentary canal with 1 near the mouth, 2 at the liver, 3 at the stomach, 4 beneath the stomach and 5 at the large intestine.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1216-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which component is responsible for ensuring that the nerve impulses travel in one direction only?","legend":"Select the correct answer.","options":["motor neurone","receptor","sensory neurone","synapse"],"correct":"D","answer":"D. synapse","paperCode":"0610/21/M/J/19","paperSession":"May/June 2019","paperQuestion":24,"paperPage":13,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_21.pdf","context":"<p>The components of a reflex arc are shown in the flow diagram.</p><p>receptor → sensory neurone → synapse → relay neurone → synapse → motor neurone → effector</p>"},
+{"title":"Which two individuals are definitely heterozygous for fur colour?","legend":"Select the correct answer.","options":["1 and 4","2 and 3","2 and 5","3 and 6"],"correct":"D","answer":"D. 3 and 6","paperCode":"0610/21/O/N/19","paperSession":"October/November 2019","paperQuestion":32,"paperPage":12,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w19_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w19_ms_21.pdf","context":"<p>The diagram shows breeding rats where the allele for grey fur is dominant to white fur.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1218-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1218-native-figure-1.png\" width=\"1004\" height=\"295\" alt=\"Two separate crosses of grey and white rats. Rats 1 and 4 are white. Rats 2 and 3 are grey. The right-hand cross has a white offspring and grey offspring 6.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1218-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which statement describes how a species becomes adapted to its environment?","legend":"Select the correct answer.","options":["Genetic similarities give rise to different genotypes which may have a reproductive advantage.","Genetic variation gives rise to different phenotypes which may have a reproductive advantage.","Phenotypic similarities give rise to different genotypes which may have a reproductive advantage.","Phenotypic variation gives rise to different phenotypes which may have a reproductive advantage."],"correct":"B","answer":"B. Genetic variation gives rise to different phenotypes which may have a reproductive advantage.","paperCode":"0610/21/M/J/19","paperSession":"May/June 2019","paperQuestion":35,"paperPage":16,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s19_ms_21.pdf","context":""},
+{"title":"Which enzymes will remove stains caused by starch, fat and protein?","legend":"Select an answer row.","options":["removes stain, does not remove stain, does not remove stain","removes stain, removes stain, removes stain","does not remove stain, does not remove stain, removes stain","does not remove stain, removes stain, removes stain"],"correct":"B","answer":"B. removes stain, removes stain, removes stain","paperCode":"0610/21/M/J/20","paperSession":"May/June 2020","paperQuestion":14,"paperPage":6,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_21.pdf","context":"<p>Biological washing powder can be used to remove stains on clothing.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">amylase</th><th scope=\"col\">lipase</th><th scope=\"col\">trypsin</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: amylase removes stain, lipase does not remove stain, trypsin does not remove stain\">A</button></th><td>removes stain</td><td>does not remove stain</td><td>does not remove stain</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: amylase removes stain, lipase removes stain, trypsin removes stain\">B</button></th><td>removes stain</td><td>removes stain</td><td>removes stain</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: amylase does not remove stain, lipase does not remove stain, trypsin removes stain\">C</button></th><td>does not remove stain</td><td>does not remove stain</td><td>removes stain</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: amylase does not remove stain, lipase removes stain, trypsin removes stain\">D</button></th><td>does not remove stain</td><td>removes stain</td><td>removes stain</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which letter shows where nutrients are absorbed into the blood?","legend":"Select the correct answer.","options":["A","B","C","D"],"correct":"B","answer":"B","paperCode":"0610/22/M/J/20","paperSession":"May/June 2020","paperQuestion":14,"paperPage":7,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_22.pdf","context":"<p>The diagram shows the structure of a villus. The arteriole, capillary, lacteal and venule are labelled with letters.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1221-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1221-native-figure-1.png\" width=\"523\" height=\"578\" alt=\"A villus with A pointing to its central vessel, B to the thin loops beside the lining, and C and D to vessels at its base. The blood-flow arrow points right.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1221-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>","letterOnlyOptions":true},
+{"title":"What is the blood vessel labelled X?","legend":"Select the correct answer.","options":["aorta","pulmonary artery","pulmonary vein","vena cava"],"correct":"C","answer":"C. pulmonary vein","paperCode":"0610/22/M/J/20","paperSession":"May/June 2020","paperQuestion":18,"paperPage":9,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_22.pdf","context":"<p>The diagram shows the human heart and main blood vessels.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1222-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1222-native-figure-1.png\" width=\"516\" height=\"668\" alt=\"Double-circulation diagram linking lungs, four heart chambers and the rest of the body. X joins the lungs to the atrium on the right of the drawing.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1222-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which sequence of bases would be on the other strand, starting from the top?","legend":"Select the correct answer.","options":["AGTC","CTGA","GACT","TCAG"],"correct":"B","answer":"B. CTGA","paperCode":"0610/21/M/J/20","paperSession":"May/June 2020","paperQuestion":7,"paperPage":4,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s20_ms_21.pdf","context":"<p>The diagram shows a section of DNA, with four bases identified on one strand.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1223-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1223-native-figure-1.png\" width=\"357\" height=\"298\" alt=\"DNA ladder with the bases G, A, C and T running from top to bottom on the left, and four blank bases on the right.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1223-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"What is the correct description of the trophic levels?","legend":"Select an answer row.","options":["producers, primary consumers, secondary consumers","producers, secondary consumers, tertiary consumers","secondary consumers, primary consumers, producers","secondary consumers, tertiary consumers, producers"],"correct":"A","answer":"A. producers, primary consumers, secondary consumers","paperCode":"0610/22/O/N/20","paperSession":"October/November 2020","paperQuestion":35,"paperPage":12,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w20_ms_22.pdf","context":"<p>The diagram shows a pyramid of numbers.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1224-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1224-native-figure-1.png\" width=\"544\" height=\"212\" alt=\"A pyramid of numbers with a very narrow Level 1 on the bottom, the widest Level 2 above it and a shorter Level 3 at the top.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1224-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">trophic level 1</th><th scope=\"col\">trophic level 2</th><th scope=\"col\">trophic level 3</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: trophic level 1 producers, trophic level 2 primary consumers, trophic level 3 secondary consumers\">A</button></th><td>producers</td><td>primary consumers</td><td>secondary consumers</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: trophic level 1 producers, trophic level 2 secondary consumers, trophic level 3 tertiary consumers\">B</button></th><td>producers</td><td>secondary consumers</td><td>tertiary consumers</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: trophic level 1 secondary consumers, trophic level 2 primary consumers, trophic level 3 producers\">C</button></th><td>secondary consumers</td><td>primary consumers</td><td>producers</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: trophic level 1 secondary consumers, trophic level 2 tertiary consumers, trophic level 3 producers\">D</button></th><td>secondary consumers</td><td>tertiary consumers</td><td>producers</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which labelled structures would also be found in an animal cell?","legend":"Select the correct answer.","options":["cell membrane, chloroplast, nucleus","chloroplast, cytoplasm, nucleus","cell membrane, cytoplasm, nucleus","cell membrane, cytoplasm, large permanent vacuole"],"correct":"C","answer":"C. cell membrane, cytoplasm, nucleus","paperCode":"0610/21/M/J/21","paperSession":"May/June 2021","paperQuestion":4,"paperPage":3,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_21.pdf","context":"<p>The diagram shows a single-celled organism called Euglena.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1225-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1225-native-figure-1.png\" width=\"698\" height=\"399\" alt=\"Euglena diagram labelled cytoplasm, cell membrane, nucleus, large permanent vacuole and chloroplasts.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1225-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which row shows the number of chromosomes in the cells of this species?","legend":"Select an answer row.","options":["5, 5, 10","5, 10, 20","10, 5, 10","10, 10, 20"],"correct":"C","answer":"C. 10, 5, 10","paperCode":"0610/21/M/J/21","paperSession":"May/June 2021","paperQuestion":30,"paperPage":12,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_21.pdf","context":"<p>A zygote has ten chromosomes in its nucleus.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">body cells</th><th scope=\"col\">sperm cells</th><th scope=\"col\">embryo cells</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: body cells 5, sperm cells 5, embryo cells 10\">A</button></th><td>5</td><td>5</td><td>10</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: body cells 5, sperm cells 10, embryo cells 20\">B</button></th><td>5</td><td>10</td><td>20</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: body cells 10, sperm cells 5, embryo cells 10\">C</button></th><td>10</td><td>5</td><td>10</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: body cells 10, sperm cells 10, embryo cells 20\">D</button></th><td>10</td><td>10</td><td>20</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which statement about organs X and Y is correct?","legend":"Select the correct answer.","options":["X absorbs more water from food than Y.","X does not absorb water from food.","Y absorbs more water from food than X.","Y does not absorb water from food."],"correct":"A","answer":"A. X absorbs more water from food than Y.","paperCode":"0610/22/M/J/21","paperSession":"May/June 2021","paperQuestion":16,"paperPage":6,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s21_ms_22.pdf","context":"<p>The diagram shows part of the human body.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1227-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1227-native-figure-1.png\" width=\"438\" height=\"385\" alt=\"Human digestive system showing X pointing to the inner loops and Y pointing to the wider surrounding tube.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1227-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"In which test-tube is the starch digested most quickly?","legend":"Select the correct answer.","options":["A","B","C","D"],"correct":"C","answer":"C","paperCode":"0610/21/O/N/21","paperSession":"October/November 2021","paperQuestion":11,"paperPage":5,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_21.pdf","context":"<p>Four test-tubes were set up as shown in the diagram.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1228-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1228-native-figure-1.png\" width=\"1149\" height=\"374\" alt=\"Water baths at 15 °C and 35 °C hold tubes A and B or C and D. A and C contain starch and amylase. B and D contain starch and boiled amylase.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1228-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>","letterOnlyOptions":true},
+{"title":"Which process causes this change in the proportion of insects with dark-coloured wings?","legend":"Select the correct answer.","options":["biotechnology","conservation","natural selection","selective breeding"],"correct":"C","answer":"C. natural selection","paperCode":"0610/21/O/N/21","paperSession":"October/November 2021","paperQuestion":35,"paperPage":13,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_21.pdf","context":"<p>A species of insect usually has pale-coloured wings. This helps to camouflage them on pale-coloured tree trunks. A few of the insects in this species have darker coloured wings.</p><p>After a number of years the tree trunks become darker in colour due to environmental changes. The insects with dark-coloured wings become more common than insects with pale-coloured wings in this species.</p>"},
+{"title":"Which row is correct?","legend":"Select an answer row.","options":["P, Q, R, S","S, Q, P, R","S, P, Q, R","P, S, R, Q"],"correct":"B","answer":"B. S, Q, P, R","paperCode":"0610/21/O/N/21","paperSession":"October/November 2021","paperQuestion":36,"paperPage":13,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_21.pdf","context":"<p>The graph shows the growth curve for a population of bacteria.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1230-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1230-native-figure-1.png\" width=\"785\" height=\"401\" alt=\"Population curve: P is the initial shallow part, Q rises steeply, R is the high plateau and S falls.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1230-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><p>The table identifies each phase shown in the graph.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">death phase</th><th scope=\"col\">exponential (log) phase</th><th scope=\"col\">lag phase</th><th scope=\"col\">stationary phase</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: death phase P, exponential (log) phase Q, lag phase R, stationary phase S\">A</button></th><td>P</td><td>Q</td><td>R</td><td>S</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: death phase S, exponential (log) phase Q, lag phase P, stationary phase R\">B</button></th><td>S</td><td>Q</td><td>P</td><td>R</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: death phase S, exponential (log) phase P, lag phase Q, stationary phase R\">C</button></th><td>S</td><td>P</td><td>Q</td><td>R</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: death phase P, exponential (log) phase S, lag phase R, stationary phase Q\">D</button></th><td>P</td><td>S</td><td>R</td><td>Q</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which statements are correct when describing active immunity?","legend":"Select the correct answer.","options":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"correct":"B","answer":"B. 1 and 2 only","paperCode":"0610/23/M/J/22","paperSession":"May/June 2022","paperQuestion":19,"paperPage":7,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_23.pdf","context":"<p>Three statements about immune responses are listed.</p><p>1. Antigens trigger an immune response which produces antibodies.</p><p>2. Memory cells are produced.</p><p>3. Antibodies are acquired from another individual.</p>"},
+{"title":"Which two labelled structures identify xylem?","legend":"Select the correct answer.","options":["1 and 4","2 and 3","1 and 3","2 and 4"],"correct":"D","answer":"D. 2 and 4","paperCode":"0610/21/O/N/21","paperSession":"October/November 2021","paperQuestion":16,"paperPage":7,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w21_ms_21.pdf","context":"<p>The diagrams show sections of a leaf and a root.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1232-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1232-native-figure-1.png\" width=\"960\" height=\"449\" alt=\"Leaf and root cross-sections. Label 1 identifies a column-shaped leaf cell, 2 points to vessels in the leaf vein, 3 points between the arms in the root centre and 4 points to the central star-shaped tissue.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1232-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which process is shown by the arrows labelled X?","legend":"Select the correct answer.","options":["combustion","fossilisation","photosynthesis","respiration"],"correct":"D","answer":"D. respiration","paperCode":"0610/22/M/J/22","paperSession":"May/June 2022","paperQuestion":35,"paperPage":13,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s22_ms_22.pdf","context":"<p>The diagram shows part of the carbon cycle.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1233-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1233-native-figure-1.png\" width=\"521\" height=\"385\" alt=\"Carbon cycle showing three arrows X from consumers, producers and decomposers to atmospheric carbon dioxide.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1233-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"How do the leaves of hydrophytes differ from those of xerophytes?","legend":"Select the correct answer.","options":["more hairs on the surface of the leaves","smaller total surface area","stomata on the undersides of the leaves","thinner cuticle"],"correct":"D","answer":"D. thinner cuticle","paperCode":"0610/23/O/N/22","paperSession":"October/November 2022","paperQuestion":33,"paperPage":12,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w22_ms_23.pdf","context":""},
+{"title":"What is the form of energy for each numbered arrow?","legend":"Select an answer row.","options":["heat, chemical","heat, kinetic","light, chemical","light, kinetic"],"correct":"C","answer":"C. light, chemical","paperCode":"0610/21/M/J/23","paperSession":"May/June 2023","paperQuestion":35,"paperPage":13,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s23_ms_21.pdf","context":"<p>The diagram shows energy flow from the Sun, through a food chain and into the environment.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1235-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1235-native-figure-1.png\" width=\"658\" height=\"210\" alt=\"Arrow 1 joins the Sun to a plant, while arrow 2 joins the first animal to another animal. Other arrows lead away to the environment.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1235-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">stage 1</th><th scope=\"col\">stage 2</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: stage 1 heat, stage 2 chemical\">A</button></th><td>heat</td><td>chemical</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: stage 1 heat, stage 2 kinetic\">B</button></th><td>heat</td><td>kinetic</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: stage 1 light, stage 2 chemical\">C</button></th><td>light</td><td>chemical</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: stage 1 light, stage 2 kinetic\">D</button></th><td>light</td><td>kinetic</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which statement about gene mutations is correct?","legend":"Select the correct answer.","options":["A mutation is a change in the amino acid sequence of DNA.","Mutations are a source of genetic variation.","Mutations are caused by random mating.","Mutations happen during random fertilisation."],"correct":"B","answer":"B. Mutations are a source of genetic variation.","paperCode":"0610/22/O/N/24","paperSession":"October/November 2024","paperQuestion":33,"paperPage":12,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_22.pdf","context":""},
+{"title":"What explains the increase in the rate of respiration between 10 °C and 30 °C?","legend":"Select the correct answer.","options":["The enzymes are denaturing.","There are more frequent effective collisions between enzyme and substrate molecules.","There are fewer enzyme-substrate complexes formed.","There is less kinetic energy."],"correct":"B","answer":"B. There are more frequent effective collisions between enzyme and substrate molecules.","paperCode":"0610/22/O/N/23","paperSession":"October/November 2023","paperQuestion":10,"paperPage":4,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_22.pdf","context":"<p>The graph shows the results of an experiment to investigate the rate of respiration in an organism in different environmental temperatures.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1237-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1237-native-figure-1.png\" width=\"702\" height=\"389\" alt=\"Rate of respiration rises from 10 °C to a peak at 30 °C and falls sharply at 35 °C and 40 °C.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1237-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Which row shows features of xerophytes that reduce water loss?","legend":"Select an answer row.","options":["✓, ✗, ✓, ✗","✓, ✓, ✗, ✗","✗, ✓, ✗, ✓","✗, ✗, ✓, ✓"],"correct":"C","answer":"C. ✗, ✓, ✗, ✓","paperCode":"0610/22/O/N/23","paperSession":"October/November 2023","paperQuestion":35,"paperPage":14,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w23_ms_22.pdf","context":"<p>✓ = reduces water loss. ✗ = does not reduce water loss.</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">green colour from chlorophyll</th><th scope=\"col\">leaves reduced to spines</th><th scope=\"col\">presence of stomata</th><th scope=\"col\">thick cuticle</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: green colour from chlorophyll ✓, leaves reduced to spines ✗, presence of stomata ✓, thick cuticle ✗\">A</button></th><td>✓</td><td>✗</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: green colour from chlorophyll ✓, leaves reduced to spines ✓, presence of stomata ✗, thick cuticle ✗\">B</button></th><td>✓</td><td>✓</td><td>✗</td><td>✗</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: green colour from chlorophyll ✗, leaves reduced to spines ✓, presence of stomata ✗, thick cuticle ✓\">C</button></th><td>✗</td><td>✓</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: green colour from chlorophyll ✗, leaves reduced to spines ✗, presence of stomata ✓, thick cuticle ✓\">D</button></th><td>✗</td><td>✗</td><td>✓</td><td>✓</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"What will be the ratio of hairy to smooth stems in the resulting plants?","legend":"Select the correct answer.","options":["1 hairy : 1 smooth","1 hairy : 3 smooth","3 hairy : 1 smooth","all hairy"],"correct":"A","answer":"A. 1 hairy : 1 smooth","paperCode":"0610/23/O/N/24","paperSession":"October/November 2024","paperQuestion":32,"paperPage":12,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_23.pdf","context":"<p>A pure-breeding plant with smooth stems was crossed with a heterozygous plant with hairy stems.</p>"},
+{"title":"How many molecules of carbon dioxide, glucose, oxygen and water are there in the balanced chemical equation for aerobic respiration?","legend":"Select an answer row.","options":["3, 1, 6, 3","3, 2, 3, 3","6, 1, 6, 6","6, 6, 6, 6"],"correct":"C","answer":"C. 6, 1, 6, 6","paperCode":"0610/21/O/N/24","paperSession":"October/November 2024","paperQuestion":23,"paperPage":10,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_21.pdf","context":"<div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">carbon dioxide</th><th scope=\"col\">glucose</th><th scope=\"col\">oxygen</th><th scope=\"col\">water</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: carbon dioxide 3, glucose 1, oxygen 6, water 3\">A</button></th><td>3</td><td>1</td><td>6</td><td>3</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: carbon dioxide 3, glucose 2, oxygen 3, water 3\">B</button></th><td>3</td><td>2</td><td>3</td><td>3</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: carbon dioxide 6, glucose 1, oxygen 6, water 6\">C</button></th><td>6</td><td>1</td><td>6</td><td>6</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: carbon dioxide 6, glucose 6, oxygen 6, water 6\">D</button></th><td>6</td><td>6</td><td>6</td><td>6</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which statement about the plantlets is correct?","legend":"Select the correct answer.","options":["They are genetically different from the parent plant.","They are genetically identical to the parent plant.","They are produced as a result of the fusion of nuclei.","They are produced by fertilising the flowers."],"correct":"B","answer":"B. They are genetically identical to the parent plant.","paperCode":"0610/21/O/N/24","paperSession":"October/November 2024","paperQuestion":27,"paperPage":12,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_21.pdf","context":"<p>The diagram shows a plant that is producing small plantlets.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1241-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1241-native-figure-1.png\" width=\"806\" height=\"406\" alt=\"An adult plant has flowers and a horizontal runner with two plantlets. The plantlet label points to a daughter plant on the runner.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1241-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"Why do different cells in a human body produce different proteins?","legend":"Select the correct answer.","options":["Alleles can be dominant or recessive.","Only particular genes are expressed.","Cells have different genes.","The sequence of bases in the DNA varies between different cells."],"correct":"B","answer":"B. Only particular genes are expressed.","paperCode":"0610/22/O/N/24","paperSession":"October/November 2024","paperQuestion":31,"paperPage":11,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_22.pdf","context":""},
+{"title":"Which part of the leaf is labelled X?","legend":"Select the correct answer.","options":["guard cell","palisade cell","stoma","xylem vessel"],"correct":"A","answer":"A. guard cell","paperCode":"0610/23/O/N/24","paperSession":"October/November 2024","paperQuestion":10,"paperPage":5,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_23.pdf","context":"<p>The photomicrograph shows the lower surface of a leaf.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1243-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1243-native-figure-1.png\" width=\"689\" height=\"424\" alt=\"Leaf lower epidermis with several stomata. The line labelled X points to one curved cell bordering a pore near the right edge.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1243-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>"},
+{"title":"In a kidney nephron, which substances are filtered out of the blood in the glomerulus?","legend":"Select the correct answer.","options":["glucose, protein, ions and water","glucose, protein, urea and water","glucose, ions, urea and water","ions, urea and water only"],"correct":"C","answer":"C. glucose, ions, urea and water","paperCode":"0610/23/O/N/24","paperSession":"October/November 2024","paperQuestion":19,"paperPage":8,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w24_ms_23.pdf","context":""},
+{"title":"Which descriptions of adaptations for photosynthesis are correct for spongy mesophyll tissue?","legend":"Select an answer row.","options":["yes, yes","yes, no","no, yes","no, no"],"correct":"B","answer":"B. yes, no","paperCode":"0610/21/M/J/25","paperSession":"May/June 2025","paperQuestion":8,"paperPage":3,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_21.pdf","context":"<div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">air spaces for efficient gas exchange</th><th scope=\"col\">long, rectangular cells to absorb light</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: air spaces for efficient gas exchange yes, long, rectangular cells to absorb light yes\">A</button></th><td>yes</td><td>yes</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: air spaces for efficient gas exchange yes, long, rectangular cells to absorb light no\">B</button></th><td>yes</td><td>no</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: air spaces for efficient gas exchange no, long, rectangular cells to absorb light yes\">C</button></th><td>no</td><td>yes</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: air spaces for efficient gas exchange no, long, rectangular cells to absorb light no\">D</button></th><td>no</td><td>no</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"What is produced by anaerobic respiration in human muscles?","legend":"Select an answer row.","options":["✓, ✓, ✗","✓, ✗, ✓","✗, ✓, ✗","✗, ✗, ✓"],"correct":"C","answer":"C. ✗, ✓, ✗","paperCode":"0610/21/O/N/25","paperSession":"October/November 2025","paperQuestion":19,"paperPage":8,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_21.pdf","context":"<p>✓ = substance is produced</p><p>✗ = substance is not produced</p><div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">carbon dioxide</th><th scope=\"col\">lactic acid</th><th scope=\"col\">water</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: carbon dioxide ✓, lactic acid ✓, water ✗\">A</button></th><td>✓</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: carbon dioxide ✓, lactic acid ✗, water ✓\">B</button></th><td>✓</td><td>✗</td><td>✓</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: carbon dioxide ✗, lactic acid ✓, water ✗\">C</button></th><td>✗</td><td>✓</td><td>✗</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: carbon dioxide ✗, lactic acid ✗, water ✓\">D</button></th><td>✗</td><td>✗</td><td>✓</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which chromosomes can be found in a single sperm?","legend":"Select the correct answer.","options":["X and X","X and Y","X or X","X or Y"],"correct":"D","answer":"D. X or Y","paperCode":"0610/22/O/N/25","paperSession":"October/November 2025","paperQuestion":29,"paperPage":11,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_22.pdf","context":""},
+{"title":"Which organism is a prokaryote?","legend":"Select the correct answer.","options":["A","B","C","D"],"correct":"A","answer":"A","paperCode":"0610/23/M/J/25","paperSession":"May/June 2025","paperQuestion":2,"paperPage":2,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_23.pdf","context":"<p>The diagrams show four organisms.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1248-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1248-native-figure-1.png\" width=\"840\" height=\"500\" alt=\"Four organisms labelled A to D. A is rod-shaped with internal coils. B has an irregular outline, C has a flagellum, and D is round. Not to scale.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1248-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>","letterOnlyOptions":true},
+{"title":"What is the balanced chemical equation for photosynthesis?","legend":"Select the correct answer.","options":["3CO₂ + 3H₂O → C₆H₁₂O₆ + 3O₂","6CO₂ + 6O₂ → C₆H₁₂O₆ + 6H₂O","6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂","6CO₂ + 6H₂O → 6C₆H₁₂O₆ + 6O₂"],"correct":"C","answer":"C. 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂","paperCode":"0610/23/M/J/25","paperSession":"May/June 2025","paperQuestion":6,"paperPage":4,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_23.pdf","context":""},
+{"title":"Which statement about pollination is correct?","legend":"Select the correct answer.","options":["Self-pollination increases the ability of the population to respond to changes in the environment by increasing variation.","Self-pollination increases the ability of the population to respond to changes in the environment by reducing variation.","Self-pollination reduces the ability of the population to respond to changes in the environment by increasing variation.","Self-pollination reduces the ability of the population to respond to changes in the environment by reducing variation."],"correct":"D","answer":"D. Self-pollination reduces the ability of the population to respond to changes in the environment by reducing variation.","paperCode":"0610/23/M/J/25","paperSession":"May/June 2025","paperQuestion":28,"paperPage":13,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s25_ms_23.pdf","context":""},
+{"title":"Which environmental conditions will result in the highest rate of transpiration?","legend":"Select an answer row.","options":["no, no, yes","no, yes, no","yes, yes, yes","yes, no, no"],"correct":"B","answer":"B. no, yes, no","paperCode":"0610/23/O/N/25","paperSession":"October/November 2025","paperQuestion":13,"paperPage":6,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_w25_ms_23.pdf","context":"<div class=\"energy52-options-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Choose an answer row\"><table class=\"comparison-table answer-selection-table energy52-answer-table\"><caption>Choose an answer row</caption><thead><tr><th scope=\"col\">Option</th><th scope=\"col\">high air humidity</th><th scope=\"col\">very windy</th><th scope=\"col\">low air temperature</th></tr></thead><tbody><tr data-answer-choice=\"A\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"A\" aria-pressed=\"false\" aria-label=\"Select A: high air humidity no, very windy no, low air temperature yes\">A</button></th><td>no</td><td>no</td><td>yes</td></tr><tr data-answer-choice=\"B\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"B\" aria-pressed=\"false\" aria-label=\"Select B: high air humidity no, very windy yes, low air temperature no\">B</button></th><td>no</td><td>yes</td><td>no</td></tr><tr data-answer-choice=\"C\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"C\" aria-pressed=\"false\" aria-label=\"Select C: high air humidity yes, very windy yes, low air temperature yes\">C</button></th><td>yes</td><td>yes</td><td>yes</td></tr><tr data-answer-choice=\"D\"><th scope=\"row\"><button type=\"button\" class=\"answer-table-choice\" data-answer-choice=\"D\" aria-pressed=\"false\" aria-label=\"Select D: high air humidity yes, very windy no, low air temperature no\">D</button></th><td>yes</td><td>no</td><td>no</td></tr></tbody></table></div>","hideAnswerOptions":true},
+{"title":"Which statement describes the term population?","legend":"Select the correct answer.","options":["a group of organisms of one species, living in different areas at the same time","a group of organisms of one species, living in the same area at the same time","the number of different species that live in the same area at the same time","the number of individuals of all the species that live in the same area at the same time"],"correct":"B","answer":"B. a group of organisms of one species, living in the same area at the same time","paperCode":"0610/21/M/J/26","paperSession":"May/June 2026","paperQuestion":37,"paperPage":17,"markSchemePage":3,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_21.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_21.pdf","context":""},
+{"title":"What is a double circulation?","legend":"Select the correct answer.","options":["Blood circulates through arteries and veins.","Blood circulates through two hearts.","Blood flows through the heart twice for each circulation.","Blood flows twice around the body before going to the lungs."],"correct":"C","answer":"C. Blood flows through the heart twice for each circulation.","paperCode":"0610/22/M/J/26","paperSession":"May/June 2026","paperQuestion":15,"paperPage":7,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_22.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_22.pdf","context":""},
+{"title":"Which labelled structure releases oxygen?","legend":"Select the correct answer.","options":["A","B","C","D"],"correct":"B","answer":"B","paperCode":"0610/23/M/J/26","paperSession":"May/June 2026","paperQuestion":4,"paperPage":3,"markSchemePage":2,"paperUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_qp_23.pdf","markSchemeUrl":"https://pastpapers.papacambridge.com/directories/CAIE/CAIE-pastpapers/upload/0610_s26_ms_23.pdf","context":"<p>The diagram shows a palisade cell from a leaf.</p><figure class=\"explanation-photo explanation-visual\"><a href=\"images/q1254-native-figure-1.png\" target=\"_blank\" rel=\"noopener\"><img src=\"images/q1254-native-figure-1.png\" width=\"352\" height=\"359\" alt=\"Palisade cell with A at the outer boundary, B on a grey oval, C inside the large central space, and D on a dark structure.\" loading=\"lazy\" decoding=\"async\" style=\"width:auto;max-width:100%;height:auto;max-height:640px;margin-inline:auto\"></a><figcaption><a href=\"images/q1254-native-figure-1.png\" target=\"_blank\" rel=\"noopener\">Open full size (new tab)</a></figcaption></figure>","letterOnlyOptions":true}
 ];
 
 const questionStates = questions.map(() => ({ selected: null, checked: false, flagged: false, skipped: false }));
 const questionIds = questions.map((question) => question.practiceId || `${question.paperCode}:Q${question.paperQuestion}`);
+const questionIndexesById = new Map(questionIds.map((id, index) => [id, index]));
 
         // Chapter IDs follow the supplied 20-chapter book guide.
         // Global quiz IDs stay stable; mixed questions can belong to two chapters.
@@ -5162,10 +5215,75 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
     "1201": [2],
     "1202": [9,11],
     "1203": [5],
-    "1204": [8]
+    "1204": [8],
+    "1205": [14,17],
+    "1206": [16,17],
+    "1207": [1,16],
+    "1208": [3],
+    "1209": [9],
+    "1210": [1,6],
+    "1211": [14,16],
+    "1212": [2,3],
+    "1213": [5,7],
+    "1214": [18],
+    "1215": [8],
+    "1216": [7],
+    "1217": [12],
+    "1218": [16],
+    "1219": [17],
+    "1220": [5,7,20],
+    "1221": [7,9],
+    "1222": [9],
+    "1223": [4,16],
+    "1224": [18],
+    "1225": [2],
+    "1226": [15,16],
+    "1227": [7],
+    "1228": [5,7],
+    "1229": [17],
+    "1230": [18],
+    "1231": [10],
+    "1232": [8],
+    "1233": [11,18],
+    "1234": [8,17],
+    "1235": [6,18],
+    "1236": [16,17],
+    "1237": [5,11],
+    "1238": [8,17],
+    "1239": [16],
+    "1240": [4,11],
+    "1241": [14,16],
+    "1242": [2,16],
+    "1243": [6,8],
+    "1244": [13],
+    "1245": [6],
+    "1246": [11],
+    "1247": [15,16],
+    "1248": [1,2],
+    "1249": [4,6],
+    "1250": [14,17],
+    "1251": [8],
+    "1252": [18],
+    "1253": [9],
+    "1254": [2,6]
 };
-        let selectedChapter = "all";
-        let selectedPaper = "all";
+        let selectedChapters = [];
+        let selectedPapers = [];
+        let shuffledIndexes = [];
+        const chapterPicker = window.createPracticeFilter(chapterFilter, {
+            allLabel: "All chapters",
+            onChange(chapters) {
+                selectedChapters = chapters;
+                changeQuestionScope();
+            },
+        });
+        const paperPicker = window.createPracticeFilter(paperFilter, {
+            allLabel: "All past papers",
+            onChange(papers) {
+                selectedPapers = papers;
+                changeQuestionScope();
+            },
+        });
         const search = window.createQuestionSearch({
             items: () => questions.map((question, index) => ({
                 id: index,
@@ -5176,10 +5294,7 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
                     quizChapters.find(chapter => chapter.id === id).title)].join(" "),
                 html: `${question.title} ${question.context || ""}`,
             })),
-            onChange() {
-                applyQuestionFilters(currentQuestionIndex);
-                persistPractice();
-            },
+            onChange: changeQuestionScope,
             onOpenResult() {
                 if (!quiz.hidden) goToQuestion(currentQuestionIndex);
             },
@@ -5190,7 +5305,7 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
         }
 
         function matchesPaper(question) {
-            return selectedPaper === "all" || getQuestionPaperKey(question) === selectedPaper;
+            return !selectedPapers.length || selectedPapers.includes(getQuestionPaperKey(question));
         }
 
         function getPaperLabel(code) {
@@ -5199,7 +5314,7 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
             return match ? `${match[1]}/${match[2].replace("/", "")}/20${match[3]}` : code;
         }
 
-        function renderPaperFilter() {
+        function buildPaperOptions() {
             const counts = new Map();
             questions.forEach((question) => {
                 const code = getQuestionPaperKey(question);
@@ -5210,34 +5325,32 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
                 return match ? Number(match[4]) * 100 + { "F/M": 3, "M/J": 6, "O/N": 11 }[match[3]] : -1;
             };
             const codes = [...counts.keys()].sort((a, b) => dateKey(b) - dateKey(a) || a.localeCompare(b));
-            paperFilter.replaceChildren();
-            for (const [value, label] of [["all", `All past papers (${questions.length})`], ...codes.map((code) => [code, `${getPaperLabel(code)} (${counts.get(code)})`])]) {
-                const option = document.createElement("option");
-                option.value = value;
-                option.textContent = label;
-                paperFilter.append(option);
-            }
-            paperFilter.value = selectedPaper;
+            return codes.map(code => ({ value: code, label: `${getPaperLabel(code)} (${counts.get(code)})` }));
         }
+        const paperOptions = buildPaperOptions();
 
         function getScopeName() {
             if (search.active) return "search results";
-            if (selectedPaper !== "all") return selectedChapter === "all" ? "paper" : "selection";
-            return selectedChapter === "all" ? "quiz" : "chapter";
+            if (selectedPapers.length === 1 && !selectedChapters.length) return "paper";
+            if (selectedChapters.length === 1 && !selectedPapers.length) return "chapter";
+            return selectedPapers.length || selectedChapters.length ? "selection" : "quiz";
         }
 
-        function getScopeDescription() {
-            if (search.active) return "matching questions";
-            if (selectedPaper !== "all") return selectedChapter === "all" ? "in this paper" : "matching questions";
-            return selectedChapter === "all" ? "questions" : "in this chapter";
+        function getUnshuffledQuestionIndexes() {
+            return questions.reduce((indexes, question, index) => {
+                const chapters = questionChapterMap[index + 1] || [];
+                if (matchesPaper(question) && search.matches(index) &&
+                    (!selectedChapters.length || chapters.some(chapter => selectedChapters.includes(String(chapter))))) indexes.push(index);
+                return indexes;
+            }, []);
         }
 
         function getFilteredQuestionIndexes() {
-            return questions.reduce((indexes, question, index) => {
-                if (matchesPaper(question) && search.matches(index) &&
-                    (selectedChapter === "all" || (questionChapterMap[index + 1] || []).includes(Number(selectedChapter)))) indexes.push(index);
-                return indexes;
-            }, []);
+            return shuffledIndexes.length ? shuffledIndexes : getUnshuffledQuestionIndexes();
+        }
+
+        function getScopeDescription() {
+            return getScopeName() === "quiz" ? "questions" : "matching questions";
         }
 
         function isCurrentScopeComplete(indexes = getFilteredQuestionIndexes()) {
@@ -5245,12 +5358,19 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
         }
 
         function renderChapterFilter() {
-            const paperCount = questions.filter(matchesPaper).length;
-            chapterFilter.innerHTML = `<option value="all">All chapters (${paperCount})</option>` + quizChapters.map((chapter) => {
-                const count = questions.reduce((total, question, index) => total + (matchesPaper(question) && (questionChapterMap[index + 1] || []).includes(chapter.id) ? 1 : 0), 0);
-                return `<option value="${chapter.id}"${count ? "" : " disabled"}>${chapter.id}. ${chapter.title} (${count})</option>`;
-            }).join("");
-            chapterFilter.value = selectedChapter;
+            const counts = new Map();
+            let paperCount = 0;
+            questions.forEach((question, index) => {
+                if (!matchesPaper(question)) return;
+                paperCount++;
+                for (const chapter of questionChapterMap[index + 1] || []) {
+                    counts.set(chapter, (counts.get(chapter) || 0) + 1);
+                }
+            });
+            chapterPicker.render(quizChapters.map(({id, title}) => ({
+                value: String(id),
+                label: `${id}. ${title} (${counts.get(id) || 0})`,
+            })), selectedChapters, paperCount);
         }
 
         function updateChapterFilterSummary(indexes = getFilteredQuestionIndexes()) {
@@ -5281,6 +5401,9 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
             const indexes = getFilteredQuestionIndexes();
             updateChapterFilterSummary(indexes);
             finishSessionButton.disabled = !indexes.length;
+            shuffleButton.disabled = indexes.length < 2;
+            resetSessionButton.disabled = !indexes.some(index =>
+                questionStates[index].selected || questionStates[index].skipped);
             practiceQuestionActions.hidden = !indexes.length;
             const current = questionStates[currentQuestionIndex];
             flagQuestionButton.title = current.flagged ? "Remove flag" : "Flag question";
@@ -5428,16 +5551,26 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 			selectionHint.className = `hint ${isCorrect ? "is-correct" : "is-incorrect"}`;
 			const result = isCorrect ? "✓ Correct" : "✕ Incorrect";
 			const scope = getScopeName();
-			selectionHint.textContent = isCurrentScopeComplete() ? `${scope[0].toUpperCase() + scope.slice(1)} complete · ${result}` : result;
+			selectionHint.textContent = isCurrentScopeComplete()
+				? `${scope[0].toUpperCase() + scope.slice(1)} complete · ${result} · Answer locked`
+				: `${result} · Answer locked`;
 			syncAnswerResultHighlights();
 		}
 
-		function syncAnswerTableSelection() {
-			const selected = questionStates[currentQuestionIndex].selected;
+		function syncAnswerControls() {
+			const {selected, checked} = questionStates[currentQuestionIndex];
+			quiz.toggleAttribute("data-answer-locked", checked);
+			answerOptions.querySelectorAll('input[name="answer"]').forEach((radio) => {
+				radio.checked = selected === radio.value;
+				radio.disabled = checked;
+			});
 			questionContext.querySelectorAll("tr[data-answer-choice]").forEach((row) => {
 				const isSelected = row.dataset.answerChoice === selected;
 				row.classList.toggle("is-selected", isSelected);
-				row.querySelector("button[data-answer-choice]")?.setAttribute("aria-pressed", String(isSelected));
+				const button = row.querySelector("button[data-answer-choice]");
+				if (!button) return;
+				button.setAttribute("aria-pressed", String(isSelected));
+				button.disabled = checked;
 			});
 		}
 
@@ -5492,7 +5625,6 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 			clearAnswerCue();
 			answerAnnouncement.textContent = "";
 			const question = questions[currentQuestionIndex];
-			const state = questionStates[currentQuestionIndex];
 			questionCount.innerHTML = `<span class="question-count-prefix">Question </span>${currentQuestionIndex + 1} of ${questions.length}`;
 			questionPaper.hidden = !question.paperCode;
 			const paperQuestion = Number.isInteger(question.paperQuestion) && question.paperQuestion > 0 ? question.paperQuestion : null;
@@ -5535,13 +5667,12 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 			window.applyLocalExamLinks(questionContext);
 			simplifyPastPaperCaptions(questionContext);
             window.annotateImagePanels?.(questionContext);
-			syncAnswerTableSelection();
 			questionLegend.textContent = question.legend;
 			answerOptions.hidden = Boolean(question.hideAnswerOptions);
 			answerOptions.innerHTML = question.options.map((option, index) => {
 				const letter = String.fromCharCode(65 + index);
 				return `<label class="answer">
-					<input type="radio" name="answer" value="${letter}"${state.selected === letter ? " checked" : ""}>
+					<input type="radio" name="answer" value="${letter}">
 					<span class="letter" aria-hidden="true">${letter}</span>
 					<span class="answer-body"><span class="answer-text${question.letterOnlyOptions ? " visually-hidden" : ""}">${option}</span><span class="answer-status" hidden></span></span>
 				</label>`;
@@ -5553,16 +5684,13 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 		function syncCurrentAnswer() {
 			const question = questions[currentQuestionIndex];
 			const state = questionStates[currentQuestionIndex];
-			answerOptions.querySelectorAll('input[name="answer"]').forEach((radio) => {
-				radio.checked = state.selected === radio.value;
-			});
-			syncAnswerTableSelection();
+			syncAnswerControls();
 			checkButton.disabled = !state.selected || state.checked;
 			selectionHint.className = "hint";
-			selectionHint.textContent = state.checked ? "Answer checked" : state.selected ? "Ready to check" : "Select an option to continue";
 			if (state.checked) {
 				showQuestionFeedback(question, state);
 			} else {
+				selectionHint.textContent = state.selected ? "Ready to check" : "Select an option to continue";
 				feedback.className = "feedback";
 				feedback.textContent = "";
 				syncAnswerResultHighlights();
@@ -5605,6 +5733,21 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 			}
 		}
 
+		function isValidSelection(index, letter) {
+			return typeof letter === "string" && /^[A-Z]$/.test(letter) &&
+				letter.charCodeAt(0) - 65 < questions[index].options.length;
+		}
+
+		function mergeAnswer(saved, id) {
+			const state = { ...saved, ...pendingAnswers.get(id) };
+			if (saved?.checked === true && isValidSelection(questionIndexesById.get(id), saved.selected) && !pendingResets.has(id)) {
+				state.selected = saved.selected;
+				state.checked = true;
+			}
+			if (state.checked === true) state.skipped = false;
+			return state;
+		}
+
 		function persistPractice(changedIndexes = [], fields = ["selected", "checked", "skipped"]) {
 			for (const index of changedIndexes) {
 				const id = questionIds[index];
@@ -5617,16 +5760,16 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 				const answers = previous && typeof previous === "object" && !Array.isArray(previous)
 					? { ...previous }
 					: {};
-				for (const [id, pending] of pendingAnswers) {
-					const state = { ...answers[id], ...pending };
-					if (state.checked === true) state.skipped = false;
+				for (const id of pendingAnswers.keys()) {
+					const state = mergeAnswer(answers[id], id);
 					if (state.selected || state.flagged || state.skipped) answers[id] = state;
 					else delete answers[id];
 				}
 				localStorage.setItem(practiceStorageKey, JSON.stringify({
 					currentQuestion: questionIds[currentQuestionIndex],
-					paper: selectedPaper,
-					chapter: selectedChapter,
+					papers: selectedPapers,
+					chapters: selectedChapters,
+					shuffledQuestions: shuffledIndexes.map(index => questionIds[index]),
 					searchQuery: search.value,
 					textScale,
 					soundEnabled,
@@ -5634,6 +5777,7 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 					answers
 				}));
 				pendingAnswers.clear();
+				pendingResets.clear();
 				clearTimeout(practiceRetry);
 				practiceStorageMessage = "";
 				updatePracticeSaveStatus();
@@ -5652,9 +5796,9 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 			let answersChanged = false;
 			questionStates.forEach((state, index) => {
 				const id = questionIds[index];
-				const answer = { ...saved?.answers?.[id], ...pendingAnswers.get(id) };
+				const answer = mergeAnswer(saved?.answers?.[id], id);
 				const letter = answer.selected;
-				const valid = typeof letter === "string" && /^[A-Z]$/.test(letter) && letter.charCodeAt(0) - 65 < questions[index].options.length;
+				const valid = isValidSelection(index, letter);
 				const selected = valid ? letter : null;
 				const checked = valid && answer.checked === true;
 				const flagged = answer.flagged === true;
@@ -5687,44 +5831,37 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 			}
 		}
 
+		function restoreSelections(saved, legacy, allowed) {
+			const values = Array.isArray(saved) ? saved : [legacy];
+			return [...new Set(values.filter(value => allowed.has(value)))];
+		}
+
+		function restoreShuffle(saved) {
+			if (!Array.isArray(saved)) return [];
+			const scope = new Map(getUnshuffledQuestionIndexes().map(index => [questionIds[index], index]));
+			if (scope.size < 2 || saved.length !== scope.size || new Set(saved).size !== scope.size) return [];
+			return saved.every(id => scope.has(id)) ? saved.map(id => scope.get(id)) : [];
+		}
+
 		function restorePractice(saved) {
-			selectedPaper = questions.some((question) => getQuestionPaperKey(question) === saved?.paper) ? saved.paper : "all";
-			selectedChapter = quizChapters.some(({ id }) => String(id) === saved?.chapter) ? saved.chapter : "all";
+			selectedPapers = restoreSelections(saved?.papers, saved?.paper, new Set(paperOptions.map(option => option.value)));
+			selectedChapters = restoreSelections(saved?.chapters, saved?.chapter, new Set(quizChapters.map(chapter => String(chapter.id))));
 			search.restore(saved?.searchQuery);
+			shuffledIndexes = restoreShuffle(saved?.shuffledQuestions);
 			textScale = Number.isFinite(saved?.textScale) && saved.textScale >= 0.8 && saved.textScale <= 2 ? saved.textScale : defaultTextScale;
 			soundEnabled = saved?.soundEnabled !== false;
 			restoreAnswers(saved);
-			renderPaperFilter();
 			updateTextSize();
 			updateSoundToggle();
-			applyQuestionFilters(questionIds.indexOf(saved?.currentQuestion));
+			applyQuestionFilters(questionIndexesById.get(saved?.currentQuestion));
 		}
 
-		resetProgressButton.addEventListener("click", () => {
-			if (!window.confirm("Reset saved progress for Paper 2 only? This clears Paper 2 answers, flags, skipped questions, settings, and annotations from this browser.")) return;
-			let practiceCleared = false;
-			try {
-				localStorage.removeItem(practiceStorageKey);
-				practiceCleared = true;
-			} catch (_) { /* Report failure alongside the annotation result. */ }
-			if (!practiceCleared) {
-				practiceSaveStatus.textContent = "Paper 2 saved progress could not be reset in this browser.";
-				return;
-			}
-			const annotationsCleared = window.PageAnnotations?.clearSaved?.() === true;
-			pendingAnswers.clear();
-			clearTimeout(practiceRetry);
-			practiceStorageMessage = "";
-			restorePractice(null);
-			practiceSaveStatus.textContent = annotationsCleared
-				? "Saved progress for Paper 2 was reset."
-				: "Paper 2 practice progress was reset. Saved annotations could not be cleared.";
-		});
 		window.addEventListener("storage", (event) => {
 			if (event.storageArea !== localStorage || (event.key !== practiceStorageKey && event.key !== null)) return;
 			const saved = readPractice();
 			if (event.newValue === null && localStorage.getItem(practiceStorageKey) === null) {
 				pendingAnswers.clear();
+				pendingResets.clear();
 				clearTimeout(practiceRetry);
 				practiceStorageMessage = "";
 				updatePracticeSaveStatus();
@@ -5758,20 +5895,11 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 		restorePractice(savedPractice);
 
         function applyQuestionFilters(preferredQuestionIndex) {
-            let indexes = getFilteredQuestionIndexes();
-            if (!indexes.length && !search.active) {
-                selectedChapter = "all";
-                indexes = getFilteredQuestionIndexes();
-            }
-            if (!indexes.length && !search.active) {
-                selectedPaper = "all";
-                paperFilter.value = "all";
-                indexes = getFilteredQuestionIndexes();
-            }
+            const indexes = getFilteredQuestionIndexes();
+            paperPicker.render(paperOptions, selectedPapers, questions.length);
             renderChapterFilter();
             quiz.hidden = !indexes.length;
             questionSearchEmpty.hidden = Boolean(indexes.length);
-            questionNavList.parentElement.scrollTop = 0;
             if (indexes.length) {
                 currentQuestionIndex = indexes.includes(preferredQuestionIndex) ? preferredQuestionIndex : indexes[0];
                 renderQuestion();
@@ -5782,16 +5910,11 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
             }
         }
 
-        chapterFilter.addEventListener("change", () => {
-            selectedChapter = chapterFilter.value;
-            applyQuestionFilters();
+        function changeQuestionScope() {
+            shuffledIndexes = [];
+            applyQuestionFilters(currentQuestionIndex);
             persistPractice();
-        });
-        paperFilter.addEventListener("change", () => {
-            selectedPaper = paperFilter.value;
-            applyQuestionFilters();
-            persistPractice();
-        });
+        }
 
         function goToQuestion(index, changedIndexes = [], fields) {
             currentQuestionIndex = index;
@@ -5824,6 +5947,7 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 
         function restartScope(indexes) {
             for (const index of indexes) {
+                pendingResets.add(questionIds[index]);
                 questionStates[index].selected = null;
                 questionStates[index].checked = false;
                 questionStates[index].skipped = false;
@@ -5831,11 +5955,39 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
             goToQuestion(indexes[0], indexes);
         }
 
+        shuffleButton.addEventListener("click", () => {
+            const order = getFilteredQuestionIndexes();
+            const indexes = [...order];
+            if (indexes.length < 2) return;
+            for (let position = indexes.length - 1; position > 0; position--) {
+                const other = Math.floor(Math.random() * (position + 1));
+                [indexes[position], indexes[other]] = [indexes[other], indexes[position]];
+            }
+            if (indexes.every((index, position) => index === order[position])) {
+                indexes.push(indexes.shift());
+            }
+            shuffledIndexes = indexes;
+            currentQuestionIndex = indexes[0];
+            renderQuestion();
+            persistPractice();
+        });
+
+        resetSessionButton.addEventListener("click", () => {
+            const indexes = getFilteredQuestionIndexes();
+            if (!indexes.some(index => questionStates[index].selected || questionStates[index].skipped)) return;
+            const count = indexes.length === 1 ? "1 question" : `${indexes.length} questions`;
+            if (!window.confirm(`Reset answers and skipped status for the current session of ${count}?`)) return;
+            restartScope(indexes);
+        });
+
         function showSessionReview(indexes = getFilteredQuestionIndexes(), refresh = false) {
             if (!indexes.length) return;
-            const paper = selectedPaper === "all" ? "All past papers" : getPaperLabel(selectedPaper);
-            const chapter = quizChapters.find(({ id }) => id === Number(selectedChapter));
-            const scope = `Paper 2 Practice · ${paper} · ${chapter ? `Chapter ${chapter.id} ${chapter.title}` : "All chapters"}` +
+            const paper = !selectedPapers.length ? "All past papers" : selectedPapers.length === 1
+                ? getPaperLabel(selectedPapers[0]) : `${selectedPapers.length} past papers`;
+            const chapter = quizChapters.find(({id}) => selectedChapters.length === 1 && String(id) === selectedChapters[0]);
+            const chapters = chapter ? `Chapter ${chapter.id} ${chapter.title}`
+                : selectedChapters.length ? `${selectedChapters.length} chapters` : "All chapters";
+            const scope = `Paper 2 Practice · ${paper} · ${chapters}` +
                 (search.active ? ` · Search: ${search.value.trim()}` : "");
             const incorrect = [];
             const unanswered = [];
@@ -5882,55 +6034,55 @@ const questionIds = questions.map((question) => question.practiceId || `${questi
 
 		questionContext.addEventListener("click", (event) => {
 			const row = event.target.closest("tr[data-answer-choice]");
-			if (!row) return;
-			if (questionStates[currentQuestionIndex].selected === row.dataset.answerChoice) return;
+			const state = questionStates[currentQuestionIndex];
+			if (!row || state.checked || state.selected === row.dataset.answerChoice) return;
 			const radio = form.querySelector(`input[name="answer"][value="${row.dataset.answerChoice}"]`);
-			if (!radio) return;
+			if (!radio || radio.disabled) return;
 			radio.checked = true;
 			radio.dispatchEvent(new Event("change", { bubbles: true }));
 		});
 
 		form.addEventListener("change", (event) => {
-			if (!event.target.matches('input[name="answer"]')) return;
+			if (!event.target.matches('input[name="answer"]') || !answerOptions.contains(event.target)) return;
+			const state = questionStates[currentQuestionIndex];
+			if (state.checked) {
+				syncAnswerControls();
+				return;
+			}
+			const selected = new FormData(form).get("answer");
+			if (!selected) return;
 			clearAnswerCue();
 			answerAnnouncement.textContent = "";
-			questionStates[currentQuestionIndex].selected = new FormData(form).get("answer");
-			questionStates[currentQuestionIndex].checked = false;
-			checkButton.disabled = false;
-			selectionHint.className = "hint";
-			selectionHint.textContent = "Ready to check";
-			feedback.className = "feedback";
-			feedback.textContent = "";
-			nextQuestionButton.hidden = true;
-            explanationNextQuestionButton.hidden = true;
-			syncAnswerTableSelection();
-			syncAnswerResultHighlights();
+			state.selected = selected;
+			syncCurrentAnswer();
 			renderQuestionNavigator();
-			persistPractice([currentQuestionIndex], ["selected", "checked"]);
+			persistPractice([currentQuestionIndex], ["selected"]);
 		});
 
 		form.addEventListener("submit", (event) => {
 			event.preventDefault();
+			const state = questionStates[currentQuestionIndex];
+			if (state.checked) {
+				syncAnswerControls();
+				return;
+			}
 			const selected = new FormData(form).get("answer");
 			if (!selected) return;
 
 			const question = questions[currentQuestionIndex];
-			const state = questionStates[currentQuestionIndex];
-			if (state.checked) return;
+			const moveFocus = document.activeElement === checkButton;
 			state.selected = selected;
 			state.checked = true;
 			state.skipped = false;
-			showQuestionFeedback(question, state);
-			const isCorrect = selected === question.correct;
-			answerAnnouncement.textContent = `${isCorrect ? "Correct." : "Incorrect."} ${feedback.querySelector(".feedback-answer-line").textContent}`;
-			showAnswerCue(isCorrect);
-			checkButton.disabled = true;
-			nextQuestionButton.hidden = false;
-            updateNextQuestionLabel();
+			syncCurrentAnswer();
 			renderQuestionNavigator();
 			persistPractice([currentQuestionIndex]);
+			const isCorrect = state.selected === question.correct;
+			answerAnnouncement.textContent = `${isCorrect ? "Correct." : "Incorrect."} ${feedback.querySelector(".feedback-answer-line").textContent} Answer locked.`;
+			showAnswerCue(isCorrect);
             const indexes = getFilteredQuestionIndexes();
             if (isCurrentScopeComplete(indexes)) showSessionReview(indexes);
+			else if (moveFocus) nextQuestionButton.focus({preventScroll: true});
 		});
 
 		feedback.addEventListener("input", (event) => {

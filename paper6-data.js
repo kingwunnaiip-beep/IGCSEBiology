@@ -13915,3 +13915,2306 @@ window.paper6Papers = [
     ]
   }
 ];
+
+window.paper6Papers.push(
+{
+  "id": "0610-fm20-62",
+  "code": "0610/62/F/M/20",
+  "session": "February/March 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_m20_qp_62.pdf",
+  "markSchemeUrl": "papers/0610_m20_ms_62.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Temperature and leakage of beetroot pigment",
+      "chapterIds": [
+        2,
+        3
+      ],
+      "context": "1(a) Beetroot is the large fleshy root of a beet plant. Its cells contain a coloured pigment that may leak out if the cell membranes are damaged. A student investigated how temperature affects pigment leakage.\n\nStep 1  Cylinders of varying length were cut from a beetroot. The student was given two of them and cut each to 3 cm in length.\nStep 2  Label one test-tube C and the other H.\nStep 3  Put some cold water into tube C and some hot water into tube H.\nStep 4  Measure the temperature of the water in tubes C and H. Figure 1.1 shows sections of the two thermometers.\nStep 5  Put one beetroot cylinder in each tube and stopper both tubes.\nStep 6  Wait ten minutes.\nStep 7  Shake both test-tubes.\nStep 8  Observe the colour of the liquid in each tube. Figure 1.2 shows the observations.\n\n1(b) The student repeated the investigation at five different temperatures, with three trials at each temperature. The student measured the percentage of light that passed through the liquid in each tube. More concentrated pigment lets a smaller percentage of light pass through. The results are in Table 1.1.",
+      "images": [
+        {
+          "label": "Figure 1.1. Thermometers in cold and hot water",
+          "alt": "The cold-water thermometer shows a column ending two small divisions above 20. The hot-water column ends four small divisions above 60. Each small division represents one degree Celsius.",
+          "src": "assets/paper6/m20-62/q1-1.webp",
+          "sourcePageUrl": "papers/0610_m20_qp_62.pdf#page=2",
+          "caption": "Figure 1.1. Thermometers in cold and hot water · 0610/62/F/M/20, question-paper page 2. © UCLES 2020."
+        },
+        {
+          "label": "Figure 1.2. Colour of the liquid in tubes C and H",
+          "alt": "The notebook records light red for test-tube C and dark red for test-tube H.",
+          "src": "assets/paper6/m20-62/q1-2.webp",
+          "sourcePageUrl": "papers/0610_m20_qp_62.pdf#page=3",
+          "caption": "Figure 1.2. Colour of the liquid in tubes C and H · 0610/62/F/M/20, question-paper page 3. © UCLES 2020."
+        },
+        {
+          "label": "Table 1.1. Temperature and percentage of transmitted light",
+          "alt": "Temperature in degrees Celsius followed by trial 1, trial 2, trial 3 and the average percentage of light transmitted. 10: 100, 99, 98, 99. 20: 94, 48, 96, 95. 40: 80, 77, 77, 78. 60: 26, 30, 31, 29. 90: 1, 2, 0, 1.",
+          "src": "assets/paper6/m20-62/q1-3.webp",
+          "sourcePageUrl": "papers/0610_m20_qp_62.pdf#page=6",
+          "caption": "Table 1.1. Temperature and percentage of transmitted light · 0610/62/F/M/20, question-paper page 6. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "marks": 3,
+          "markSchemePage": 6,
+          "prompt": "Prepare a table to record the results shown in Fig. 1.1 and Fig. 1.2.",
+          "markScheme": [
+            "Draw a table with at least two columns and lines separating the headings.",
+            "Give appropriate headings and put the unit °C in the temperature heading.",
+            "Record both correct temperatures with their corresponding observations: 22 °C, light red for C, and 64 °C, dark red for H."
+          ],
+          "id": "m20-62-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "State a conclusion for these results.",
+          "markScheme": [
+            "More beetroot pigment leaks out at a higher temperature."
+          ],
+          "id": "m20-62-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 4,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "In step 1 the two beetroot cylinders were cut to the same length. Suggest why this was necessary.",
+          "markScheme": [
+            "It keeps the surface area exposed to the water the same. Alternatively, the cylinders start with a similar number of cells or amount of pigment."
+          ],
+          "id": "m20-62-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 4,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "Identify one possible source of error in step 3. Suggest a piece of apparatus that could be used to reduce this error.",
+          "markScheme": [
+            "Identify an error. For example, the amount of water in each tube was not measured, or the temperature could change during the experiment.",
+            "Match the apparatus to the chosen error. A measuring cylinder, syringe, graduated pipette or burette measures water volume. A lid, named insulating material or temperature-controlled water bath helps maintain the temperature."
+          ],
+          "id": "m20-62-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 4,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "In step 7 the student shook the test-tubes. It was important that the shaking of both test-tubes was the same. Suggest two ways that this could be achieved.",
+          "markScheme": [
+            "Shake both tubes for the same length of time.",
+            "Shake both tubes with the same intensity."
+          ],
+          "id": "m20-62-1av"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 6,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "State the variable that was changed (independent variable) in the investigation described in 1(b).",
+          "markScheme": [
+            "The temperature of the water."
+          ],
+          "id": "m20-62-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 6,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "Suggest two ways in which the method described in 1(b) is an improvement to the method used in 1(a).",
+          "markScheme": [
+            "Award one mark each for two valid differences: a wider range of temperatures, repeated trials, or measurement of the light that passes through the liquid.",
+            "Credit calculating averages or identifying anomalies as benefits of repeating the test, and collecting quantitative data with less subjective judgement as a benefit of measuring transmitted light."
+          ],
+          "id": "m20-62-1bii"
+        },
+        {
+          "label": "1(b)(iii)",
+          "sourcePage": 6,
+          "marks": 1,
+          "markSchemePage": 7,
+          "prompt": "The student decided that the result for trial 2 at 20 °C was anomalous. State what is meant by an anomalous result.",
+          "markScheme": [
+            "An anomalous result does not fit the pattern or differs from the other results in a set of repeats."
+          ],
+          "id": "m20-62-1biii"
+        },
+        {
+          "label": "1(b)(iv)",
+          "sourcePage": 7,
+          "marks": 1,
+          "markSchemePage": 7,
+          "prompt": "State how the student dealt with the anomalous result when calculating the average value for 20 °C.",
+          "markScheme": [
+            "The anomalous result of 48% was excluded from the average."
+          ],
+          "guidance": [
+            "The average of the two retained results, 94% and 96%, is 95%."
+          ],
+          "id": "m20-62-1biv"
+        },
+        {
+          "label": "1(b)(v)",
+          "sourcePage": 7,
+          "marks": 4,
+          "markSchemePage": 7,
+          "prompt": "Plot a line graph on the grid of the temperature against the average percentage of light that passes through the liquid using the data in Table 1.1.",
+          "markScheme": [
+            "Label both axes with the variables and their units.",
+            "Use suitable linear scales and make the plotted points occupy at least half the grid.",
+            "Plot each value from the average column accurately, to within half a small square.",
+            "Draw an appropriate line through the plotted data."
+          ],
+          "images": [
+            {
+              "label": "Original graph grid for 1(b)(v) and 1(b)(vi)",
+              "alt": "An empty square plotting grid, with darker lines dividing it into larger squares.",
+              "src": "assets/paper6/m20-62/1-b-v-1.webp",
+              "sourcePageUrl": "papers/0610_m20_qp_62.pdf#page=7",
+              "caption": "Original graph grid for 1(b)(v) and 1(b)(vi) · 0610/62/F/M/20, question-paper page 7. © UCLES 2020."
+            }
+          ],
+          "id": "m20-62-1bv"
+        },
+        {
+          "label": "1(b)(vi)",
+          "sourcePage": 7,
+          "marks": 2,
+          "markSchemePage": 7,
+          "prompt": "Estimate the percentage of light passing through the liquid at 50 °C. Show on your graph how you obtained your estimate.",
+          "markScheme": [
+            "Show the point where 50 °C meets your plotted line.",
+            "Report the percentage of light read from your graph at this point."
+          ],
+          "guidance": [
+            "Use the grid in 1(b)(v). Joining the points at 40 °C and 60 °C with a straight line gives about 54% at 50 °C. Read the value from your own line."
+          ],
+          "id": "m20-62-1bvi"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Beet leaf measurement and beetroot juice",
+      "chapterIds": [
+        2,
+        4,
+        6,
+        7,
+        11
+      ],
+      "context": "2(a) Figure 2.1 shows a photograph of a beet plant leaf at ×1.2 magnification. To measure it with a physical ruler, print question-paper page 8 at actual size.\n\n2(b) Some athletes drink beetroot juice because they think it improves their performance. Scientists investigated the effect of drinking 100 cm³ of beetroot juice on how long athletes could run at their fastest pace before stopping from exhaustion. Figure 2.2 shows the results.",
+      "images": [
+        {
+          "label": "Figure 2.1. Beet leaf with measurement line PQ",
+          "alt": "A photograph of a beet leaf with its stalk extending to the right. The line above the blade has end marks labelled P and Q. Magnification is ×1.2.",
+          "src": "assets/paper6/m20-62/q2-1.webp",
+          "sourcePageUrl": "papers/0610_m20_qp_62.pdf#page=8",
+          "caption": "Figure 2.1. Beet leaf with measurement line PQ · 0610/62/F/M/20, question-paper page 8. © UCLES 2020."
+        },
+        {
+          "label": "Figure 2.2. Average time athletes were able to run",
+          "alt": "A bar chart with average running time in seconds. The control bar reaches 470 and the beetroot group bar reaches 510. The scale runs from 400 to 600 seconds.",
+          "src": "assets/paper6/m20-62/q2-2.webp",
+          "sourcePageUrl": "papers/0610_m20_qp_62.pdf#page=10",
+          "caption": "Figure 2.2. Average time athletes were able to run · 0610/62/F/M/20, question-paper page 10. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 8,
+          "marks": 4,
+          "markSchemePage": 7,
+          "prompt": "Make a large drawing of the leaf shown in Fig. 2.1.",
+          "markScheme": [
+            "Use a single clear outline with no shading.",
+            "Draw the leaf larger than the photograph.",
+            "Up to two marks are available for accurate detail."
+          ],
+          "guidance": [
+            "Draw the visible outline, stalk and vein pattern."
+          ],
+          "id": "m20-62-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "marks": 3,
+          "markSchemePage": 7,
+          "prompt": "Measure the length of line PQ in Fig. 2.1 and include the unit. Calculate the actual length of the leaf using magnification = length of line PQ ÷ actual length of the leaf. Give your answer to the nearest whole number and include the unit.",
+          "markScheme": [
+            "Record 67 ± 1 mm or 6.7 ± 0.1 cm with the matching unit.",
+            "Rearrange the formula to actual length = measured length ÷ magnification, then divide your measured length by 1.2.",
+            "Round to the nearest whole number: 56 mm or 6 cm from the stated measurement."
+          ],
+          "id": "m20-62-2aii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 10,
+          "marks": 1,
+          "markSchemePage": 7,
+          "prompt": "Explain why a control group was used in this investigation.",
+          "markScheme": [
+            "To show whether the beetroot juice caused the effect on running time."
+          ],
+          "id": "m20-62-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 10,
+          "marks": 1,
+          "markSchemePage": 7,
+          "prompt": "Suggest a suitable control experiment for this investigation.",
+          "markScheme": [
+            "Use the same volume of water instead of beetroot juice, or give the control group no beetroot juice."
+          ],
+          "id": "m20-62-2bii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 7,
+          "prompt": "Calculate the percentage increase in the average time athletes were able to run for the beetroot group compared to the control group. Give your answer to one decimal place.",
+          "markScheme": [
+            "Read 510 s for the beetroot group and 470 s for the control group.",
+            "Calculate (510 − 470) ÷ 470 × 100 = 8.5% to one decimal place."
+          ],
+          "id": "m20-62-2biii"
+        },
+        {
+          "label": "2(c)",
+          "sourcePage": 11,
+          "marks": 6,
+          "markSchemePage": 8,
+          "prompt": "An athlete suggested the hypothesis: ‘Drinking a greater volume of beetroot juice would increase the length of time that athletes are able to run.’ Plan an investigation to test this hypothesis.",
+          "markScheme": [
+            "Compare at least two different volumes of beetroot juice.",
+            "Describe when the juice is consumed relative to the run.",
+            "Describe how the running time is measured.",
+            "Allow rest breaks between repeated measurements.",
+            "Name up to three constants. For example, use the same juice concentration, keep the pace consistent, match participants for fitness or age, or keep the running environment the same.",
+            "Use many participants in each group or repeat the whole trial with the same participants.",
+            "Include a suitable safety precaution."
+          ],
+          "id": "m20-62-2c"
+        },
+        {
+          "label": "2(d)",
+          "sourcePage": 12,
+          "marks": 3,
+          "markSchemePage": 8,
+          "prompt": "Athletes often consume energy drinks. Describe how you could test a sample of an energy drink to determine if reducing sugars are present.",
+          "markScheme": [
+            "Add Benedict’s solution to the sample.",
+            "Heat the sample.",
+            "A green, yellow, orange or red result indicates reducing sugar."
+          ],
+          "id": "m20-62-2d"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj20-61",
+  "code": "0610/61/M/J/20",
+  "session": "May/June 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_s20_qp_61.pdf",
+  "markSchemeUrl": "papers/0610_s20_ms_61.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Glucose in an energy drink and breakdown of starch",
+      "chapterIds": [
+        4,
+        5,
+        7
+      ],
+      "context": "Sugars are a source of energy in the diet. A student wanted to estimate the concentration of glucose in energy drink D.\n\nStep 1  Label three test-tubes A, B and C.\nStep 2  Prepare three concentrations of glucose solution as shown in Table 1.1.\nStep 3  Add 5 cm³ of Benedict’s solution to each glucose solution and shake each tube gently for 3 seconds.\nStep 4  Add 5 cm³ of Benedict’s solution to tube D, which contains 10 cm³ of energy drink D. Shake it gently for 3 seconds.\nStep 5  Put hot water in a beaker to make a water-bath.\nStep 6  Measure the initial temperature of the water in the beaker.\nStep 7  Put tube A in the water-bath and start a stop-clock.\nStep 8  Observe the tube and stop the clock when the contents first change colour.\nStep 9  Remove tube A from the water-bath.\nStep 10  Repeat steps 7–9 for tubes B, C and D.\nStep 11  Measure the final temperature of the water at the end of the investigation.\n\nFor part (d), students made a suspension from barley grains containing 100 g of starch. They mixed it with enzymes and recorded the mass of starch remaining at different times. Table 1.3 shows the results.",
+      "images": [
+        {
+          "label": "Table 1.1. Preparation of glucose solutions",
+          "alt": "Test tubes A, B and C have columns for 4% glucose stock volume, water volume and final glucose concentration. A contains 10.0 cm³ stock and 0.0 cm³ water at 4%. B contains an unknown stock volume and 5.0 cm³ water at 2%. C contains 2.5 cm³ stock and 7.5 cm³ water at 1%.",
+          "src": "assets/paper6/s20-61/q1-1.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=2",
+          "caption": "Table 1.1. Preparation of glucose solutions · 0610/61/M/J/20, question-paper page 2. © UCLES 2020."
+        },
+        {
+          "label": "Figure 1.1. Initial and final thermometer readings",
+          "alt": "Two Celsius thermometers show the initial water temperature in step 6 and the final water temperature in step 11.",
+          "src": "assets/paper6/s20-61/q1-2.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=3",
+          "caption": "Figure 1.1. Initial and final thermometer readings · 0610/61/M/J/20, question-paper page 3. © UCLES 2020."
+        },
+        {
+          "label": "Figure 1.2. Stop-clock readings",
+          "alt": "The stop-clocks show A: 00:36, B: 01:27, C: 02:45 and D: 01:30, in minutes and seconds.",
+          "src": "assets/paper6/s20-61/q1-3.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=4",
+          "caption": "Figure 1.2. Stop-clock readings · 0610/61/M/J/20, question-paper page 4. © UCLES 2020."
+        },
+        {
+          "label": "Table 1.3. Mass of starch remaining over time",
+          "alt": "The values for time in minutes and starch mass in grams are (0, 100), (5, 58), (10, 40), (20, 32) and (40, 28).",
+          "src": "assets/paper6/s20-61/q1-4.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=6",
+          "caption": "Table 1.3. Mass of starch remaining over time · 0610/61/M/J/20, question-paper page 6. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 2,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Complete Table 1.1 by calculating the volume of 4% glucose solution used in test-tube B.",
+          "markScheme": [
+            "5.0 cm³."
+          ],
+          "guidance": [
+            "The final concentration is 2%, half the stock concentration. Equal volumes of 4% glucose solution and distilled water give this dilution."
+          ],
+          "id": "s20-61-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Figure 1.1 shows the thermometers in steps 6 and 11. Record the initial and final temperatures in °C, as in Table 1.2.",
+          "images": [
+            {
+              "label": "Table 1.2. Initial and final temperature entries",
+              "alt": "Blank table with separate columns for the step 6 initial temperature and step 11 final temperature in degrees Celsius.",
+              "src": "assets/paper6/s20-61/1-a-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=3",
+              "caption": "Table 1.2. Initial and final temperature entries · 0610/61/M/J/20, question-paper page 3. © UCLES 2020."
+            }
+          ],
+          "markScheme": [
+            "Both readings are correct. The initial temperature was 80 °C and the final temperature was 60 °C."
+          ],
+          "id": "s20-61-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 4,
+          "markSchemePage": 6,
+          "marks": 3,
+          "prompt": "Convert the stop-clock readings from Figure 1.2 to seconds. Prepare a table and record the times in it.",
+          "markScheme": [
+            "Draw a table with two columns and a header row.",
+            "Use appropriate headings, including seconds as the unit of time. For example, use Test-tube and Time taken for colour change / s.",
+            "Record all four times correctly. A 36 s, B 87 s, C 165 s and D 90 s."
+          ],
+          "id": "s20-61-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 4,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Use Table 1.1 and your results from 1(a)(iii) to estimate the percentage concentration of glucose in energy drink D.",
+          "markScheme": [
+            "2%."
+          ],
+          "id": "s20-61-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 4,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Explain how you estimated the concentration of glucose in energy drink D.",
+          "markScheme": [
+            "Compare D’s time with the known glucose solutions in A, B and C. B is closest to D."
+          ],
+          "guidance": [
+            "D changed colour after 90 s. B, the 2% solution, took 87 s."
+          ],
+          "id": "s20-61-1av"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "Figure 1.1 and Table 1.2 may show a source of error. Identify the error and suggest one way of reducing it.",
+          "markScheme": [
+            "The water-bath temperature decreased during the investigation.",
+            "Suggest a way to maintain the temperature. For example, use a thermostatically controlled water-bath, insulate the beaker or monitor the temperature and add hot water as needed."
+          ],
+          "id": "s20-61-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Explain how the error identified in 1(b)(i) could affect the results and the estimate of the glucose concentration in energy drink D.",
+          "markScheme": [
+            "At lower temperatures, the colour change takes longer. The glucose concentration cannot be estimated with certainty and could be underestimated. Credit a valid consequence."
+          ],
+          "id": "s20-61-1bii"
+        },
+        {
+          "label": "1(c)(i)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "State two variables kept constant in the investigation in 1(a).",
+          "markScheme": [
+            "Any two of the following. The volume of glucose solution, the volume of Benedict’s solution, the concentration of Benedict’s solution or the mixing time."
+          ],
+          "id": "s20-61-1ci"
+        },
+        {
+          "label": "1(c)(ii)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "State one reason why the student should wear eye protection during the investigation.",
+          "markScheme": [
+            "Eye protection guards against splashes of hot liquid or Benedict’s solution during heating."
+          ],
+          "id": "s20-61-1cii"
+        },
+        {
+          "label": "1(d)(i)",
+          "sourcePage": 6,
+          "markSchemePage": 6,
+          "marks": 4,
+          "prompt": "Plot a line graph of the data in Table 1.3 on the grid.",
+          "images": [
+            {
+              "label": "Original graph grid for 1(d)(i) and 1(d)(iii)",
+              "alt": "Blank grid from the question paper for plotting starch mass against time and showing the interpolation at 15 minutes.",
+              "src": "assets/paper6/s20-61/1-d-i-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=6",
+              "caption": "Original graph grid for 1(d)(i) and 1(d)(iii) · 0610/61/M/J/20, question-paper page 6. © UCLES 2020."
+            }
+          ],
+          "markScheme": [
+            "Label both axes with their quantities and units. Use time / minutes and mass of starch remaining / g.",
+            "Use evenly spaced scales so the plots occupy at least half of the grid in both directions.",
+            "Plot all five points accurately to within half a small square.",
+            "Draw a line joining all five plot points."
+          ],
+          "id": "s20-61-1di"
+        },
+        {
+          "label": "1(d)(ii)",
+          "sourcePage": 7,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Describe the trend shown in your graph.",
+          "markScheme": [
+            "The mass of starch remaining decreases and then levels off."
+          ],
+          "id": "s20-61-1dii"
+        },
+        {
+          "label": "1(d)(iii)",
+          "sourcePage": 7,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "Estimate the mass of starch remaining at 15 minutes. Show on your graph how you obtained the estimate.",
+          "markScheme": [
+            "Give a mass that is consistent with your own graph.",
+            "Mark the graph to show the interpolation used to read the mass."
+          ],
+          "guidance": [
+            "A straight segment between 10 minutes at 40 g and 20 minutes at 32 g gives about 36 g. Read the value from your own graph."
+          ],
+          "id": "s20-61-1diii"
+        },
+        {
+          "label": "1(d)(iv)",
+          "sourcePage": 7,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Use Table 1.3 or your graph to calculate the rate of starch breakdown during the first five minutes, in grams per minute.",
+          "markScheme": [
+            "8.4 g per minute."
+          ],
+          "guidance": [
+            "Starch mass fell by 42 g in 5 minutes. Divide 42 by 5."
+          ],
+          "id": "s20-61-1div"
+        },
+        {
+          "label": "1(e)",
+          "sourcePage": 8,
+          "markSchemePage": 7,
+          "marks": 6,
+          "prompt": "Plan an investigation to determine the effect of temperature on the breakdown of starch by enzymes.",
+          "markScheme": [
+            "Use a suitable method. One option is to test for reducing sugar with Benedict’s reagent at a fixed time or regular intervals, using a suitable water-bath. Another is to test drops of reaction mixture with iodine on a spotting tile at regular intervals.",
+            "Use at least two different temperatures.",
+            "Keep relevant variables constant. Up to two marks are available for valid controls such as enzyme type, starch concentration, enzyme concentration, pH or incubation time.",
+            "Specify a relevant dependent variable, such as the concentration of reducing sugar produced or the time until a drop no longer turns iodine blue-black.",
+            "Repeat the investigation at least twice more.",
+            "State a relevant safety precaution."
+          ],
+          "id": "s20-61-1e"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Ovum and sperm in photomicrographs",
+      "chapterIds": [
+        2,
+        15
+      ],
+      "context": "Human reproduction involves a male gamete (sperm) and a female gamete (ovum). Figure 2.1 is a photomicrograph of one ovum and many sperm cells during fertilisation. Line AB represents the diameter of the ovum and line CD the length of one sperm cell.\n\nFigure 2.2 shows a different ovum and a single sperm cell.",
+      "images": [
+        {
+          "label": "Figure 2.1. Ovum and sperm cells with measurement lines AB and CD",
+          "alt": "Fertilisation photomicrograph. The vertical line AB spans the ovum. The short oblique line CD spans one sperm cell above it.",
+          "src": "assets/paper6/s20-61/q2-1.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=9",
+          "caption": "Figure 2.1. For ruler measurements, print the original question-paper page at actual size (100%) and measure on the printout."
+        },
+        {
+          "label": "Figure 2.2. Ovum and one sperm cell",
+          "alt": "A photomicrograph showing a large rounded ovum and one elongated sperm cell with a head and tail.",
+          "src": "assets/paper6/s20-61/q2-2.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_61.pdf#page=10",
+          "caption": "Figure 2.2. Ovum and one sperm cell · 0610/61/M/J/20, question-paper page 10. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Measure lines AB and CD in Figure 2.1. Include the unit. Print the original question-paper page at actual size (100%) for ruler measurements.",
+          "markScheme": [
+            "Both measurements must be correct. AB = 70 ± 1 mm and CD = 22 ± 1 mm."
+          ],
+          "id": "s20-61-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "The actual diameter of the ovum is 0.10 mm. Calculate its magnification in Figure 2.1 using magnification = length of line AB on Figure 2.1 ÷ actual diameter of the ovum.",
+          "markScheme": [
+            "×700. Accept ×690 or ×710 with a measurement within the stated tolerance."
+          ],
+          "guidance": [
+            "Using 70 mm, calculate 70 ÷ 0.10. Magnification has no units."
+          ],
+          "id": "s20-61-2aii"
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 3,
+          "prompt": "Use your magnification from 2(a)(ii) to calculate the actual length of the sperm cell in millimetres. Use magnification = length of line CD on Figure 2.1 ÷ actual length of the sperm cell. Give your answer to two decimal places.",
+          "markScheme": [
+            "0.03 mm."
+          ],
+          "guidance": [
+            "Rearrange to give actual length = measured image length ÷ magnification. Using 22 mm and ×700 gives 0.0314… mm, which rounds to 0.03 mm."
+          ],
+          "id": "s20-61-2aiii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 8,
+          "marks": 5,
+          "prompt": "Make a large drawing of the ovum and sperm cell in Figure 2.2. Label the ovum on your drawing.",
+          "markScheme": [
+            "Use clear, single outlines without shading.",
+            "Occupy at least half the available drawing space.",
+            "Draw the sperm and ovum in correct relative proportions.",
+            "Show the sperm’s round or oval head and long tail.",
+            "Label the ovum and make the label line touch it."
+          ],
+          "id": "s20-61-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 3,
+          "prompt": "State three visible differences between the ovum and the sperm cell in Figure 2.2.",
+          "markScheme": [
+            "Credit any three valid visible comparisons.",
+            "The ovum is larger than the sperm cell.",
+            "The ovum is round while the sperm cell is long and thin.",
+            "The ovum has a rough surface and the sperm cell has a smooth surface.",
+            "The ovum has a uniform shape, while the sperm cell is wider at one end."
+          ],
+          "id": "s20-61-2bii"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj20-62",
+  "code": "0610/62/M/J/20",
+  "session": "May/June 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_s20_qp_62.pdf",
+  "markSchemeUrl": "papers/0610_s20_ms_62.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Temperature and diffusion through dialysis tubing",
+      "chapterIds": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "context": "A student investigated the effect of temperature on diffusion. The partially permeable dialysis tubing represented a cell membrane.\n\nStep 1  Label two test-tubes C and H. Draw a small X on the outside of each tube (Fig. 1.1).\nStep 2  Tie a knot at one end of each piece of dialysis tubing to make two bags.\nStep 3  Fill each bag about three-quarters full with starch suspension.\nStep 4  Place one bag in tube C. Fold its open end over the top of the tube and secure it with an elastic band (Fig. 1.2).\nStep 5  Repeat step 4 with the other bag and tube H.\nStep 6  Add cold water to tube C up to the elastic band.\nStep 7  Add hot water to tube H up to the elastic band.\nStep 8  Measure the water temperature in each test-tube (Fig. 1.3).\nStep 9  Add 1 cm³ of iodine solution to the water in each tube.\nStep 10  Start a stop-clock.\nStep 11  Look at the X on each tube through its dialysis tubing bag (Fig. 1.4).\nStep 12  Watch until the contents of each bag turn blue-black and the X is no longer visible. Record the time taken for each X to disappear (Fig. 1.5).",
+      "images": [
+        {
+          "label": "Fig. 1.1. Marked test-tubes C and H",
+          "alt": "Two empty test-tubes labelled C and H with an X on the outside of each.",
+          "src": "assets/paper6/s20-62/q1-1.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=2",
+          "caption": "Fig. 1.1. Marked test-tubes C and H · 0610/62/M/J/20, question-paper page 2. © UCLES 2020.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.2. Dialysis tubing in test-tube C",
+          "alt": "A dialysis bag of starch suspension hangs inside test-tube C. Its open end is folded over the rim and held by an elastic band.",
+          "src": "assets/paper6/s20-62/q1-2.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=2",
+          "caption": "Fig. 1.2. Dialysis tubing in test-tube C · 0610/62/M/J/20, question-paper page 2. © UCLES 2020.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.3. Thermometers in test-tubes C and H",
+          "alt": "Two thermometer sections. Tube C has scale labels 10, 20 and 30. Tube H has scale labels 60, 70 and 80. Read the top of each liquid column.",
+          "src": "assets/paper6/s20-62/q1-3.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=3",
+          "caption": "Fig. 1.3. Thermometers in test-tubes C and H · 0610/62/M/J/20, question-paper page 3. © UCLES 2020."
+        },
+        {
+          "label": "Fig. 1.4. Observing the X through the bag",
+          "alt": "The student looks through the dialysis bag towards the X on the far side of the test-tube. Iodine solution is in the water outside the bag.",
+          "src": "assets/paper6/s20-62/q1-4.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=3",
+          "caption": "Fig. 1.4. Observing the X through the bag · 0610/62/M/J/20, question-paper page 3. © UCLES 2020.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.5. Times taken for the X to disappear",
+          "alt": "The recorded time is 8 minutes 36 seconds for test-tube C and 1 minute 23 seconds for test-tube H.",
+          "src": "assets/paper6/s20-62/q1-5.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=4",
+          "caption": "Fig. 1.5. Times taken for the X to disappear · 0610/62/M/J/20, question-paper page 4. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 4,
+          "markSchemePage": 6,
+          "marks": 3,
+          "prompt": "Prepare a table to record the temperatures shown in Fig. 1.3 and the results shown in Fig. 1.5. Convert the times to seconds.",
+          "markScheme": [
+            "Draw a table with at least two columns and a header row.",
+            "Give the columns suitable headings with units for temperature in °C and time taken in s.",
+            "Record C as 18 °C and 516 s, and H as 78 °C and 83 s."
+          ],
+          "guidance": [
+            "Multiply whole minutes by 60 and add the remaining seconds."
+          ],
+          "id": "s20-62-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 4,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "State a conclusion for this investigation.",
+          "markScheme": [
+            "Iodine diffuses faster at higher temperatures, so the X disappears more quickly. The reverse comparison is also accepted."
+          ],
+          "id": "s20-62-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Identify the variable that was changed by the student (the independent variable).",
+          "markScheme": [
+            "The water temperature."
+          ],
+          "id": "s20-62-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "The liquid inside the bag turned blue-black. The liquid surrounding the bag stayed brown. State what can be concluded about whether starch molecules passed through the dialysis tubing. Give the evidence for your conclusion.",
+          "markScheme": [
+            "Starch does not pass through the dialysis tubing.",
+            "The liquid around the bag remained brown or did not become blue-black."
+          ],
+          "guidance": [
+            "The blue-black change inside the bag shows iodine entered. The colour outside is the evidence about movement of starch."
+          ],
+          "id": "s20-62-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "Identify one possible source of error and suggest one additional piece of apparatus that could reduce its effect.",
+          "markScheme": [
+            "Water temperature can change during the test. Use a thermostatically controlled water bath, insulation, or a Bunsen burner to help control the temperature.",
+            "Alternatively, the point at which the X disappears is subjective. Use a colour standard, a sample that has already changed colour, or a colorimeter.",
+            "Alternatively, the starch volume was not measured. Use a measuring cylinder, burette, or pipette to measure equal volumes."
+          ],
+          "guidance": [
+            "Give one error and a matching piece of apparatus. Marks are awarded for a matched pair."
+          ],
+          "id": "s20-62-1av"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 6,
+          "markSchemePage": 7,
+          "marks": 3,
+          "prompt": "Amylase breaks down starch to form reducing sugars. Describe how to test for reducing sugars and give the result of a positive test.",
+          "markScheme": [
+            "Add Benedict’s solution.",
+            "Heat the mixture.",
+            "A positive result is a red, orange, yellow or green colour."
+          ],
+          "id": "s20-62-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 6,
+          "markSchemePage": 7,
+          "marks": 6,
+          "prompt": "Plan an investigation to determine the effect of different concentrations of amylase on the breakdown of starch.",
+          "markScheme": [
+            "Use Benedict’s reagent to measure reducing sugar produced at a set time or at regular intervals, with a hot or thermostatically controlled water bath. Alternatively, use drops of the mixtures on a spotting tile with iodine at regular intervals to test for starch remaining.",
+            "Use at least two different concentrations of amylase.",
+            "Identify two suitable variables to keep constant, such as enzyme type, starch concentration, temperature, pH, or pre-incubation time.",
+            "Record the concentration of reducing sugar produced or the time until iodine remains brown.",
+            "Repeat the investigation at least twice more.",
+            "Include a relevant safety precaution."
+          ],
+          "guidance": [
+            "Specify the observation you will compare across the different amylase concentrations and keep the endpoint consistent."
+          ],
+          "id": "s20-62-1bii"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Osmosis in potato sticks and starch grains in potato cells",
+      "chapterIds": [
+        2,
+        3,
+        11
+      ],
+      "context": "A student investigated osmosis in potato sticks using different concentrations of sugar solution. They cut six potato sticks and measured the initial mass of each. They put each stick into a different concentration of sugar solution. After one hour they removed each stick and measured its final mass. Table 2.1 shows the results.\n\nFig. 2.1 is a photomicrograph of potato cells. The structures visible within the cells are starch grains.",
+      "images": [
+        {
+          "label": "Table 2.1. Sugar concentration and potato-stick mass",
+          "alt": "Each row gives concentration in mol per dm³, initial mass in g, final mass in g, then percentage change. The six rows are 0.0, 2.14, 2.18, 1.87; 0.2, 1.90, 1.91, 0.53; 0.4, 2.32, 2.30, −0.86; 0.6, 2.25, 2.21, −1.78; 0.8, 2.08, 2.03, blank; 1.0, 2.16, 2.10, −2.78.",
+          "src": "assets/paper6/s20-62/q2-1.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=8",
+          "caption": "Table 2.1. Sugar concentration and potato-stick mass · 0610/62/M/J/20, question-paper page 8. © UCLES 2020."
+        },
+        {
+          "label": "Fig. 2.1. Potato cells viewed under a microscope",
+          "alt": "Potato cells with visible starch grains. Cell X is indicated by a leader line. Line PQ crosses another cell diagonally.",
+          "src": "assets/paper6/s20-62/q2-2.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=10",
+          "caption": "Fig. 2.1. Potato cells viewed under a microscope · 0610/62/M/J/20, question-paper page 10. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 7,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "All sticks were left in the solutions for the same length of time. State two other variables that should have been kept constant.",
+          "markScheme": [
+            "Any two from temperature, size or shape or surface area of the sticks, volume of sugar solution, and variety of potato."
+          ],
+          "id": "s20-62-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 7,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "Identify the variable that was measured (the dependent variable).",
+          "markScheme": [
+            "The mass of the potato stick. Initial or final mass is accepted."
+          ],
+          "id": "s20-62-2aii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 8,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "Calculate the percentage change in mass of the potato stick in the 0.8 mol per dm³ sugar solution. Give your answer to two decimal places.",
+          "markScheme": [
+            "−2.40%."
+          ],
+          "guidance": [
+            "Subtract initial mass from final mass, then divide by initial mass and multiply by 100. Here, (2.03 − 2.08) ÷ 2.08 × 100 gives −2.4038…%."
+          ],
+          "id": "s20-62-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Plot a line graph on the grid to show the data in Table 2.1. One axis has been started for you.",
+          "images": [
+            {
+              "label": "Original graph grid for 2(b)(ii)",
+              "alt": "Original blank graph grid. The vertical axis has a zero marked near the centre to allow positive and negative percentage changes.",
+              "src": "assets/paper6/s20-62/2-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=9",
+              "caption": "Original graph grid for 2(b)(ii) · 0610/62/M/J/20, question-paper page 9. © UCLES 2020."
+            }
+          ],
+          "markScheme": [
+            "Label the axes with sugar concentration in mol per dm³ and percentage change in mass.",
+            "Use suitable evenly spaced scales, including positive and negative values, with the plotted data taking up at least half the grid.",
+            "Plot five points accurately to within half a small square.",
+            "Join the points with a line or draw a suitable line of best fit."
+          ],
+          "id": "s20-62-2bii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 9,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "State the sugar concentration at which your graph shows there would be no change in potato-stick mass. Give your answer in mol per dm³.",
+          "markScheme": [
+            "Read the concentration where the candidate’s line crosses 0% change in mass."
+          ],
+          "id": "s20-62-2biii"
+        },
+        {
+          "label": "2(b)(iv)",
+          "sourcePage": 9,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "Suggest further investigative work that would give a more accurate value for the sugar concentration at which there is no change in the potato stick’s mass.",
+          "markScheme": [
+            "Test more concentrations with smaller intervals between them.",
+            "Use a range around the zero change, between 0.2 and 0.3 mol per dm³ or between 0.2 and 0.4 mol per dm³."
+          ],
+          "id": "s20-62-2biv"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Draw a large diagram of the cell labelled X in Fig. 2.1. Do not label your diagram.",
+          "markScheme": [
+            "Use clear single outlines without shading.",
+            "Make the drawing large enough to occupy at least half the space available.",
+            "Credit two accurate details, for example 7–9 starch grains, their relative sizes, or the pentagonal cell outline."
+          ],
+          "id": "s20-62-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 3,
+          "prompt": "Measure line PQ in Fig. 2.1 and include the unit. The actual length of the potato cell at PQ is 0.14 mm. Calculate its magnification to the nearest whole number. Magnification = length of line PQ ÷ actual length of the potato cell. For ruler measurements, print question-paper page 10 at actual size.",
+          "markScheme": [
+            "Record 45 ± 1 mm for the printed length of PQ.",
+            "Divide the measured length in mm by 0.14 mm.",
+            "The published mark scheme accepts ×321, ×314, ×328 or ×329."
+          ],
+          "guidance": [
+            "With a measurement of 45 mm, 45 ÷ 0.14 = 321.428… and rounds to ×321."
+          ],
+          "id": "s20-62-2cii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "A student measured five starch grains in one cell. Use the results in Table 2.2 to calculate their average length in mm.",
+          "images": [
+            {
+              "label": "Table 2.2. Starch grain lengths",
+              "alt": "Starch grain lengths in mm: 0.052, 0.048, 0.025, 0.023 and 0.017.",
+              "src": "assets/paper6/s20-62/2-c-iii-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_62.pdf#page=11",
+              "caption": "Table 2.2. Starch grain lengths · 0610/62/M/J/20, question-paper page 11. © UCLES 2020."
+            }
+          ],
+          "markScheme": [
+            "0.033 mm."
+          ],
+          "guidance": [
+            "The five lengths sum to 0.165 mm. Divide by five."
+          ],
+          "id": "s20-62-2ciii"
+        },
+        {
+          "label": "2(d)",
+          "sourcePage": 12,
+          "markSchemePage": 9,
+          "marks": 2,
+          "prompt": "Potato cells release carbon dioxide during respiration. Name an indicator that can detect carbon dioxide and give the result of a positive test.",
+          "markScheme": [
+            "Hydrogencarbonate indicator turns yellow. Alternatively, limewater becomes cloudy or milky."
+          ],
+          "id": "s20-62-2d"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj20-63",
+  "code": "0610/63/M/J/20",
+  "session": "May/June 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_s20_qp_63.pdf",
+  "markSchemeUrl": "papers/0610_s20_ms_63.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Concentration and diffusion in model cells",
+      "chapterIds": [
+        3
+      ],
+      "context": "A student investigated how concentration affects the rate of diffusion in model cells. The cells were represented by agar jelly containing universal indicator. The student used a scalpel to cut four identical cubes, each 10 mm on every side. The cubes were green at the start.\n\nStep 1. Use Table 1.1 to add the required volumes of 1.0 mol per dm³ hydrochloric acid (HCl) and water to four test-tubes labelled A, B, C and D.\nStep 2. Put one green cube into each test-tube.\nStep 3. Start a stop-clock.\nStep 4. Observe the change from green to red in test-tubes A, B and C, as shown in Fig. 1.2.\nStep 5. After six minutes the cube in test-tube D had not changed colour. The student stopped observing the cubes and stopped the stop-clock. Fig. 1.3 gives the readings.",
+      "images": [
+        {
+          "label": "Table 1.1. Acid dilutions",
+          "alt": "Tubes A, B, C and D have 5.0, 2.5, 0.5 and 0.0 cm³ of 1.0 mol per dm³ HCl, respectively. Their water volumes in order are 0.0, 2.5, 4.5 and 5.0 cm³. Final concentrations are 1.0, blank, 0.1 and 0.0. The final concentration unit is blank.",
+          "src": "assets/paper6/s20-63/q1-1.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=3",
+          "caption": "Table 1.1. Acid dilutions · 0610/63/M/J/20, question-paper page 3. © UCLES 2020."
+        },
+        {
+          "label": "Fig. 1.2. Colour change in an agar cube",
+          "alt": "Three stages show the cube green at first, then with a shrinking green centre, and finally red throughout.",
+          "src": "assets/paper6/s20-63/q1-2.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=4",
+          "caption": "Fig. 1.2. Colour change in an agar cube · 0610/63/M/J/20, question-paper page 4. © UCLES 2020."
+        },
+        {
+          "label": "Fig. 1.3. Stop-clock readings",
+          "alt": "Readings in minutes and seconds: A 00:55, B 02:05, C 04:25 and D 06:16.",
+          "src": "assets/paper6/s20-63/q1-3.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=4",
+          "caption": "Fig. 1.3. Stop-clock readings · 0610/63/M/J/20, question-paper page 4. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "prompt": "Calculate the surface area and volume for the cube shown in Fig. 1.1. Give the surface area in mm² and the volume in mm³.",
+          "images": [
+            {
+              "label": "Fig. 1.1. Model cell dimensions",
+              "alt": "An agar cube is labelled 10 mm on each of its three dimensions. The figure is not to scale.",
+              "src": "assets/paper6/s20-63/1-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=3",
+              "caption": "Fig. 1.1. Model cell dimensions · 0610/63/M/J/20, question-paper page 3. © UCLES 2020."
+            }
+          ],
+          "marks": 2,
+          "markSchemePage": 5,
+          "markScheme": [
+            "Surface area is 600 mm².",
+            "Volume is 1000 mm³."
+          ],
+          "guidance": [
+            "Multiply the area of one face, 10 × 10 mm², by six. Multiply 10 × 10 × 10 to find the volume."
+          ],
+          "id": "s20-63-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "prompt": "Complete Table 1.1 by stating the unit for the final concentration of HCl and calculating the missing concentration for test-tube B.",
+          "marks": 2,
+          "markSchemePage": 5,
+          "markScheme": [
+            "The unit is mol per dm³.",
+            "The missing concentration is 0.5."
+          ],
+          "guidance": [
+            "In B, 2.5 cm³ of the 1.0 mol per dm³ acid is diluted to a total volume of 5.0 cm³."
+          ],
+          "id": "s20-63-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 5,
+          "prompt": "Convert the times in Fig. 1.3 to seconds. Prepare a table and record these results. If the time taken is greater than six minutes, record the time as >360 for that cube.",
+          "marks": 4,
+          "markSchemePage": 5,
+          "markScheme": [
+            "Draw a table with two columns and a header row.",
+            "Use suitable headings for test-tube and time, with time in seconds.",
+            "Record the results for all four test-tubes.",
+            "The entries are A 55, B 125, C 265 and D >360."
+          ],
+          "guidance": [
+            "Multiply the number of minutes by 60 and add the remaining seconds. Apply the question’s rule for the final reading."
+          ],
+          "id": "s20-63-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 5,
+          "prompt": "State a conclusion for these results.",
+          "marks": 1,
+          "markSchemePage": 5,
+          "markScheme": [
+            "A higher acid concentration gave a shorter time to change colour, indicating faster diffusion."
+          ],
+          "id": "s20-63-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 5,
+          "prompt": "Describe the purpose of test-tube D.",
+          "marks": 1,
+          "markSchemePage": 5,
+          "markScheme": [
+            "It acted as a control to show whether water alone would cause the colour change."
+          ],
+          "id": "s20-63-1av"
+        },
+        {
+          "label": "1(a)(vi)",
+          "sourcePage": 5,
+          "prompt": "Identify one safety hazard when carrying out this investigation and describe how the risk of this hazard could be reduced.",
+          "marks": 2,
+          "markSchemePage": 5,
+          "markScheme": [
+            "Identify a hazard, such as the scalpel when cutting the cubes or the use of acid.",
+            "Give a matching precaution. Cut on a suitable surface or away from the hand, or wear suitable gloves or eye protection when handling acid."
+          ],
+          "id": "s20-63-1avi"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 6,
+          "prompt": "A student calculating the rate of diffusion of acid into an agar cube observed that the acid travelled 2 mm in 120 seconds. Suggest how the student could calculate the rate of diffusion.",
+          "marks": 1,
+          "markSchemePage": 5,
+          "markScheme": [
+            "Divide the distance travelled by the time taken, in this case 2 by 120."
+          ],
+          "id": "s20-63-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 6,
+          "prompt": "Plan an experiment to investigate the relationship between the size of the agar cubes and the time taken for the agar to change colour.",
+          "marks": 6,
+          "markSchemePage": 6,
+          "markScheme": [
+            "Give up to two suitable methods, such as using a ruler to cut cubes of different sizes, placing them into acid, stopping timing at the end-point or keeping temperature stable with a controlled water bath.",
+            "Include at least three different cube sizes.",
+            "Name up to two variables to keep constant, such as temperature, acid concentration or pH, acid volume, agar type or cube shape.",
+            "Measure the time for a cube to become completely pink.",
+            "At least two further replications can earn a mark. A relevant safety precaution can also earn a mark, up to the question maximum."
+          ],
+          "guidance": [
+            "Name the sizes compared, what is measured, the conditions kept constant, and how you would make the readings reliable and work safely."
+          ],
+          "id": "s20-63-1bii"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Food tests and a walnut crop investigation",
+      "chapterIds": [
+        4,
+        6,
+        7,
+        18,
+        19
+      ],
+      "context": "In part (a), a student uses the nutrient facts in Fig. 2.1 to choose tests that would distinguish a sample of bean from a sample of nut.\n\nIn part (b), scientists investigated whether wasps that kill codling moth caterpillars could reduce damage to a walnut crop. The codling moth caterpillar is shown in Fig. 2.2. The results for different numbers of wasps are in Table 2.2.\n\nIn part (c), use the photograph of a walnut tree leaf in Fig. 2.3.",
+      "images": [
+        {
+          "label": "Table 2.2. Wasps and walnut damage",
+          "alt": "Number of wasps in units of 100,000 per hectare followed by percentage crop damage: 0.0, 4.0; 0.5, 3.2; 0.9, 2.4; 1.8, 1.2; 3.4, 1.3; 4.0, 1.2.",
+          "src": "assets/paper6/s20-63/q2-1.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=8",
+          "caption": "Table 2.2. Wasps and walnut damage · 0610/63/M/J/20, question-paper page 8. © UCLES 2020."
+        },
+        {
+          "label": "Fig. 2.2. Codling moth caterpillar",
+          "alt": "Photograph of the codling moth caterpillar, which damages walnut trees.",
+          "src": "assets/paper6/s20-63/q2-2.webp",
+          "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=8",
+          "caption": "Fig. 2.2. Codling moth caterpillar · 0610/63/M/J/20, question-paper page 8. © UCLES 2020.",
+          "collapsed": true
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)",
+          "sourcePage": 7,
+          "prompt": "Complete Table 2.1 by stating which two substances in Fig. 2.1 will enable you to determine if the food sample is from a bean or a nut, the food test for each substance, and the positive result for each test.",
+          "images": [
+            {
+              "label": "Fig. 2.1. Nutrient facts for beans and nuts",
+              "alt": "Per 100 g, beans have 333 calories and nuts 660. Beans and nuts contain, respectively: fat 0 and 54 g, including saturated fat 0 and 9 g and trans fat 0 and 0 g; starch 60 and 15 g; sodium 24 and 21 mg; protein 24 and 26 g; vitamin C 15 and 0 mg.",
+              "src": "assets/paper6/s20-63/2-a-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=7",
+              "caption": "Fig. 2.1. Nutrient facts for beans and nuts · 0610/63/M/J/20, question-paper page 7. © UCLES 2020."
+            },
+            {
+              "label": "Table 2.1. Food tests answer table",
+              "alt": "A blank table with headings for substance in Fig. 2.1, food test and positive result for the food test.",
+              "src": "assets/paper6/s20-63/2-a-2.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=7",
+              "caption": "Table 2.1. Food tests answer table · 0610/63/M/J/20, question-paper page 7. © UCLES 2020."
+            }
+          ],
+          "marks": 5,
+          "markSchemePage": 6,
+          "markScheme": [
+            "Test for both fat and vitamin C.",
+            "Use the ethanol emulsion test for fat. A positive result is a cloudy or white emulsion.",
+            "Use DCPIP to test for vitamin C. A positive result is that the DCPIP becomes colourless."
+          ],
+          "guidance": [
+            "Choose nutrients present in one food and absent from the other. In Fig. 2.1 the fat and vitamin C entries each have a zero in one column."
+          ],
+          "id": "s20-63-2a"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 9,
+          "prompt": "Plot a line graph on the grid of the data in Table 2.2.",
+          "images": [
+            {
+              "label": "Original graph grid for 2(b)(i)",
+              "alt": "Blank square grid for the graph of percentage crop damage against wasp releases per hectare.",
+              "src": "assets/paper6/s20-63/2-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=9",
+              "caption": "Original graph grid for 2(b)(i) · 0610/63/M/J/20, question-paper page 9. © UCLES 2020."
+            }
+          ],
+          "marks": 4,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Label the axes with number of wasps released, in units of 100,000 per hectare, and percentage damage to the walnut crop.",
+            "Choose scales that fill at least half the grid in both directions.",
+            "Plot all six data points correctly.",
+            "Join points with ruled lines or draw a suitable smooth curve."
+          ],
+          "id": "s20-63-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 9,
+          "prompt": "Describe the pattern shown by the data on your graph.",
+          "marks": 2,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Award up to two points for the following.",
+            "Damage decreases as the number of wasps increases.",
+            "The pattern then levels off.",
+            "Give a data quote, for example that it levels off at about 1.8 × 10⁵ wasps per hectare."
+          ],
+          "id": "s20-63-2bii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 9,
+          "prompt": "Suggest the number of wasps that should be released into one hectare of walnut trees. State the evidence from your graph that supports your choice.",
+          "marks": 2,
+          "markSchemePage": 7,
+          "markScheme": [
+            "1.8 × 10⁵, or 180 000, wasps per hectare.",
+            "There is no further benefit beyond that number, because damage does not decrease further."
+          ],
+          "id": "s20-63-2biii"
+        },
+        {
+          "label": "2(b)(iv)",
+          "sourcePage": 10,
+          "prompt": "Suggest one way the investigation could be modified to give a more accurate estimate of the optimum (best) number of wasps to release into a walnut crop.",
+          "marks": 1,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Test more intermediate numbers of wasps."
+          ],
+          "id": "s20-63-2biv"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 10,
+          "prompt": "Make a large drawing of the walnut tree leaf shown in Fig. 2.3.",
+          "images": [
+            {
+              "label": "Fig. 2.3. Walnut leaf at ×0.5",
+              "alt": "Photograph of a walnut leaf with its central vein, parallel side veins and a tip notch. A line marked PQ crosses the leaf diagonally. The printed magnification is ×0.5.",
+              "src": "assets/paper6/s20-63/2-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=10",
+              "caption": "Fig. 2.3. Walnut leaf at ×0.5 · 0610/63/M/J/20, question-paper page 10. © UCLES 2020."
+            }
+          ],
+          "marks": 4,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Draw the outline using smooth, continuous lines.",
+            "Make the drawing more than 5 cm wide.",
+            "Award up to two marks for accurate features such as at least ten veins on each side extending to the edge, the tip notch, paired parallel veins or the branching vein on side Q in the top third."
+          ],
+          "id": "s20-63-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 11,
+          "prompt": "Measure the length of line PQ on Fig. 2.3 and include the unit. Use your measurement and the formula magnification = length of line PQ on Fig. 2.3 ÷ actual width of the leaf to calculate the actual width. Show your working. Print the source PDF page at actual size before measuring.",
+          "images": [
+            {
+              "label": "Fig. 2.3. Printed leaf width measurement",
+              "alt": "The line PQ crosses the walnut leaf. Magnification is ×0.5. Use the original source PDF page at actual print size for the ruler measurement.",
+              "src": "assets/paper6/s20-63/2-c-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s20_qp_63.pdf#page=10",
+              "caption": "Fig. 2.3. Printed leaf width measurement · 0610/63/M/J/20, question-paper page 10. © UCLES 2020."
+            }
+          ],
+          "marks": 3,
+          "markSchemePage": 7,
+          "markScheme": [
+            "The measured line PQ is 50 ± 1 mm on the original question paper.",
+            "Use the correct magnification relationship to find the actual width.",
+            "The published accepted widths are 98 mm, 100 mm and 102 mm."
+          ],
+          "guidance": [
+            "Rearrange to actual width = measured length ÷ 0.5. A 50 mm measurement gives 100 mm."
+          ],
+          "id": "s20-63-2cii"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on20-61",
+  "code": "0610/61/O/N/20",
+  "session": "October/November 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_w20_qp_61.pdf",
+  "markSchemeUrl": "papers/0610_w20_ms_61.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Lipase and the breakdown of fat",
+      "chapterIds": [
+        4,
+        5,
+        7
+      ],
+      "context": "Lipase catalyses the breakdown of fats into fatty acids and glycerol. A student investigated how lipase concentration affected the breakdown of fat in milk. The fatty acids produced change the pH of the milk. The student used bromothymol blue to observe this change. Table 1.1 shows its colour at three pH values.\n\nStep 1. Label four test-tubes L1, L2, L3 and L4.\nStep 2. Mix the volumes of 2% lipase solution and distilled water shown in Table 1.2 for each tube.\nStep 3. Label four other test-tubes M1, M2, M3 and M4.\nStep 4. Add five drops of bromothymol blue indicator, 2 cm³ of sodium carbonate solution and 2 cm³ of milk to each M tube. The contents of all four M tubes are blue.\nStep 5. Place all eight test-tubes in a warm water bath for five minutes.\nStep 6. After five minutes remove M1 and L1 from the water bath.\nStep 7. Pour the contents of M1 into L1 and start a stop-clock.\nStep 8. Observe the colour of the indicator in L1. Record the time it takes to turn yellow. If it has not turned yellow after five minutes, record the result as >300.\nStep 9. Repeat steps 6–8 for M2 and L2, then M3 and L3, then M4 and L4. See Figure 1.1 for the results.",
+      "images": [
+        {
+          "label": "Table 1.1. Bromothymol blue at different pH values",
+          "alt": "At pH 6 the indicator is yellow, at pH 7 green and at pH 8 blue.",
+          "src": "assets/paper6/w20-61/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=2",
+          "caption": "Table 1.1. Bromothymol blue at different pH values · 0610/61/O/N/20, question-paper page 2. © UCLES 2020."
+        },
+        {
+          "label": "Table 1.2. Lipase solution and distilled water",
+          "alt": "Stock solution and water volumes in cubic centimetres, then lipase concentration in percent. L1: 3.00, 0.00, 2.0. L2: 1.50, 1.50, 1.0. L3: 0.75, 2.25, blank. L4: 0.00, 3.00, 0.0.",
+          "src": "assets/paper6/w20-61/q1-2.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=2",
+          "caption": "Table 1.2. Lipase solution and distilled water · 0610/61/O/N/20, question-paper page 2. © UCLES 2020."
+        },
+        {
+          "label": "Figure 1.1. Stop-clock readings for L1 to L4",
+          "alt": "Stop-clock readings in minutes and seconds: L1 00:25, L2 00:38 and L3 01:17. L4 shows no change at 5 minutes.",
+          "src": "assets/paper6/w20-61/q1-3.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=4",
+          "caption": "Figure 1.1. Stop-clock readings for L1 to L4 · 0610/61/O/N/20, question-paper page 4. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 2,
+          "marks": 1,
+          "prompt": "Calculate the percentage concentration of lipase solution in test-tube L3 using Table 1.2.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "0.5%."
+          ],
+          "guidance": [
+            "The stock solution makes up 0.75 ÷ 3.00 of the final volume. Multiply this fraction by 2%."
+          ],
+          "id": "w20-61-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 4,
+          "marks": 3,
+          "prompt": "Prepare a table for the results. Convert the times in Figure 1.1 to seconds and record them in your table.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Draw a table with at least two columns and a line separating the headings from the results.",
+            "Give appropriate row and column headings, including the units for concentration (%) and time (s).",
+            "Record the times for L1, L2, L3 and L4 in seconds as 25, 38, 77 and >300, respectively."
+          ],
+          "id": "w20-61-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 4,
+          "marks": 1,
+          "prompt": "State a conclusion for the results in Figure 1.1.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "As lipase concentration increases, the time for the indicator to change colour decreases.",
+            "Equivalently, the fat in milk is broken down more quickly at a higher lipase concentration."
+          ],
+          "id": "w20-61-1aiii"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 4,
+          "marks": 2,
+          "prompt": "Identify the control in this investigation and explain why a control was used.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "The control is tube L4, which contains distilled water and 0% lipase before mixing.",
+            "It shows whether lipase causes the change in indicator colour or pH."
+          ],
+          "id": "w20-61-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 5,
+          "marks": 1,
+          "prompt": "Use Table 1.1 and the results to estimate the pH of test-tubes L1 and L4 at the end of the investigation.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Both estimates are needed. L1 is pH 6 and L4 is pH 8."
+          ],
+          "id": "w20-61-1bii"
+        },
+        {
+          "label": "1(b)(iii)",
+          "sourcePage": 5,
+          "marks": 1,
+          "prompt": "State the independent variable in this investigation.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "The concentration of lipase."
+          ],
+          "id": "w20-61-1biii"
+        },
+        {
+          "label": "1(b)(iv)",
+          "sourcePage": 5,
+          "marks": 2,
+          "prompt": "State two variables that were kept constant in this investigation.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Award one mark for each of two. Accept the volume of milk, the total volume of enzyme solution, the volume of sodium carbonate solution, or the number of drops of bromothymol blue."
+          ],
+          "id": "w20-61-1biv"
+        },
+        {
+          "label": "1(b)(v)",
+          "sourcePage": 5,
+          "marks": 1,
+          "prompt": "Suggest why all the test-tubes were placed in the water bath for five minutes in step 5 before their contents were mixed.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "This allows the contents of the tubes to reach the temperature of the water bath."
+          ],
+          "id": "w20-61-1bv"
+        },
+        {
+          "label": "1(b)(vi)",
+          "sourcePage": 5,
+          "marks": 1,
+          "prompt": "State the potential source of error in step 8.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Judging the colour change by eye is subjective, so the endpoint is hard to judge."
+          ],
+          "id": "w20-61-1bvi"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 6,
+          "marks": 3,
+          "prompt": "Describe how you would safely test lipase for protein. State the result of a positive test.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Add biuret reagent to the lipase solution.",
+            "The solution turns from blue to purple, lilac, violet or mauve if protein is present.",
+            "Wear gloves or eye protection such as safety goggles."
+          ],
+          "id": "w20-61-1c"
+        },
+        {
+          "label": "1(d)",
+          "sourcePage": 6,
+          "marks": 6,
+          "prompt": "The average temperature of the human body is 37 °C. Humans produce lipase for fat digestion. Plan an investigation to find out whether 37 °C is the optimum temperature for lipase activity.",
+          "markSchemePage": 6,
+          "markScheme": [
+            "Use at least three temperatures, including 37 °C and at least one temperature above and one below it.",
+            "Describe a method for maintaining each temperature. A suitable change could use another named fat source, an appropriate emulsion test or an appropriate alternative indicator.",
+            "Credit up to two suitable points from the given method. Examples include the same volume of sodium carbonate or milk, the same number of indicator drops, timing the colour change, or allowing the enzyme and milk to reach the selected temperature before mixing.",
+            "Credit up to two controls, such as keeping the volume of indicator, type or volume of milk or fat, or the amount, volume or concentration of lipase the same.",
+            "Carry out at least two repeats. Award a maximum of six marks using the original scheme."
+          ],
+          "guidance": [
+            "Compare the time taken to reach the same endpoint at each temperature. The shortest time represents the fastest reaction under those conditions."
+          ],
+          "id": "w20-61-1d"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Flower parts and pollen germination",
+      "chapterIds": [
+        14
+      ],
+      "context": "Figure 2.1 is a labelled diagram of a flower. Figure 2.2 shows the parts of a flower after they have been separated. Figure 2.3 is a photograph of a germinating pollen grain.\n\nFor part (c), students collected pollen from flower anthers to compare the effects of solutions S1 and S2 on germination. One slide held 210 pollen grains and two drops of solution S1. The other held 250 pollen grains and two drops of solution S2. The students counted the germinated pollen grains every 10 minutes and calculated percentage germination. Figure 2.4 shows the pollen grains as seen with a light microscope.\n\nFor part (d), students prepared three more slides with solutions A, B and C. After 60 minutes they measured pollen tube length in 20 germinated pollen grains. Table 2.3 gives the average lengths.",
+      "parts": [
+        {
+          "label": "2(a)",
+          "sourcePage": 7,
+          "marks": 3,
+          "prompt": "Complete Table 2.1 using Figures 2.1 and 2.2. Give the names of flower parts A, B and C and the number of each part visible in Figure 2.2.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "A is the stigma. One is visible.",
+            "B is a filament. Eight are visible.",
+            "C is a sepal. Four are visible."
+          ],
+          "images": [
+            {
+              "label": "Figure 2.1. Labelled parts of a flower",
+              "alt": "Flower section labelled petal, anther, filament, stamen, stigma, style, ovary, carpel and sepal.",
+              "src": "assets/paper6/w20-61/2-a-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=7",
+              "caption": "Figure 2.1. Labelled parts of a flower · 0610/61/O/N/20, question-paper page 7. © UCLES 2020."
+            },
+            {
+              "label": "Figure 2.2. Separated flower parts",
+              "alt": "Photograph of separated parts of a flower. A, B and C are labelled on the right.",
+              "src": "assets/paper6/w20-61/2-a-2.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=7",
+              "caption": "Figure 2.2. Separated flower parts · 0610/61/O/N/20, question-paper page 7. © UCLES 2020."
+            },
+            {
+              "label": "Table 2.1. Flower parts to identify and count",
+              "alt": "Rows A, B and C have blank cells for the name of each flower part and the number visible.",
+              "src": "assets/paper6/w20-61/2-a-3.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=7",
+              "caption": "Table 2.1. Flower parts to identify and count · 0610/61/O/N/20, question-paper page 7. © UCLES 2020."
+            }
+          ],
+          "id": "w20-61-2a"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 8,
+          "marks": 5,
+          "prompt": "Make a large drawing of the germinating pollen grain in Figure 2.3. Label the pollen tube.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Use a clear single outer line with no shading.",
+            "Make the drawing larger than the source image, with the corresponding X–Y dimension greater than 35 mm.",
+            "Draw the rounded structures inside the pollen grain.",
+            "Show the single indentation on the upper edge of the pollen tube.",
+            "Label the pollen tube."
+          ],
+          "images": [
+            {
+              "label": "Figure 2.3. Germinating pollen grain",
+              "alt": "Photograph labelled pollen grain, pollen tube, X and Y, with magnification ×350.",
+              "src": "assets/paper6/w20-61/2-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=8",
+              "caption": "Figure 2.3. Germinating pollen grain · 0610/61/O/N/20, question-paper page 8. © UCLES 2020."
+            }
+          ],
+          "id": "w20-61-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 9,
+          "marks": 3,
+          "prompt": "Measure line XY in Figure 2.3 in millimetres. Calculate the actual length of the pollen grain and give the unit.\n\nMagnification = length of XY on Figure 2.3 ÷ actual length of XY.\n\nFor the ruler measurement, print Figure 2.3 from PDF page 8 at actual size.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Measure the printed line XY as 35 ± 1 mm.",
+            "Divide the measured length by 350. From 35 mm the actual length is 0.1 mm, 100 µm or 0.01 cm. Accept the corresponding answer from the student's own measurement.",
+            "Include the correct unit."
+          ],
+          "images": [
+            {
+              "label": "Figure 2.3. Germinating pollen grain",
+              "alt": "Photograph labelled pollen grain, pollen tube, X and Y, with magnification ×350.",
+              "src": "assets/paper6/w20-61/2-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=8",
+              "caption": "Figure 2.3. Germinating pollen grain · 0610/61/O/N/20, question-paper page 8. © UCLES 2020.",
+              "collapsed": true
+            }
+          ],
+          "id": "w20-61-2bii"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 10,
+          "marks": 2,
+          "prompt": "State two conclusions from the results in Table 2.2.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Award one mark for each of two supported conclusions. Germination is faster initially in S1 than in S2.",
+            "By 60 minutes both solutions have the same percentage germination.",
+            "Germination in S1 levels off after 50 minutes.",
+            "Only 51% germinated in each solution by 60 minutes."
+          ],
+          "images": [
+            {
+              "label": "Figure 2.4. Pollen grains under a light microscope",
+              "alt": "Drawing of germinated and ungerminated pollen grains, labelled on the right.",
+              "src": "assets/paper6/w20-61/2-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=9",
+              "caption": "Figure 2.4. Pollen grains under a light microscope · 0610/61/O/N/20, question-paper page 9. © UCLES 2020."
+            },
+            {
+              "label": "Table 2.2. Percentage of pollen grains that germinated",
+              "alt": "At 10, 20, 30, 40, 50 and 60 minutes, S1 percentages are 5, 18, 26, 38, 51 and 51. S2 percentages are 3, 8, 18, 28, 36 and 51.",
+              "src": "assets/paper6/w20-61/2-c-i-2.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=10",
+              "caption": "Table 2.2. Percentage of pollen grains that germinated · 0610/61/O/N/20, question-paper page 10. © UCLES 2020."
+            }
+          ],
+          "id": "w20-61-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 10,
+          "marks": 1,
+          "prompt": "Explain why using percentages in Table 2.2 rather than the actual numbers of germinated pollen grains makes it possible to compare S1 and S2 fairly.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "The slides started with different numbers of pollen grains. Percentages account for those different totals."
+          ],
+          "id": "w20-61-2cii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 10,
+          "marks": 2,
+          "prompt": "Describe how the percentage germination in Table 2.2 was calculated.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Divide the number of germinated pollen grains by the total number of pollen grains on that slide.",
+            "Multiply by 100."
+          ],
+          "id": "w20-61-2ciii"
+        },
+        {
+          "label": "2(d)",
+          "sourcePage": 11,
+          "marks": 2,
+          "prompt": "Use Table 2.3 to complete Figure 2.5. Add the scale for the y-axis and plot the bars for solutions B and C.",
+          "markSchemePage": 8,
+          "markScheme": [
+            "Add a suitable, correctly numbered scale to the y-axis.",
+            "Draw and label both bars accurately. B is 220 µm and C is 265 µm."
+          ],
+          "guidance": [
+            "Use the supplied A bar at 190 µm to calibrate the vertical axis, with equal intervals for equal changes in length."
+          ],
+          "images": [
+            {
+              "label": "Table 2.3. Average lengths of pollen tubes",
+              "alt": "Average lengths in micrometres: solution A, 190; solution B, 220; solution C, 265.",
+              "src": "assets/paper6/w20-61/2-d-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=11",
+              "caption": "Table 2.3. Average lengths of pollen tubes · 0610/61/O/N/20, question-paper page 11. © UCLES 2020."
+            },
+            {
+              "label": "Original graph grid for 2(d)",
+              "alt": "Figure 2.5. Bar chart grid with the A bar drawn. The vertical axis reads average length of pollen tube in micrometres and has no scale. The horizontal axis reads solution.",
+              "src": "assets/paper6/w20-61/2-d-2.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_61.pdf#page=11",
+              "caption": "Original graph grid for 2(d) · 0610/61/O/N/20, question-paper page 11. © UCLES 2020."
+            }
+          ],
+          "id": "w20-61-2d"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on20-62",
+  "code": "0610/62/O/N/20",
+  "session": "October/November 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_w20_qp_62.pdf",
+  "markSchemeUrl": "papers/0610_w20_ms_62.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Temperature and the rise of bread dough",
+      "chapterIds": [
+        4,
+        11
+      ],
+      "context": "A student investigated the effect of temperature on the rate of rising of bread dough.\n\nStep 1  Mix water, sugar, yeast and flour in a beaker to make bread dough.\nStep 2  Divide the dough by hand into two pieces of similar size.\nStep 3  Put one piece into transparent plastic cup C and one into transparent plastic cup W. Push each piece to the bottom of its cup.\nStep 4  Measure the height from the base of each cup to the highest point of the dough.\nStep 5  Put cup C into a cool water-bath and cup W into a warm water-bath for 10 minutes.\nStep 6  Remove the cups after 10 minutes and measure the maximum height of the dough in each cup again.\n\nUse Fig. 1.1 for the measurements. For ruler measurements, print question-paper page 4 at actual size.",
+      "images": [
+        {
+          "label": "Figure 1.1. Height of dough before and after 10 minutes",
+          "alt": "Four cup outlines. The top row shows cups C and W in step 4 and the bottom row shows the same cups in step 6.",
+          "src": "assets/paper6/w20-62/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_62.pdf#page=4",
+          "caption": "Figure 1.1. Height of dough before and after 10 minutes · 0610/62/O/N/20, question-paper page 4. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 4,
+          "markSchemePage": 5,
+          "marks": 4,
+          "prompt": "Prepare a table to record the results of this investigation. Measure the maximum height of the dough in each cup in Fig. 1.1. Draw lines on Fig. 1.1 to show where you took each measurement. Record these measurements in your table.",
+          "id": "w20-62-1ai",
+          "markScheme": [
+            "table with a line between headings and data and a minimum of two columns or rows ;",
+            "correct headings for column / rows given ;",
+            "record of four correct heights ± 1 mm ;",
+            "a horizontal or vertical line draw on at least two cups on Fig. 1.1 indicating where measurements were taken ;"
+          ]
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "Calculate the change in height of the dough in cup C and in cup W between step 4 and step 6.",
+          "id": "w20-62-1aii",
+          "markScheme": [
+            "C = 9 mm / 0.9 cm W = 28 mm / 2.8 cm"
+          ]
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "State a conclusion for these results.",
+          "id": "w20-62-1aiii",
+          "markScheme": [
+            "at high(er) temperatures, the dough rises more / more carbon dioxide is produced / AW / ora"
+          ]
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "Identify the independent variable (the variable that was changed) in this investigation.",
+          "id": "w20-62-1aiv",
+          "markScheme": [
+            "temperature ;"
+          ]
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "Identify the dependent variable (the variable that was measured) in this investigation.",
+          "id": "w20-62-1av",
+          "markScheme": [
+            "(maximum) height (of dough) / distance from bottom of cup to top of dough ;"
+          ]
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 6,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "Identify one possible source of error in step 2 and describe how the method could be improved to avoid this error.",
+          "id": "w20-62-1bi",
+          "markScheme": [
+            "error the dough was not accurately divided into two / AW ;",
+            "improvement measure the mass / use the same mass / use a balance / AW (to ensure both dough sections have equal mass) ;"
+          ]
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 6,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Explain why a more valid conclusion can be made by comparing the change in heights rather than the final heights of the dough.",
+          "id": "w20-62-1bii",
+          "markScheme": [
+            "idea of the height of the dough at the beginning was not identical in both cups ;"
+          ]
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 6,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "State the test that could be used to show that starch was present in a sample of bread dough. Give a positive test result.",
+          "id": "w20-62-1c",
+          "markScheme": [
+            "add iodine (solution / reagent) ;",
+            "blue-black (colour) ;"
+          ]
+        },
+        {
+          "label": "1(d)(i)",
+          "sourcePage": 6,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "The dough mixture in step 1 contained 50 g of flour, 3 g of sugar and 2 g of yeast. Carbon dioxide gas is produced when yeast respires. The gas causes the dough to rise.\n\nState the name of an indicator which could be used to show that the gas is carbon dioxide and give the positive test result for this indicator.",
+          "id": "w20-62-1di",
+          "markScheme": [
+            "hydrogencarbonate (indicator) ;",
+            "yellow / orange (colour) ;",
+            "or limewater ;",
+            "cloudy / white / milky / chalky ;"
+          ]
+        },
+        {
+          "label": "1(d)(ii)",
+          "sourcePage": 7,
+          "markSchemePage": 7,
+          "marks": 6,
+          "prompt": "Plan an investigation to determine the effect of the mass of sugar on the volume of carbon dioxide produced by a yeast suspension.",
+          "id": "w20-62-1dii",
+          "markScheme": [
+            "independent variable: 1 at least two different masses or amounts of sugar used / masses stated ;",
+            "given method: 2 putting dough, into same sized cups / containers ;",
+            "3 measuring height / volume of dough ;",
+            "new method: 4 described method of maintaining temperature ;",
+            "5 a detail of using the yeast suspension ;",
+            "6 measurement method ;  e.g. gas syringe / delivery tube and water displacement / delivery tube and counting bubbles / measuring height of foam formed / bubbling gas through (named) indicator dependent variable: 7 measure volume of gas (carbon dioxide) produced in set time / measure time to produce set volume of gas / measure time for positive indicator result ;",
+            "variables kept constant: 8 and 9 any two from: ;;",
+            "temperature for all samples species / age / source, of yeast type of sugar / sugar from same sample mass of yeast / concentration of yeast (suspension) / volume of yeast (suspension) pH / use of buffer other: 10 two or more repeats / replicates ;",
+            "11 wear goggles / eye protection ;",
+            "12 AVP ; e.g. control experiments described"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Elodea cells and photosynthesis",
+      "chapterIds": [
+        2,
+        6
+      ],
+      "context": "Figure 2.1 shows cells from the aquatic plant Elodea sp. For ruler measurements in Fig. 2.2, print question-paper page 9 at actual size.\n\nFor part (b), a student investigated how light intensity affects the rate of photosynthesis in Elodea sp. The student placed a light source at different distances from the plant and counted the oxygen bubbles produced in three minutes. Table 2.1 shows the results.",
+      "images": [
+        {
+          "label": "Figure 2.1. Elodea cells for the drawing",
+          "alt": "Photomicrograph of rectangular Elodea leaf cells. The label A points to one of the cells.",
+          "src": "assets/paper6/w20-62/q2-1.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_62.pdf#page=8",
+          "caption": "Figure 2.1. Elodea cells for the drawing · 0610/62/O/N/20, question-paper page 8. © UCLES 2020."
+        },
+        {
+          "label": "Figure 2.2. Line PQ across an Elodea cell",
+          "alt": "Photomicrograph with horizontal measurement line PQ marked over a cell and magnification ×1200 printed below it.",
+          "src": "assets/paper6/w20-62/q2-2.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_62.pdf#page=9",
+          "caption": "Figure 2.2. Line PQ across an Elodea cell · 0610/62/O/N/20, question-paper page 9. © UCLES 2020."
+        },
+        {
+          "label": "Table 2.1. Distance from the light and bubble production",
+          "alt": "Distance in centimetres and bubbles in three minutes, followed by rate in bubbles per minute. 80, 312, 104; 100, 312, 104; 120, 309, blank; 140, 264, 88; 160, 162, 54; 180, 96, 32; 200, 57, 19.",
+          "src": "assets/paper6/w20-62/q2-3.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_62.pdf#page=10",
+          "caption": "Table 2.1. Distance from the light and bubble production · 0610/62/O/N/20, question-paper page 10. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 8,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Draw a large diagram of the cell labelled A in Fig. 2.1.",
+          "id": "w20-62-2ai",
+          "markScheme": [
+            "single clear outline and no shading ;",
+            "cell at least 10 cm from left to right ;",
+            "details: two clusters of chloroplasts (minimum of three in left cluster and four in right cluster) ;",
+            "two ‘protrusions’ in cell wall at cell junctions top and bottom ;"
+          ]
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 8,
+          "marks": 3,
+          "prompt": "Measure the length of the line PQ in Fig. 2.2 in millimetres. Calculate the actual length of the cell using your measurement and the formula below. Include the unit.\n\nMagnification = length of line PQ ÷ actual length of cell.",
+          "id": "w20-62-2aii",
+          "markScheme": [
+            "(length of PQ) = 94 ± 1 (mm) ;",
+            "0.078 / 0.08 mm ;;"
+          ]
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "Calculate the rate of bubble production when the light source was 120 cm from the plant. Give the rate in bubbles per minute.",
+          "id": "w20-62-2bi",
+          "markScheme": [
+            "103 (bubbles per minute) ;"
+          ]
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Plot a line graph on the grid to show the relationship between the distance of the light source from the plant and the rate of bubble production.",
+          "images": [
+            {
+              "label": "Original graph grid for 2(b)(ii) to 2(b)(iv)",
+              "alt": "Blank rectangular grid for plotting distance of the light source against rate of bubble production.",
+              "src": "assets/paper6/w20-62/2-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_62.pdf#page=11",
+              "caption": "Original graph grid for 2(b)(ii) to 2(b)(iv) · 0610/62/O/N/20, question-paper page 11. © UCLES 2020."
+            }
+          ],
+          "id": "w20-62-2bii",
+          "markScheme": [
+            "axes labelled with units ;",
+            "even scale and with plots using at least half the grid in one direction ;",
+            "six points plotted accurately + half a small square ;",
+            "suitable line drawn ;"
+          ]
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "Estimate, using your graph, the rate of bubble production per minute if the distance from the light source was 170 cm.",
+          "id": "w20-62-2biii",
+          "markScheme": [
+            "43 ± 1 (bubbles per minute) ;"
+          ]
+        },
+        {
+          "label": "2(b)(iv)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "Describe the trends shown on your graph.",
+          "id": "w20-62-2biv",
+          "markScheme": [
+            "as plant moves further away from the light: ora number of bubbles remains constant and then decreases ;",
+            "change in rate, after 100–139 cm / after the first two readings (either distance or bubbles) / after the first three readings / AW ;"
+          ]
+        },
+        {
+          "label": "2(b)(v)",
+          "sourcePage": 12,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "The student repeated the experiment in 2(b) at a higher temperature. The student left the plant for ten minutes at the new temperature before starting to measure the rate of bubble production. Suggest why the student waited ten minutes before taking measurements.",
+          "id": "w20-62-2bv",
+          "markScheme": [
+            "idea of plant equilibrating to the new conditions / AW ;"
+          ]
+        },
+        {
+          "label": "2(b)(vi)",
+          "sourcePage": 12,
+          "markSchemePage": 9,
+          "marks": 3,
+          "prompt": "When the light source was 140 cm from the plant, the rate was 88 bubbles per minute at the original temperature and 122 bubbles per minute at the higher temperature. Calculate the percentage change in the number of bubbles when the temperature was increased. Give your answer to the nearest whole number.",
+          "id": "w20-62-2bvi",
+          "markScheme": [
+            "39 (%) ;;;"
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on20-63",
+  "code": "0610/63/O/N/20",
+  "session": "October/November 2020",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_w20_qp_63.pdf",
+  "markSchemeUrl": "papers/0610_w20_ms_63.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Amylase activity during germination",
+      "chapterIds": [
+        4,
+        5,
+        14
+      ],
+      "context": "Amylase catalyses the breakdown of starch into reducing sugars. Seeds produce amylase during germination. A student wanted to estimate the concentration of amylase in seed extract U by comparing the time it took U to break down starch with the times taken by known concentrations.\n\nStep 1  The student was given a beaker containing seed extract U.\nStep 2  The student prepared four amylase concentrations in beakers A, B, C and D using the volumes of 2% amylase solution and distilled water shown in Table 1.1.\nStep 3  Using a pipette, the student made five columns of iodine drops on a white tile. Each column A, B, C, D and U had eight drops, as shown in Fig. 1.1.\nStep 4  The student added 2 cm³ of starch suspension to each beaker A, B, C, D and U.\nStep 5  The student started a stop-clock.\nStep 6  After one minute the student put one drop of mixture from beaker A on iodine drop A1. They repeated this for beakers B, C, D and U using drops B1, C1, D1 and U1.\nStep 7  The student repeated step 6 at one-minute intervals until they had tested all eight rows. Figure 1.2 shows their results.\n\nFor part (c), a scientist measured the activity of amylase in a germinating seed over 18 days. Table 1.2 shows her results.",
+      "images": [
+        {
+          "label": "Table 1.1. Preparing the known concentrations of amylase",
+          "alt": "For each beaker, the entries are volume of 2% amylase solution in cm³, volume of distilled water in cm³, and final percentage concentration. A: 10.0, 0.0, 2.0%. B: 7.5, 2.5, 1.5%. C: 5.0, 5.0, 1.0%. D: 2.5, 7.5, blank.",
+          "src": "assets/paper6/w20-63/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=3",
+          "caption": "Table 1.1. Preparing the known concentrations of amylase · 0610/63/O/N/20, question-paper page 3. © UCLES 2020."
+        },
+        {
+          "label": "Figure 1.1. Iodine drops arranged on a white tile",
+          "alt": "A white tile with eight rows of iodine drops in each of five columns labelled A, B, C, D and U.",
+          "src": "assets/paper6/w20-63/q1-2.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=3",
+          "caption": "Figure 1.1. Iodine drops arranged on a white tile · 0610/63/O/N/20, question-paper page 3. © UCLES 2020."
+        },
+        {
+          "label": "Figure 1.2. Iodine colours recorded for A, B, C, D and U",
+          "alt": "Dark dots represent blue-black and light dots represent yellow-brown. A is blue-black at minute 1 and yellow-brown at minutes 2–8. B and U are blue-black at minutes 1–3 and yellow-brown at minutes 4–8. C is blue-black at minutes 1–5 and yellow-brown at minutes 6–8. D is blue-black at all eight readings.",
+          "src": "assets/paper6/w20-63/q1-3.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=4",
+          "caption": "Figure 1.2. Iodine colours recorded for A, B, C, D and U · 0610/63/O/N/20, question-paper page 4. © UCLES 2020."
+        },
+        {
+          "label": "Table 1.2. Amylase activity in a seed over 18 days",
+          "alt": "Times in days and activities in arbitrary units are: 0, 0; 3, 0; 6, 40; 9, 240; 12, 240; 15, 120; 18, 65.",
+          "src": "assets/paper6/w20-63/q1-4.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=8",
+          "caption": "Table 1.2. Amylase activity in a seed over 18 days · 0610/63/O/N/20, question-paper page 8. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "Calculate the final percentage concentration of amylase solution for beaker D in Table 1.1.",
+          "id": "w20-63-1ai",
+          "markScheme": [
+            "0.5(%) ;"
+          ]
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 4,
+          "markSchemePage": 5,
+          "marks": 3,
+          "prompt": "Prepare a table and record the time taken for the starch to be broken down using the information in Fig. 1.2. If starch is still present in row 8, record it as > 8 in your table.",
+          "id": "w20-63-1aii",
+          "markScheme": [
+            "suitable table with minimum of two columns ;",
+            "suitable headings ;",
+            "five results recorded ;"
+          ]
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "Explain how you decided that all of the starch had been broken down.",
+          "id": "w20-63-1aiii",
+          "markScheme": [
+            "idea of mixture, remaining / is, yellow-brown / did not change to blue-black / did not change colour ;"
+          ]
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "Estimate the concentration of amylase in seed extract U using the results in 1(a)(ii) and Fig. 1.2. State the evidence that supports your choice.",
+          "id": "w20-63-1aiv",
+          "markScheme": [
+            "time taken / result, is the same as (beaker) B ;"
+          ]
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 1,
+          "prompt": "State one safety precaution that should be taken when carrying out the investigation described in 1(a).",
+          "id": "w20-63-1av",
+          "markScheme": [
+            "goggles / gloves ;"
+          ]
+        },
+        {
+          "label": "1(a)(vi)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 3,
+          "prompt": "Describe how you would test for the presence of reducing sugars. State the result for a positive test.",
+          "id": "w20-63-1avi",
+          "markScheme": [
+            "add Benedict’s (reagent / solution) ;",
+            "heat ;",
+            "suitable colour change: green / yellow / orange / brick-red / red ;"
+          ]
+        },
+        {
+          "label": "1(b)",
+          "sourcePage": 6,
+          "markSchemePage": 6,
+          "marks": 6,
+          "prompt": "Seeds contain starch as a store of energy. Amylase in the seeds catalyses the breakdown of stored starch into reducing sugars. Seeds use the reducing sugars to provide some of the energy required for germination.\n\nPlan an investigation to find out how temperature affects the activity of amylase in germinating seeds.",
+          "id": "w20-63-1b",
+          "markScheme": [
+            "independent variable: 1 at least two different temperatures ;",
+            "new method: 2 allow time for seeds to germinate ;",
+            "3 description of making seed extract, e.g. grinding seeds / AW ;",
+            "4 method of maintaining a constant temperature ;",
+            "5 test with Benedict’s ;",
+            "6 time taken for reducing sugar to appear ;",
+            "7 and 8 max two from given method ;;",
+            "test at regular time intervals use of iodine solution use of starch solution use of amylase solution time taken for starch to be broken down 9 and 10 max two from variables kept constant ;;",
+            "age / type / species, of seed time of incubation or germination growing conditions equilibration time volume / mass, of extract / seeds concentration of extract / amylase volume / concentration of Benedict’s solution pH / use of buffers 11 (at least) two more repeats / three trials ;"
+          ]
+        },
+        {
+          "label": "1(c)(i)",
+          "sourcePage": 8,
+          "markSchemePage": 6,
+          "marks": 4,
+          "prompt": "Plot a line graph of the data in Table 1.2.",
+          "images": [
+            {
+              "label": "Original graph grid for 1(c)(i)",
+              "alt": "Blank rectangular graph grid for plotting time in days and amylase activity in arbitrary units.",
+              "src": "assets/paper6/w20-63/1-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=8",
+              "caption": "Original graph grid for 1(c)(i) · 0610/63/O/N/20, question-paper page 8. © UCLES 2020."
+            }
+          ],
+          "id": "w20-63-1ci",
+          "markScheme": [
+            "axes labels with units;",
+            "even scale that fills at least half available grid in both directions ;",
+            "seven plots accurate to ± half a small square ;",
+            "line of best fit or points joined with ruled lines ;"
+          ]
+        },
+        {
+          "label": "1(c)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "Describe the pattern shown by the data in your graph.",
+          "id": "w20-63-1cii",
+          "markScheme": [
+            "and two from: rise then falls / AW ;",
+            "correct description of candidates line of best fit between days 9 and 12 ;",
+            "AVP ; e.g. amylase is not active for the first three days"
+          ]
+        },
+        {
+          "label": "1(d)(i)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "The data in Table 1.2 did not enable the scientist to determine precisely when the amylase was most active. Explain why.",
+          "id": "w20-63-1di",
+          "markScheme": [
+            "no peak / the values at day 9 and day 12 are the same / the intervals between recording were too large / there are no readings for day 10 or 11 ;"
+          ]
+        },
+        {
+          "label": "1(d)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Suggest what further data is needed to be able to determine exactly when amylase was most active.",
+          "id": "w20-63-1dii",
+          "markScheme": [
+            "measure (activity) , daily / at narrower intervals / between day 9 and day 12 / measure on day 10 and day 11 ;"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Winged seeds and dispersal",
+      "chapterIds": [
+        14
+      ],
+      "context": "Figure 2.1 shows two winged seeds from a sycamore tree. Figure 2.2 shows a seed from another type of tree. For ruler measurements in Fig. 2.1, print question-paper page 10 at actual size.\n\nSeeds such as those in Fig. 2.1 and Fig. 2.2 can rotate when they fall, moving them further away from the parent tree. In part (c), a student collected sycamore seeds with wings of different lengths, dropped them from the same height and measured the distance travelled by each seed. Figure 2.3 shows the results.",
+      "images": [
+        {
+          "label": "Figure 2.1. Two sycamore seeds with line AB",
+          "alt": "Two connected sycamore seed wings labelled seed and wing. Line AB is marked across one winged seed. Magnification ×4.",
+          "src": "assets/paper6/w20-63/q2-1.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=10",
+          "caption": "Figure 2.1. Two sycamore seeds with line AB · 0610/63/O/N/20, question-paper page 10. © UCLES 2020."
+        },
+        {
+          "label": "Figure 2.2. Seed from another tree",
+          "alt": "A photograph of another winged seed with seed and wing labels. Magnification ×1.5.",
+          "src": "assets/paper6/w20-63/q2-2.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=11",
+          "caption": "Figure 2.2. Seed from another tree · 0610/63/O/N/20, question-paper page 11. © UCLES 2020."
+        },
+        {
+          "label": "Figure 2.3. Wing length and distance travelled by sycamore seeds",
+          "alt": "A line graph with wing length in millimetres on the horizontal axis and distance travelled in centimetres on the vertical axis. Plotted points: 10 mm at 105 cm, 12 mm at 110 cm, 14 mm at 122 cm, 16 mm at 130 cm and 18 mm at 134 cm.",
+          "src": "assets/paper6/w20-63/q2-3.webp",
+          "sourcePageUrl": "papers/0610_w20_qp_63.pdf#page=12",
+          "caption": "Figure 2.3. Wing length and distance travelled by sycamore seeds · 0610/63/O/N/20, question-paper page 12. © UCLES 2020."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Make a large drawing of the two winged seeds shown in Fig. 2.1. Do not label your drawing.",
+          "id": "w20-63-2ai",
+          "markScheme": [
+            "outline ; smooth continuous lines, no shading size ; ⩾ 130 mm wide detail 1 ; two seeds drawn with dividing line and appropriate shape detail 2 ; at least 2 notches drawn on lower left wing edge and one or two notches on the right"
+          ]
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 3,
+          "prompt": "Measure the length of line AB on the winged seed in Fig. 2.1 in millimetres. Calculate the actual seed length using the equation and your measurement. Include the unit.\n\nMagnification = length of line AB ÷ actual seed length.",
+          "id": "w20-63-2aii",
+          "markScheme": [
+            "length of line AB: 70 ± 1 (mm) ;",
+            "actual length: 17.5 mm ;;"
+          ]
+        },
+        {
+          "label": "2(b)",
+          "sourcePage": 11,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "Describe one similarity and one difference between the seeds in Fig. 2.1 and the seed in Fig. 2.2.",
+          "id": "w20-63-2b",
+          "markScheme": [
+            "similarity: wings / wings long and narrow / veins ;",
+            "difference: ref. to, size / wing shape / seed shape / symmetry / wing orientation / number of seeds / number of wings per seed / AVP ;"
+          ]
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 12,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "Estimate, using the graph, the distance travelled by a seed with a wing length of 15 mm. Show on your graph how you estimated this value.",
+          "id": "w20-63-2ci",
+          "markScheme": [
+            "126 (cm) ;",
+            "value marked on graph by candidate ;"
+          ]
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 12,
+          "markSchemePage": 8,
+          "marks": 3,
+          "prompt": "Calculate the percentage increase in the distance travelled by a seed with a wing length of 18 mm compared to a seed with a wing length of 10 mm. Give your answer to two significant figures.",
+          "id": "w20-63-2cii",
+          "markScheme": [
+            "28(%)  ;;;"
+          ]
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 13,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "State two variables that should be kept constant in the investigation described in 2(c).",
+          "id": "w20-63-2ciii",
+          "markScheme": [
+            "any two from: type / species, of seed ;",
+            "age of seed ;",
+            "(drop) height ;",
+            "wind, speed / direction ;",
+            "seed, mass / weight ;",
+            "AVP ; humidity, damage to wing, seed width, temperature"
+          ]
+        }
+      ]
+    }
+  ]
+}
+);

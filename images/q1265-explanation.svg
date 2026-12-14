@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" fill="#193b34"><title id="title">Water loss separates the membrane from the wall</title><desc id="desc">Two plant cells with the same wall outline. The membrane is against the wall in the first and drawn inward around a smaller vacuole in the sugar solution. Arrows show water leaving.</desc><defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" refX="10" refY="6.5" orient="auto"><path d="M1 1 L11 6.5 L1 12" fill="none" stroke="#235b48" stroke-width="2"/></marker></defs><rect width="1000" height="600" fill="#fbf8eb"/><text x="34" y="38" font-size="26" font-weight="700">Water loss separates the membrane from the wall</text>
+<text x="268" y="141" text-anchor="middle" font-size="26" font-weight="700">Before immersion</text>
+<text x="733" y="141" text-anchor="middle" font-size="26" font-weight="700">In concentrated sugar</text>
+<rect x="82" y="195" width="372" height="230" rx="48" fill="#d7e4bf" stroke="#235b48" stroke-width="7"/>
+<rect x="546" y="195" width="372" height="230" rx="48" fill="#d7e4bf" stroke="#235b48" stroke-width="7"/>
+<rect x="92" y="205" width="352" height="210" rx="41" fill="#95b68a" stroke="#33594b" stroke-width="3"/>
+<rect x="138" y="251" width="260" height="120" rx="47" fill="#e2eff7" stroke="#306888" stroke-width="3"/>
+<path d="M594 298 Q595 243 636 247 Q680 270 724 249 Q813 219 865 278 Q889 348 847 377 Q801 390 750 373 Q691 360 646 385 Q596 369 594 298Z" fill="#95b68a" stroke="#33594b" stroke-width="4"/>
+<rect x="684" y="296" width="118" height="45" rx="20" fill="#e2eff7" stroke="#306888" stroke-width="3"/>
+<path d="M719 232 L719 166 M805 397 L805 455" stroke="#235b48" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+<path d="M663 465 L620 394" stroke="#235b48" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<text x="269" y="470" text-anchor="middle" font-size="23">Membrane rests against the wall</text>
+<text x="648" y="505" text-anchor="middle" font-size="23">Gap at the wall</text>
+<text x="836" y="483" text-anchor="middle" font-size="23">Water leaves</text>
+<text x="500" y="556" text-anchor="middle" font-size="22" font-weight="700">A · Find the gap between the cell membrane and the rigid wall.</text></svg>

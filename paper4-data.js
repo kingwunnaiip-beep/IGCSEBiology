@@ -31328,3 +31328,4096 @@ window.paper4Papers.push(
   ]
 }
 );
+
+window.paper4Papers.push(
+{
+  "id": "0610-fm19-42",
+  "code": "0610/42/F/M/19",
+  "session": "February/March 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_m19_qp_42.pdf",
+  "markSchemeUrl": "papers/0610_m19_ms_42.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Excretion and kidney function",
+      "chapterIds": [
+        13
+      ],
+      "context": "The kidney is one of the main excretory organs of the body.",
+      "parts": [
+        {
+          "label": "1(a)",
+          "sourcePage": 2,
+          "marks": 3,
+          "markSchemePage": 4,
+          "prompt": "Define excretion.",
+          "markScheme": [
+            "Excretion is removal from the body.",
+            "It includes toxic materials and waste products of metabolism.",
+            "It also includes substances in excess of requirements, such as excess salts or water."
+          ],
+          "id": "m19-42-1-a"
+        },
+        {
+          "label": "1(b)",
+          "sourcePage": 2,
+          "marks": 3,
+          "markSchemePage": 4,
+          "prompt": "Fig. 1.1 shows a section through a kidney, which filters the blood. Name the parts labelled A, B and C.",
+          "markScheme": [
+            "A: medulla.",
+            "B: cortex.",
+            "C: renal vein."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.1",
+              "alt": "Section through a kidney with three parts labelled A, B and C.",
+              "src": "assets/paper4/m19-42/1-b-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=2",
+              "caption": "Fig. 1.1 · 0610/42/F/M/19, page 2. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-1-b"
+        },
+        {
+          "label": "1(c)(i)",
+          "sourcePage": 3,
+          "marks": 2,
+          "markSchemePage": 4,
+          "prompt": "Table 1.1 shows solute concentrations in renal artery blood, kidney tubule fluid and urine. Calculate the percentage increase in urea concentration from renal artery blood to urine. Show your working.",
+          "markScheme": [
+            "Percentage increase = (20.0 − 0.2) ÷ 0.2 × 100.",
+            "The increase is 9900%."
+          ],
+          "images": [
+            {
+              "label": "Table 1.1",
+              "alt": "Concentrations of glucose, protein, salts and urea in renal artery blood, kidney tubule fluid and urine, in grams per cubic decimetre.",
+              "src": "assets/paper4/m19-42/1-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=3",
+              "caption": "Table 1.1 · 0610/42/F/M/19, page 3. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-1-c-i"
+        },
+        {
+          "label": "1(c)(ii)",
+          "sourcePage": 3,
+          "marks": 2,
+          "markSchemePage": 4,
+          "prompt": "Describe the results for the concentration of salts in Table 1.1.",
+          "markScheme": [
+            "The concentration is the same in renal artery blood and kidney tubule fluid (8.0 g/dm³).",
+            "The urine concentration is higher, about double (16.5 g/dm³)."
+          ],
+          "id": "m19-42-1-c-ii"
+        },
+        {
+          "label": "1(c)(iii)",
+          "sourcePage": 3,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Explain why the protein concentration differs between the blood in the renal artery and the fluid in the kidney tubule.",
+          "markScheme": [
+            "The protein molecules are too large to pass through the filtration barrier."
+          ],
+          "id": "m19-42-1-c-iii"
+        },
+        {
+          "label": "1(c)(iv)",
+          "sourcePage": 4,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Explain why the glucose concentration differs between the kidney tubule fluid and the urine.",
+          "markScheme": [
+            "All the filtered glucose is reabsorbed into the blood."
+          ],
+          "id": "m19-42-1-c-iv"
+        },
+        {
+          "label": "1(d)",
+          "sourcePage": 4,
+          "marks": 3,
+          "markSchemePage": 4,
+          "prompt": "Dialysis and a kidney transplant can be used for people with kidney failure. State the advantages of having a transplant instead of dialysis.",
+          "markScheme": [
+            "A working transplanted kidney can provide longer-term treatment.",
+            "Regular dialysis sessions are unnecessary, leaving more time and improving quality of life.",
+            "Dietary restrictions can be less severe.",
+            "A transplant can be more cost-effective in the long term."
+          ],
+          "id": "m19-42-1-d"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Snapdragon pollination and inheritance",
+      "chapterIds": [
+        14,
+        16,
+        17
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 5,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "Fig. 2.1 shows flowers of an insect-pollinated snapdragon, Antirrhinum majus. State one visible feature that suggests the flowers are insect-pollinated.",
+          "markScheme": [
+            "The flowers have large petals."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.1",
+              "alt": "Photograph of several snapdragon flowers on a stem.",
+              "src": "assets/paper4/m19-42/2-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=5",
+              "caption": "Fig. 2.1 · 0610/42/F/M/19, page 5. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-2-a-i"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 5,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "State how self-pollination differs from cross-pollination.",
+          "markScheme": [
+            "Self-pollination transfers pollen within one plant. Cross-pollination transfers pollen between different plants of the same species."
+          ],
+          "id": "m19-42-2-a-ii"
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 5,
+          "marks": 3,
+          "markSchemePage": 5,
+          "prompt": "Suggest why self-pollination might be advantageous to a population of plants.",
+          "markScheme": [
+            "A plant can reproduce when isolated from other plants of the same species.",
+            "A pollinator or pollen from another plant may be unnecessary.",
+            "Self-pollination can increase the chance of pollination and fertilisation.",
+            "It can help the population to persist, and adapted parent plants can pass on their alleles."
+          ],
+          "id": "m19-42-2-a-iii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 6,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Snapdragon petal colour shows co-dominance. Cᴿ is the allele for red petals and Cᵂ is the allele for white petals. Table 2.1 gives the genotypes and phenotypes. Explain co-dominance.",
+          "markScheme": [
+            "Both alleles are expressed in a heterozygote. Neither masks the other.",
+            "The heterozygote has a phenotype different from either homozygote. In the example, pink differs from red and white."
+          ],
+          "images": [
+            {
+              "label": "Table 2.1",
+              "alt": "Snapdragon genotype and flower-colour table showing the two homozygotes and the heterozygote.",
+              "src": "assets/paper4/m19-42/2-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=6",
+              "caption": "Table 2.1 · 0610/42/F/M/19, page 6. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-2-b-i"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 7,
+          "marks": 4,
+          "markSchemePage": 5,
+          "prompt": "A botanist crosses two pink snapdragon plants. Complete the genetic diagram to show the expected ratio of offspring phenotypes.",
+          "markScheme": [
+            "Each heterozygous parent produces Cᴿ and Cᵂ gametes.",
+            "The offspring genotypes are CᴿCᴿ, CᴿCᵂ, CᴿCᵂ and CᵂCᵂ.",
+            "CᴿCᴿ is red, CᴿCᵂ is pink and CᵂCᵂ is white.",
+            "Expected ratio: 1 red : 2 pink : 1 white."
+          ],
+          "images": [
+            {
+              "label": "Genetic cross template",
+              "alt": "Two pink, heterozygous snapdragon parents with spaces for the gametes, offspring genotypes, offspring phenotypes and phenotypic ratio.",
+              "src": "assets/paper4/m19-42/2-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=7",
+              "caption": "Genetic cross template · 0610/42/F/M/19, page 7. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-2-b-ii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 7,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "State the phenotypes of the two parent plants the botanist should cross to produce a generation containing only pink snapdragons. Explain your answer.",
+          "markScheme": [
+            "Cross a red-flowered plant with a white-flowered plant.",
+            "All offspring inherit Cᴿ from the red parent and Cᵂ from the white parent, so all are heterozygous and pink."
+          ],
+          "id": "m19-42-2-b-iii"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Reflexes, synapses and the effects of heroin",
+      "chapterIds": [
+        12
+      ],
+      "context": "Reflexes are simple responses that protect the body.",
+      "parts": [
+        {
+          "label": "3(a)",
+          "sourcePage": 8,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "Arrange the letters to show the correct sequence in a reflex action. A = stimulus, B = motor neurone, C = sensory neurone, D = receptor cell, E = response, F = relay neurone and G = effector. A and E are already in place.",
+          "markScheme": [
+            "A → D → C → F → B → G → E."
+          ],
+          "images": [
+            {
+              "label": "Reflex sequence template",
+              "alt": "Seven boxes for the reflex sequence, with A in the first box and E in the last box.",
+              "src": "assets/paper4/m19-42/3-a-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=8",
+              "caption": "Reflex sequence template · 0610/42/F/M/19, page 8. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-3-a"
+        },
+        {
+          "label": "3(b)",
+          "sourcePage": 8,
+          "marks": 4,
+          "markSchemePage": 6,
+          "prompt": "Describe how impulses pass from one neurone to another across a synapse.",
+          "markScheme": [
+            "An arriving impulse causes vesicles to release a neurotransmitter.",
+            "The neurotransmitter diffuses across the synaptic gap.",
+            "It binds to receptors on the next neurone.",
+            "This can start an impulse in the next neurone."
+          ],
+          "id": "m19-42-3-b"
+        },
+        {
+          "label": "3(c)(i)",
+          "sourcePage": 9,
+          "marks": 3,
+          "markSchemePage": 6,
+          "prompt": "Drugs such as heroin affect the nervous system. Outline the short-term effects of heroin on the body.",
+          "markScheme": [
+            "Heroin is a depressant.",
+            "It can slow nervous system responses and increase reaction time.",
+            "It affects signalling across synapses.",
+            "Mental function and the ability to walk or talk can be impaired."
+          ],
+          "id": "m19-42-3-c-i"
+        },
+        {
+          "label": "3(c)(ii)",
+          "sourcePage": 9,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "State two withdrawal symptoms that a heroin user may experience.",
+          "markScheme": [
+            "Any two accepted symptoms, for example insomnia, sweating, muscle aches, nausea or diarrhoea."
+          ],
+          "id": "m19-42-3-c-ii"
+        },
+        {
+          "label": "3(c)(iii)",
+          "sourcePage": 9,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "Suggest why heroin dependence may be linked to some criminal activity.",
+          "markScheme": [
+            "Some people may turn to crime to obtain money to fund their dependence."
+          ],
+          "id": "m19-42-3-c-iii"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Pollution and eutrophication",
+      "chapterIds": [
+        18,
+        19
+      ],
+      "context": "Pollution is harm to the environment from substances released by human activity.",
+      "parts": [
+        {
+          "label": "4(a)",
+          "sourcePage": 10,
+          "marks": 4,
+          "markSchemePage": 7,
+          "prompt": "Complete Table 4.1 by filling the four blanks in the pollutant and source columns.",
+          "markScheme": [
+            "The pollutant causing acid rain is sulfur dioxide.",
+            "Burning fossil fuels is the source of the sulfur dioxide in the table.",
+            "Burning fossil fuels is also the source of carbon dioxide in the table.",
+            "Cattle and rice farming release methane."
+          ],
+          "images": [
+            {
+              "label": "Table 4.1",
+              "alt": "Table of pollutants, their sources and effects, with four cells left blank.",
+              "src": "assets/paper4/m19-42/4-a-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=10",
+              "caption": "Table 4.1 · 0610/42/F/M/19, page 10. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-4-a"
+        },
+        {
+          "label": "4(b)(i)",
+          "sourcePage": 10,
+          "marks": 6,
+          "markSchemePage": 7,
+          "prompt": "Fertiliser applied to fields can cause eutrophication in lakes and rivers. Describe and explain what happens in a lake when eutrophication occurs.",
+          "markScheme": [
+            "Leaching or runoff carries nitrate or phosphate into the lake.",
+            "The extra nutrients increase producer growth, which can cause an algal bloom.",
+            "The bloom can block light. Plants or algae die, and dead material accumulates.",
+            "Decomposers use the dead material. Their numbers and aerobic respiration increase.",
+            "Respiration uses dissolved oxygen, reducing its concentration in the water.",
+            "Fish and other organisms can die or leave because too little oxygen is available."
+          ],
+          "id": "m19-42-4-b-i"
+        },
+        {
+          "label": "4(b)(ii)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 7,
+          "prompt": "Suggest ways a farmer can reduce the chance of eutrophication when applying fertiliser to crops.",
+          "markScheme": [
+            "Use only the amount needed by growing crops or use a slow-release fertiliser.",
+            "Avoid applying fertiliser during heavy rain or shortly before rain is forecast.",
+            "Keep fertiliser away from watercourses or intercept runoff before it reaches the water."
+          ],
+          "id": "m19-42-4-b-ii"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Leaf water loss and photosynthesis",
+      "chapterIds": [
+        3,
+        6,
+        8
+      ],
+      "context": "Scientists compared water loss from balsam fir leaves with thick (A), medium (B) and thin (C) cuticles. They weighed each sample, placed the leaves on a tray in dry air at 20 °C and reweighed the samples at intervals for 15 hours. Fig. 5.1 expresses mass as a percentage of the initial mass of each sample.",
+      "images": [
+        {
+          "label": "Fig. 5.1",
+          "alt": "Graph of percentage leaf mass over 15 hours for groups A, B and C, which have thick, medium and thin cuticles respectively.",
+          "src": "assets/paper4/m19-42/q5-1.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=12",
+          "caption": "Fig. 5.1 · 0610/42/F/M/19, page 12. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "5(a)(i)",
+          "sourcePage": 13,
+          "marks": 5,
+          "markSchemePage": 8,
+          "prompt": "Describe and explain the results shown in Fig. 5.1.",
+          "markScheme": [
+            "All three groups lose mass, with mass falling fastest at the start.",
+            "Group A with thick cuticles loses the least mass.",
+            "Group C with thin cuticles loses the most, and group B is intermediate.",
+            "Mass decreases as water is lost by transpiration.",
+            "A thicker cuticle reduces evaporation and water loss.",
+            "For example, at 15 hours groups A and C retained about 82% and 78% of their initial mass, so they lost about 18% and 22%, respectively."
+          ],
+          "id": "m19-42-5-a-i"
+        },
+        {
+          "label": "5(a)(ii)",
+          "sourcePage": 13,
+          "marks": 3,
+          "markSchemePage": 8,
+          "prompt": "The scientists repeat the investigation when the humidity of the air is higher. Suggest and explain the effect on the results.",
+          "markScheme": [
+            "The leaves in all three groups would lose less mass, with the same overall ordering.",
+            "More water vapour in the air reduces the water vapour concentration gradient.",
+            "Water vapour diffuses out more slowly, so transpiration decreases."
+          ],
+          "id": "m19-42-5-a-ii"
+        },
+        {
+          "label": "5(b)",
+          "sourcePage": 13,
+          "marks": 2,
+          "markSchemePage": 8,
+          "prompt": "Pine leaves show xerophytic features. State one xerophytic adaptation of the stem and one of the roots.",
+          "markScheme": [
+            "A swollen stem can store water.",
+            "The roots can form an extensive, branched system. Deep roots or widespread shallow roots are accepted."
+          ],
+          "id": "m19-42-5-b"
+        },
+        {
+          "label": "5(c)(i)",
+          "sourcePage": 14,
+          "marks": 1,
+          "markSchemePage": 8,
+          "prompt": "Water is a raw material used to make sugars in photosynthesis. Name the other raw material.",
+          "markScheme": [
+            "Carbon dioxide."
+          ],
+          "id": "m19-42-5-c-i"
+        },
+        {
+          "label": "5(c)(ii)",
+          "sourcePage": 14,
+          "marks": 3,
+          "markSchemePage": 8,
+          "prompt": "State three ways a plant uses sugars made in photosynthesis.",
+          "markScheme": [
+            "Examples include using sugars in respiration, converting them into starch for storage, and making cellulose for cell walls.",
+            "Other accepted uses include making sucrose, nectar, amino acids, proteins or lipids."
+          ],
+          "id": "m19-42-5-c-ii"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Pathogens and immunity",
+      "chapterIds": [
+        1,
+        2,
+        10
+      ],
+      "parts": [
+        {
+          "label": "6(a)(i)",
+          "sourcePage": 14,
+          "marks": 2,
+          "markSchemePage": 9,
+          "prompt": "Fig. 6.1 shows the virus that causes measles. Name the parts labelled X and Y.",
+          "markScheme": [
+            "X: protein coat.",
+            "Y: genetic material."
+          ],
+          "images": [
+            {
+              "label": "Fig. 6.1",
+              "alt": "Schematic cross-section of a virus with outer structure X and internal structure Y labelled.",
+              "src": "assets/paper4/m19-42/6-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_42.pdf#page=14",
+              "caption": "Fig. 6.1 · 0610/42/F/M/19, page 14. © UCLES 2019."
+            }
+          ],
+          "id": "m19-42-6-a-i"
+        },
+        {
+          "label": "6(a)(ii)",
+          "sourcePage": 14,
+          "marks": 2,
+          "markSchemePage": 9,
+          "prompt": "Bacteria belong to the Prokaryote kingdom. State two ways that the structure of bacteria differs from that of viruses.",
+          "markScheme": [
+            "Bacterial cells have features such as cytoplasm, a cell membrane and ribosomes. Any two accepted structures earn the marks."
+          ],
+          "id": "m19-42-6-a-ii"
+        },
+        {
+          "label": "6(b)(i)",
+          "sourcePage": 15,
+          "marks": 2,
+          "markSchemePage": 9,
+          "prompt": "Viruses and some bacteria are pathogens. State two indirect routes by which pathogens can be transmitted.",
+          "markScheme": [
+            "Any two accepted examples, such as contaminated food, water or surfaces."
+          ],
+          "id": "m19-42-6-b-i"
+        },
+        {
+          "label": "6(b)(ii)",
+          "sourcePage": 15,
+          "marks": 2,
+          "markSchemePage": 9,
+          "prompt": "State two mechanical barriers that help defend the body against pathogens.",
+          "markScheme": [
+            "Examples include intact skin, nasal hairs and mucus. Any two."
+          ],
+          "id": "m19-42-6-b-ii"
+        },
+        {
+          "label": "6(c)",
+          "sourcePage": 15,
+          "marks": 4,
+          "markSchemePage": 9,
+          "prompt": "Describe the role of antibodies in defending the body against pathogens.",
+          "markScheme": [
+            "A pathogen has antigens on its surface.",
+            "An antibody has a binding site with a shape complementary to a specific antigen.",
+            "Antibodies attach to the corresponding antigens.",
+            "They help neutralise pathogens or mark them for destruction, including by phagocytes."
+          ],
+          "id": "m19-42-6-c"
+        },
+        {
+          "label": "6(d)",
+          "sourcePage": 15,
+          "marks": 3,
+          "markSchemePage": 9,
+          "prompt": "The immunity gained after infection is active immunity. Explain how active immunity differs from passive immunity.",
+          "markScheme": [
+            "In active immunity the body makes its own antibodies. In passive immunity the antibodies are received from another source.",
+            "Active immunity produces memory cells and can provide long-term protection. Passive immunity lacks that memory.",
+            "Active immunity takes time to develop. Passive immunity gives more immediate but generally short-lived protection."
+          ],
+          "id": "m19-42-6-d"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj19-41",
+  "code": "0610/41/M/J/19",
+  "session": "May/June 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_s19_qp_41.pdf",
+  "markSchemeUrl": "papers/0610_s19_ms_41.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Merino sheep and selection",
+      "chapterIds": [
+        1,
+        17
+      ],
+      "context": "All commercial breeds of sheep belong to the species Ovis aries.",
+      "parts": [
+        {
+          "label": "1(a)",
+          "marks": 2,
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "prompt": "Define the term species.",
+          "markScheme": [
+            "A group of organisms that can reproduce with one another.",
+            "They produce fertile offspring."
+          ],
+          "id": "s19-41-1-a"
+        },
+        {
+          "label": "1(b)",
+          "marks": 2,
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "prompt": "Merinos are sheep farmed mainly for their thick wool, which is made of many very fine hairs. Fig. 1.1 shows a female Merino with her newborn lamb. Hair occurs only in mammals. State two other features that distinguish mammals from all other vertebrates.",
+          "markScheme": [
+            "Examples include mammary glands that produce milk, external ears (pinnae), a diaphragm, three bones in the middle ear, and mature red blood cells without nuclei. Award any two valid features."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.1. Merino sheep and lamb",
+              "alt": "A photograph of a Merino sheep standing beside her newborn lamb.",
+              "src": "assets/paper4/s19-41/1-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=3",
+              "caption": "Fig. 1.1. Merino sheep and lamb · 0610/41/M/J/19, page 3. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-1-b"
+        },
+        {
+          "label": "1(c)",
+          "marks": 5,
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "prompt": "Merino sheep from South Africa produce high-quality wool with very fine hairs. New Zealand breeders used selective breeding to improve their sheep’s wool to this standard. Describe the steps breeders would take to produce sheep whose wool has very fine hairs.",
+          "markScheme": [
+            "Select parent sheep with very fine hairs in their wool. An accepted approach is to cross South African Merinos with New Zealand sheep.",
+            "Breed the selected parents together.",
+            "Measure the hairs in the wool of the offspring and select those with the finest hairs.",
+            "Breed these selected offspring together.",
+            "Repeat the selection and breeding process over many generations."
+          ],
+          "guidance": [
+            "Award up to four marks if the response makes no reference to wool quality."
+          ],
+          "id": "s19-41-1-c"
+        },
+        {
+          "label": "1(d)",
+          "marks": 3,
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "prompt": "Explain how natural selection differs from selective breeding.",
+          "markScheme": [
+            "In natural selection, the environment provides the selection pressures, such as predation or competition for food.",
+            "Individuals with advantageous adaptations are more likely to survive and reproduce.",
+            "Breeders choose the parents in selective breeding for traits they value. Selective breeding often reduces genetic variation, and natural selection may take longer."
+          ],
+          "id": "s19-41-1-d"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Photosynthesis, temperature and carbon dioxide",
+      "chapterIds": [
+        3,
+        5,
+        6
+      ],
+      "context": "The rate of photosynthesis in land plants can be determined by measuring the uptake of carbon dioxide.",
+      "parts": [
+        {
+          "label": "2(a)",
+          "marks": 2,
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "prompt": "Explain why plants take up carbon dioxide during photosynthesis.",
+          "markScheme": [
+            "Carbon dioxide is a reactant used to make sugars in photosynthesis.",
+            "Its concentration is higher outside the leaf than inside, so it diffuses into the leaf."
+          ],
+          "id": "s19-41-2-a"
+        },
+        {
+          "label": "2(b)",
+          "marks": 2,
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "prompt": "The hand-held apparatus in Fig. 2.1 encloses part of a leaf in a transparent chamber. Air flows through the chamber, and the apparatus measures the carbon dioxide concentration of the air entering and leaving. Explain how the results can be used to calculate the rate of photosynthesis.",
+          "markScheme": [
+            "Subtract the measured carbon dioxide concentration in the outgoing air from that in the incoming air.",
+            "Express the uptake per unit time. Carbon dioxide released by respiration should be taken into account when estimating the photosynthesis rate."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.1. Apparatus for measuring photosynthesis",
+              "alt": "A hand-held device holds a leaf in a transparent chamber. A pointer identifies the chamber.",
+              "src": "assets/paper4/s19-41/2-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=5",
+              "caption": "Fig. 2.1. Apparatus for measuring photosynthesis · 0610/41/M/J/19, page 5. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-2-b"
+        },
+        {
+          "label": "2(c)(i)",
+          "marks": 1,
+          "sourcePage": 6,
+          "markSchemePage": 5,
+          "prompt": "A student used the apparatus to investigate the effect of leaf temperature on photosynthesis in Chinese plantain, Plantago asiatica, at two carbon dioxide concentrations, A and B. The results are in Fig. 2.2. State one environmental factor that should have been kept constant.",
+          "markScheme": [
+            "Light intensity, water supply or humidity."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.2. Photosynthesis rate at two concentrations of carbon dioxide",
+              "alt": "A graph plots photosynthesis rate in micromoles per square metre per second against leaf temperature. Curve A represents 370 ppm of carbon dioxide and curve B represents 1000 ppm.",
+              "src": "assets/paper4/s19-41/2-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=6",
+              "caption": "Fig. 2.2. Photosynthesis rate at two concentrations of carbon dioxide · 0610/41/M/J/19, page 6. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-2-c-i"
+        },
+        {
+          "label": "2(c)(ii)",
+          "marks": 3,
+          "sourcePage": 7,
+          "markSchemePage": 5,
+          "prompt": "Describe the effect of temperature on the rate of photosynthesis at carbon dioxide concentration A. Use data from Fig. 2.2.",
+          "markScheme": [
+            "The rate increases from 10 °C to 30 °C, from about 12 to 22 μmol per m² per s.",
+            "At and above about 30 °C the rate levels off at about 22 μmol per m² per s."
+          ],
+          "guidance": [
+            "Quote comparable rates from the curve and include the rate unit at least once."
+          ],
+          "id": "s19-41-2-c-ii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "marks": 2,
+          "sourcePage": 7,
+          "markSchemePage": 5,
+          "prompt": "At 30 °C, calculate the percentage increase in the rate of photosynthesis when carbon dioxide concentration increases from A to B. Use Fig. 2.2, show your working and give your answer to the nearest whole number.",
+          "markScheme": [
+            "At 30 °C the graph gives about 22 μmol per m² per s for A and 30 μmol per m² per s for B.",
+            "Percentage increase = (30 − 22) ÷ 22 × 100 = 36% to the nearest whole number."
+          ],
+          "id": "s19-41-2-c-iii"
+        },
+        {
+          "label": "2(c)(iv)",
+          "marks": 3,
+          "sourcePage": 7,
+          "markSchemePage": 6,
+          "prompt": "Explain the effect of increasing temperature on the rate of photosynthesis at carbon dioxide concentration B. Use the term limiting factor.",
+          "markScheme": [
+            "Temperature is the limiting factor over the measured range at concentration B.",
+            "Raising temperature gives molecules more kinetic energy, increasing successful collisions between enzymes and substrates.",
+            "More enzyme–substrate complexes form, so carbon dioxide is incorporated into sugars faster."
+          ],
+          "id": "s19-41-2-c-iv"
+        },
+        {
+          "label": "2(c)(v)",
+          "marks": 1,
+          "sourcePage": 8,
+          "markSchemePage": 6,
+          "prompt": "The student concluded that carbon dioxide concentration limits the rate of photosynthesis between 30 °C and 35 °C at concentration A. State the evidence for this conclusion.",
+          "markScheme": [
+            "Over that temperature interval, the rate is higher at B than at A when carbon dioxide concentration is increased."
+          ],
+          "id": "s19-41-2-c-v"
+        },
+        {
+          "label": "2(d)",
+          "marks": 2,
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "prompt": "A similar investigation was carried out using Arizona honeysweet, Tidestromia oblongifolia, which grows in Death Valley where temperatures may exceed 45 °C. Fig. 2.3 shows the results. Predict and explain what would happen to the rate of photosynthesis if the investigation were continued above 45 °C.",
+          "markScheme": [
+            "Predict that the rate remains constant or decreases.",
+            "A decrease may occur because the enzymes involved in photosynthesis denature, or because stomata close and less carbon dioxide enters. A plateau is also accepted with a suitable explanation about adaptation to high temperatures."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.3. Photosynthesis rate in Arizona honeysweet",
+              "alt": "A graph plots photosynthesis rate in micromoles per square metre per second against leaf temperature. The plotted results extend to about 45 °C.",
+              "src": "assets/paper4/s19-41/2-d-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=9",
+              "caption": "Fig. 2.3. Photosynthesis rate in Arizona honeysweet · 0610/41/M/J/19, page 9. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-2-d"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Nervous coordination and the effects of drugs",
+      "chapterIds": [
+        3,
+        12
+      ],
+      "parts": [
+        {
+          "label": "3(a)",
+          "marks": 5,
+          "sourcePage": 11,
+          "markSchemePage": 7,
+          "prompt": "Complete the five gaps about the eye and the nervous system.\n\nStructures in the eye change the shape of the lens so the eye can focus on near and distant objects. This is called _____.\n\nThe radial and circular muscles in the iris are a pair of _____ muscles that work against each other.\n\nMuscles in the eye are controlled by the nervous system. The _____ nervous system contains only sensory and motor neurones.\n\nThe _____ nerve from the eye contains sensory neurones that conduct impulses to the _____.",
+          "markScheme": [
+            "1. Accommodation.",
+            "2. Antagonistic.",
+            "3. Peripheral.",
+            "4. Optic.",
+            "5. Brain."
+          ],
+          "id": "s19-41-3-a"
+        },
+        {
+          "label": "3(b)",
+          "marks": 3,
+          "sourcePage": 11,
+          "markSchemePage": 7,
+          "prompt": "Transmission of impulses relies on ions flowing through neurone membranes down their concentration gradients. Active transport maintains the gradients. Explain how active transport moves ions across membranes.",
+          "markScheme": [
+            "Ions bind to carrier proteins or pumps in the cell membrane.",
+            "The proteins move the ions from lower concentration to higher concentration, against the concentration gradient.",
+            "This process requires energy."
+          ],
+          "id": "s19-41-3-b"
+        },
+        {
+          "label": "3(c)",
+          "marks": 6,
+          "sourcePage": 13,
+          "markSchemePage": 8,
+          "prompt": "Fig. 3.1 shows the synapse between two neurones. Atropine and eserine affect the transmission of impulses. Explain the effects of each drug on the nervous system using the diagram and Table 3.1.",
+          "markScheme": [
+            "Normally, neurotransmitter moves across the synaptic gap.",
+            "When atropine blocks receptors, the neurotransmitter cannot bind to them. The postsynaptic neurone is less likely to transmit impulses, so sensitivity or a muscle response can decrease.",
+            "When eserine blocks the enzyme that breaks down the neurotransmitter, it remains in the gap longer and continues to bind receptors. The postsynaptic neurone is stimulated repeatedly and can send more impulses."
+          ],
+          "images": [
+            {
+              "label": "Fig. 3.1. A junction between two neurones",
+              "alt": "A labelled synapse with a presynaptic neurone, a postsynaptic neurone, labels A and B, and an enzyme that breaks down neurotransmitters.",
+              "src": "assets/paper4/s19-41/3-c-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=12",
+              "caption": "Fig. 3.1. A junction between two neurones · 0610/41/M/J/19, page 12. © UCLES 2019."
+            },
+            {
+              "label": "Table 3.1. Actions of atropine and eserine",
+              "alt": "The table gives the actions of atropine and eserine at junctions between neurones.",
+              "src": "assets/paper4/s19-41/3-c-2.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=12",
+              "caption": "Table 3.1. Actions of atropine and eserine · 0610/41/M/J/19, page 12. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-3-c"
+        },
+        {
+          "label": "3(d)",
+          "marks": 3,
+          "sourcePage": 13,
+          "markSchemePage": 9,
+          "prompt": "A scientific paper published in 1997 examined the effects of anabolic steroids on female athletes who had competed internationally in the 1960s and 1970s. Discuss the arguments against the use of anabolic steroids in sport.",
+          "markScheme": [
+            "Anabolic steroids can increase muscle mass and give athletes an unfair advantage.",
+            "They can have adverse effects on health, including liver damage or disrupted fertility.",
+            "Athletes who use prohibited drugs may be banned from competition."
+          ],
+          "id": "s19-41-3-d"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Human male reproductive system and meiosis",
+      "chapterIds": [
+        2,
+        15,
+        16
+      ],
+      "parts": [
+        {
+          "label": "4(a)",
+          "marks": 4,
+          "sourcePage": 14,
+          "markSchemePage": 10,
+          "prompt": "Complete Table 4.1 by identifying the level of organisation of each listed structure. Choose from cell, cell structure, organ, organ system, organism and tissue.",
+          "markScheme": [
+            "Epithelium is a tissue.",
+            "The nucleus is a cell structure.",
+            "A sperm is a cell.",
+            "A testis is an organ."
+          ],
+          "images": [
+            {
+              "label": "Table 4.1. Levels of organisation",
+              "alt": "A two-column table lists epithelium, nucleus, sperm and testis. The level-of-organisation column is blank.",
+              "src": "assets/paper4/s19-41/4-a-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=14",
+              "caption": "Table 4.1. Levels of organisation · 0610/41/M/J/19, page 14. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-4-a"
+        },
+        {
+          "label": "4(b)",
+          "marks": 5,
+          "sourcePage": 15,
+          "markSchemePage": 10,
+          "prompt": "Complete Table 4.2 using Fig. 4.1 to match each structure to its function and letter.",
+          "markScheme": [
+            "C is the testis, which produces sperm or releases testosterone.",
+            "D is the sperm duct, which transports sperm.",
+            "A is the urethra, the passage through the penis for urine and seminal fluid.",
+            "E is the prostate gland, which secretes fluid that contributes to semen.",
+            "B is the scrotum, which contains the testes."
+          ],
+          "guidance": [
+            "Award one mark for each complete row."
+          ],
+          "images": [
+            {
+              "label": "Fig. 4.1. Male reproductive system",
+              "alt": "A side-view diagram of the male reproductive system with six labels, A to F.",
+              "src": "assets/paper4/s19-41/4-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=14",
+              "caption": "Fig. 4.1. Male reproductive system · 0610/41/M/J/19, page 14. © UCLES 2019."
+            },
+            {
+              "label": "Table 4.2. Structures and functions in the male reproductive system",
+              "alt": "An incomplete table with columns for the structure, its function and its letter in Fig. 4.1.",
+              "src": "assets/paper4/s19-41/4-b-2.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=15",
+              "caption": "Table 4.2. Structures and functions in the male reproductive system · 0610/41/M/J/19, page 15. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-4-b"
+        },
+        {
+          "label": "4(c)",
+          "marks": 1,
+          "sourcePage": 15,
+          "markSchemePage": 11,
+          "prompt": "Draw an X on Fig. 4.1 on the structure where meiosis occurs. You can annotate the diagram in part (b).",
+          "markScheme": [
+            "The X should be on the testis, labelled C in the diagram."
+          ],
+          "id": "s19-41-4-c"
+        },
+        {
+          "label": "4(d)(i)",
+          "marks": 1,
+          "sourcePage": 15,
+          "markSchemePage": 11,
+          "prompt": "Sperm and eggs each have a haploid nucleus. Define the term haploid nucleus.",
+          "markScheme": [
+            "A nucleus containing one set of chromosomes."
+          ],
+          "id": "s19-41-4-d-i"
+        },
+        {
+          "label": "4(d)(ii)",
+          "marks": 1,
+          "sourcePage": 15,
+          "markSchemePage": 11,
+          "prompt": "State the number of chromosomes in a human haploid nucleus.",
+          "markScheme": [
+            "23."
+          ],
+          "id": "s19-41-4-d-ii"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Clot breakdown and the production of TPA",
+      "chapterIds": [
+        4,
+        5,
+        9,
+        16,
+        20
+      ],
+      "context": "Tissue plasminogen activators (TPAs) are human proteins used as drugs to break down blood clots. A TPA activates plasminogen, which then forms a protease that breaks down fibrin.",
+      "parts": [
+        {
+          "label": "5(a)(i)",
+          "marks": 1,
+          "sourcePage": 16,
+          "markSchemePage": 12,
+          "prompt": "Plasminogen is found in the plasma. State what is meant by the term plasma.",
+          "markScheme": [
+            "The liquid part of the blood."
+          ],
+          "id": "s19-41-5-a-i"
+        },
+        {
+          "label": "5(a)(ii)",
+          "marks": 1,
+          "sourcePage": 16,
+          "markSchemePage": 12,
+          "prompt": "State the products of the action of protease on the protein fibrin.",
+          "markScheme": [
+            "Amino acids."
+          ],
+          "id": "s19-41-5-a-ii"
+        },
+        {
+          "label": "5(b)(i)",
+          "marks": 1,
+          "sourcePage": 17,
+          "markSchemePage": 12,
+          "prompt": "TPA can be made by genetically engineered bacteria. Fig. 5.1 shows some of the stages. Name structure A.",
+          "markScheme": [
+            "A plasmid."
+          ],
+          "images": [
+            {
+              "label": "Fig. 5.1. TPA gene and bacterial DNA",
+              "alt": "A textbook diagram shows the human TPA gene and how labelled structures A and B relate to it. The action of an enzyme is labelled X.",
+              "src": "assets/paper4/s19-41/5-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=16",
+              "caption": "Fig. 5.1. TPA gene and bacterial DNA · 0610/41/M/J/19, page 16. © UCLES 2019."
+            }
+          ],
+          "id": "s19-41-5-b-i"
+        },
+        {
+          "label": "5(b)(ii)",
+          "marks": 1,
+          "sourcePage": 17,
+          "markSchemePage": 12,
+          "prompt": "In Fig. 5.1, X represents the action of an enzyme on a molecule of DNA. Name this type of enzyme.",
+          "markScheme": [
+            "A restriction enzyme."
+          ],
+          "id": "s19-41-5-b-ii"
+        },
+        {
+          "label": "5(b)(iii)",
+          "marks": 3,
+          "sourcePage": 17,
+          "markSchemePage": 12,
+          "prompt": "The TPA gene is inserted into structure A. Explain how structure B forms in Fig. 5.1.",
+          "markScheme": [
+            "A restriction enzyme of the same kind is represented opening the plasmid.",
+            "The exposed DNA ends on the human gene and the plasmid are complementary and can pair.",
+            "DNA ligase joins the DNA to form the recombinant plasmid."
+          ],
+          "id": "s19-41-5-b-iii"
+        },
+        {
+          "label": "5(b)(iv)",
+          "marks": 1,
+          "sourcePage": 17,
+          "markSchemePage": 12,
+          "prompt": "TPA was originally obtained from donated blood. Suggest one advantage of making it using genetically engineered bacteria.",
+          "markScheme": [
+            "A larger or more reliable supply can be produced without relying on blood donations."
+          ],
+          "id": "s19-41-5-b-iv"
+        },
+        {
+          "label": "5(b)(v)",
+          "marks": 2,
+          "sourcePage": 17,
+          "markSchemePage": 12,
+          "prompt": "The genetically engineered bacteria produce mRNA that is a copy of information in the human TPA gene. Explain the role of the mRNA in the bacterium.",
+          "markScheme": [
+            "The mRNA moves through the cytoplasm to a ribosome.",
+            "Its base sequence determines the order of amino acids when TPA is made."
+          ],
+          "id": "s19-41-5-b-v"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Plant cell division, auxin and gene expression",
+      "chapterIds": [
+        2,
+        11,
+        12,
+        16
+      ],
+      "context": "Fig. 6.1 shows cells from the shoot tip of an onion, Allium cepa.",
+      "images": [
+        {
+          "label": "Fig. 6.1. Onion shoot-tip cells",
+          "alt": "A micrograph of an onion shoot tip with an area labelled M and an arrow identifying cell A.",
+          "src": "assets/paper4/s19-41/q6-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_41.pdf#page=18",
+          "caption": "Fig. 6.1. Onion shoot-tip cells · 0610/41/M/J/19, page 18. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "6(a)(i)",
+          "marks": 1,
+          "sourcePage": 18,
+          "markSchemePage": 12,
+          "prompt": "State the evidence visible in Fig. 6.1 that identifies the cells of Allium cepa as plant cells.",
+          "markScheme": [
+            "Cell walls are visible. A description of their regular shape or visible vacuoles is also accepted."
+          ],
+          "id": "s19-41-6-a-i"
+        },
+        {
+          "label": "6(a)(ii)",
+          "marks": 1,
+          "sourcePage": 18,
+          "markSchemePage": 13,
+          "prompt": "Cell A is dividing by mitosis. State the role of mitosis in the shoot tip.",
+          "markScheme": [
+            "Mitosis produces new cells for the growth of the shoot."
+          ],
+          "id": "s19-41-6-a-ii"
+        },
+        {
+          "label": "6(b)",
+          "marks": 3,
+          "sourcePage": 19,
+          "markSchemePage": 13,
+          "prompt": "M is a mitochondrion. Explain why mitochondria have an important role in dividing cells.",
+          "markScheme": [
+            "Mitochondria carry out aerobic respiration.",
+            "Respiration releases energy required by dividing cells.",
+            "Examples of energy-requiring processes include moving chromosomes, making a cell wall and synthesising new proteins or DNA."
+          ],
+          "id": "s19-41-6-b"
+        },
+        {
+          "label": "6(c)(i)",
+          "marks": 1,
+          "sourcePage": 19,
+          "markSchemePage": 14,
+          "prompt": "Cells just behind a shoot tip absorb water and grow in length. State the plant hormone that stimulates cell elongation in stems.",
+          "markScheme": [
+            "Auxin."
+          ],
+          "id": "s19-41-6-c-i"
+        },
+        {
+          "label": "6(c)(ii)",
+          "marks": 4,
+          "sourcePage": 19,
+          "markSchemePage": 14,
+          "prompt": "Explain how the response of stems to gravity is controlled.",
+          "markScheme": [
+            "Auxin is made in the shoot tip and moves away from it.",
+            "In a horizontal stem, auxin accumulates on the lower side.",
+            "Auxin stimulates those lower cells to elongate more than the cells on the upper side.",
+            "The unequal growth bends the stem upwards, away from gravity."
+          ],
+          "id": "s19-41-6-c-ii"
+        },
+        {
+          "label": "6(d)",
+          "marks": 3,
+          "sourcePage": 20,
+          "markSchemePage": 14,
+          "prompt": "Some cells in shoot tips become leaf cells and others become cells in the stem or in flowers. Explain why it is important that only some of the genes in cell A are expressed in these cells.",
+          "markScheme": [
+            "Genes code for proteins.",
+            "Specialised cells have different functions and need particular proteins for their roles.",
+            "Different sets of genes are expressed so that each cell makes the proteins needed for its function without wasting resources."
+          ],
+          "id": "s19-41-6-d"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj19-42",
+  "code": "0610/42/M/J/19",
+  "session": "May/June 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_s19_qp_42.pdf",
+  "markSchemeUrl": "papers/0610_s19_ms_42.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Bread-making and biotechnology",
+      "chapterIds": [
+        5,
+        11,
+        20
+      ],
+      "context": "Biotechnology is used in the process of bread-making. Fig. 1.1 shows the steps.",
+      "parts": [
+        {
+          "label": "1(a)",
+          "sourcePage": 2,
+          "marks": 1,
+          "prompt": "State the name of organism A in Fig. 1.1.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Yeast."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.1",
+              "alt": "Flow chart of bread-making from mixing the ingredients to baking the dough, with steps 1 to 5 and their conditions.",
+              "src": "assets/paper4/s19-42/1-a-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=2",
+              "caption": "Fig. 1.1 · 0610/42/M/J/19, page 2. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-1-a"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 2,
+          "marks": 1,
+          "prompt": "State the name of the source of energy used by organism A.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Sugar, such as glucose. The published mark scheme also accepts flour, starch or another appropriate carbohydrate."
+          ],
+          "id": "s19-42-1-b-i"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 2,
+          "marks": 1,
+          "prompt": "State the name of the process in step 3 that causes gas bubbles to form in the dough.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Respiration. Yeast can respire anaerobically in the dough."
+          ],
+          "id": "s19-42-1-b-ii"
+        },
+        {
+          "label": "1(b)(iii)",
+          "sourcePage": 2,
+          "marks": 1,
+          "prompt": "State the name of the gas that forms the bubbles in the dough.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Carbon dioxide."
+          ],
+          "id": "s19-42-1-b-iii"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 3,
+          "marks": 2,
+          "prompt": "Explain the reasons for the different temperatures used in step 3 and step 5.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "At 35 °C, yeast enzymes are active and respiration produces gas, allowing the dough to rise.",
+            "At 200 °C, the dough cooks and the heat kills the yeast by denaturing its enzymes. Ethanol can evaporate during baking."
+          ],
+          "guidance": [
+            "Explain the purpose of both the warm resting stage and the hot baking stage."
+          ],
+          "id": "s19-42-1-c"
+        },
+        {
+          "label": "1(d)",
+          "sourcePage": 3,
+          "marks": 2,
+          "prompt": "State the names of two biotechnology products, other than bread, that are made using microorganisms.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Any two suitable products, such as biofuel, wine, beer or penicillin."
+          ],
+          "id": "s19-42-1-d"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Carbon dioxide and photosynthesis in soybean plants",
+      "chapterIds": [
+        3,
+        6,
+        11,
+        12,
+        19
+      ],
+      "context": "The concentration of atmospheric carbon dioxide has increased considerably in recent years.",
+      "parts": [
+        {
+          "label": "2(a)",
+          "sourcePage": 4,
+          "marks": 3,
+          "prompt": "Describe possible causes of increased atmospheric carbon dioxide.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Burning fossil fuels in transport, industry or electricity generation releases carbon dioxide.",
+            "Deforestation reduces the amount of carbon dioxide removed by photosynthesis. Burning cleared wood adds carbon dioxide.",
+            "A growing human population can increase demand for energy and land."
+          ],
+          "guidance": [
+            "Give three distinct points. Named examples of relevant human activities can earn credit."
+          ],
+          "id": "s19-42-2-a"
+        },
+        {
+          "label": "2(b)",
+          "sourcePage": 4,
+          "marks": 6,
+          "prompt": "Scientists grew soybean plants in two plots held at 370 ppm and 550 ppm carbon dioxide. They recorded the average rate of photosynthesis from 04:00 to 22:00. Describe and explain the effect of carbon dioxide concentration on the rate over this period. Use data from Fig. 2.1.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Both rates start rising after 06:00, peak at 12:00 and return to zero by 20:00.",
+            "The rate is higher at 550 ppm than at 370 ppm when the curves differ. At noon it is about 22 compared with 16.5 μmol per m² per s.",
+            "Carbon dioxide is a raw material and can limit photosynthesis. A higher outside concentration gives a steeper diffusion gradient into the leaf.",
+            "Light energy is needed for photosynthesis. A larger effect of carbon dioxide during the brightest hours is consistent with light limiting photosynthesis at other times.",
+            "Daily temperature changes could also affect the rate."
+          ],
+          "guidance": [
+            "Include description and explanation. Compare two values taken at the same time and give units."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.1",
+              "alt": "Graph of average soybean photosynthesis rate from 04:00 to 22:00 at 370 ppm and 550 ppm carbon dioxide.",
+              "src": "assets/paper4/s19-42/2-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=4",
+              "caption": "Fig. 2.1 · 0610/42/M/J/19, page 4. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-2-b"
+        },
+        {
+          "label": "2(c)",
+          "sourcePage": 6,
+          "marks": 4,
+          "prompt": "Complete Table 2.1. Give two structural features of the epidermis and two of the mesophyll. Explain how each feature is an adaptation for photosynthesis.",
+          "markSchemePage": 6,
+          "markScheme": [
+            "Epidermis: transparent cells let light reach the mesophyll. Stomata allow carbon dioxide to enter and oxygen to leave.",
+            "Mesophyll: palisade cells contain many chloroplasts to absorb light. Air spaces in the spongy mesophyll allow gases to diffuse through the leaf.",
+            "Other accepted pairs include a thin epidermis to let more light through or closely packed, column-shaped palisade cells to maximise light received."
+          ],
+          "guidance": [
+            "Award one mark for each correct feature-and-explanation pair, up to two for each tissue."
+          ],
+          "images": [
+            {
+              "label": "Table 2.1",
+              "alt": "Answer table with two rows each for epidermis and mesophyll, and columns for each feature and its role in photosynthesis.",
+              "src": "assets/paper4/s19-42/2-c-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=6",
+              "caption": "Table 2.1 · 0610/42/M/J/19, page 6. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-2-c"
+        },
+        {
+          "label": "2(d)",
+          "sourcePage": 6,
+          "marks": 2,
+          "prompt": "The scientists breathed faster in the 550 ppm plot than in the other plot. Suggest why.",
+          "markSchemePage": 6,
+          "markScheme": [
+            "The marking scheme credits increased blood carbon dioxide or lower blood pH.",
+            "The brain detects the change and sends more impulses to breathing muscles, for example the diaphragm, so ventilation increases."
+          ],
+          "guidance": [
+            "Link the change in blood carbon dioxide or pH to breathing control."
+          ],
+          "id": "s19-42-2-d"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Microplastics, lugworms and the nitrogen cycle",
+      "chapterIds": [
+        4,
+        6,
+        7,
+        11,
+        18,
+        19
+      ],
+      "context": "Very small pieces of plastic, called microplastics, are found in some products such as soaps and toothpaste.",
+      "parts": [
+        {
+          "label": "3(a)(i)",
+          "sourcePage": 7,
+          "marks": 3,
+          "prompt": "Microplastics make up an estimated 5% of the mass of some toothpastes. Each person uses approximately 2 g of toothpaste a day. In 2013 an estimated 1.2 × 10⁹ people in some countries used toothpaste containing microplastics. Calculate the mass of microplastics in the toothpaste used on one day by this group. Show your working and give appropriate units.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Microplastic mass per person per day = 0.05 × 2 g = 0.10 g.",
+            "Total = 0.10 × 1.2 × 10⁹ g = 1.2 × 10⁸ g per day, or 1.2 × 10⁵ kg per day."
+          ],
+          "images": [
+            {
+              "label": "Fig. 3.1",
+              "alt": "Toothpaste containing microplastics on a toothbrush.",
+              "src": "assets/paper4/s19-42/3-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=7",
+              "caption": "Fig. 3.1 · 0610/42/M/J/19, page 7. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-3-a-i"
+        },
+        {
+          "label": "3(a)(ii)",
+          "sourcePage": 7,
+          "marks": 1,
+          "prompt": "State one recommendation for the proper care of teeth, other than regular brushing.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Floss regularly, limit sugary foods or beverages, or visit a dentist or dental hygienist regularly. One recommendation is needed."
+          ],
+          "id": "s19-42-3-a-ii"
+        },
+        {
+          "label": "3(b)(i)",
+          "sourcePage": 8,
+          "marks": 2,
+          "prompt": "Lugworms live in sand on coastal beaches and feed on diatoms. Wading birds eat lugworms. Construct a food chain for these organisms.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Diatom → lugworm → wading bird."
+          ],
+          "guidance": [
+            "One mark for the organisms in the correct order and one for arrows in the direction of energy transfer."
+          ],
+          "id": "s19-42-3-b-i"
+        },
+        {
+          "label": "3(b)(ii)",
+          "sourcePage": 8,
+          "marks": 4,
+          "prompt": "Diatoms use ammonium ions as a nitrogen source, but cannot use ions affected by microplastics. Researchers put 30 healthy lugworms of equal initial mass into three groups of ten. Each group had the same mass of beach sand and ammonium ions. Group A had biodegradable microplastics, group B had non-biodegradable microplastics and group C had no microplastics. Use Table 3.1 to describe and explain why the researchers concluded that non-biodegradable microplastics were the most harmful.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Group B had the highest ammonium ion concentration remaining and the highest average lugworm respiration rate.",
+            "Group B also produced the least faeces and ended with the lowest average mass.",
+            "Less available ammonium could reduce diatom growth and leave less food for the lugworms. Microplastics could also affect digestion.",
+            "Higher respiration may reflect extra activity searching for food or stress. Reduced feeding could slow growth."
+          ],
+          "guidance": [
+            "Support the conclusion with comparisons from the table and link those comparisons to plausible explanations."
+          ],
+          "images": [
+            {
+              "label": "Table 3.1",
+              "alt": "Results for three lugworm groups, including ammonium concentration, respiration rate, volume of faeces and final mass.",
+              "src": "assets/paper4/s19-42/3-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=8",
+              "caption": "Table 3.1 · 0610/42/M/J/19, page 8. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-3-b-ii"
+        },
+        {
+          "label": "3(c)(i)",
+          "sourcePage": 9,
+          "marks": 1,
+          "prompt": "State the name of a type of molecule that is converted into ammonium ions in the nitrogen cycle.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Protein, amino acid or urea."
+          ],
+          "id": "s19-42-3-c-i"
+        },
+        {
+          "label": "3(c)(ii)",
+          "sourcePage": 9,
+          "marks": 1,
+          "prompt": "State the name of the process that converts ammonium ions into nitrate ions.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Nitrification."
+          ],
+          "id": "s19-42-3-c-ii"
+        },
+        {
+          "label": "3(c)(iii)",
+          "sourcePage": 9,
+          "marks": 3,
+          "prompt": "Explain the effects of nitrate ion deficiency on plant growth.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Plants absorb nitrate ions as a source of nitrogen.",
+            "A nitrate shortage limits synthesis of amino acids and proteins, and can also limit synthesis of nucleic acids.",
+            "Protein and DNA are required for growth and cell division, so growth is reduced."
+          ],
+          "id": "s19-42-3-c-iii"
+        },
+        {
+          "label": "3(d)",
+          "sourcePage": 10,
+          "marks": 5,
+          "prompt": "Discuss the effects of non-biodegradable plastics on terrestrial ecosystems.",
+          "markSchemePage": 8,
+          "markScheme": [
+            "Animals may be trapped or strangled by plastic, or swallowing it may block the digestive system.",
+            "Plastic can release harmful chemicals, accumulate in organisms or pass along a food chain.",
+            "Covering habitats can prevent light or water reaching plants and inhibit root growth.",
+            "Plastic remains in ecosystems for a long time and can cause visual pollution."
+          ],
+          "guidance": [
+            "The scheme credits up to five distinct valid effects. Relevant alternatives may also be accepted."
+          ],
+          "id": "s19-42-3-d"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Neurones, reflex arcs and synapses",
+      "chapterIds": [
+        2,
+        12
+      ],
+      "context": "Neurones are part of the nervous system and can communicate across synapses.",
+      "parts": [
+        {
+          "label": "4(a)(i)",
+          "sourcePage": 11,
+          "marks": 3,
+          "prompt": "Describe how the structure of a neurone is related to its function.",
+          "markSchemePage": 9,
+          "markScheme": [
+            "A long axon allows an impulse to travel a long distance.",
+            "Mitochondria release energy for cell processes such as active transport.",
+            "Vesicles store and release neurotransmitter to transmit a signal across a synapse.",
+            "Receptors on the receiving neurone contribute to one-way transmission."
+          ],
+          "id": "s19-42-4-a-i",
+          "guidance": [
+            "The published mark scheme labels this row 4(a). The question paper uses 4(a)(i)."
+          ]
+        },
+        {
+          "label": "4(a)(ii)",
+          "sourcePage": 11,
+          "marks": 1,
+          "prompt": "State the names of the organs that make up the central nervous system.",
+          "markSchemePage": 9,
+          "markScheme": [
+            "The brain and spinal cord."
+          ],
+          "id": "s19-42-4-a-ii"
+        },
+        {
+          "label": "4(b)(i)",
+          "sourcePage": 11,
+          "marks": 3,
+          "prompt": "Outline the pathway in a reflex arc when a bright light is shone into the eye.",
+          "markSchemePage": 9,
+          "markScheme": [
+            "The light stimulus is detected by receptors in the retina.",
+            "An electrical impulse travels along a sensory neurone, via a relay neurone, to a motor neurone. Signals cross synapses between neurones.",
+            "The circular muscles of the iris act as effectors and contract, making the pupil smaller."
+          ],
+          "id": "s19-42-4-b-i"
+        },
+        {
+          "label": "4(b)(ii)",
+          "sourcePage": 11,
+          "marks": 1,
+          "prompt": "Doctors sometimes check the reflexes of unconscious people. Suggest why reflexes can occur when someone is unconscious.",
+          "markSchemePage": 9,
+          "markScheme": [
+            "A reflex is automatic or involuntary. The relevant receptors and neurones can still function without a conscious decision."
+          ],
+          "id": "s19-42-4-b-ii"
+        },
+        {
+          "label": "4(c)(i)",
+          "sourcePage": 12,
+          "marks": 3,
+          "prompt": "State the names of the structures labelled E, F and G in Fig. 4.1.",
+          "markSchemePage": 9,
+          "markScheme": [
+            "E: vesicle. F: neurotransmitter. G: neurotransmitter receptor."
+          ],
+          "images": [
+            {
+              "label": "Fig. 4.1",
+              "alt": "Diagram of a synapse between two neurones with structures E, F and G labelled.",
+              "src": "assets/paper4/s19-42/4-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=12",
+              "caption": "Fig. 4.1 · 0610/42/M/J/19, page 12. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-4-c-i"
+        },
+        {
+          "label": "4(c)(ii)",
+          "sourcePage": 12,
+          "marks": 1,
+          "prompt": "Draw an arrow on Fig. 4.1 to show the direction in which the signal travels across the synapse.",
+          "markSchemePage": 9,
+          "markScheme": [
+            "Draw the arrow across the gap from the neurone on the right towards the neurone on the left."
+          ],
+          "guidance": [
+            "Use the annotation pen on the figure or redraw the synapse in the answer space."
+          ],
+          "images": [
+            {
+              "label": "Fig. 4.1",
+              "alt": "Diagram of a synapse between two neurones with structures E, F and G labelled.",
+              "src": "assets/paper4/s19-42/4-c-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=12",
+              "caption": "Fig. 4.1 · 0610/42/M/J/19, page 12. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-4-c-ii"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Reproductive organs, meiosis and gametes",
+      "chapterIds": [
+        2,
+        12,
+        15,
+        16
+      ],
+      "context": "The testes form part of both the endocrine system and the reproductive system.",
+      "parts": [
+        {
+          "label": "5(a)(i)",
+          "sourcePage": 13,
+          "marks": 1,
+          "prompt": "State the name of the hormone released by the testes.",
+          "markSchemePage": 10,
+          "markScheme": [
+            "Testosterone."
+          ],
+          "id": "s19-42-5-a-i"
+        },
+        {
+          "label": "5(a)(ii)",
+          "sourcePage": 13,
+          "marks": 4,
+          "prompt": "Complete Fig. 5.1 with two other organs that belong to two organ systems. Complete the second system for each organ. One example is given.",
+          "markSchemePage": 10,
+          "markScheme": [
+            "The penis belongs to the male reproductive system and the urinary or excretory system. The scheme also accepts the urethra or another valid organ with the matching systems.",
+            "The ovary belongs to the endocrine and female reproductive systems. The pancreas is credited with the endocrine and digestive systems."
+          ],
+          "guidance": [
+            "One mark per box. Each additional organ system must correctly match the organ."
+          ],
+          "images": [
+            {
+              "label": "Fig. 5.1",
+              "alt": "Boxes for matching organs to two organ systems, with one example completed.",
+              "src": "assets/paper4/s19-42/5-a-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=13",
+              "caption": "Fig. 5.1 · 0610/42/M/J/19, page 13. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-5-a-ii"
+        },
+        {
+          "label": "5(b)",
+          "sourcePage": 14,
+          "marks": 3,
+          "prompt": "The cells labelled M in Fig. 5.2 are undergoing meiosis. Explain why meiosis is necessary in the testes.",
+          "markSchemePage": 10,
+          "markScheme": [
+            "It produces sperm for sexual reproduction.",
+            "Meiosis halves the chromosome number, so sperm are haploid. Fertilisation restores the diploid chromosome number.",
+            "Meiosis also generates genetic variation."
+          ],
+          "images": [
+            {
+              "label": "Fig. 5.2",
+              "alt": "Photomicrograph of mammalian testis tissue with cells M indicated by pointers.",
+              "src": "assets/paper4/s19-42/5-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=14",
+              "caption": "Fig. 5.2 · 0610/42/M/J/19, page 14. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-5-b"
+        },
+        {
+          "label": "5(c)",
+          "sourcePage": 15,
+          "marks": 4,
+          "prompt": "Complete Table 5.1 using the sperm structures labelled P, Q, R and S in Fig. 5.3. Finish the missing entries for each structure.",
+          "markSchemePage": 11,
+          "markScheme": [
+            "P: acrosome, contains enzymes that digest the egg’s outer coat.",
+            "Q: haploid nucleus, contains a single set of chromosomes carrying genetic information.",
+            "R: mitochondrion, releases energy.",
+            "S: flagellum, enables the sperm to swim."
+          ],
+          "guidance": [
+            "One mark for each complete row.",
+            "The published mark scheme labels this row 5(c)(i). The question paper uses 5(c)."
+          ],
+          "images": [
+            {
+              "label": "Fig. 5.3",
+              "alt": "Photomicrograph of a sperm section with four regions labelled P, Q, R and S.",
+              "src": "assets/paper4/s19-42/5-c-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=15",
+              "caption": "Fig. 5.3 · 0610/42/M/J/19, page 15. © UCLES 2019."
+            },
+            {
+              "label": "Table 5.1",
+              "alt": "Answer table with letter, name and function columns for the four sperm structures.",
+              "src": "assets/paper4/s19-42/5-c-2.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=15",
+              "caption": "Table 5.1 · 0610/42/M/J/19, page 15. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-5-c"
+        },
+        {
+          "label": "5(d)",
+          "sourcePage": 16,
+          "marks": 3,
+          "prompt": "Draw and label one human egg cell. Include at least one labelled feature that is not found in a sperm cell.",
+          "markSchemePage": 11,
+          "markScheme": [
+            "Credit can be given for the drawing and for a structure drawn and labelled correctly, such as the nucleus, cell membrane or cytoplasm.",
+            "Draw and label a distinctive egg-cell feature, for example its jelly coat (zona pellucida), a large volume of cytoplasm or a nutrient store."
+          ],
+          "guidance": [
+            "Use the annotation pen to sketch and label your cell."
+          ],
+          "id": "s19-42-5-d"
+        },
+        {
+          "label": "5(e)",
+          "sourcePage": 16,
+          "marks": 3,
+          "prompt": "Describe what happens to a fertilised egg cell before implantation in the uterus.",
+          "markSchemePage": 11,
+          "markScheme": [
+            "The fertilised egg cell is a zygote. Its surrounding coat hardens after fertilisation, as described in the scheme.",
+            "The zygote divides by mitosis to form an embryo.",
+            "It moves along the oviduct towards the uterus."
+          ],
+          "id": "s19-42-5-e"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Cultivated potatoes and asexual reproduction",
+      "chapterIds": [
+        1,
+        4,
+        6,
+        14,
+        17
+      ],
+      "context": "Potatoes are cultivated around the world. The varieties of potato shown in Fig. 6.1 belong to the species Solanum tuberosum.",
+      "parts": [
+        {
+          "label": "6(a)",
+          "sourcePage": 17,
+          "marks": 2,
+          "prompt": "Define the term species.",
+          "markSchemePage": 12,
+          "markScheme": [
+            "A group of organisms that can reproduce with one another and produce fertile offspring."
+          ],
+          "images": [
+            {
+              "label": "Fig. 6.1",
+              "alt": "Photograph of several varieties of the cultivated potato.",
+              "src": "assets/paper4/s19-42/6-a-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=17",
+              "caption": "Fig. 6.1 · 0610/42/M/J/19, page 17. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-6-a"
+        },
+        {
+          "label": "6(b)",
+          "sourcePage": 18,
+          "marks": 3,
+          "prompt": "Describe the advantages for crop production of the type of reproduction shown in Fig. 6.2.",
+          "markSchemePage": 12,
+          "markScheme": [
+            "This is asexual reproduction. Genetically identical offspring retain desirable traits such as high yield.",
+            "It can produce new plants quickly.",
+            "A sterile variety can still be propagated. Pollination is unnecessary."
+          ],
+          "images": [
+            {
+              "label": "Fig. 6.2",
+              "alt": "Diagram of potato reproduction, with the parent plant, tuber, offspring and pot labelled.",
+              "src": "assets/paper4/s19-42/6-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_42.pdf#page=18",
+              "caption": "Fig. 6.2 · 0610/42/M/J/19, page 18. © UCLES 2019."
+            }
+          ],
+          "id": "s19-42-6-b"
+        },
+        {
+          "label": "6(c)",
+          "sourcePage": 18,
+          "marks": 2,
+          "prompt": "Potato tubers store starch. Explain why plants store starch.",
+          "markSchemePage": 12,
+          "markScheme": [
+            "Starch is an energy reserve that can be broken down to supply sugar for respiration and growth.",
+            "The reserve is available when photosynthesis is limited, for example during winter or before new leaves develop.",
+            "Starch is insoluble, which makes it suitable for storage."
+          ],
+          "id": "s19-42-6-c"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj19-43",
+  "code": "0610/43/M/J/19",
+  "session": "May/June 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_s19_qp_43.pdf",
+  "markSchemeUrl": "papers/0610_s19_ms_43.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Bacteria and population growth",
+      "chapterIds": [
+        1,
+        2,
+        11,
+        18,
+        20
+      ],
+      "context": "Bacteria are classified in the Prokaryote kingdom.",
+      "parts": [
+        {
+          "label": "1(a)",
+          "marks": 2,
+          "sourcePage": 2,
+          "prompt": "State two features of animal cells that are absent from bacteria.",
+          "markScheme": [
+            "Any two accepted examples, including a nucleus, mitochondria or endoplasmic reticulum."
+          ],
+          "id": "s19-43-1-a",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(b)(i)",
+          "marks": 2,
+          "sourcePage": 2,
+          "prompt": "Bacillus megaterium was grown in the laboratory fermenter in Fig. 1.1. Explain why it needed a source of nitrogen and a source of glucose.",
+          "markScheme": [
+            "Nitrogen is needed to make amino acids and proteins.",
+            "Glucose provides a substrate for respiration, which releases energy."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.1",
+              "alt": "Diagram of a laboratory fermenter with an air lock, sterile-air inlet and magnetic stirrer.",
+              "src": "assets/paper4/s19-43/1-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=2",
+              "caption": "Fig. 1.1 · 0610/43/M/J/19, page 2. © UCLES 2019."
+            }
+          ],
+          "id": "s19-43-1-b-i",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(b)(ii)",
+          "marks": 3,
+          "sourcePage": 2,
+          "prompt": "Suggest why the contents of the fermenter were stirred continuously.",
+          "markScheme": [
+            "Stirring distributes the contents throughout the vessel.",
+            "It helps keep cells and nutrients from settling or clumping.",
+            "It makes dissolved oxygen and nutrients available throughout the mixture."
+          ],
+          "id": "s19-43-1-b-ii",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)",
+          "marks": 6,
+          "sourcePage": 3,
+          "prompt": "Fig. 1.2 shows measurements of the number of live bacteria. Describe and explain the changes in stages A, B, C and D. Use data from the graph.",
+          "markScheme": [
+            "A, lag phase: the population remains low and nearly constant as cells adjust to their surroundings.",
+            "B, exponential phase: the population rises rapidly as enough resources are available and cell division exceeds cell death.",
+            "C, stationary phase: around 700 million cells per cm³ remain alive. Cells divide and die at similar rates as resources become limited.",
+            "D, death phase: the number drops. Cell death exceeds cell division as resources run low or waste accumulates.",
+            "Use at least two phase names, describe at least two of the phases and quote a relevant graph value."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.2",
+              "alt": "Number of live bacteria over 60 hours, with four phases labelled A to D.",
+              "src": "assets/paper4/s19-43/1-c-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=3",
+              "caption": "Fig. 1.2 · 0610/43/M/J/19, page 3. © UCLES 2019."
+            }
+          ],
+          "id": "s19-43-1-c",
+          "markSchemePage": 5
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Light intensity and photosynthesis",
+      "chapterIds": [
+        5,
+        6
+      ],
+      "context": "Investigators measured photosynthesis in eucalyptus leaves at two concentrations of carbon dioxide. Curve A is 140 ppm and curve B is 1000 ppm.",
+      "images": [
+        {
+          "label": "Fig. 2.1",
+          "alt": "Photosynthesis rate against light intensity at 140 ppm and 1000 ppm carbon dioxide.",
+          "src": "assets/paper4/s19-43/q2-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=4",
+          "caption": "Fig. 2.1 · 0610/43/M/J/19, page 4. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)",
+          "marks": 2,
+          "sourcePage": 4,
+          "prompt": "State the word equation for photosynthesis.",
+          "markScheme": [
+            "Carbon dioxide + water → glucose + oxygen."
+          ],
+          "id": "s19-43-2-a",
+          "markSchemePage": 6
+        },
+        {
+          "label": "2(b)(i)",
+          "marks": 2,
+          "sourcePage": 5,
+          "prompt": "Suggest and explain why the investigators kept the leaf temperature at 20 °C while recording their results.",
+          "markScheme": [
+            "Temperature affects the rate of photosynthesis, including the activity of its enzymes.",
+            "Keeping it constant allows the effects of light and carbon dioxide concentration to be tested."
+          ],
+          "id": "s19-43-2-b-i",
+          "markSchemePage": 6
+        },
+        {
+          "label": "2(b)(ii)",
+          "marks": 3,
+          "sourcePage": 5,
+          "prompt": "At a light intensity of 1250 arbitrary units, calculate the percentage increase in photosynthesis rate when the carbon dioxide concentration rises from 140 ppm to 1000 ppm. Show your working and round to the nearest whole number.",
+          "markScheme": [
+            "Read approximately 23 μmol per m² per s on curve A and 40 μmol per m² per s on curve B.",
+            "Percentage increase = (40 − 23) ÷ 23 × 100 ≈ 74%."
+          ],
+          "id": "s19-43-2-b-ii",
+          "markSchemePage": 6
+        },
+        {
+          "label": "2(b)(iii)",
+          "marks": 3,
+          "sourcePage": 5,
+          "prompt": "Describe the effect of increasing light intensity on the photosynthesis rate at 140 ppm carbon dioxide. Use data from Fig. 2.1.",
+          "markScheme": [
+            "The rate increases and then levels off.",
+            "For example, it is about 14 at 500 units and reaches a plateau around 25 μmol per m² per s by 1750 units."
+          ],
+          "id": "s19-43-2-b-iii",
+          "markSchemePage": 6
+        },
+        {
+          "label": "2(b)(iv)",
+          "marks": 4,
+          "sourcePage": 6,
+          "prompt": "Explain the effect of increasing light intensity on the photosynthesis rate at 1000 ppm carbon dioxide. Use the term limiting factor.",
+          "markScheme": [
+            "Light intensity is the limiting factor across the range tested, since the rate rises throughout and does not plateau.",
+            "Light provides energy for photosynthesis and chlorophyll absorbs it.",
+            "Carbon dioxide and temperature are not limiting the rate under the conditions tested."
+          ],
+          "id": "s19-43-2-b-iv",
+          "markSchemePage": 6
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Pest resistance in cotton",
+      "chapterIds": [
+        14,
+        16,
+        17,
+        20
+      ],
+      "context": "The fibres inside cotton fruits are used in textiles. Some cotton plants express a bacterial gene that provides resistance to insect pests.",
+      "images": [
+        {
+          "label": "Fig. 3.1",
+          "alt": "Photograph of a cotton fruit with a label pointing to the fibres.",
+          "src": "assets/paper4/s19-43/q3-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=8",
+          "caption": "Fig. 3.1 · 0610/43/M/J/19, page 8. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 3.2",
+          "alt": "Diagram of complementary DNA ends labelled A and a plasmid associated with pest resistance in cotton.",
+          "src": "assets/paper4/s19-43/q3-2.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=8",
+          "caption": "Fig. 3.2 · 0610/43/M/J/19, page 8. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "3(a)(i)",
+          "marks": 1,
+          "sourcePage": 9,
+          "prompt": "Name the type of enzyme that cuts DNA in Fig. 3.2.",
+          "markScheme": [
+            "A restriction enzyme."
+          ],
+          "id": "s19-43-3-a-i",
+          "markSchemePage": 7
+        },
+        {
+          "label": "3(a)(ii)",
+          "marks": 1,
+          "sourcePage": 9,
+          "prompt": "Name the regions labelled A on the DNA in Fig. 3.2.",
+          "markScheme": [
+            "Sticky ends."
+          ],
+          "id": "s19-43-3-a-ii",
+          "markSchemePage": 7
+        },
+        {
+          "label": "3(a)(iii)",
+          "marks": 3,
+          "sourcePage": 9,
+          "prompt": "Explain how the gene and plasmid join to form the recombinant DNA shown in Fig. 3.2.",
+          "markScheme": [
+            "Cutting with the same type of restriction enzyme explains why the fragments have matching ends.",
+            "Their complementary bases pair.",
+            "DNA ligase joins the DNA fragments, forming recombinant DNA."
+          ],
+          "id": "s19-43-3-a-iii",
+          "markSchemePage": 7
+        },
+        {
+          "label": "3(b)",
+          "marks": 4,
+          "sourcePage": 9,
+          "prompt": "Outline how the cotton cells use the gene to make the protein shown in this example of pest resistance.",
+          "markScheme": [
+            "The sequence of bases in the gene determines the sequence of amino acids in the protein.",
+            "The gene is transcribed to messenger RNA. The DNA remains in the nucleus.",
+            "The messenger RNA goes to a ribosome in the cytoplasm.",
+            "The ribosome assembles amino acids in the coded order to make the protein."
+          ],
+          "id": "s19-43-3-b",
+          "markSchemePage": 7
+        },
+        {
+          "label": "3(c)",
+          "marks": 3,
+          "sourcePage": 10,
+          "prompt": "Outline the advantages to farmers of using cotton plants with this form of pest resistance.",
+          "markScheme": [
+            "Susceptible caterpillars are deterred or killed, reducing damage to the crop.",
+            "Less damage can increase cotton yield or quality.",
+            "Farmers may need less insecticide, which cuts costs and can reduce pollution or worker exposure."
+          ],
+          "id": "s19-43-3-c",
+          "markSchemePage": 7
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Double circulation, blood and lymph",
+      "chapterIds": [
+        9,
+        10
+      ],
+      "context": "Mammals have a double circulation.",
+      "parts": [
+        {
+          "label": "4(a)",
+          "marks": 1,
+          "sourcePage": 11,
+          "prompt": "State what is meant by double circulation.",
+          "markScheme": [
+            "Blood passes through the heart twice in one complete circuit. One loop goes to the lungs and one goes to the rest of the body."
+          ],
+          "id": "s19-43-4-a",
+          "markSchemePage": 8
+        },
+        {
+          "label": "4(b)",
+          "marks": 4,
+          "sourcePage": 11,
+          "prompt": "Complete Table 4.1.",
+          "markScheme": [
+            "Production of antibodies: lymphocyte.",
+            "Phagocyte: engulfs and digests pathogens.",
+            "Promotes blood clotting: platelet.",
+            "Transports oxygen: red blood cell."
+          ],
+          "images": [
+            {
+              "label": "Table 4.1",
+              "alt": "Incomplete table matching blood-cell types to their functions.",
+              "src": "assets/paper4/s19-43/4-b-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=11",
+              "caption": "Table 4.1 · 0610/43/M/J/19, page 11. © UCLES 2019."
+            }
+          ],
+          "id": "s19-43-4-b",
+          "markSchemePage": 8
+        },
+        {
+          "label": "4(c)",
+          "marks": 2,
+          "sourcePage": 11,
+          "prompt": "Complete the artery and vein cross-sections to show how they differ. Label the lumen of each vessel.",
+          "markScheme": [
+            "Show a thicker wall in the artery than in the vein.",
+            "Label the open central space as the lumen in both drawings."
+          ],
+          "images": [
+            {
+              "label": "Artery and vein outlines",
+              "alt": "Two printed cross-section outlines labelled artery and vein, ready to complete.",
+              "src": "assets/paper4/s19-43/4-c-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=11",
+              "caption": "Artery and vein outlines · 0610/43/M/J/19, page 11. © UCLES 2019."
+            }
+          ],
+          "id": "s19-43-4-c",
+          "markSchemePage": 8
+        },
+        {
+          "label": "4(d)(i)",
+          "marks": 2,
+          "sourcePage": 12,
+          "prompt": "On Fig. 4.1, draw arrows to show the route of deoxygenated blood through the heart towards the lungs.",
+          "markScheme": [
+            "Arrows show blood moving on the right side of the heart, from right atrium to right ventricle.",
+            "Continue up through the pulmonary artery in the direction of the lungs."
+          ],
+          "images": [
+            {
+              "label": "Fig. 4.1",
+              "alt": "Mammalian heart and blood vessels labelled A to H and J to L.",
+              "src": "assets/paper4/s19-43/4-d-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=12",
+              "caption": "Fig. 4.1 · 0610/43/M/J/19, page 12. © UCLES 2019."
+            }
+          ],
+          "id": "s19-43-4-d-i",
+          "markSchemePage": 8
+        },
+        {
+          "label": "4(d)(ii)",
+          "marks": 5,
+          "sourcePage": 13,
+          "prompt": "Complete Table 4.2. For each row, give the structure name and its letter in Fig. 4.1.",
+          "markScheme": [
+            "Chamber producing highest pressure: left ventricle (F).",
+            "Vessel containing most oxygenated blood: pulmonary vein (C) or aorta (A).",
+            "Prevents backflow from ventricle to atrium: atrioventricular valve (E).",
+            "Prevents backflow from artery to ventricle: semilunar valve (K).",
+            "Receives blood from vena cava: right atrium (J)."
+          ],
+          "images": [
+            {
+              "label": "Table 4.2",
+              "alt": "Five heart structures to name and match to labels in Fig. 4.1.",
+              "src": "assets/paper4/s19-43/4-d-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=13",
+              "caption": "Table 4.2 · 0610/43/M/J/19, page 13. © UCLES 2019."
+            }
+          ],
+          "id": "s19-43-4-d-ii",
+          "markSchemePage": 9
+        },
+        {
+          "label": "4(e)",
+          "marks": 3,
+          "sourcePage": 13,
+          "prompt": "Outline the functions of the lymphatic system.",
+          "markScheme": [
+            "Returns excess tissue fluid to the blood.",
+            "Lymphocytes in lymph nodes contribute to defence against infection.",
+            "Lacteals in the small intestine absorb and transport fats."
+          ],
+          "id": "s19-43-4-e",
+          "markSchemePage": 10
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Sickle-cell inheritance and natural selection",
+      "chapterIds": [
+        1,
+        9,
+        10,
+        16,
+        17
+      ],
+      "context": "Fig. 5.1 shows a sample of blood from a person with sickle-cell anaemia.",
+      "images": [
+        {
+          "label": "Fig. 5.1",
+          "alt": "Photomicrograph of blood cells with a sickle-shaped red blood cell identified.",
+          "src": "assets/paper4/s19-43/q5-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=14",
+          "caption": "Fig. 5.1 · 0610/43/M/J/19, page 14. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "5(a)",
+          "marks": 3,
+          "sourcePage": 14,
+          "prompt": "Explain how red blood cells become sickle-shaped.",
+          "markScheme": [
+            "A mutation changes the base sequence in a gene for haemoglobin.",
+            "The altered sequence changes the order of amino acids in the protein.",
+            "Abnormal haemoglobin can cause red blood cells to become sickle-shaped."
+          ],
+          "id": "s19-43-5-a",
+          "markSchemePage": 11
+        },
+        {
+          "label": "5(b)",
+          "marks": 4,
+          "sourcePage": 15,
+          "prompt": "Explain how a person can inherit sickle-cell anaemia from two parents who do not have the condition.",
+          "markScheme": [
+            "Each unaffected parent is heterozygous and carries the recessive allele.",
+            "Half the gametes of each parent carry that allele.",
+            "A child who inherits the recessive allele from both parents is homozygous recessive and has sickle-cell anaemia.",
+            "For each pregnancy, the probability is ½ × ½ = ¼."
+          ],
+          "id": "s19-43-5-b",
+          "markSchemePage": 11
+        },
+        {
+          "label": "5(c)(i)",
+          "marks": 2,
+          "sourcePage": 15,
+          "prompt": "Some species in the genus Plasmodium cause malaria in humans. Define the term species.",
+          "markScheme": [
+            "A group of organisms that can reproduce with each other and produce fertile offspring."
+          ],
+          "id": "s19-43-5-c-i",
+          "markSchemePage": 11
+        },
+        {
+          "label": "5(c)(ii)",
+          "marks": 5,
+          "sourcePage": 16,
+          "prompt": "Use natural selection to explain the distribution of the sickle-cell allele in human populations.",
+          "markScheme": [
+            "In areas with malaria, heterozygous people have greater resistance to malaria and a selective advantage.",
+            "They are more likely to survive, reproduce and pass on the sickle-cell allele.",
+            "Over generations the allele can remain more common in these populations.",
+            "People with two sickle-cell alleles may have severe illness, and the malaria-related advantage is absent where malaria is uncommon."
+          ],
+          "id": "s19-43-5-c-ii",
+          "markSchemePage": 11
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Pancreatic cells and digestion",
+      "chapterIds": [
+        2,
+        5,
+        7
+      ],
+      "context": "Fig. 6.1 shows part of a pancreatic cell that produces digestive enzymes.",
+      "images": [
+        {
+          "label": "Fig. 6.1",
+          "alt": "Electron micrograph of a pancreatic cell with structures P, Q, R and S labelled.",
+          "src": "assets/paper4/s19-43/q6-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_43.pdf#page=16",
+          "caption": "Fig. 6.1 · 0610/43/M/J/19, page 16. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "6(a)(i)",
+          "marks": 1,
+          "sourcePage": 17,
+          "prompt": "Structure Q is part of the nucleus. State one function of a nucleus.",
+          "markScheme": [
+            "It stores the genetic material or controls cell activities."
+          ],
+          "id": "s19-43-6-a-i",
+          "markSchemePage": 12
+        },
+        {
+          "label": "6(a)(ii)",
+          "marks": 2,
+          "sourcePage": 17,
+          "prompt": "Name structures P and R in Fig. 6.1.",
+          "markScheme": [
+            "P: rough endoplasmic reticulum. The published scheme also accepts endoplasmic reticulum or ribosome.",
+            "R: mitochondrion."
+          ],
+          "id": "s19-43-6-a-ii",
+          "markSchemePage": 12
+        },
+        {
+          "label": "6(b)",
+          "marks": 7,
+          "sourcePage": 17,
+          "prompt": "Structure S carries amylase, trypsin and lipase for release into the pancreatic duct. Complete the following in order. Enzymes act as ___ because they speed up reactions without changing. Amylase digests ___ to ___. Trypsin continues protein digestion started by ___ in the stomach. Bile is made by the ___ and ___ stomach acid in the small intestine. Bile breaks down fat by ___, increasing the surface area for lipase.",
+          "markScheme": [
+            "In order: catalysts, starch, maltose, pepsin, liver, neutralises, emulsification.",
+            "The published scheme also accepts glucose for the third blank. Maltose is the usual syllabus answer for starch digestion by amylase."
+          ],
+          "id": "s19-43-6-b",
+          "markSchemePage": 12
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on19-41",
+  "code": "0610/41/O/N/19",
+  "session": "October/November 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_w19_qp_41.pdf",
+  "markSchemeUrl": "papers/0610_w19_ms_41.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Arthropod classification and myriapods",
+      "chapterIds": [
+        1,
+        2,
+        5,
+        11
+      ],
+      "context": "Organisms are classified using their features. Myriapods are one of the main groups of arthropods.",
+      "parts": [
+        {
+          "label": "1(a)",
+          "sourcePage": 2,
+          "prompt": "State two features of myriapods that can distinguish them from other arthropods.",
+          "marks": 2,
+          "markSchemePage": 4,
+          "markScheme": [
+            "Any two accepted features, such as many body segments, many pairs of legs, or an elongated body."
+          ],
+          "id": "w19-41-1-a"
+        },
+        {
+          "label": "1(b)",
+          "sourcePage": 2,
+          "prompt": "State the names of two of the other arthropod groups in Fig. 1.1.",
+          "marks": 2,
+          "markSchemePage": 4,
+          "markScheme": [
+            "Any two: crustaceans, arachnids or insects."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.1",
+              "alt": "Tree diagram with an arthropods box branching to groups 1 through 4. Group 1 is labelled myriapods.",
+              "src": "assets/paper4/w19-41/1-b-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=2",
+              "caption": "Fig. 1.1 · 0610/41/O/N/19, page 2. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-1-b"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 2,
+          "prompt": "Use the dichotomous key in Fig. 1.2 to classify the six myriapods in Fig. 1.3. Copy Table 1.1 and give the letter or letters of the species in each class.",
+          "marks": 3,
+          "markSchemePage": 4,
+          "markScheme": [
+            "Class 1: J. Class 2: L. Class 3: M. Class 4: K, N and O.",
+            "Award 3 marks for four correct rows, 2 marks for two or three correct rows, and 1 mark for one correct row."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.2",
+              "alt": "Dichotomous key for four myriapod classes, using eyes, hairs on body segments and legs per side of each body segment.",
+              "src": "assets/paper4/w19-41/1-c-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=2",
+              "caption": "Fig. 1.2 · 0610/41/O/N/19, page 2. © UCLES 2019."
+            },
+            {
+              "label": "Fig. 1.3",
+              "alt": "Six drawings of different myriapods labelled species J, K, L, M, N and O.",
+              "src": "assets/paper4/w19-41/1-c-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=3",
+              "caption": "Fig. 1.3 · 0610/41/O/N/19, page 3. © UCLES 2019."
+            },
+            {
+              "label": "Table 1.1",
+              "alt": "Four class rows with spaces to supply the letters of the species in each class.",
+              "src": "assets/paper4/w19-41/1-c-3.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=3",
+              "caption": "Table 1.1 · 0610/41/O/N/19, page 3. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-1-c"
+        },
+        {
+          "label": "1(d)(i)",
+          "sourcePage": 4,
+          "prompt": "Fig. 1.4 shows the myriapod Apheloria virginiensis. State its genus and kingdom.",
+          "marks": 2,
+          "markSchemePage": 4,
+          "markScheme": [
+            "Genus: Apheloria.",
+            "Kingdom: animals (Animalia)."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.4",
+              "alt": "Photograph of Apheloria virginiensis with a 5 cm scale bar.",
+              "src": "assets/paper4/w19-41/1-d-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=4",
+              "caption": "Fig. 1.4 · 0610/41/O/N/19, page 4. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-1-d-i"
+        },
+        {
+          "label": "1(d)(ii)",
+          "sourcePage": 4,
+          "prompt": "In A. virginiensis, a defensive substance stops mitochondrial enzymes from functioning. Suggest why cells die if their mitochondria do not function.",
+          "marks": 1,
+          "markSchemePage": 4,
+          "markScheme": [
+            "Aerobic respiration stops, so the cell cannot release enough energy to maintain vital processes."
+          ],
+          "id": "w19-41-1-d-ii"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Plant transport, aphids and crop protection",
+      "chapterIds": [
+        4,
+        6,
+        8,
+        14,
+        19,
+        20
+      ],
+      "context": "Phloem transports sucrose, a carbohydrate, and amino acids in plants.",
+      "parts": [
+        {
+          "label": "2(a)",
+          "sourcePage": 5,
+          "prompt": "Describe the uses of carbohydrates and amino acids in plants.",
+          "marks": 4,
+          "markSchemePage": 5,
+          "markScheme": [
+            "Carbohydrates may be used to make cellulose for cell walls, stored as starch or used in respiration. Sugars in nectar or fruit can attract animals.",
+            "Amino acids are used to make proteins, including enzymes, for growth and other cell functions."
+          ],
+          "id": "w19-41-2-a"
+        },
+        {
+          "label": "2(b)",
+          "sourcePage": 5,
+          "prompt": "The arrows in Fig. 2.1 point to enlarged plant cross-sections. Use a label line and the letter P to show the phloem in each of the three sections.",
+          "marks": 3,
+          "markSchemePage": 5,
+          "markScheme": [
+            "In the leaf, label the phloem on the lower side of a vein’s vascular bundle.",
+            "In the stem, label the phloem towards the outside of a vascular bundle.",
+            "In the root, label the phloem in a region between the arms of the central xylem."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.1",
+              "alt": "Plant drawing with enlarged cross-sections of a leaf, a stem and a root. The top of the leaf is labelled.",
+              "src": "assets/paper4/w19-41/2-b-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=5",
+              "caption": "Fig. 2.1 · 0610/41/O/N/19, page 5. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-2-b"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 7,
+          "prompt": "Aphids feed on liquid in the phloem, as shown in Fig. 2.2. After a plant had been kept in a dark cupboard for several days, aphids A, B, C and D were placed on it in the positions shown in Fig. 2.3. They immediately ingested the same volume of liquid, but D ingested the highest concentration of sucrose. Explain why.",
+          "marks": 3,
+          "markSchemePage": 5,
+          "markScheme": [
+            "The leaves have stopped photosynthesising in the dark, so the plant uses stored carbohydrate instead.",
+            "The root acts as the source, and sucrose is translocated up the stem to growing and respiring tissues.",
+            "D is closest to the root and before the stem branches, so it encounters a higher sucrose concentration."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.2",
+              "alt": "Photograph of an aphid with its mouthparts inserted into a plant stem, with a 5 mm scale.",
+              "src": "assets/paper4/w19-41/2-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=6",
+              "caption": "Fig. 2.2 · 0610/41/O/N/19, page 6. © UCLES 2019."
+            },
+            {
+              "label": "Fig. 2.3",
+              "alt": "Plant in a dark cupboard with aphids A and C on branches, B higher up the main stem and D low on the main stem near the roots.",
+              "src": "assets/paper4/w19-41/2-c-i-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=6",
+              "caption": "Fig. 2.3 · 0610/41/O/N/19, page 6. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-2-c-i"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 7,
+          "prompt": "Describe how modern technology is used to reduce the damage that insects such as aphids cause to crop plants.",
+          "marks": 3,
+          "markSchemePage": 5,
+          "markScheme": [
+            "Credit suitable descriptions of ways to limit pest damage, such as insecticides, biological control using natural predators, or physical barriers such as netting.",
+            "Insect-resistant crop varieties are another accepted approach."
+          ],
+          "id": "w19-41-2-c-ii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 7,
+          "prompt": "Give one example of how insects can be useful to farmers.",
+          "marks": 1,
+          "markSchemePage": 6,
+          "markScheme": [
+            "They can pollinate crops. Also accept a suitable example of biological control or an insect product such as honey."
+          ],
+          "id": "w19-41-2-c-iii"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Kidneys, filtration and reabsorption",
+      "chapterIds": [
+        2,
+        3,
+        9,
+        13
+      ],
+      "context": "Kidneys are important for excretion.",
+      "parts": [
+        {
+          "label": "3(a)",
+          "sourcePage": 8,
+          "prompt": "Explain the purpose of excretion.",
+          "marks": 2,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Excretion removes toxic materials, the waste products of metabolism and substances in excess of requirements from the body."
+          ],
+          "id": "w19-41-3-a"
+        },
+        {
+          "label": "3(b)",
+          "sourcePage": 8,
+          "prompt": "Sketch a human kidney and the ureter that leaves it. Label the cortex, medulla and ureter.",
+          "marks": 2,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Draw a kidney-shaped outline with one tube leaving it.",
+            "Label the tube ureter, the outer region cortex and the inner region medulla."
+          ],
+          "id": "w19-41-3-b"
+        },
+        {
+          "label": "3(c)(i)",
+          "sourcePage": 9,
+          "prompt": "Describe the structure of a glomerulus. You may refer to the photomicrograph in Fig. 3.1.",
+          "marks": 2,
+          "markSchemePage": 7,
+          "markScheme": [
+            "A glomerulus is a knot of capillaries. It has thin, porous capillary walls."
+          ],
+          "images": [
+            {
+              "label": "Fig. 3.1",
+              "alt": "Photomicrograph of a glomerulus showing a tightly packed network of looped capillaries.",
+              "src": "assets/paper4/w19-41/3-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=9",
+              "caption": "Fig. 3.1 · 0610/41/O/N/19, page 9. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-3-c-i"
+        },
+        {
+          "label": "3(c)(ii)",
+          "sourcePage": 9,
+          "prompt": "Describe the role of the glomerulus.",
+          "marks": 2,
+          "markSchemePage": 7,
+          "markScheme": [
+            "High blood pressure forces water and small dissolved substances through the capillary walls by ultrafiltration.",
+            "Blood cells and large proteins remain in the blood."
+          ],
+          "id": "w19-41-3-c-ii"
+        },
+        {
+          "label": "3(d)(i)",
+          "sourcePage": 10,
+          "prompt": "Table 3.1 shows that kidneys reabsorb salts in humans and mice. Describe how salts are reabsorbed against a concentration gradient.",
+          "marks": 4,
+          "markSchemePage": 7,
+          "markScheme": [
+            "Active transport moves ions from a lower to a higher concentration.",
+            "Transport proteins move the ions across cell membranes using energy released by respiration."
+          ],
+          "images": [
+            {
+              "label": "Table 3.1",
+              "alt": "Comparison of body mass, kidney mass and daily water and salt measurements in a human and a mouse.",
+              "src": "assets/paper4/w19-41/3-d-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=10",
+              "caption": "Table 3.1 · 0610/41/O/N/19, page 10. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-3-d-i"
+        },
+        {
+          "label": "3(d)(ii)",
+          "sourcePage": 11,
+          "prompt": "Scientists hypothesised that humans and mice reabsorb salts at almost the same rate in relation to the size of their kidneys. Use Table 3.1 to decide whether the data support this hypothesis. Show your working for both species.",
+          "marks": 4,
+          "markSchemePage": 8,
+          "markScheme": [
+            "Human: 575.0 ÷ 320.0 = 1.797 g of salt per day per gram of kidney.",
+            "Mouse: 0.551 ÷ 0.310 = 1.778 g of salt per day per gram of kidney.",
+            "Both rates round to 1.8 g of salt per day per gram of kidney. The similarity supports the hypothesis."
+          ],
+          "id": "w19-41-3-d-ii"
+        },
+        {
+          "label": "3(d)(iii)",
+          "sourcePage": 11,
+          "prompt": "State the name of the process by which mammals reabsorb water in the kidneys.",
+          "marks": 1,
+          "markSchemePage": 8,
+          "markScheme": [
+            "Osmosis."
+          ],
+          "id": "w19-41-3-d-iii"
+        },
+        {
+          "label": "3(d)(iv)",
+          "sourcePage": 11,
+          "prompt": "Besides water and salts, name one molecule that is reabsorbed in the kidney tubules.",
+          "marks": 1,
+          "markSchemePage": 8,
+          "markScheme": [
+            "Glucose."
+          ],
+          "id": "w19-41-3-d-iv"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Defence against infection",
+      "chapterIds": [
+        10
+      ],
+      "parts": [
+        {
+          "label": "4(a)",
+          "sourcePage": 12,
+          "prompt": "Outline the body’s defence mechanisms against infection.",
+          "marks": 5,
+          "markSchemePage": 9,
+          "markScheme": [
+            "Physical barriers such as the skin and chemical barriers such as stomach acid help prevent infection.",
+            "Phagocytes engulf and digest pathogens. Lymphocytes produce antibodies that bind to specific antigens.",
+            "Memory cells can remain after infection and help the body respond more quickly to the same pathogen."
+          ],
+          "id": "w19-41-4-a"
+        },
+        {
+          "label": "4(b)",
+          "sourcePage": 12,
+          "prompt": "Name a type of drug that can be used to treat bacterial infections.",
+          "marks": 1,
+          "markSchemePage": 9,
+          "markScheme": [
+            "Antibiotic."
+          ],
+          "id": "w19-41-4-b"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Coronary heart disease and exercise",
+      "chapterIds": [
+        9,
+        11,
+        12
+      ],
+      "parts": [
+        {
+          "label": "5(a)(i)",
+          "sourcePage": 13,
+          "prompt": "Fig. 5.1 shows blood flow through the vessels of a heart before and after treatment for coronary heart disease (CHD). Name the blocked vessel indicated by the arrow.",
+          "marks": 1,
+          "markSchemePage": 10,
+          "markScheme": [
+            "Coronary artery."
+          ],
+          "images": [
+            {
+              "label": "Fig. 5.1",
+              "alt": "Angiograms before and after treatment for coronary heart disease. An arrow marks the blocked vessel in the first image.",
+              "src": "assets/paper4/w19-41/5-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=13",
+              "caption": "Fig. 5.1 · 0610/41/O/N/19, page 13. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-5-a-i"
+        },
+        {
+          "label": "5(a)(ii)",
+          "sourcePage": 13,
+          "prompt": "The blockage was caused by a blood clot. Describe how a blood clot forms.",
+          "marks": 3,
+          "markSchemePage": 10,
+          "markScheme": [
+            "Platelets help start clotting. Soluble fibrinogen is converted to insoluble fibrin.",
+            "Fibrin forms a mesh that traps blood cells."
+          ],
+          "id": "w19-41-5-a-ii"
+        },
+        {
+          "label": "5(a)(iii)",
+          "sourcePage": 13,
+          "prompt": "Name a drug that can be used to treat coronary heart disease.",
+          "marks": 1,
+          "markSchemePage": 10,
+          "markScheme": [
+            "Aspirin, or another suitable example."
+          ],
+          "id": "w19-41-5-a-iii"
+        },
+        {
+          "label": "5(b)(i)",
+          "sourcePage": 15,
+          "prompt": "A study followed women who were 35 to 45 years old at the start. They reported their exercise every two years. After 28 years, researchers grouped them by average hours of weekly exercise and counted deaths from CHD. In Fig. 5.2, read the deaths per 10,000 women for the group that did no exercise and for the group that exercised for 4.1 to 10.0 hours each week. Calculate the percentage decrease between these groups and give a whole-number answer.",
+          "marks": 3,
+          "markSchemePage": 10,
+          "markScheme": [
+            "Read about 1.88 and 0.04 deaths per 10,000 women from the two bars.",
+            "Percentage decrease = (1.88 − 0.04) ÷ 1.88 × 100 ≈ 98% to the nearest whole number."
+          ],
+          "images": [
+            {
+              "label": "Fig. 5.2",
+              "alt": "Bar chart of coronary heart disease deaths per 10,000 women for four weekly exercise categories.",
+              "src": "assets/paper4/w19-41/5-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=14",
+              "caption": "Fig. 5.2 · 0610/41/O/N/19, page 14. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-5-b-i"
+        },
+        {
+          "label": "5(b)(ii)",
+          "sourcePage": 15,
+          "prompt": "Health professionals wanted to use this study to encourage everyone to exercise more. Discuss arguments for and against using the study for this purpose. Refer to the study design and results in Fig. 5.2.",
+          "marks": 5,
+          "markSchemePage": 11,
+          "markScheme": [
+            "For: higher exercise categories had fewer deaths per 10,000 women. Researchers followed the same large group over many years and recorded their exercise regularly.",
+            "Against: the study only followed women who were aged 35–45 at the start. Reports could be inaccurate, and few participants died from CHD.",
+            "Other variables such as smoking, diet and existing illness may affect CHD risk, so the study cannot establish whether exercise caused the difference."
+          ],
+          "id": "w19-41-5-b-ii"
+        },
+        {
+          "label": "5(c)",
+          "sourcePage": 16,
+          "prompt": "Explain why exercising increases heart rate.",
+          "marks": 3,
+          "markSchemePage": 11,
+          "markScheme": [
+            "Working muscles need more energy for contraction. A faster heart rate increases blood flow to the muscles, supplying more oxygen and glucose for aerobic respiration."
+          ],
+          "id": "w19-41-5-c"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Vitamin D and conservation of fish stocks",
+      "chapterIds": [
+        7,
+        17,
+        18,
+        19
+      ],
+      "context": "Fish are part of a balanced diet, but many fish stocks have declined.",
+      "parts": [
+        {
+          "label": "6(a)",
+          "sourcePage": 16,
+          "prompt": "Fish supply vitamin D. State one effect of vitamin D deficiency in the diet.",
+          "marks": 1,
+          "markSchemePage": 12,
+          "markScheme": [
+            "Possible effects include poor calcium absorption, weak bones or rickets."
+          ],
+          "id": "w19-41-6-a"
+        },
+        {
+          "label": "6(b)",
+          "sourcePage": 17,
+          "prompt": "Marine ecologists discussed declining fish stocks. Describe key points for each of the three topics shown in Fig. 6.1.",
+          "marks": 6,
+          "markSchemePage": 12,
+          "markScheme": [
+            "Causes of endangerment include overfishing, pollution and habitat loss.",
+            "As the population becomes smaller, genetic variation may decrease and mates may be harder to find, increasing the risk of extinction.",
+            "Quotas, no-catch zones, spawning-season closures or restocking can help maintain stocks."
+          ],
+          "images": [
+            {
+              "label": "Fig. 6.1",
+              "alt": "Three connected boxes headed reasons why fish species become endangered, risks when their populations decrease and methods for maintaining fish stocks.",
+              "src": "assets/paper4/w19-41/6-b-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=16",
+              "caption": "Fig. 6.1 · 0610/41/O/N/19, page 16. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-6-b"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Nitrogen cycle, deamination and proteins",
+      "chapterIds": [
+        4,
+        5,
+        7,
+        13,
+        16,
+        18
+      ],
+      "parts": [
+        {
+          "label": "7(a)(i)",
+          "sourcePage": 18,
+          "prompt": "Fig. 7.1 shows part of the nitrogen cycle. State two ways nitrogen fixation occurs.",
+          "marks": 2,
+          "markSchemePage": 13,
+          "markScheme": [
+            "Nitrogen fixation by bacteria and nitrogen fixation by lightning."
+          ],
+          "images": [
+            {
+              "label": "Fig. 7.1",
+              "alt": "Part of the nitrogen cycle, with arrows between atmospheric nitrogen, soil nitrates, compound X, plant and animal waste, proteins and amino acids.",
+              "src": "assets/paper4/w19-41/7-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_41.pdf#page=18",
+              "caption": "Fig. 7.1 · 0610/41/O/N/19, page 18. © UCLES 2019."
+            }
+          ],
+          "id": "w19-41-7-a-i"
+        },
+        {
+          "label": "7(a)(ii)",
+          "sourcePage": 18,
+          "prompt": "State the names of processes A and B in Fig. 7.1.",
+          "marks": 2,
+          "markSchemePage": 13,
+          "markScheme": [
+            "Process A: denitrification.",
+            "Process B: nitrification."
+          ],
+          "id": "w19-41-7-a-ii"
+        },
+        {
+          "label": "7(a)(iii)",
+          "sourcePage": 18,
+          "prompt": "Name compound X in Fig. 7.1.",
+          "marks": 1,
+          "markSchemePage": 13,
+          "markScheme": [
+            "Ammonia or ammonium ions. The published scheme also accepts nitrite ions."
+          ],
+          "id": "w19-41-7-a-iii"
+        },
+        {
+          "label": "7(a)(iv)",
+          "sourcePage": 18,
+          "prompt": "Define deamination.",
+          "marks": 2,
+          "markSchemePage": 13,
+          "markScheme": [
+            "Removal of the nitrogen-containing amino group from amino acids. In humans, the resulting nitrogenous waste is converted to urea."
+          ],
+          "id": "w19-41-7-a-iv"
+        },
+        {
+          "label": "7(b)",
+          "sourcePage": 19,
+          "prompt": "Name the cell structure where protein synthesis occurs.",
+          "marks": 1,
+          "markSchemePage": 13,
+          "markScheme": [
+            "Ribosome."
+          ],
+          "id": "w19-41-7-b"
+        },
+        {
+          "label": "7(c)",
+          "sourcePage": 19,
+          "prompt": "Name an enzyme that digests proteins.",
+          "marks": 1,
+          "markSchemePage": 13,
+          "markScheme": [
+            "A protease, such as pepsin or trypsin."
+          ],
+          "id": "w19-41-7-c"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on19-42",
+  "code": "0610/42/O/N/19",
+  "session": "October/November 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_w19_qp_42.pdf",
+  "markSchemeUrl": "papers/0610_w19_ms_42.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Arthropod identification, adaptation and conservation",
+      "chapterIds": [
+        1,
+        16,
+        17,
+        19
+      ],
+      "images": [
+        {
+          "label": "Fig. 1.1",
+          "alt": "Four arthropods labelled A to D, showing their appendages, body shapes and division into regions.",
+          "src": "assets/paper4/w19-42/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=2",
+          "caption": "Fig. 1.1 · 0610/42/O/N/19, page 2. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "marks": 2,
+          "sourcePage": 2,
+          "markSchemePage": 4,
+          "prompt": "State two features visible in Fig. 1.1 that are common to all arthropods.",
+          "id": "w19-42-1-a-i",
+          "markScheme": [
+            "exoskeleton / AW ;",
+            "jointed / segmented, limbs / legs / appendages / AW ;",
+            "pairs of, limbs / legs / appendages / AW ;",
+            "segmented (body)  / AW  ;",
+            "bilateral body symmetry ;"
+          ]
+        },
+        {
+          "label": "1(a)(ii)",
+          "marks": 2,
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "prompt": "Fig. 1.2 is a dichotomous key for the arthropods in Fig. 1.1. Write a suitable statement in box 2 to identify species B and another in box 3 to separate species C and A.",
+          "images": [
+            {
+              "label": "Fig. 1.2",
+              "alt": "Dichotomous key for the four arthropods. Boxes 2 and 3 have blank statements, and the arrows are labelled yes or no.",
+              "src": "assets/paper4/w19-42/1-a-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=3",
+              "caption": "Fig. 1.2 · 0610/42/O/N/19, page 3. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Box 2. Accept a visible distinction such as “the animal has three pairs of legs” or “the animal has wings”. A yes answer must identify B.",
+            "Box 3. Accept a visible feature of A that separates it from C, such as “the claws are different sizes” or “the eyes are on stalks”. A yes answer must identify A."
+          ],
+          "id": "w19-42-1-a-ii"
+        },
+        {
+          "label": "1(b)(i)",
+          "marks": 1,
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "prompt": "The Hawaiian happy-face spider, Theridion grallator, lives on several Hawaiian islands. State one feature visible in Fig. 1.3 that identifies this spider as an arachnid.",
+          "images": [
+            {
+              "label": "Fig. 1.3",
+              "alt": "Photograph of the Hawaiian happy-face spider showing its legs and the pattern on its abdomen.",
+              "src": "assets/paper4/w19-42/1-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=4",
+              "caption": "Fig. 1.3 · 0610/42/O/N/19, page 4. © UCLES 2019."
+            }
+          ],
+          "id": "w19-42-1-b-i",
+          "markScheme": [
+            "4 pairs of legs / 8 legs ;",
+            "fused head and thorax / cephalothorax / two sections or parts of the body ;",
+            "(pedi)palps / described ;",
+            "AVP ;"
+          ]
+        },
+        {
+          "label": "1(b)(ii)",
+          "marks": 3,
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "prompt": "Scientists think the pattern on the body of the spider in Fig. 1.3 is an adaptive feature. Explain the term adaptive feature with reference to this pattern.",
+          "markScheme": [
+            "An adaptive feature is an inherited functional feature.",
+            "It increases the organism’s chance of survival or reproduction.",
+            "Suggest how this pattern might help. For example, it may camouflage the spider or deter predators, increasing its chance of survival."
+          ],
+          "id": "w19-42-1-b-ii"
+        },
+        {
+          "label": "1(c)",
+          "marks": 2,
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "prompt": "DNA from spider webs can come from the spider that made the web or the prey caught in it. Explain how DNA from the webs can be used to identify different species.",
+          "markScheme": [
+            "Compare the order of the bases in a sample with reference DNA sequences from known species.",
+            "A match to a characteristic reference sequence identifies which species the sample came from."
+          ],
+          "id": "w19-42-1-c"
+        },
+        {
+          "label": "1(d)",
+          "marks": 3,
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "prompt": "State three reasons why animal species such as spiders become endangered.",
+          "id": "w19-42-1-d",
+          "markScheme": [
+            "hunting / collecting / AW ;",
+            "pollution ;",
+            "pesticide(s) / insecticide / (chemical) spray(s) that kill animals / poisons ;",
+            "loss of habitat / any example ;",
+            "disease ;",
+            "increased competition / described ;",
+            "increase in predator(s) ;",
+            "climate change / any example ;",
+            "lack of food / loss of prey species ;",
+            "AVP ;"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Stem support and translocation in plants",
+      "chapterIds": [
+        2,
+        3,
+        6,
+        8
+      ],
+      "images": [
+        {
+          "label": "Fig. 2.1",
+          "alt": "Cross-section of a young sunflower stem, showing vascular bundles and a label line pointing to area Y.",
+          "src": "assets/paper4/w19-42/q2-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=7",
+          "caption": "Fig. 2.1 · 0610/42/O/N/19, page 7. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)",
+          "marks": 2,
+          "sourcePage": 7,
+          "markSchemePage": 5,
+          "prompt": "Draw a circle around one vascular bundle on Fig. 2.1 and label the xylem inside that bundle with the letter X.",
+          "markScheme": [
+            "Enclose a whole vascular bundle, including the xylem and phloem. The circle may also include the sclerenchyma cap.",
+            "Draw a label line from X to the xylem within a vascular bundle."
+          ],
+          "id": "w19-42-2-a"
+        },
+        {
+          "label": "2(b)",
+          "marks": 3,
+          "sourcePage": 7,
+          "markSchemePage": 5,
+          "prompt": "Explain how the cells in area Y of Fig. 2.1 support the stem so that it stays upright.",
+          "markScheme": [
+            "The cells take up water by osmosis, filling their vacuoles.",
+            "The cells become turgid as their contents push against their walls.",
+            "The rigid walls resist stretching. Many turgid cells together support the stem."
+          ],
+          "id": "w19-42-2-b"
+        },
+        {
+          "label": "2(c)",
+          "marks": 5,
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "prompt": "Bean plants Q, R, S and T had similar-sized leaves supplied with carbon dioxide containing the traceable carbon isotope ¹³C. When the leaves were making sucrose, rings containing phloem were removed from R, S and T as shown in Fig. 2.3. Table 2.1 gives the quantities of sucrose containing ¹³C in the shoot tips and roots. Describe and explain the effect of phloem removal on translocation in all four plants.",
+          "images": [
+            {
+              "label": "Fig. 2.2",
+              "alt": "Flow diagram from carbon dioxide to glucose and then to sucrose.",
+              "src": "assets/paper4/w19-42/2-c-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=8",
+              "caption": "Fig. 2.2 · 0610/42/O/N/19, page 8. © UCLES 2019."
+            },
+            {
+              "label": "Fig. 2.3",
+              "alt": "Four bean plants supplied with labelled carbon dioxide. Arrows identify the places where rings of tissue containing phloem were removed.",
+              "src": "assets/paper4/w19-42/2-c-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=8",
+              "caption": "Fig. 2.3 · 0610/42/O/N/19, page 8. © UCLES 2019."
+            },
+            {
+              "label": "Table 2.1",
+              "alt": "Quantities of labelled sucrose in the shoot tip and root of each of plants Q, R, S and T.",
+              "src": "assets/paper4/w19-42/2-c-3.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=9",
+              "caption": "Table 2.1 · 0610/42/O/N/19, page 9. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "In Q, the control plant with intact phloem, labelled sucrose reached the shoot tip and the root.",
+            "In R, the cut was above the labelled leaf, leaving labelled sucrose in the root only.",
+            "In S, the cut was below the labelled leaf, leaving labelled sucrose in the shoot tip only.",
+            "In T, cuts above and below the labelled leaf prevented labelled sucrose from reaching either sink.",
+            "Sucrose moves in phloem from a source such as a leaf to sinks such as growing shoots or roots. Removal interrupts transport along that path."
+          ],
+          "id": "w19-42-2-c"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Digestion, absorption and interpreting a graph",
+      "chapterIds": [
+        2,
+        4,
+        5,
+        7
+      ],
+      "context": "Cells in the stomach lining secrete gastric juice containing hydrochloric acid and pepsin.",
+      "parts": [
+        {
+          "label": "3(a)(i)",
+          "marks": 2,
+          "sourcePage": 10,
+          "markSchemePage": 6,
+          "prompt": "State two roles of hydrochloric acid in the stomach.",
+          "id": "w19-42-3-a-i",
+          "markScheme": [
+            "provides, suitable / optimum, pH for (correct named) enzyme action ;",
+            "activates, enzyme / pepsin ;",
+            "kills / AW, bacteria / viruses / pathogens / microbes ;",
+            "AVP ;"
+          ]
+        },
+        {
+          "label": "3(a)(ii)",
+          "marks": 2,
+          "sourcePage": 10,
+          "markSchemePage": 6,
+          "prompt": "Describe the function of pepsin.",
+          "markScheme": [
+            "Pepsin is a protease that catalyses protein digestion.",
+            "The published scheme awards the second mark for identifying amino acids as the final products of protein digestion."
+          ],
+          "guidance": [
+            "Pepsin first hydrolyses proteins into shorter peptides. Other proteases and peptidases complete digestion to amino acids."
+          ],
+          "id": "w19-42-3-a-ii"
+        },
+        {
+          "label": "3(b)",
+          "marks": 2,
+          "sourcePage": 10,
+          "markSchemePage": 6,
+          "prompt": "Define the term assimilation.",
+          "id": "w19-42-3-b",
+          "markScheme": [
+            "movement of digested food molecules into cells ;",
+            "food molecules become part of cells ;"
+          ]
+        },
+        {
+          "label": "3(c)",
+          "marks": 2,
+          "sourcePage": 10,
+          "markSchemePage": 6,
+          "prompt": "Explain why stem cells are needed in the epithelial tissue lining the stomach.",
+          "id": "w19-42-3-c",
+          "markScheme": [
+            "(stem cells) divide by mitosis ;",
+            "form (named) specialised cells (in stomach) ;",
+            "to replace cells (in the lining of stomach) ;",
+            "idea that cells are worn away from the surface of the stomach ;",
+            "for repair of any damage to tissues ;"
+          ]
+        },
+        {
+          "label": "3(d)",
+          "marks": 2,
+          "sourcePage": 11,
+          "markSchemePage": 6,
+          "prompt": "Epithelial cells in the small intestine have many microvilli. State the role of the microvilli.",
+          "id": "w19-42-3-d",
+          "markScheme": [
+            "increase / large, (surface) area ;",
+            "for absorption (of named substances) / described;",
+            "AVP ;"
+          ]
+        },
+        {
+          "label": "3(e)",
+          "marks": 3,
+          "sourcePage": 13,
+          "markSchemePage": 7,
+          "prompt": "Researchers recorded the average number of Lactobacillus bacteria attached to intestinal epithelial cells every 15 minutes. Use Fig. 3.1 to read the numbers at 45 and 75 minutes, then calculate the percentage increase. Give your answer to the nearest whole number.",
+          "images": [
+            {
+              "label": "Fig. 3.1",
+              "alt": "Graph of the average number of bacteria attached to epithelial cells against time in minutes.",
+              "src": "assets/paper4/w19-42/3-e-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=12",
+              "caption": "Fig. 3.1 · 0610/42/O/N/19, page 12. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Read 78 bacteria at 45 minutes and 120 at 75 minutes.",
+            "Percentage increase = (120 − 78) ÷ 78 × 100 = 53.846…%.",
+            "Rounded to the nearest whole number, the increase is 54%."
+          ],
+          "guidance": [
+            "In the original marking guidance, 78 and 120 are described as minutes. They are the numbers of bacteria read at 45 and 75 minutes."
+          ],
+          "id": "w19-42-3-e"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Gas exchange defences, immunity and smoking data",
+      "chapterIds": [
+        10,
+        11
+      ],
+      "parts": [
+        {
+          "label": "4(a)",
+          "marks": 4,
+          "sourcePage": 15,
+          "markSchemePage": 7,
+          "prompt": "Explain how the human gas exchange system is protected against pathogens.",
+          "id": "w19-42-4-a",
+          "markScheme": [
+            "ref. to, mechanical / chemical, barriers ;",
+            "nasal hairs, trap / filter / AW, pathogens ;",
+            "mucus traps pathogens / pathogens stick to mucus ;",
+            "mucus, produced / secreted, by goblet cells ;",
+            "cilia move mucus (upwards / towards mouth / away from alveoli) ;",
+            "coughing / sneezing / swallowing ;",
+            "phagocytes / phagocytosis / described ;"
+          ]
+        },
+        {
+          "label": "4(b)",
+          "marks": 4,
+          "sourcePage": 15,
+          "markSchemePage": 7,
+          "prompt": "Tuberculosis (TB) is a transmissible disease caused by a bacterial pathogen. Vaccination can control its spread. Explain how vaccination provides a defence against transmissible diseases.",
+          "markScheme": [
+            "A vaccine safely exposes the immune system to antigens so an active immune response develops.",
+            "Specific lymphocytes produce antibodies against the antigen. Some lymphocytes become memory cells.",
+            "The memory cells remain in the body and react rapidly if the same pathogen infects the person later, producing a faster antibody response."
+          ],
+          "id": "w19-42-4-b"
+        },
+        {
+          "label": "4(c)",
+          "marks": 2,
+          "sourcePage": 15,
+          "markSchemePage": 7,
+          "prompt": "Antibiotics can be used against TB. Explain why antibiotics cannot treat viral diseases such as HIV infection.",
+          "markScheme": [
+            "Antibiotics target bacterial structures or processes, such as the synthesis of a bacterial cell wall or protein production by bacterial ribosomes.",
+            "Viruses lack these targets and rely on the machinery of their host cells to replicate."
+          ],
+          "id": "w19-42-4-c"
+        },
+        {
+          "label": "4(d)(i)",
+          "marks": 3,
+          "sourcePage": 16,
+          "markSchemePage": 8,
+          "prompt": "Fig. 4.1 shows smoking rates and lung cancer deaths for males and females in country A from 1900 to 2020, with an estimate for 2020. Describe the differences between the percentages of males and females who smoke tobacco.",
+          "images": [
+            {
+              "label": "Fig. 4.1",
+              "alt": "Country A data on the percentage smoking and annual lung cancer deaths per 100,000 by sex, with two labelled vertical scales and a key.",
+              "src": "assets/paper4/w19-42/4-d-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=16",
+              "caption": "Fig. 4.1 · 0610/42/O/N/19, page 16. © UCLES 2019."
+            }
+          ],
+          "id": "w19-42-4-d-i",
+          "markScheme": [
+            "percentage of males smoking increases faster than females ; ora more men smoked than women / higher percentage of men smoked (over all the time) ; ora peak for percentage of men smoking occurred earlier ; ora decrease in percentage of men smoking is greater than in females ;",
+            "ora difference between percentages smoking decreases after peaks ;",
+            "any comparative use of percentages ;"
+          ]
+        },
+        {
+          "label": "4(d)(ii)",
+          "marks": 6,
+          "sourcePage": 17,
+          "markSchemePage": 9,
+          "prompt": "Fig. 4.2 shows the same measures for country B from 1950 to 2020. Use Figs. 4.1 and 4.2 to discuss evidence for and against this statement: ‘The changes in the percentage of the population that smoke tobacco, and the deaths from lung cancer per 100,000, follow the same trends in males and in females.’",
+          "images": [
+            {
+              "label": "Fig. 4.2",
+              "alt": "Country B data on the percentage smoking and annual lung cancer deaths per 100,000 by sex, with two labelled vertical scales and a key.",
+              "src": "assets/paper4/w19-42/4-d-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=17",
+              "caption": "Fig. 4.2 · 0610/42/O/N/19, page 17. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Country A. Smoking percentages rise and then fall in both sexes. Death rates from lung cancer also rise and then fall in both sexes.",
+            "In country A, both sexes show a substantial lag between the smoking peak and the later peak in lung cancer deaths.",
+            "In country B, smoking percentages decline overall in both sexes and lung cancer death rates generally rise over the period shown.",
+            "The female smoking rate fluctuates in country B, whereas the male smoking rate falls more steadily. Lung cancer death rates also differ in how strongly they change.",
+            "Country B data begin in 1950, so they cannot establish whether the early trends match country A.",
+            "Use appropriately labelled comparative values as evidence. For example, male deaths peak at about 90 per 100,000 in country A around 1990, while female deaths peak near 40 per 100,000 around 2000."
+          ],
+          "id": "w19-42-4-d-ii"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Wind pollination, wheat breeding and food security",
+      "chapterIds": [
+        1,
+        14,
+        17,
+        19
+      ],
+      "context": "Grass plants are wind-pollinated. Fig. 5.1 shows a flower from a species of grass.",
+      "images": [
+        {
+          "label": "Fig. 5.1",
+          "alt": "Photo of a grass flower with four structures labelled A, B, C and D.",
+          "src": "assets/paper4/w19-42/q5-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=18",
+          "caption": "Fig. 5.1 · 0610/42/O/N/19, page 18. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "5(a)(i)",
+          "marks": 3,
+          "sourcePage": 18,
+          "markSchemePage": 10,
+          "prompt": "Describe and explain how features of the flower shown in Fig. 5.1 are adaptations for wind pollination.",
+          "markScheme": [
+            "The anthers hang outside the flower and are exposed to air currents so that pollen is readily released.",
+            "Large anthers can produce large quantities of pollen.",
+            "A feathery stigma has a large surface area for intercepting airborne pollen."
+          ],
+          "id": "w19-42-5-a-i"
+        },
+        {
+          "label": "5(a)(ii)",
+          "marks": 1,
+          "sourcePage": 18,
+          "markSchemePage": 10,
+          "prompt": "State one letter in Fig. 5.1 that identifies a structure where meiosis occurs.",
+          "id": "w19-42-5-a-ii",
+          "markScheme": [
+            "C ;"
+          ]
+        },
+        {
+          "label": "5(b)",
+          "marks": 4,
+          "sourcePage": 19,
+          "markSchemePage": 10,
+          "prompt": "Wheat has flowers similar to the one shown in Fig. 5.1 and reproduces by self-pollination. Explain the consequences of self-pollination for a plant population.",
+          "markScheme": [
+            "Pollen can reach the stigma of a flower on the same plant, improving the chance of reproduction when other compatible plants are scarce.",
+            "Using one parent reduces genetic variation in the population compared with cross-pollination.",
+            "Plants can be well adapted to the same conditions, but there is less variation for selection if those conditions change.",
+            "A disease may affect many individuals with similar susceptibilities, increasing the risk of losses across the population."
+          ],
+          "id": "w19-42-5-b"
+        },
+        {
+          "label": "5(c)",
+          "marks": 3,
+          "sourcePage": 19,
+          "markSchemePage": 11,
+          "prompt": "Outline factors other than plant disease that can cause famines.",
+          "id": "w19-42-5-c",
+          "markScheme": [
+            "drought / lack of rain / lack of (irrigation) water ;",
+            "flooding ;",
+            "fire ;",
+            "tsunamis / cyclones / hurricanes ;",
+            "earthquakes / volcanic eruptions ;",
+            "plagues of, animals / insect pests ;",
+            "pests / diseases, of stored food / livestock ;",
+            "conflict / war ;",
+            "rising prices of food ;",
+            "poverty ;",
+            "unequal distribution of food ;",
+            "growing, non-food crops / biomass for fuels / crops for export ;",
+            "increase in population / migration of people ;",
+            "soil degradation / soil erosion / desertification / salination of soils / loss of soil fertility / barren land / AW ;"
+          ]
+        },
+        {
+          "label": "5(d)(i)",
+          "marks": 2,
+          "sourcePage": 20,
+          "markSchemePage": 11,
+          "prompt": "Breeders crossed varieties of wheat to combine resistance to black stem rust, a fungal disease, with a high yield. Suggest how they can make sure the plants used for step 3 in Fig. 5.2 are rust-resistant.",
+          "images": [
+            {
+              "label": "Fig. 5.2",
+              "alt": "Wheat breeding programme showing crosses with a high-yield variety, selection of rust-resistant offspring and repetition over several generations.",
+              "src": "assets/paper4/w19-42/5-d-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=20",
+              "caption": "Fig. 5.2 · 0610/42/O/N/19, page 20. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Assess resistance in the offspring, for example by checking for genetic evidence linked to rust resistance.",
+            "Select offspring that show resistance, such as plants without symptoms in a comparative assessment."
+          ],
+          "id": "w19-42-5-d-i"
+        },
+        {
+          "label": "5(d)(ii)",
+          "marks": 1,
+          "sourcePage": 20,
+          "markSchemePage": 11,
+          "prompt": "Suggest why step 3 in Fig. 5.2 is repeated for many generations before the new rust-resistant variety is made available to farmers.",
+          "id": "w19-42-5-d-ii",
+          "markScheme": [
+            "to increase the, numbers of plants / population ;",
+            "incorporate more genes from the high yield variety ;",
+            "to maximise the yield of wheat from individual plants ;",
+            "check that the plants keep their resistance to rust ;",
+            "check the plants grow well in field conditions ;",
+            "make sure the plants are, pure-breeding / homozygous ;"
+          ]
+        },
+        {
+          "label": "5(e)",
+          "marks": 1,
+          "sourcePage": 21,
+          "markSchemePage": 11,
+          "prompt": "State one feature that distinguishes monocotyledons, such as wheat, from dicotyledons.",
+          "id": "w19-42-5-e",
+          "markScheme": [
+            "one from: one, cotyledon / embryonic leaf / seed leaf oblong leaves / narrow leaves / straight leaves parallel-veined leaves / straight veins (named) flower parts in multiples of three fibrous roots / adventitious roots scattered vascular bundles in stem AVP ;"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "The carbon cycle, greenhouse gases and pollution",
+      "chapterIds": [
+        18,
+        19
+      ],
+      "context": "Carbon dioxide forms approximately 0.04% of the atmosphere.",
+      "parts": [
+        {
+          "label": "6(a)",
+          "marks": 4,
+          "sourcePage": 22,
+          "markSchemePage": 12,
+          "prompt": "Complete Table 6.1 by naming processes A to D in the carbon cycle in Fig. 6.1.",
+          "images": [
+            {
+              "label": "Fig. 6.1",
+              "alt": "Carbon cycle with linked boxes for carbon dioxide, plants, animals, decomposers and fossil fuels. Four arrows are labelled A to D.",
+              "src": "assets/paper4/w19-42/6-a-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=22",
+              "caption": "Fig. 6.1 · 0610/42/O/N/19, page 22. © UCLES 2019."
+            },
+            {
+              "label": "Table 6.1",
+              "alt": "Table with four empty answer rows for carbon cycle processes A to D.",
+              "src": "assets/paper4/w19-42/6-a-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_42.pdf#page=22",
+              "caption": "Table 6.1 · 0610/42/O/N/19, page 22. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "A is photosynthesis.",
+            "B is combustion.",
+            "C is respiration.",
+            "D is fossilisation."
+          ],
+          "id": "w19-42-6-a"
+        },
+        {
+          "label": "6(b)",
+          "marks": 6,
+          "sourcePage": 23,
+          "markSchemePage": 12,
+          "prompt": "Complete these sentences by supplying the six missing words or phrases in order. Carbon dioxide is a greenhouse gas. Greenhouse gases trap ___ in the atmosphere. Water vapour is the most common greenhouse gas in the atmosphere. Another greenhouse gas is methane, which is released from ___ and ___. Carbon dioxide and methane released by human activities over the past 200 years have contributed to the ___ greenhouse effect. Other atmospheric pollutants can cause acid rain. One of these is ___, a waste gas from some power stations. One source of pollution in both aquatic and terrestrial ecosystems is ___ plastics.",
+          "markScheme": [
+            "Heat or infrared radiation.",
+            "Two methane sources, for example paddy fields and cattle. Landfill or decomposition in waterlogged soil also qualify.",
+            "Enhanced.",
+            "Sulfur dioxide. The original scheme also accepts sulfur trioxide or nitrogen oxides.",
+            "Non-biodegradable. The original scheme also accepts microplastics, non-recyclable plastics or single-use plastics."
+          ],
+          "id": "w19-42-6-b"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on19-43",
+  "code": "0610/43/O/N/19",
+  "session": "October/November 2019",
+  "minutes": 75,
+  "totalMarks": 80,
+  "questionPaperUrl": "papers/0610_w19_qp_43.pdf",
+  "markSchemeUrl": "papers/0610_w19_ms_43.pdf",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Mimicry, arthropods and classification",
+      "chapterIds": [
+        1,
+        17,
+        18
+      ],
+      "context": "Fig. 1.1 shows the ant-mimic jumping spider, Myrmarachne formicaria. It is an arachnid that looks like the insects it eats, which helps it trick its prey.",
+      "images": [
+        {
+          "label": "Fig. 1.1",
+          "alt": "Photograph of a jumping spider with an ant-like body shape.",
+          "src": "assets/paper4/w19-43/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=2",
+          "caption": "Fig. 1.1 · 0610/43/O/N/19, page 2. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 2,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Suggest which trophic level M. formicaria could belong to in a food chain.",
+          "markScheme": [
+            "Trophic level 3, as a secondary consumer when it feeds on primary consumers."
+          ],
+          "id": "w19-43-1-a-i"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 2,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "State the genus of the spider shown in Fig. 1.1.",
+          "markScheme": [
+            "Myrmarachne. The genus is the first word of the binomial."
+          ],
+          "id": "w19-43-1-a-ii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 2,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Some identification keys use paired choices of features to identify species. Name this type of key.",
+          "id": "w19-43-1-a-iii",
+          "markScheme": [
+            "dichotomous (key) ;"
+          ]
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 3,
+          "marks": 2,
+          "markSchemePage": 4,
+          "prompt": "Arachnids are one of the main groups of arthropods. Fig. 1.2 shows six arthropods, including four arachnids. State two features visible in Fig. 1.2 that are shared by all six.",
+          "images": [
+            {
+              "label": "Fig. 1.2",
+              "alt": "Six arthropod drawings labelled A to F, showing body outlines and appendages. Not to scale.",
+              "src": "assets/paper4/w19-43/1-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=3",
+              "caption": "Fig. 1.2 · 0610/43/O/N/19, page 3. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Any two shown, such as jointed legs, an exoskeleton, segmentation or bilateral symmetry."
+          ],
+          "id": "w19-43-1-b-i"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 3,
+          "marks": 2,
+          "markSchemePage": 4,
+          "prompt": "State two common features that distinguish arachnids from other arthropods.",
+          "markScheme": [
+            "Four pairs of legs.",
+            "Two main body regions."
+          ],
+          "id": "w19-43-1-b-ii"
+        },
+        {
+          "label": "1(b)(iii)",
+          "sourcePage": 3,
+          "marks": 2,
+          "markSchemePage": 4,
+          "prompt": "State the letters of the four arachnids in Fig. 1.2.",
+          "markScheme": [
+            "B, C, D and E, in any order."
+          ],
+          "id": "w19-43-1-b-iii"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 3,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Traditional classification often uses morphological features like those in Fig. 1.2. Name another type of feature which can be used in classification.",
+          "markScheme": [
+            "One example is a comparison of DNA base sequences. Other valid examples include protein sequences or behaviour."
+          ],
+          "id": "w19-43-1-c"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Photosynthesis, translocation and sources and sinks",
+      "chapterIds": [
+        3,
+        6,
+        8
+      ],
+      "context": "Plants produce glucose in leaves and convert some of it to sucrose.",
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 4,
+          "marks": 3,
+          "markSchemePage": 5,
+          "prompt": "Explain how glucose is produced in leaves.",
+          "markScheme": [
+            "Glucose is made during photosynthesis.",
+            "Chlorophyll absorbs light energy, which is converted into chemical energy.",
+            "Carbon dioxide and water are used to make glucose and oxygen."
+          ],
+          "id": "w19-43-2-a-i"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 4,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "Name the process that moves sucrose from a source to a sink in plants.",
+          "id": "w19-43-2-a-ii",
+          "markScheme": [
+            "translocation ;"
+          ]
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 4,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Roots can be sinks. Explain why sometimes they act as a source.",
+          "markScheme": [
+            "Roots can mobilise carbohydrate reserves and release soluble sugars.",
+            "These sugars can supply respiration and the growth of new tissues, for example when the leaves cannot yet make enough carbohydrate."
+          ],
+          "id": "w19-43-2-a-iii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 7,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "The apparatus models the movement of sucrose. The ends of tube Q had partially permeable bags attached. At the start, the source bag held coloured sucrose solution and the sink bag held water. The containers and tubes Q and S held water. Fig. 2.2 shows the model after 30 minutes. Name the tissues represented by tubes Q and S.",
+          "images": [
+            {
+              "label": "Fig. 2.1",
+              "alt": "Initial model with the source and sink bags joined by tube Q. Their surrounding water containers join through tube S. The bag membranes are labelled P and R.",
+              "src": "assets/paper4/w19-43/2-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=6",
+              "caption": "Fig. 2.1 · 0610/43/O/N/19, page 6. © UCLES 2019."
+            },
+            {
+              "label": "Fig. 2.2",
+              "alt": "The model after 30 minutes. The sucrose solution moves towards the sink through Q and water moves towards the source through S.",
+              "src": "assets/paper4/w19-43/2-b-i-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=6",
+              "caption": "Fig. 2.2 · 0610/43/O/N/19, page 6. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Q represents phloem.",
+            "S represents xylem."
+          ],
+          "id": "w19-43-2-b-i"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 7,
+          "marks": 4,
+          "markSchemePage": 5,
+          "prompt": "Explain why the sucrose solution moves along tube Q in Fig. 2.2.",
+          "markScheme": [
+            "Water enters the source bag by osmosis across its partially permeable membrane, from higher to lower water potential.",
+            "The membrane lets water pass, while sucrose is too large to pass through it.",
+            "Water entering raises pressure in the source bag and pushes sucrose solution through tube Q towards the sink."
+          ],
+          "id": "w19-43-2-b-ii"
+        },
+        {
+          "label": "2(c)",
+          "sourcePage": 7,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "Movement of sucrose in plants is usually continuous. It stopped in tube Q after two hours. Suggest why.",
+          "markScheme": [
+            "The bags reached the same water potential or sucrose concentration, so the difference driving movement was lost."
+          ],
+          "id": "w19-43-2-c"
+        },
+        {
+          "label": "2(d)",
+          "sourcePage": 7,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "Name the mineral ion that plants use to make amino acids.",
+          "id": "w19-43-2-d",
+          "markScheme": [
+            "nitrate (ions) ;"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Carbohydrate processing, mineral ions and heart disease",
+      "chapterIds": [
+        4,
+        5,
+        7,
+        9,
+        13
+      ],
+      "context": "Carbohydrates and mineral salts are components of a balanced diet.",
+      "parts": [
+        {
+          "label": "3(a)",
+          "sourcePage": 9,
+          "marks": 8,
+          "markSchemePage": 7,
+          "prompt": "Describe what happens to carbohydrates in the human body from ingestion to assimilation in the liver. Use Fig. 3.1 as a guide.",
+          "images": [
+            {
+              "label": "Fig. 3.1",
+              "alt": "The flow chart runs from ingestion of large biological molecules to chemical digestion, absorption into blood, increased blood glucose and assimilation in the liver.",
+              "src": "assets/paper4/w19-43/3-a-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=8",
+              "caption": "Fig. 3.1 · 0610/43/O/N/19, page 8. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Chewing in the mouth breaks food into smaller pieces. The food then passes through the oesophagus and stomach.",
+            "Chemical digestion converts large, insoluble molecules into smaller, soluble molecules. Amylase from salivary glands or the pancreas digests starch to maltose.",
+            "Maltase in the small intestine breaks maltose down to glucose. Amylase and maltase work best at a suitable pH. Bile helps neutralise acid from the stomach.",
+            "Glucose enters the blood through the villi of the small intestine by active transport or diffusion. Villi and microvilli provide a large surface area.",
+            "When blood glucose rises, the pancreas releases insulin. Insulin lowers the blood glucose concentration by negative feedback.",
+            "The liver stores glucose as glycogen. Glucose can also be used by cells in respiration or become part of cell material."
+          ],
+          "id": "w19-43-3-a"
+        },
+        {
+          "label": "3(b)",
+          "sourcePage": 11,
+          "marks": 4,
+          "markSchemePage": 8,
+          "prompt": "State the importance of calcium ions and iron ions in a balanced diet.",
+          "markScheme": [
+            "Calcium is needed to form or maintain healthy bones and teeth.",
+            "Iron is needed for haemoglobin in red blood cells. Haemoglobin transports oxygen. Adequate iron helps prevent anaemia."
+          ],
+          "id": "w19-43-3-b"
+        },
+        {
+          "label": "3(c)(i)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 8,
+          "prompt": "A high salt diet increases the risk of coronary heart disease (CHD). Doctors studied volunteers with a high salt diet, assessed their CHD risk and monitored their blood pressure. List two factors other than diet and blood pressure that the doctors could have considered when assessing CHD risk.",
+          "markScheme": [
+            "Any two valid factors, such as smoking, age, activity level, family history, stress, body mass or pre-existing conditions."
+          ],
+          "id": "w19-43-3-c-i"
+        },
+        {
+          "label": "3(c)(ii)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 8,
+          "prompt": "The doctors used urine tests to identify volunteers with a high salt diet. Explain why the tests can indicate how much salt has been consumed.",
+          "markScheme": [
+            "The kidneys excrete excess salt in the urine after some has been reabsorbed.",
+            "Urine tests provide evidence without relying on how accurately the volunteers record or remember their salt intake."
+          ],
+          "id": "w19-43-3-c-ii"
+        },
+        {
+          "label": "3(d)(i)",
+          "sourcePage": 12,
+          "marks": 1,
+          "markSchemePage": 8,
+          "prompt": "Both groups of volunteers consumed a low salt diet for four weeks, then a medium salt diet for four weeks, then a high salt diet for four weeks. Group 2 received other dietary changes as well. Suggest one component other than salt that could be changed in group 2 to further reduce CHD risk.",
+          "markScheme": [
+            "A suitable change is to reduce fat or cholesterol intake, or to increase dietary fibre."
+          ],
+          "id": "w19-43-3-d-i"
+        },
+        {
+          "label": "3(d)(ii)",
+          "sourcePage": 12,
+          "marks": 3,
+          "markSchemePage": 9,
+          "prompt": "Average systolic blood pressure was measured every four weeks. From Fig. 3.2, give the pressures for group 1 at low and high salt intake. Calculate the percentage increase and round it to the nearest whole number.",
+          "images": [
+            {
+              "label": "Fig. 3.2",
+              "alt": "Grouped bar chart showing the average systolic blood pressure in kPa for groups 1 and 2 with low, medium and high salt intake. The vertical scale starts at 15.0 kPa.",
+              "src": "assets/paper4/w19-43/3-d-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=12",
+              "caption": "Fig. 3.2 · 0610/43/O/N/19, page 12. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "For group 1, low salt is 16.8 kPa and high salt is 17.7 kPa.",
+            "(17.7 − 16.8) ÷ 16.8 × 100 ≈ 5.36%, or 5% to the nearest whole number."
+          ],
+          "id": "w19-43-3-d-ii"
+        },
+        {
+          "label": "3(d)(iii)",
+          "sourcePage": 13,
+          "marks": 3,
+          "markSchemePage": 9,
+          "prompt": "The doctors concluded that some diets reduce the risk of CHD. Give evidence from Fig. 3.2 to support their conclusion.",
+          "markScheme": [
+            "Average systolic blood pressure is lower at low salt intake than at high salt intake in both groups.",
+            "The group with additional dietary changes has lower average systolic blood pressure at each salt intake.",
+            "At low salt intake, group 2 averages 16.5 kPa, compared with 16.8 kPa for group 1. Lower systolic blood pressure is associated with lower CHD risk."
+          ],
+          "id": "w19-43-3-d-iii"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Deforestation, conservation and mammal distributions",
+      "chapterIds": [
+        18,
+        19
+      ],
+      "context": "Forest ecosystems are threatened by human activities.",
+      "parts": [
+        {
+          "label": "4(a)(i)",
+          "sourcePage": 13,
+          "marks": 3,
+          "markSchemePage": 9,
+          "prompt": "Describe reasons why people cut down forests.",
+          "markScheme": [
+            "Trees supply materials or products, for example timber, paper or fuel.",
+            "The land may be cleared for agriculture, housing, roads or extraction of minerals."
+          ],
+          "id": "w19-43-4-a-i"
+        },
+        {
+          "label": "4(a)(ii)",
+          "sourcePage": 13,
+          "marks": 3,
+          "markSchemePage": 9,
+          "prompt": "Describe how forests can be conserved.",
+          "markScheme": [
+            "Suitable examples include replanting trees, protected areas, selective felling, logging controls, education and cooperation with local communities."
+          ],
+          "id": "w19-43-4-a-ii"
+        },
+        {
+          "label": "4(b)(i)",
+          "sourcePage": 15,
+          "marks": 1,
+          "markSchemePage": 9,
+          "prompt": "Ecologists surveyed eight mammal species after deforestation left small and large forest areas. They recorded the percentage of small and large areas containing each species. Black rats and house mice were introduced by humans before the forest was cleared. The other six species are native. State which mammal showed almost no preference between the two sizes of forest area in Table 4.1.",
+          "images": [
+            {
+              "label": "Fig. 4.1",
+              "alt": "A continuous forest is shown before clearing. The remaining forest consists of several separate areas of different sizes.",
+              "src": "assets/paper4/w19-43/4-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=14",
+              "caption": "Fig. 4.1 · 0610/43/O/N/19, page 14. © UCLES 2019."
+            },
+            {
+              "label": "Table 4.1",
+              "alt": "Table of eight mammals, their average body mass in grams and the percentage of small and large forest areas in which each species occurs. The two introduced mammals are starred.",
+              "src": "assets/paper4/w19-43/4-b-i-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=15",
+              "caption": "Table 4.1 · 0610/43/O/N/19, page 15. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "House mouse. It occurred in 46% of small and 42% of large areas."
+          ],
+          "id": "w19-43-4-b-i"
+        },
+        {
+          "label": "4(b)(ii)",
+          "sourcePage": 15,
+          "marks": 4,
+          "markSchemePage": 10,
+          "prompt": "The ecologists hypothesised that larger areas of forest are better for mammal conservation. Discuss the evidence for and against this hypothesis in Table 4.1.",
+          "markScheme": [
+            "All six native species were present in a higher percentage of the large areas than the small areas.",
+            "For example, the southern brown bandicoot occurred in 92% of large areas and 31% of small areas.",
+            "The introduced mammals do not follow the pattern. The black rat occurred in 15% of small areas and 0% of large areas.",
+            "The study covers one forest. Presence in a patch also does not show how many individuals the patch supports."
+          ],
+          "id": "w19-43-4-b-ii"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Biotechnology vocabulary and enzyme applications",
+      "chapterIds": [
+        2,
+        5,
+        16,
+        20
+      ],
+      "parts": [
+        {
+          "label": "5(a)",
+          "sourcePage": 16,
+          "marks": 9,
+          "markSchemePage": 10,
+          "prompt": "Fill the nine blanks in the passage. In an animal cell, DNA is found in the (1) ____. The sequence of (2) ____ in mRNA determines the order of amino acids in a (3) ____. In the example of producing a human therapeutic protein, the human DNA sections are called (4) ____. The human DNA and plasmid are cut with the (5) ____ restriction enzymes to form complementary (6) ____ ends. The joined DNA forms a (7) ____ plasmid. In this example (8) ____ are the host cells. The human protein used in treating diabetes is (9) ____.",
+          "markScheme": [
+            "1 nucleus or chromosomes. 2 bases. 3 protein.",
+            "4 genes or alleles. 5 same. 6 sticky.",
+            "7 recombinant. 8 bacteria. 9 insulin."
+          ],
+          "id": "w19-43-5-a"
+        },
+        {
+          "label": "5(b)",
+          "sourcePage": 16,
+          "marks": 2,
+          "markSchemePage": 10,
+          "prompt": "State two other uses of enzymes in biotechnology.",
+          "markScheme": [
+            "Any two examples, such as enzymes in biological washing powder, pectinase in fruit-juice production or lactase in production of lactose-free milk."
+          ],
+          "id": "w19-43-5-b"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Blood clotting and ABO inheritance",
+      "chapterIds": [
+        9,
+        16
+      ],
+      "parts": [
+        {
+          "label": "6(a)",
+          "sourcePage": 17,
+          "marks": 5,
+          "markSchemePage": 11,
+          "prompt": "Describe how a blood clot forms. Use the letters in Fig. 6.1 in your answer.",
+          "images": [
+            {
+              "label": "Fig. 6.1",
+              "alt": "Photomicrograph of a clot showing the labels J on a disc-shaped cell, L on a network of strands and M on a larger cell.",
+              "src": "assets/paper4/w19-43/6-a-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_43.pdf#page=17",
+              "caption": "Fig. 6.1 · 0610/43/O/N/19, page 17. © UCLES 2019."
+            }
+          ],
+          "markScheme": [
+            "Platelets start the clotting response.",
+            "Soluble fibrinogen is converted to insoluble fibrin, labelled L.",
+            "Fibrin fibres form a mesh that traps blood cells.",
+            "J is a red blood cell and M is a white blood cell."
+          ],
+          "id": "w19-43-6-a"
+        },
+        {
+          "label": "6(b)",
+          "sourcePage": 18,
+          "marks": 2,
+          "markSchemePage": 11,
+          "prompt": "State the importance of blood clotting.",
+          "markScheme": [
+            "It limits blood loss.",
+            "It seals a wound and helps prevent pathogens from entering."
+          ],
+          "id": "w19-43-6-b"
+        },
+        {
+          "label": "6(c)(i)",
+          "sourcePage": 18,
+          "marks": 1,
+          "markSchemePage": 11,
+          "prompt": "Human ABO blood groups include the phenotypes A, B, AB and O. Define phenotype.",
+          "id": "w19-43-6-c-i",
+          "markScheme": [
+            "observable features (of an organism) ;"
+          ]
+        },
+        {
+          "label": "6(c)(ii)",
+          "sourcePage": 18,
+          "marks": 1,
+          "markSchemePage": 11,
+          "prompt": "Name the type of inheritance illustrated by the relationship between the blood group A and B alleles.",
+          "markScheme": [
+            "Codominance. Both A and B alleles are expressed in the AB phenotype."
+          ],
+          "id": "w19-43-6-c-ii"
+        },
+        {
+          "label": "6(c)(iii)",
+          "sourcePage": 18,
+          "marks": 2,
+          "markSchemePage": 11,
+          "prompt": "Give the two possible genotypes of a person with blood group A.",
+          "markScheme": [
+            "IᴬIᴬ and IᴬIᴼ."
+          ],
+          "id": "w19-43-6-c-iii"
+        }
+      ]
+    }
+  ]
+}
+);

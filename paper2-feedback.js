@@ -6,6 +6,9 @@
     const requests = new Map();
 
     function locate(number) {
+        if (number >= 1255 && number <= 1304) {
+            return { batch: "1255-1304", index: number - 1255, version: "quiz-1304" };
+        }
         if (number >= 1205 && number <= 1254) {
             return { batch: "1205-1254", index: number - 1205, version: "quiz-1254" };
         }

@@ -425,13 +425,22 @@
       surface.classList.remove('pa-touch-active');
     }
     function sync(){document.body.toggleAttribute('data-pa-choice-writing',open&&(choiceWritingTools.has(tool)||tool==='select'));const s=state();ui.setState({open,tool,color,width,canUndo:s.index>0,canRedo:s.index<s.history.length-1,hasMarks:s.marks.length>0});surface.style.pointerEvents='none';surface.style.cursor=activeCursor();}
+    function answerSheetSelector(anchor) {
+      const saved = anchor.selector;
+      if (saved?.startsWith('#answer-')) return saved;
+      if (!saved?.startsWith('#theory-question ') || !saved.includes(' img[src=')) return null;
+      // Earlier builds could anchor printed graph ink by image source.
+      let target;
+      try { target = document.querySelector(saved); } catch (_) { return null; }
+      return target?.matches('[data-annotation-sheet][id]') ? selector(target) : null;
+    }
     function notifySheetChanges(previous, current) {
       if (questionCount) return;
       const sheets = new Map();
       for (const [phase, marks] of [['previous', previous], ['current', current]]) {
         for (const mark of marks) {
-          const selector = mark.anchor.selector;
-          if (!selector?.startsWith('#answer-')) continue;
+          const selector = answerSheetSelector(mark.anchor);
+          if (!selector) continue;
           if (!sheets.has(selector)) sheets.set(selector, {previous: [], current: []});
           sheets.get(selector)[phase].push(mark);
         }
@@ -493,6 +502,7 @@
       return bits.join(' > ');
     }
     function anchorSelector(el) {
+      if (el.matches('[data-annotation-sheet][id]')) return selector(el);
       const source = el instanceof HTMLImageElement && el.getAttribute('src');
       const scope = source && el.closest('[data-part], #question-context, #feedback, #theory-question');
       if (scope && source.length <= 256) {

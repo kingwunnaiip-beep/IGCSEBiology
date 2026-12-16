@@ -16218,3 +16218,2228 @@ window.paper6Papers.push(
   ]
 }
 );
+
+window.paper6Papers.push(
+{
+  "id": "0610-fm19-62",
+  "code": "0610/62/F/M/19",
+  "session": "February/March 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_m19_qp_62.pdf",
+  "markSchemeUrl": "papers/0610_m19_ms_62.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Washing powder, stain removal and temperature",
+      "chapterIds": [
+        4,
+        5
+      ],
+      "context": "A student compared biological washing powder, which contained enzymes and detergent, with non-biological washing powder, which contained detergent only. Four pieces of dry cloth were stained with the same food. The student labelled four sections of a white tile bio, non-bio, water and not washed.\n\nOne piece was placed on the not washed section. One was added to each beaker of biological washing powder solution, non-biological washing powder solution and distilled water. In step 4 the same glass rod was used to push the cloth into the solutions and stir each liquid for 10 seconds. The liquids were stirred for 10 seconds again at 5, 10 and 15 minutes. After 15 minutes the pieces were placed on the labelled tile. In step 7 the student judged the stains by eye and scored their intensities using Table 1.1.\n\nFor part (b), students investigated the optimum temperature for biological washing powder. They added a solution of the washing powder to a hole in starch agar and kept the dish at 10 °C for 10 hours. They then added iodine solution. They repeated the test at other temperatures and measured the diameter of the pale brown area.",
+      "images": [
+        {
+          "label": "Fig. 1.1. Stained cloth after treatment",
+          "alt": "Four pieces of cloth on a tile. The sections are labelled bio, non-bio, water and not washed. The four pieces have different degrees of shading.",
+          "src": "assets/paper6/m19-62/q1-1.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=2",
+          "caption": "Fig. 1.1. Stained cloth after treatment · 0610/62/F/M/19, question-paper page 2. © UCLES 2019."
+        },
+        {
+          "label": "Table 1.1. Scale for stain intensity",
+          "alt": "Four scores from lowest to highest intensity: +, ++, +++ and ++++.",
+          "src": "assets/paper6/m19-62/q1-2.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=3",
+          "caption": "Table 1.1. Scale for stain intensity · 0610/62/F/M/19, question-paper page 3. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 1.2. Appearance of the starch agar after iodine was added",
+          "alt": "A diagram labelled with the central hole containing washing powder solution, a surrounding pale brown area and a larger blue-black area.",
+          "src": "assets/paper6/m19-62/q1-3.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=5",
+          "caption": "Fig. 1.2. Appearance of the starch agar after iodine was added · 0610/62/F/M/19, question-paper page 5. © UCLES 2019."
+        },
+        {
+          "label": "Table 1.2. Temperature and diameter of the pale brown area",
+          "alt": "The temperatures 10, 20, 30, 40, 50, 60 and 70 °C correspond to diameters 11, 14, 18, 22, 22, 7 and 5 mm.",
+          "src": "assets/paper6/m19-62/q1-4.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=6",
+          "caption": "Table 1.2. Temperature and diameter of the pale brown area · 0610/62/F/M/19, question-paper page 6. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "marks": 3,
+          "markSchemePage": 5,
+          "prompt": "Draw a results table. Use Fig. 1.1 and Table 1.1 to record the correct intensity score for each of the four pieces of cloth.",
+          "markScheme": [
+            "Draw a table with two columns and internal dividing lines.",
+            "Use suitable headings such as treatment and intensity score.",
+            "Record bio +, non-bio ++, water +++ and not washed ++++."
+          ],
+          "id": "m19-62-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "State the variable measured in this investigation (the dependent variable).",
+          "markScheme": [
+            "The intensity of stain remaining on the cloth."
+          ],
+          "id": "m19-62-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 3,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "State one variable that the student kept the same.",
+          "markScheme": [
+            "One accepted example is the type or initial dryness of cloth, the type of food stain, or the treatment or stirring time."
+          ],
+          "id": "m19-62-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 3,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Identify one source of error in step 4 and explain how it might affect the results.",
+          "markScheme": [
+            "Using one rod without cleaning it between treatments may carry washing powder from one solution into another.",
+            "Other accepted pairs include unequal stirring intervals causing different soaking times, or uneven use of the rod causing inconsistent stain removal."
+          ],
+          "id": "m19-62-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 4,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Identify a control in this experiment and explain why the student used it.",
+          "markScheme": [
+            "Cloth treated with distilled water shows the effect of water alone for comparison with the washing powders.",
+            "The unwashed piece also acts as a reference for the original intensity of the stain."
+          ],
+          "id": "m19-62-1av"
+        },
+        {
+          "label": "1(a)(vi)",
+          "sourcePage": 4,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "State why the method in step 7 might give inaccurate results.",
+          "markScheme": [
+            "Judging colour by eye is subjective. The scale has few categories and the score may also overlook stain on the underside of the cloth."
+          ],
+          "id": "m19-62-1avi"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 5,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "State the variable changed in the starch agar investigation (the independent variable).",
+          "markScheme": [
+            "The temperature at which each dish was kept."
+          ],
+          "id": "m19-62-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 5,
+          "marks": 1,
+          "markSchemePage": 5,
+          "prompt": "Some agar is blue-black and some is pale brown in Fig. 1.2. State a conclusion from this result.",
+          "markScheme": [
+            "Pale brown indicates that starch is no longer present there. Blue-black shows that starch remains.",
+            "The mark scheme also accepts that washing powder solution moved through the agar."
+          ],
+          "id": "m19-62-1bii"
+        },
+        {
+          "label": "1(b)(iii)",
+          "sourcePage": 6,
+          "marks": 4,
+          "markSchemePage": 6,
+          "prompt": "Plot a line graph of the data in Table 1.2.",
+          "markScheme": [
+            "Label both axes and include units. Use temperature in °C on the horizontal axis and diameter in mm on the vertical axis.",
+            "Choose even scales that use more than half the grid for the plotted data.",
+            "Plot all seven points accurately.",
+            "Join the plotted data appropriately without extending the line beyond the measured range."
+          ],
+          "images": [
+            {
+              "label": "Original graph grid for 1(b)(iii)",
+              "alt": "An unlabelled rectangular grid for plotting temperature against the diameter of the pale brown area.",
+              "src": "assets/paper6/m19-62/1-b-iii-1.webp",
+              "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=6",
+              "caption": "Original graph grid for 1(b)(iii) · 0610/62/F/M/19, question-paper page 6. © UCLES 2019."
+            }
+          ],
+          "id": "m19-62-1biii"
+        },
+        {
+          "label": "1(b)(iv)",
+          "sourcePage": 7,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "Describe the trend shown by Table 1.2 and your graph.",
+          "markScheme": [
+            "The diameter increases and then decreases as temperature rises.",
+            "For example, it increases from 11 mm at 10 °C to 22 mm at 40 °C, stays at 22 mm at 50 °C, then falls sharply to 7 mm at 60 °C."
+          ],
+          "id": "m19-62-1biv"
+        },
+        {
+          "label": "1(b)(v)",
+          "sourcePage": 7,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "Describe the additional measurements needed to find the optimum temperature.",
+          "markScheme": [
+            "Measure the diameter at smaller temperature intervals.",
+            "Add measurements between 40 °C and 50 °C, where the two largest diameters were recorded."
+          ],
+          "id": "m19-62-1bv"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Lung tissue, carbon dioxide and exercise",
+      "chapterIds": [
+        2,
+        11
+      ],
+      "context": "2(a) Fig. 2.1 compares healthy lung tissue with lung tissue from a person with COPD at the same magnification. Line AB spans a healthy alveolus and line CD spans an area where alveoli have been destroyed. Use question-paper page 8 printed at actual size for a ruler measurement of CD.\n\n2(b) Using the apparatus in Fig. 2.2, students breathed through tube T to compare inspired and expired air. Inspired air passed through limewater in tube A and expired air through limewater in tube B. Table 2.1 shows how long it took each sample to become cloudy.",
+      "images": [
+        {
+          "label": "Fig. 2.1. Healthy lung and lung affected by COPD",
+          "alt": "Photomicrographs of healthy tissue on the left and tissue affected by COPD on the right. Line AB crosses a healthy alveolus. Line CD spans an area where alveoli have been destroyed.",
+          "src": "assets/paper6/m19-62/q2-1.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=8",
+          "caption": "Fig. 2.1. Healthy lung and lung affected by COPD · 0610/62/F/M/19, question-paper page 8. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 2.2. Apparatus to compare inspired and expired air",
+          "alt": "A mouthpiece T connects two test-tubes of limewater. Inspired air passes through tube A and expired air through tube B.",
+          "src": "assets/paper6/m19-62/q2-2.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=10",
+          "caption": "Fig. 2.2. Apparatus to compare inspired and expired air · 0610/62/F/M/19, question-paper page 10. © UCLES 2019."
+        },
+        {
+          "label": "Table 2.1. Time for limewater to become cloudy",
+          "alt": "The recorded time is 600 seconds for test-tube A and 6 seconds for test-tube B.",
+          "src": "assets/paper6/m19-62/q2-3.webp",
+          "sourcePageUrl": "papers/0610_m19_qp_62.pdf#page=11",
+          "caption": "Table 2.1. Time for limewater to become cloudy · 0610/62/F/M/19, question-paper page 11. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 8,
+          "marks": 4,
+          "markSchemePage": 6,
+          "prompt": "Make a large drawing of the lung tissue of the person with COPD shown in Fig. 2.1. Leave out individual cells.",
+          "markScheme": [
+            "Use a clear biological outline and make the drawing large.",
+            "Accurate detail is worth up to two marks. Show the relative shapes and positions of the large air spaces and tissue boundaries."
+          ],
+          "id": "m19-62-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "marks": 3,
+          "markSchemePage": 6,
+          "prompt": "Measure line CD in Fig. 2.1 and give its unit. Draw the matching line CD on your drawing and measure it, with a unit. Find the magnification of your drawing to the nearest whole number.",
+          "markScheme": [
+            "On the printed figure CD is 36 ± 1 mm. The equivalent value in cm is accepted.",
+            "Mark CD on your drawing and record the length of the drawn line.",
+            "Divide the length on the drawing by the length on the printed figure in matching units. Round the magnification to a whole number."
+          ],
+          "guidance": [
+            "The result depends on the size of your own drawing."
+          ],
+          "id": "m19-62-2aii"
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 9,
+          "marks": 3,
+          "markSchemePage": 6,
+          "prompt": "Describe three visible differences between healthy lung tissue and the tissue affected by COPD in Fig. 2.1.",
+          "markScheme": [
+            "The healthy tissue shows more separate alveoli and a higher density of air spaces.",
+            "Individual air spaces are smaller in the healthy tissue.",
+            "The healthy alveolar walls are thinner. Other accepted observations include more wavy tissue edges or visible additional structure such as a bronchiole."
+          ],
+          "id": "m19-62-2aiii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 10,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "Suggest one possible hazard when a person breathes through this apparatus.",
+          "markScheme": [
+            "The person could swallow or inhale limewater."
+          ],
+          "id": "m19-62-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 10,
+          "marks": 1,
+          "markSchemePage": 6,
+          "prompt": "Name one substance that could be used instead of limewater to detect carbon dioxide.",
+          "markScheme": [
+            "Hydrogencarbonate indicator."
+          ],
+          "id": "m19-62-2bii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 6,
+          "prompt": "Inspired air contains 0.04% carbon dioxide. Use Table 2.1 to calculate the percentage of carbon dioxide in expired air. Show your working.",
+          "markScheme": [
+            "The expired-air limewater became cloudy 600 ÷ 6 = 100 times as fast.",
+            "Using the relationship assumed by the question, the concentration is 100 × 0.04% = 4%."
+          ],
+          "id": "m19-62-2biii"
+        },
+        {
+          "label": "2(c)",
+          "sourcePage": 12,
+          "marks": 6,
+          "markSchemePage": 7,
+          "prompt": "Plan an investigation using the apparatus in Fig. 2.2 to test the hypothesis that expired air contains more carbon dioxide immediately after exercise than before exercise.",
+          "markScheme": [
+            "Test the same person while rested and immediately after exercise. Specify a repeatable exercise and duration.",
+            "Keep relevant variables constant, for example the volume and concentration of limewater, the apparatus and the exercise workload.",
+            "Time how long the limewater takes to become cloudy. Use a consistent endpoint, such as when a mark behind the tube is no longer visible.",
+            "Use fresh limewater for the next reading and repeat the paired test. The scheme accepts at least three participants or three repeats with one person.",
+            "Include a precaution such as using an individual mouthpiece and avoiding inhalation of limewater."
+          ],
+          "id": "m19-62-2c"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj19-61",
+  "code": "0610/61/M/J/19",
+  "session": "May/June 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_s19_qp_61.pdf",
+  "markSchemeUrl": "papers/0610_s19_ms_61.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Citric acid diffusion through agar",
+      "chapterIds": [
+        3
+      ],
+      "context": "A student investigated how citric acid concentration affects the distance it diffuses through agar. Universal Indicator made the agar green at the start and changed colour where acid diffused.\n\nThe student prepared three solutions as shown in Table 1.1 and labelled three sections of an agar-filled Petri dish A, B and C. A hole was cut in each section, as shown in Fig. 1.1. The student used one dropping pipette to put three drops of each solution into its matching hole, then started a stop-clock. After 30 minutes the student measured the distance travelled in each section using a ruler. Fig. 1.2 shows the colour changes.",
+      "images": [
+        {
+          "label": "Table 1.1. Preparation of citric acid solutions",
+          "alt": "Columns A, B and C list solution volumes. For A use 1.0 cm³ of 5% citric acid and 9.0 cm³ of water to make 0.5%. For B use 2.0 cm³ acid and 8.0 cm³ water to make 1.0%. For C use 10.0 cm³ acid and 0.0 cm³ water to make 5.0%.",
+          "src": "assets/paper6/s19-61/q1-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=3",
+          "caption": "Table 1.1. Preparation of citric acid solutions · 0610/61/M/J/19, question-paper page 3. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 1.1. Agar in the Petri dish",
+          "alt": "A Petri dish divided into A, B and C. Each section contains agar mixed with Universal Indicator and one circular hole.",
+          "src": "assets/paper6/s19-61/q1-2.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=3",
+          "caption": "Fig. 1.1. Agar in the Petri dish · 0610/61/M/J/19, question-paper page 3. © UCLES 2019.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.2. Diffusion after 30 minutes",
+          "alt": "The three stained zones surround holes A at the top, B at the right and C at the left. The key identifies grey as green agar, dark shading as red agar, the white ring as yellow agar and the dotted centre as the hole.",
+          "src": "assets/paper6/s19-61/q1-3.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=4",
+          "caption": "Fig. 1.2. Print question-paper page 4 at actual size (100%) for ruler measurements."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "marks": 3,
+          "prompt": "Use a ruler to measure the distance travelled by each citric acid solution after 30 minutes in Fig. 1.2. Prepare a table with the concentration of each solution and its diffusion distance. Print the original question-paper page at actual size (100%) before measuring.",
+          "markScheme": [
+            "Draw at least two columns, with a line separating the headings from the results.",
+            "Use headings for citric acid concentration / % and distance travelled / mm (or cm).",
+            "Record correct measurements for all three solutions."
+          ],
+          "guidance": [
+            "On the original PDF at actual size, distances from the edge of the hole to the outside of the yellow ring are approximately 4.1 mm for 0.5%, 5.8 mm for 1.0% and 7.4 mm for 5.0%. Measurements depend on the boundary and method selected in 1(a)(ii)."
+          ],
+          "id": "s19-61-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 1,
+          "prompt": "Describe how you decided where to measure the distance travelled by the citric acid solutions.",
+          "markScheme": [
+            "Measure from the edge of the hole to the outer edge of either the red or yellow circle, using the same boundaries for each section. The scheme also accepts a radius or diameter of a specified red or yellow circle."
+          ],
+          "id": "s19-61-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 1,
+          "prompt": "State a conclusion from the results.",
+          "markScheme": [
+            "The higher the citric acid concentration, the farther it diffuses through the agar in 30 minutes."
+          ],
+          "id": "s19-61-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "Calculate the diffusion coefficient for 10% citric acid that travelled 14 mm in 30 minutes. Use diffusion coefficient = (distance travelled)² ÷ time, and give your answer to two significant figures.",
+          "markScheme": [
+            "(14 mm)² ÷ 30 min = 6.533… mm² per minute, which rounds to 6.5 mm² per minute."
+          ],
+          "id": "s19-61-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "Use the Universal Indicator colours to estimate the pH of the green agar and of the red agar.",
+          "markScheme": [
+            "Green agar: approximately pH 7. The published guidance accepts pH 7–8 or neutral.",
+            "Red agar: approximately pH 1 or 2. The published guidance accepts an acidic pH below 7 or acidic."
+          ],
+          "id": "s19-61-1av"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 6,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "State two variables that were kept constant in this investigation.",
+          "markScheme": [
+            "Any two valid controls, including the number of drops, the agar type, depth, concentration or volume, the size of the holes, the indicator type or quantity, the diffusion time, the temperature or the use of the same acid and stock solution."
+          ],
+          "id": "s19-61-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 6,
+          "markSchemePage": 5,
+          "marks": 2,
+          "prompt": "Identify one potential source of error in this investigation and suggest how it could affect the results.",
+          "markScheme": [
+            "Give one error with its matching effect. Different drop sizes change the volume added, so larger drops could produce greater diffusion distances.",
+            "Other accepted pairs include no repeats and difficulty identifying an anomalous result, pipette carryover and a changed concentration or distance, different measuring times and longer or shorter diffusion distances, or judging the colour boundary by eye and overestimating or underestimating the distance."
+          ],
+          "id": "s19-61-1bii"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 7,
+          "markSchemePage": 6,
+          "marks": 6,
+          "prompt": "Describe how you would adapt this method to find the effect of temperature on the rate of diffusion. Agar melts at 70 °C.",
+          "markScheme": [
+            "Include two relevant features of the original method. For example, use agar plates containing indicator, cut wells, add citric acid to the wells, wait for a fixed time and measure a diffusion distance, diameter or radius.",
+            "Use a range of at least two different temperatures below 70 °C. State suitable temperatures and how you would keep each temperature constant.",
+            "Let the agar reach the chosen temperature before adding the acid. An accepted measurement method is to time how long each colour zone takes to reach a stated diameter.",
+            "Keep the acid concentration the same, repeat at least twice or use three holes or plates for each temperature, and state a suitable safety precaution such as eye protection."
+          ],
+          "id": "s19-61-1c"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Leaf tissues and the effect of light on leaf area",
+      "chapterIds": [
+        2,
+        6
+      ],
+      "context": "Fig. 2.1 shows a leaf cross-section at ×100. Fig. 2.2 shows cells from one leaf tissue at ×300.\n\nFor parts (b) and (c), scientists grew plants of species A at three light intensities. The plants grew in the same soil in glasshouses with automatic watering. The scientists randomly collected 100 leaves for each light intensity, giving 300 leaves altogether, and compared their size and structure. They also collected data for species B.",
+      "images": [
+        {
+          "label": "Fig. 2.1. Leaf cross-section showing line AB",
+          "alt": "Leaf cross-section at ×100 with line AB across the thickness. Upper and lower outer layers surround a layer of elongated, closely packed cells and a layer of irregular cells with air spaces.",
+          "src": "assets/paper6/s19-61/q2-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=8",
+          "caption": "Fig. 2.1. Print question-paper page 8 at actual size (100%) before measuring line AB."
+        },
+        {
+          "label": "Fig. 2.2. Cells from a leaf tissue",
+          "alt": "Photomicrograph at ×300 showing irregularly shaped cells with spaces between them.",
+          "src": "assets/paper6/s19-61/q2-2.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=9",
+          "caption": "Fig. 2.2. Cells from a leaf tissue · 0610/61/M/J/19, question-paper page 9. © UCLES 2019."
+        },
+        {
+          "label": "Table 2.1. Average leaf areas at three light intensities",
+          "alt": "At light intensities of 100, 50 and 10 arbitrary units, species A averages 3600, 3900 and 6500 mm², while species B averages 2800, 3400 and 2900 mm² respectively.",
+          "src": "assets/paper6/s19-61/q2-3.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=12",
+          "caption": "Table 2.1. Average leaf areas at three light intensities · 0610/61/M/J/19, question-paper page 12. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 8,
+          "markSchemePage": 7,
+          "marks": 3,
+          "prompt": "Draw a large diagram of the layers in Fig. 2.1. Do not draw any cells.",
+          "markScheme": [
+            "Draw clear, single, continuous lines without shading.",
+            "Use at least half the available drawing space.",
+            "Show the layers in their correct relative proportions."
+          ],
+          "id": "s19-61-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 3,
+          "prompt": "Measure line AB in Fig. 2.1 using the original printed page at actual size (100%). Use magnification = length of line AB ÷ actual leaf thickness to calculate the actual thickness. Include units.",
+          "markScheme": [
+            "The printed length of line AB is 40 mm (accept 39–41 mm).",
+            "Actual thickness = 40 mm ÷ 100 = 0.40 mm (accept 0.39–0.41 mm)."
+          ],
+          "id": "s19-61-2aii"
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Write X in the layer on your drawing where the type of tissue shown in Fig. 2.2 is found.",
+          "markScheme": [
+            "Place X in the spongy mesophyll layer."
+          ],
+          "id": "s19-61-2aiii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Suggest why the scientists used large samples of leaves.",
+          "markScheme": [
+            "A large sample gives a more representative estimate of leaf size or helps identify anomalous results."
+          ],
+          "id": "s19-61-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 10,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Suggest why the scientists chose the leaves at each light intensity at random.",
+          "markScheme": [
+            "Random sampling reduces selection bias and gives a more representative set for comparing the light intensities."
+          ],
+          "id": "s19-61-2bii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 10,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "A grid of millimetre squares was used to measure leaf surface area. Outline how the scientists could have used it.",
+          "markScheme": [
+            "Trace the leaf onto a millimetre grid or place it beneath a transparent grid.",
+            "Count the squares covered by the leaf. For partial squares, count those more than half covered or use another valid method to estimate their area."
+          ],
+          "id": "s19-61-2biii"
+        },
+        {
+          "label": "2(b)(iv)",
+          "sourcePage": 10,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "State the independent variable in this investigation.",
+          "markScheme": [
+            "Light intensity."
+          ],
+          "id": "s19-61-2biv"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 12,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "Use Table 2.1 to calculate the percentage difference in average leaf area for species A when light intensity decreases from 50 to 10 arbitrary units. Show your working and round to the nearest whole number.",
+          "markScheme": [
+            "(6500 − 3900) ÷ 3900 × 100 = 66.66…%, which rounds to 67%."
+          ],
+          "guidance": [
+            "Use the leaf area at 50 arbitrary units as the starting value."
+          ],
+          "id": "s19-61-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 13,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Plot a bar chart on the original grid to show the average leaf area for species A and B at each of the three light intensities in Table 2.1.",
+          "markScheme": [
+            "Label light intensity / arbitrary units and average leaf area / mm². Label species A and B or include a key.",
+            "Use an even leaf-area scale and put the light-intensity categories in sequence. Use at least half the grid in each direction.",
+            "Plot all six values within half a small square.",
+            "Draw bars of equal width, at least one small square wide. Leave gaps between the bars or pairs of bars."
+          ],
+          "images": [
+            {
+              "label": "Original bar chart grid for 2(c)(ii)",
+              "alt": "Blank grid from the question paper for plotting average leaf area for both species.",
+              "src": "assets/paper6/s19-61/2-c-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_61.pdf#page=13",
+              "caption": "Original bar chart grid for 2(c)(ii) · 0610/61/M/J/19, question-paper page 13. © UCLES 2019."
+            }
+          ],
+          "id": "s19-61-2cii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 13,
+          "markSchemePage": 8,
+          "marks": 2,
+          "prompt": "Describe the trend in average leaf area for each species.",
+          "markScheme": [
+            "For species A, average leaf area increases as light intensity decreases.",
+            "For species B, average leaf area rises between 10 and 50 arbitrary units and then falls as light intensity increases to 100 arbitrary units. The highest value measured was at 50 arbitrary units."
+          ],
+          "id": "s19-61-2ciii"
+        },
+        {
+          "label": "2(c)(iv)",
+          "sourcePage": 14,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "Suggest how the scientists could modify their investigation to find more precisely the light intensity that gives the largest average leaf area for species B.",
+          "markScheme": [
+            "Test more closely spaced light intensities in a narrower range around 50 arbitrary units."
+          ],
+          "id": "s19-61-2civ"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj19-62",
+  "code": "0610/62/M/J/19",
+  "session": "May/June 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_s19_qp_62.pdf",
+  "markSchemeUrl": "papers/0610_s19_ms_62.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Temperature and anaerobic respiration in yeast",
+      "chapterIds": [
+        11
+      ],
+      "context": "An investigation used the change from blue to colourless in methylene blue dye as an indicator of anaerobic respiration in yeast.\n\nSteps 1–2: Put 7 cm³ of yeast suspension in each of two test-tubes. Stand the tube labelled warm in water at 45 °C and the tube labelled cool in water at 20 °C.\nStep 3: After three minutes, add five drops of methylene blue to each tube. Both suspensions turn blue.\nStep 4: Pour a 1 cm layer of vegetable oil over each suspension to stop air reaching the yeast (Fig. 1.1).\nStep 5: Start a stop-clock.\nStep 6: Observe both tubes and record the time when the blue colour can no longer be seen in each tube (Fig. 1.2).\nStep 7: At the end of the investigation, measure the temperature of each water beaker with a thermometer (Fig. 1.3).",
+      "images": [
+        {
+          "label": "Fig. 1.1. Oil layer over the yeast suspension",
+          "alt": "A test-tube contains yeast suspension and methylene blue beneath a 1 cm oil layer that keeps conditions anaerobic.",
+          "src": "assets/paper6/s19-62/q1-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=2",
+          "caption": "Fig. 1.1. Oil layer over the yeast suspension · 0610/62/M/J/19, question-paper page 2. © UCLES 2019.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.2. Stop-clock readings",
+          "alt": "Two stop-clocks show 3 minutes 53 seconds for the warm test-tube and 9 minutes 25 seconds for the cool test-tube.",
+          "src": "assets/paper6/s19-62/q1-2.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=3",
+          "caption": "Fig. 1.2. Stop-clock readings · 0610/62/M/J/19, question-paper page 3. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 1.3. Final temperatures of the water beakers",
+          "alt": "The warm thermometer shows scale labels 30, 40 and 50. The cool thermometer shows 10, 20 and 30. In each, the liquid reaches halfway between the lowest and middle labels.",
+          "src": "assets/paper6/s19-62/q1-3.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=4",
+          "caption": "Fig. 1.3. Final temperatures of the water beakers · 0610/62/M/J/19, question-paper page 4. © UCLES 2019."
+        },
+        {
+          "label": "Table 1.1. Starting and final temperatures",
+          "alt": "Two blank temperature columns in degrees Celsius, one for the start and one for the end, with rows for the warm and cool water beakers.",
+          "src": "assets/paper6/s19-62/q1-4.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=4",
+          "caption": "Table 1.1. Starting and final temperatures · 0610/62/M/J/19, question-paper page 4. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "marks": 3,
+          "markSchemePage": 4,
+          "prompt": "Draw a table to record the results. Convert the stop-clock readings in Fig. 1.2 to seconds and record them in the table.",
+          "markScheme": [
+            "Draw a table with at least two columns and a header row.",
+            "Use appropriate column headings and put the units in the headings only. For example, use Test-tube and Time for blue colour to disappear / s.",
+            "Record 233 s for the warm tube and 565 s for the cool tube."
+          ],
+          "guidance": [
+            "Multiply the minutes by 60 before adding the seconds."
+          ],
+          "id": "s19-62-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "State a conclusion from the results in your table in 1(a)(i).",
+          "markScheme": [
+            "The methylene blue became colourless more quickly at the higher temperature."
+          ],
+          "id": "s19-62-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 4,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Complete Table 1.1 with the temperatures of the two water beakers at the start and end of the investigation. Use the method for the starting temperatures and Fig. 1.3 for the final temperatures.",
+          "markScheme": [
+            "Warm water: 45 °C at the start and 35 °C at the end. Cool water: 20 °C at the start and 15 °C at the end."
+          ],
+          "id": "s19-62-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 5,
+          "marks": 1,
+          "markSchemePage": 4,
+          "prompt": "Identify the independent variable in this investigation.",
+          "markScheme": [
+            "The temperature."
+          ],
+          "id": "s19-62-1aiv"
+        },
+        {
+          "label": "1(a)(v)",
+          "sourcePage": 5,
+          "marks": 2,
+          "markSchemePage": 4,
+          "prompt": "Identify two variables that were kept constant.",
+          "markScheme": [
+            "Any two from the volume or type of yeast suspension, the number of drops or concentration of methylene blue, the time in the water before adding the dye, and the depth or type of oil."
+          ],
+          "id": "s19-62-1av"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 5,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Identify one possible source of error in Step 6 and suggest an improvement that addresses it.",
+          "markScheme": [
+            "Judging the endpoint by eye is subjective. Compare with an undyed yeast suspension, a tube that has become colourless, or a colour standard, or use a colorimeter.",
+            "Alternatively, monitoring both tubes simultaneously can make it difficult to record both endpoints accurately. Run the tests separately."
+          ],
+          "guidance": [
+            "Give one source of error and its matching improvement."
+          ],
+          "id": "s19-62-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 5,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Use the starting and final temperatures from Table 1.1 to identify a source of error. Suggest an improvement that reduces its effect.",
+          "markScheme": [
+            "The water temperature changed during the investigation instead of staying constant.",
+            "Use a thermostatically controlled water bath or insulate the beakers."
+          ],
+          "id": "s19-62-1bii"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 6,
+          "marks": 2,
+          "markSchemePage": 5,
+          "prompt": "Anaerobic respiration in yeast produces a gas. Name an indicator that can show that it is carbon dioxide and state the expected result.",
+          "markScheme": [
+            "Hydrogencarbonate indicator turns yellow or orange, as accepted by the published mark scheme.",
+            "Alternatively, limewater becomes cloudy or milky."
+          ],
+          "id": "s19-62-1c"
+        },
+        {
+          "label": "1(d)",
+          "sourcePage": 6,
+          "marks": 6,
+          "markSchemePage": 6,
+          "prompt": "Anaerobic respiration in yeast also produces ethanol. At high concentrations ethanol can slow respiration. Plan an investigation to determine how different ethanol concentrations affect the rate of respiration in yeast.",
+          "markScheme": [
+            "Test at least two ethanol concentrations. A control with no ethanol gives a baseline for comparison.",
+            "Record the time taken for methylene blue to become colourless using the same endpoint for each trial.",
+            "Keep variables such as temperature, pH, the volume of ethanol solution, and the amount or concentration of sugar constant.",
+            "Keep the amount and type of yeast, amount of dye, or depth of oil constant.",
+            "Let the mixtures equilibrate at the chosen temperature and maintain it using a water bath. Carry out at least three trials per concentration.",
+            "Use a relevant safety precaution such as eye protection or keeping ethanol away from flames."
+          ],
+          "id": "s19-62-1d"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Poppy seed heads and the effect of pH on germination",
+      "chapterIds": [
+        4,
+        7,
+        14
+      ],
+      "context": "Fig. 2.1 is a photograph of four poppy seed heads. A is the seed head to draw and line PQ crosses a different seed head. The photograph is magnified ×1.6.\n\nIn a separate investigation, a student planted 25 seeds at each pH value. Table 2.1 gives the numbers and percentages that germinated.",
+      "images": [
+        {
+          "label": "Fig. 2.1. Poppy seed heads",
+          "alt": "Photograph of four poppy seed heads. A labels the lower-left seed head. A line from P to Q spans the upper-left seed head. Magnification ×1.6.",
+          "src": "assets/paper6/s19-62/q2-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=8",
+          "caption": "Fig. 2.1. Poppy seed heads · 0610/62/M/J/19, question-paper page 8. © UCLES 2019."
+        },
+        {
+          "label": "Table 2.1. Germination at six pH values",
+          "alt": "Each row shows pH, count and percentage. The rows are 4, 20, 80%; 5, 23, 92%; 6, 24, 96%; 7, 19, 76%; 8, 15, blank; and 9, 10, 40%.",
+          "src": "assets/paper6/s19-62/q2-2.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=10",
+          "caption": "Table 2.1. Germination at six pH values · 0610/62/M/J/19, question-paper page 10. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 8,
+          "marks": 4,
+          "markSchemePage": 7,
+          "prompt": "Draw a large diagram of the seed head labelled A in Fig. 2.1.",
+          "markScheme": [
+            "Draw the outer edge of the stigmatic disc with a clear continuous line.",
+            "The original paper awards the size mark for a drawing larger than 70 mm.",
+            "Show nine stigmatic rays using double lines.",
+            "Include a circle approximately one-third of the way out from the centre."
+          ],
+          "id": "s19-62-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "marks": 3,
+          "markSchemePage": 7,
+          "prompt": "Measure line PQ in Fig. 2.1 and include the unit. Use magnification = length of PQ ÷ actual seed-head diameter to calculate the diameter. Show your working and give the answer to the nearest whole number with its unit.",
+          "markScheme": [
+            "On the intended exam page scale, PQ measures 26 mm or 2.6 cm, with a tolerance of 1 mm.",
+            "Using millimetres, 26 ÷ 1.6 = 16.25 mm, so the actual diameter rounds to 16 mm.",
+            "If you work in centimetres, 2.6 ÷ 1.6 = 1.625 cm, which rounds to 2 cm. The published mark scheme also accepts this."
+          ],
+          "guidance": [
+            "For the ruler measurement, print original question-paper page 8 scaled to A4 (about 71% of the PDF page size)."
+          ],
+          "id": "s19-62-2aii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 10,
+          "marks": 2,
+          "markSchemePage": 7,
+          "prompt": "Use Table 2.1 to calculate the percentage of seeds that germinated at pH 8. Show your working.",
+          "markScheme": [
+            "15 ÷ 25 × 100 = 60%."
+          ],
+          "id": "s19-62-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 11,
+          "marks": 4,
+          "markSchemePage": 7,
+          "prompt": "Use Table 2.1 to plot a line graph showing how pH affects the percentage of seeds that germinated.",
+          "markScheme": [
+            "Label the horizontal axis pH and the vertical axis percentage germination.",
+            "Use suitable scales so the plotted points occupy at least half the grid in both directions.",
+            "Plot the six points accurately, to within half a small square.",
+            "Draw a suitable line through the points."
+          ],
+          "images": [
+            {
+              "label": "Original graph grid for 2(b)(ii)",
+              "alt": "Blank grid for plotting percentage germination against pH.",
+              "src": "assets/paper6/s19-62/2-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_62.pdf#page=11",
+              "caption": "Original graph grid for 2(b)(ii) · 0610/62/M/J/19, question-paper page 11. © UCLES 2019."
+            }
+          ],
+          "id": "s19-62-2bii"
+        },
+        {
+          "label": "2(b)(iii)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 7,
+          "prompt": "Describe how pH affects the percentage of seeds that germinated, as shown in your graph.",
+          "markScheme": [
+            "Percentage germination rises to a peak at pH 6 and falls as pH increases beyond 6."
+          ],
+          "id": "s19-62-2biii"
+        },
+        {
+          "label": "2(b)(iv)",
+          "sourcePage": 11,
+          "marks": 2,
+          "markSchemePage": 7,
+          "prompt": "Suggest further investigative work to find a more accurate value for the optimum pH for germination.",
+          "markScheme": [
+            "Test pH values at smaller intervals.",
+            "Use a range near the observed peak, such as pH 5 to 7. The mark scheme also accepts pH 5 to 6 or pH 6 to 7."
+          ],
+          "id": "s19-62-2biv"
+        },
+        {
+          "label": "2(c)",
+          "sourcePage": 12,
+          "marks": 3,
+          "markSchemePage": 7,
+          "prompt": "Starch is broken down to form reducing sugars during germination. Describe how to test a sample of germinating seeds for reducing sugars.",
+          "markScheme": [
+            "Crush or grind the germinating seeds.",
+            "Add Benedict’s reagent and heat the mixture.",
+            "A colour change to green, yellow, orange or red indicates reducing sugars. This question has a maximum of three marks."
+          ],
+          "id": "s19-62-2c"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-mj19-63",
+  "code": "0610/63/M/J/19",
+  "session": "May/June 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_s19_qp_63.pdf",
+  "markSchemeUrl": "papers/0610_s19_ms_63.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Food tests and the effect of acid on an enzyme",
+      "chapterIds": [
+        4,
+        5,
+        7
+      ],
+      "context": "Fig. 1.1 shows a section through an unfertilised chicken’s egg. The shell encloses the yolk and albumen.",
+      "images": [
+        {
+          "label": "Fig. 1.1",
+          "alt": "Section through a chicken egg, with shell, yolk and albumen labelled.",
+          "src": "assets/paper6/s19-63/q1-1.webp",
+          "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=3",
+          "caption": "Fig. 1.1 · 0610/63/M/J/19, question-paper page 3. © UCLES 2019.",
+          "collapsed": true
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)",
+          "marks": 3,
+          "sourcePage": 3,
+          "prompt": "Describe the ethanol test for fat in a food sample. Include the positive result.",
+          "markScheme": [
+            "Mix the sample with ethanol.",
+            "Add water.",
+            "A cloudy, milky emulsion is a positive result."
+          ],
+          "id": "s19-63-1a",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(b)(i)",
+          "marks": 1,
+          "sourcePage": 3,
+          "prompt": "A student mixes 2 cm³ of albumen suspension with 2 cm³ of Benedict’s reagent. Give the next step in the reducing sugar test.",
+          "markScheme": [
+            "Heat the mixture in a hot water bath."
+          ],
+          "id": "s19-63-1bi",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(b)(ii)",
+          "marks": 1,
+          "sourcePage": 3,
+          "prompt": "Describe a positive Benedict’s test for reducing sugars.",
+          "markScheme": [
+            "The blue reagent changes to green, yellow, orange or brick-red, depending on the amount of sugar."
+          ],
+          "id": "s19-63-1bii",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(i)",
+          "marks": 2,
+          "sourcePage": 5,
+          "prompt": "A student investigated the effect of acid on albumen digestion by a protease. The mixtures in Table 1.1 were kept in a water bath at 40 °C for 10 minutes. Then 2 cm³ of biuret solution was added to each. Prepare a table for the observations in Fig. 1.2.",
+          "markScheme": [
+            "Draw two columns with suitable headings such as test-tube and observation.",
+            "P, purple. Q, purple. R, blue."
+          ],
+          "images": [
+            {
+              "label": "Table 1.1",
+              "alt": "Volumes of albumen, distilled water, acid and enzyme in tubes P, Q and R.",
+              "src": "assets/paper6/s19-63/1-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=4",
+              "caption": "Table 1.1 · 0610/63/M/J/19, question-paper page 4. © UCLES 2019."
+            },
+            {
+              "label": "Fig. 1.2",
+              "alt": "A notebook records the observed colours of the solutions in test-tubes P, Q and R.",
+              "src": "assets/paper6/s19-63/1-c-i-2.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=4",
+              "caption": "Fig. 1.2 · 0610/63/M/J/19, question-paper page 4. © UCLES 2019."
+            }
+          ],
+          "id": "s19-63-1ci",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(ii)",
+          "marks": 1,
+          "sourcePage": 5,
+          "prompt": "State one conclusion from the results in Fig. 1.2.",
+          "markScheme": [
+            "P and Q gave a positive protein test. R gave a negative protein test.",
+            "The scheme also accepts that these results suggest the protease needed acidic conditions to break down the albumen."
+          ],
+          "id": "s19-63-1cii",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(iii)",
+          "marks": 1,
+          "sourcePage": 5,
+          "prompt": "Identify the independent variable in the investigation.",
+          "markScheme": [
+            "The addition of acid, or the pH of the reaction mixture. The published scheme also accepts the addition of enzyme."
+          ],
+          "id": "s19-63-1ciii",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(iv)",
+          "marks": 1,
+          "sourcePage": 5,
+          "prompt": "State the purpose of test-tube P.",
+          "markScheme": [
+            "It is the control without acid or enzyme, for comparison with the mixtures that contain enzyme."
+          ],
+          "id": "s19-63-1civ",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(v)",
+          "marks": 1,
+          "sourcePage": 5,
+          "prompt": "Suggest why 1 cm³ of distilled water was added to test-tube Q.",
+          "markScheme": [
+            "It kept the total volume and therefore the starting albumen concentration the same."
+          ],
+          "id": "s19-63-1cv",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(vi)",
+          "marks": 2,
+          "sourcePage": 6,
+          "prompt": "The student used only one syringe when preparing P, Q and R. Explain a possible source of error and its effect on the results.",
+          "markScheme": [
+            "Liquid left in the syringe can cross-contaminate the next mixture.",
+            "For example, enzyme could enter the control or acid could enter a tube intended to be acid-free, changing the result."
+          ],
+          "id": "s19-63-1cvi",
+          "markSchemePage": 4
+        },
+        {
+          "label": "1(c)(vii)",
+          "marks": 1,
+          "sourcePage": 6,
+          "prompt": "Identify one potential safety hazard in this practical.",
+          "markScheme": [
+            "The published mark scheme accepts the acid or the enzyme solution as a potential hazard."
+          ],
+          "id": "s19-63-1cvii",
+          "markSchemePage": 4
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Blood vessels, pulse rate and exercise",
+      "chapterIds": [
+        9,
+        11
+      ],
+      "parts": [
+        {
+          "label": "2(a)",
+          "marks": 4,
+          "sourcePage": 7,
+          "prompt": "Make a large drawing of the artery cross-section in Fig. 2.1 showing the layers of its wall. Do not draw individual cells.",
+          "markScheme": [
+            "Use single, clear outlines with no shading. Cover at least half the space provided.",
+            "Show at least two distinct wall layers.",
+            "Draw a crinkled inner boundary and a smooth outer boundary."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.1",
+              "alt": "Artery cross-section with a folded inner boundary, layered wall and smooth outer outline.",
+              "src": "assets/paper6/s19-63/2-a-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=7",
+              "caption": "Fig. 2.1 · 0610/63/M/J/19, question-paper page 7. © UCLES 2019."
+            }
+          ],
+          "id": "s19-63-2a",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(b)(i)",
+          "marks": 3,
+          "sourcePage": 8,
+          "prompt": "Measure line AB in Fig. 2.2 and give the unit. Use magnification = image length ÷ actual length to calculate the actual artery diameter. Show your working and give the answer to two significant figures with a unit.",
+          "markScheme": [
+            "The line is about 37 mm on an actual-size print of the original A4 page.",
+            "Actual diameter = 37 ÷ 13 ≈ 2.8 mm to two significant figures. The published scheme accepts 2.8 or 2.9 mm."
+          ],
+          "guidance": [
+            "Use page 8 of the question-paper PDF printed at actual size. The crop changes size on different screens."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.2",
+              "alt": "A vein and an artery in cross-section at magnification ×13. The line AB indicates the outer diameter of the artery.",
+              "src": "assets/paper6/s19-63/2-b-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=8",
+              "caption": "Fig. 2.2 · 0610/63/M/J/19, question-paper page 8. © UCLES 2019."
+            }
+          ],
+          "id": "s19-63-2bi",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(b)(ii)",
+          "marks": 2,
+          "sourcePage": 9,
+          "prompt": "Describe one visible similarity and one visible difference between the artery and vein in Fig. 2.2.",
+          "markScheme": [
+            "Similarity: both have a lumen and walls made of layers.",
+            "Difference: the artery in the image has a thicker wall than the vein."
+          ],
+          "id": "s19-63-2bii",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(c)(i)",
+          "marks": 2,
+          "sourcePage": 10,
+          "prompt": "Table 2.1 records pulse rate before, during and after exercise. Calculate the percentage increase between minutes 6 and 12. Show your working and round to the nearest whole number.",
+          "markScheme": [
+            "The initial rate is 78 beats per minute and the later rate is 160 beats per minute.",
+            "Percentage increase = (160 − 78) ÷ 78 × 100 ≈ 105%."
+          ],
+          "images": [
+            {
+              "label": "Table 2.1",
+              "alt": "Pulse rates at nine time points measured before, during and after exercise.",
+              "src": "assets/paper6/s19-63/2-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=10",
+              "caption": "Table 2.1 · 0610/63/M/J/19, question-paper page 10. © UCLES 2019."
+            }
+          ],
+          "id": "s19-63-2ci",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(c)(ii)",
+          "marks": 4,
+          "sourcePage": 11,
+          "prompt": "Use Table 2.1 to plot a line graph of pulse rate against time on the grid.",
+          "markScheme": [
+            "Label the horizontal axis time in minutes and the vertical axis pulse rate in beats per minute.",
+            "Use an even, suitable scale covering at least half the available grid.",
+            "Plot the nine pairs accurately and join the points with a suitable line."
+          ],
+          "images": [
+            {
+              "label": "Graph grid",
+              "alt": "Blank square plotting grid with space to label the time and pulse rate axes.",
+              "src": "assets/paper6/s19-63/2-c-ii-1.webp",
+              "sourcePageUrl": "papers/0610_s19_qp_63.pdf#page=11",
+              "caption": "Graph grid · 0610/63/M/J/19, question-paper page 11. © UCLES 2019."
+            }
+          ],
+          "id": "s19-63-2cii",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(c)(iii)",
+          "marks": 2,
+          "sourcePage": 11,
+          "prompt": "Use your graph to estimate the pulse rate at 15 minutes. Show on the graph how you obtained your answer.",
+          "markScheme": [
+            "At 15 minutes, trace vertically to the line then horizontally to the pulse-rate axis.",
+            "A straight line between the 14-minute and 16-minute values gives about 138 beats per minute. Credit a correct reading from the plotted graph."
+          ],
+          "id": "s19-63-2ciii",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(c)(iv)",
+          "marks": 3,
+          "sourcePage": 11,
+          "prompt": "Describe the results shown in Table 2.1.",
+          "markScheme": [
+            "Pulse rate stays at 78 beats per minute before exercise.",
+            "It rises during exercise to 160 beats per minute at 12 minutes.",
+            "It falls after exercise to 94 beats per minute at 18 minutes, still above the resting value."
+          ],
+          "id": "s19-63-2civ",
+          "markSchemePage": 5
+        },
+        {
+          "label": "2(d)",
+          "marks": 6,
+          "sourcePage": 12,
+          "prompt": "Plan an investigation to find out how running at different speeds affects pulse rate.",
+          "markScheme": [
+            "Use several different running speeds and measure pulse for the same interval immediately after each run, for example with a heart-rate monitor.",
+            "Keep factors such as running time, slope and conditions constant. Compare readings for the same participant or use comparable participants.",
+            "Allow pulse to return to its resting value between runs.",
+            "Repeat each speed with the same runner or use at least three runners. Calculate and compare means.",
+            "Give a relevant safety measure, such as choosing speeds within participants’ usual exercise ability and stopping if anyone feels unwell."
+          ],
+          "id": "s19-63-2d",
+          "markSchemePage": 6
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on19-61",
+  "code": "0610/61/O/N/19",
+  "session": "October/November 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_w19_qp_61.pdf",
+  "markSchemeUrl": "papers/0610_w19_ms_61.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Chromatography, leaf cells and photosynthesis",
+      "chapterIds": [
+        2,
+        6
+      ],
+      "context": "Leaf pigments absorb light for photosynthesis. Students used chromatography to separate pigments in a green leaf. More soluble pigments move farther along the paper. Solvent S1 carried the dissolved pigments up the strip at different rates.\n\nStep 1: Press the leaf onto a strip of chromatography paper by rolling a metal disc over the leaf. This leaves a green line 3 cm from one end of the paper (Fig. 1.1).\nStep 2: Pour solvent S1 into a test-tube to a depth of 2 cm.\nStep 3: Lower the strip into the test-tube with the green line at the bottom. The end of the paper dips into S1 and the green line stays above the liquid (Fig. 1.2).\nStep 4: Fold the free end of the strip over the edge, insert a stopper and observe the solvent moving up the paper for 15 minutes.\nStep 5: Remove the strip after 15 minutes.\nStep 6: Lay it on a paper towel and mark the solvent front with a pencil line.",
+      "images": [
+        {
+          "label": "Fig. 1.1. Transferring pigment to the paper",
+          "alt": "A disc presses the leaf against chromatography paper. The resulting green line is 3 cm from one end.",
+          "src": "assets/paper6/w19-61/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=2",
+          "caption": "Fig. 1.1. Transferring pigment to the paper · 0610/61/O/N/19, question-paper page 2. © UCLES 2019.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.2. Paper suspended in solvent S1",
+          "alt": "The stopper holds a strip of paper in a test-tube. The bottom of the strip is in 2 cm of solvent S1 and the green line is above the liquid.",
+          "src": "assets/paper6/w19-61/q1-2.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=2",
+          "caption": "Fig. 1.2. Paper suspended in solvent S1 · 0610/61/O/N/19, question-paper page 2. © UCLES 2019.",
+          "collapsed": true
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "marks": 1,
+          "prompt": "Fig. 1.3 shows the dried chromatography paper. How many different pigments are visible?",
+          "markSchemePage": 4,
+          "markScheme": [
+            "3."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.3. Chromatogram after using solvent S1",
+              "alt": "A dried strip of chromatography paper with separated pigment bands, a labelled green line and a labelled solvent line.",
+              "src": "assets/paper6/w19-61/1-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=3",
+              "caption": "Fig. 1.3. Chromatogram after using solvent S1 · 0610/61/O/N/19, question-paper page 3. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "marks": 1,
+          "prompt": "Suggest why the green line had to stay above the level of solvent S1 in Fig. 1.2.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "If the line was immersed, the pigment could dissolve into the solvent in the test-tube and wash off the strip."
+          ],
+          "id": "w19-61-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 4,
+          "marks": 2,
+          "prompt": "The students investigated another type of green leaf using the same method. State two variables they should keep constant.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Credit any two named controls. Examples include solvent type, concentration, depth, pH, temperature, test-tube diameter, run time, or the type or length of paper.",
+            "The position of the line relative to the bottom of the paper or to the solvent, the quantity of pigment and the transfer method are also accepted."
+          ],
+          "id": "w19-61-1aiii"
+        },
+        {
+          "label": "1(b)(i)",
+          "sourcePage": 4,
+          "marks": 1,
+          "prompt": "In a second method the students cut up a leaf, ground it with ethanol, filtered it and evaporated the liquid until only a small volume of chlorophyll extract remained. Ethanol is flammable. State one safety precaution when evaporating liquids containing ethanol.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Keep the liquid away from naked flames, or use a water bath or an electric heater instead of a Bunsen burner."
+          ],
+          "id": "w19-61-1bi"
+        },
+        {
+          "label": "1(b)(ii)",
+          "sourcePage": 5,
+          "marks": 3,
+          "prompt": "The students dried a small drop of concentrated chlorophyll extract on a pencil start line. They stood the paper in solvent S2 for 10 minutes, then removed it and let it dry (Fig. 1.4). The Rf value is the maximum distance the pigment moved from the start line divided by the maximum distance the solvent moved from the start line. Measure both distances for the orange-yellow pigment in Fig. 1.4, give them in millimetres and calculate its Rf value to two decimal places. Print question-paper page 4 at actual size for ruler measurements.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "The orange-yellow pigment moved 75 mm, with a tolerance of ±1 mm.",
+            "The solvent front moved 80 mm, with a tolerance of ±1 mm. Both measurements are needed for the measurement mark.",
+            "75 ÷ 80 = 0.9375, so the Rf value is 0.94 to two decimal places."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.4. Chromatogram after using solvent S2",
+              "alt": "Strip with solvent line, orange-yellow, yellow, blue-green and green pigments, and a labelled start line. Arrows show the distances measured from the start line for the green pigment and the solvent front.",
+              "src": "assets/paper6/w19-61/1-b-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=4",
+              "caption": "Fig. 1.4. Chromatogram after using solvent S2 · 0610/61/O/N/19, question-paper page 4. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-1bii"
+        },
+        {
+          "label": "1(b)(iii)",
+          "sourcePage": 5,
+          "marks": 3,
+          "prompt": "Prepare a table of the colours and Rf values of the four pigments. Use Fig. 1.5 and your calculation.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Draw at least two columns with a line separating the headings from the data.",
+            "Use headings such as pigment colour and Rf value.",
+            "Include all four colours. Record 0.24 for green, 0.40 for blue-green and 0.45 for yellow, and enter your calculated Rf value for orange-yellow, normally 0.94."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.5. Three calculated Rf values",
+              "alt": "Green 0.24, blue-green 0.40 and yellow 0.45.",
+              "src": "assets/paper6/w19-61/1-b-iii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=5",
+              "caption": "Fig. 1.5. Three calculated Rf values · 0610/61/O/N/19, question-paper page 5. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-1biii"
+        },
+        {
+          "label": "1(b)(iv)",
+          "sourcePage": 6,
+          "marks": 2,
+          "prompt": "Identify the least soluble pigment and explain your choice.",
+          "markSchemePage": 4,
+          "markScheme": [
+            "Green. It moved the shortest distance along the paper and has the lowest Rf value."
+          ],
+          "id": "w19-61-1biv"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 6,
+          "marks": 2,
+          "prompt": "Describe two ways in which the method used in 1(b) improves the separation of leaf pigments compared with the method used in 1(a).",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Credit two suitable improvements. The concentrated extract contains more pigment in a small volume. A small spot also starts less spread out than a line.",
+            "Filtering removes debris and makes the extract purer.",
+            "Solvent S2, or the second method as a whole, separates the pigments more effectively."
+          ],
+          "id": "w19-61-1c"
+        },
+        {
+          "label": "1(d)",
+          "sourcePage": 6,
+          "marks": 1,
+          "prompt": "Chloroplasts can contain starch. Name the substance used to test for starch.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Iodine solution."
+          ],
+          "id": "w19-61-1d"
+        },
+        {
+          "label": "1(e)",
+          "sourcePage": 7,
+          "marks": 5,
+          "prompt": "Make a large drawing of the three complete leaf cells in Fig. 1.6. Label one chloroplast.",
+          "markSchemePage": 5,
+          "markScheme": [
+            "Use clear single lines around the cells.",
+            "Use at least half the drawing space. On the original paper this means a width greater than 65 mm.",
+            "Show the three cells in roughly correct proportions. The two on the left are together about the same size as the one on the right, with cells no more than 10 mm apart.",
+            "Show six chloroplasts in the smallest cell, five in the medium cell or nine in the largest cell.",
+            "Label one chloroplast with a line pointing to it."
+          ],
+          "images": [
+            {
+              "label": "Fig. 1.6. Leaf cells containing chloroplasts",
+              "alt": "Leaf cell image with three complete cells: two smaller cells on the left and a larger one on the right. A line identifies the chloroplasts.",
+              "src": "assets/paper6/w19-61/1-e-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=7",
+              "caption": "Fig. 1.6. Leaf cells containing chloroplasts · 0610/61/O/N/19, question-paper page 7. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-1e"
+        },
+        {
+          "label": "1(f)",
+          "sourcePage": 8,
+          "marks": 6,
+          "prompt": "Some leaves are red, purple or yellow. A student predicts that leaves of different colours would have different rates of photosynthesis. Plan an investigation to test the prediction.",
+          "markSchemePage": 6,
+          "markScheme": [
+            "Compare at least two leaf colours.",
+            "Choose a dependent variable such as the volume of oxygen produced or an indicator colour change.",
+            "Measure the dependent variable after the same set time. For example, collect the oxygen from each sample in a gas syringe and compare the volume produced per minute.",
+            "Control the temperature, for example with a thermostatically controlled water bath.",
+            "Keep other variables the same, such as leaf size or age, light intensity, carbon dioxide concentration and the volume of water or amount of indicator.",
+            "Perform at least three trials per leaf colour. Award up to six marks using the original scheme."
+          ],
+          "id": "w19-61-1f"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Counting blood cells and comparing anaemia data",
+      "chapterIds": [
+        2,
+        9
+      ],
+      "context": "Fig. 2.1 shows red blood cells from a blood sample diluted 200-fold and viewed with a light microscope on part of a counting grid. Counting the cells in a known volume gives an estimate for undiluted blood.",
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 9,
+          "marks": 1,
+          "prompt": "Count cells that touch the top or left edges of the grid. Exclude cells touching the bottom or right edges. How many red blood cells in Fig. 2.1 should be excluded?",
+          "markSchemePage": 7,
+          "markScheme": [
+            "The published answer is 3. The scheme accepts counts from 3 to 6 inclusive."
+          ],
+          "images": [
+            {
+              "label": "Fig. 2.1. Red blood cells on a counting grid",
+              "alt": "A counting grid at ×550 with red cells scattered across it and over the edges. The top, left, bottom and right sides are labelled.",
+              "src": "assets/paper6/w19-61/2-a-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=9",
+              "caption": "Fig. 2.1. Red blood cells on a counting grid · 0610/61/O/N/19, question-paper page 9. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 10,
+          "marks": 1,
+          "prompt": "The grid in Fig. 2.1 measures 0.20 mm by 0.20 mm and is 0.10 mm deep. Calculate its volume in mm³.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "0.20 × 0.20 × 0.10 = 0.004 mm³, or 4 × 10⁻³ mm³."
+          ],
+          "guidance": [
+            "Use mm³ as requested. The mark scheme's printed alternative of 4 µm³ is inconsistent with the volume in mm³. The correct conversion is 4,000,000 µm³."
+          ],
+          "id": "w19-61-2aii"
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 10,
+          "marks": 1,
+          "prompt": "Another blood sample was also diluted 200-fold. The same grid contained 95 red blood cells. Calculate the number of red blood cells per mm³ of undiluted blood. Use cells counted × dilution factor ÷ grid volume.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "95 × 200 ÷ 0.004 = 4,750,000 red blood cells per mm³, or 4.75 × 10⁶.",
+            "Use the carried-forward volume from 2(a)(ii) when checking the calculation."
+          ],
+          "id": "w19-61-2aiii"
+        },
+        {
+          "label": "2(b)",
+          "sourcePage": 11,
+          "marks": 2,
+          "prompt": "Table 2.1 describes red and white blood cell counts under different conditions. In Fig. 2.2, state the letter for the sample that could show infection and the letter for the sample that could show anaemia.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Infection: D, with normal numbers of red blood cells and high numbers of white blood cells.",
+            "Anaemia: A, with fewer red blood cells and normal numbers of white blood cells."
+          ],
+          "images": [
+            {
+              "label": "Table 2.1. Blood cell counts and conditions",
+              "alt": "Healthy: normal red and white cell counts. Anaemia: low red cells, normal white cells. Leukaemia: low red cells, high white cells. Infection: normal red cells, high white cells.",
+              "src": "assets/paper6/w19-61/2-b-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=10",
+              "caption": "Table 2.1. Blood cell counts and conditions · 0610/61/O/N/19, question-paper page 10. © UCLES 2019."
+            },
+            {
+              "label": "Fig. 2.2. Drawings of blood samples",
+              "alt": "Circular diagrams of a healthy sample and samples A to D. A key distinguishes red and white blood cells.",
+              "src": "assets/paper6/w19-61/2-b-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=11",
+              "caption": "Fig. 2.2. Drawings of blood samples · 0610/61/O/N/19, question-paper page 11. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-2b"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 12,
+          "marks": 5,
+          "prompt": "Researchers measured haemoglobin in samples collected from 1800 men and 2400 women. Table 2.2 shows the percentages with anaemia. Plot a histogram comparing men and women in each age group.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "Label both axes, including age group and percentage with anaemia.",
+            "Use a suitable even scale. The plots should occupy at least half the grid in both directions.",
+            "Plot all the values accurately to within half a small square.",
+            "Draw bars.",
+            "Provide a key distinguishing the bars for men and women."
+          ],
+          "images": [
+            {
+              "label": "Table 2.2. Percentage with anaemia by age group",
+              "alt": "Men and women respectively: ages 65–74, 7.0% and 8.5%; ages 75–84, 16.5% and 11.0%; ages 85–94, 26.0% and 20.5%.",
+              "src": "assets/paper6/w19-61/2-c-i-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=12",
+              "caption": "Table 2.2. Percentage with anaemia by age group · 0610/61/O/N/19, question-paper page 12. © UCLES 2019."
+            },
+            {
+              "label": "Original histogram grid for 2(c)(i)",
+              "alt": "Unlabelled square plotting grid for the anaemia results.",
+              "src": "assets/paper6/w19-61/2-c-i-2.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_61.pdf#page=12",
+              "caption": "Original histogram grid for 2(c)(i) · 0610/61/O/N/19, question-paper page 12. © UCLES 2019."
+            }
+          ],
+          "id": "w19-61-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 13,
+          "marks": 2,
+          "prompt": "Describe the trends in the anaemia data in Table 2.2.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "For both men and women, the percentage with anaemia increases as age increases.",
+            "The percentage is higher for women in the 65–74 group and higher for men in the two older groups.",
+            "The increases for men are equal across the age groups, while the increase for women is smaller from the first to the second group and larger from the second to the third group."
+          ],
+          "id": "w19-61-2cii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 13,
+          "marks": 1,
+          "prompt": "Suggest why the researchers reported percentages instead of the actual numbers of men and women with anaemia.",
+          "markSchemePage": 7,
+          "markScheme": [
+            "There were more women than men in the sample. Percentages enable comparison between the different sample sizes."
+          ],
+          "id": "w19-61-2ciii"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on19-62",
+  "code": "0610/62/O/N/19",
+  "session": "October/November 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_w19_qp_62.pdf",
+  "markSchemeUrl": "papers/0610_w19_ms_62.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Amylase, starch digestion and dialysis tubing",
+      "chapterIds": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "context": "A student investigated the effect of amylase on starch. Amylase breaks starch down into reducing sugars. Only small molecules can pass through the partially permeable dialysis tubing.\n\nStep 1  Put two large test-tubes, each containing 20 cm³ of distilled water, in a 40 °C water-bath.\nStep 2  Tie a knot at one end of a piece of dialysis tubing to make a bag.\nStep 3  Put 5 cm³ of starch suspension into the bag.\nStep 4  Use a clean syringe to add 5 cm³ of amylase solution to the bag.\nStep 5  Mix the contents and rinse the outside of the bag with distilled water.\nStep 6  Make a second bag in the same way, using 5 cm³ of distilled water instead of amylase solution.\nStep 7  Put one bag in each test-tube as shown in Fig. 1.1.\nStep 8  Return both test-tubes to the water-bath for 10 minutes.\nStep 9  Remove both bags.\nStep 10  Test the contents of each test-tube and each bag for starch and reducing sugars. Fig. 1.2 shows the recorded colours.",
+      "images": [
+        {
+          "label": "Fig. 1.1. Dialysis tubing in the two test-tubes",
+          "alt": "Two large test-tubes containing distilled water. Bag 1 contains amylase and starch suspension. Bag 2 contains water and starch suspension.",
+          "src": "assets/paper6/w19-62/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=2",
+          "caption": "Fig. 1.1. Dialysis tubing in the two test-tubes · 0610/62/O/N/19, question-paper page 2. © UCLES 2019.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 1.2. Colours recorded in the starch and reducing sugar tests",
+          "alt": "The results are listed for the contents inside and outside each bag. For bag 1, the starch and reducing sugar tests were brown and brick-red. For test-tube 1, they were brown and orange. For bag 2, they were blue-black and blue. For test-tube 2, they were brown and blue.",
+          "src": "assets/paper6/w19-62/q1-2.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=4",
+          "caption": "Fig. 1.2. Colours recorded in the starch and reducing sugar tests · 0610/62/O/N/19, question-paper page 4. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 1,
+          "prompt": "Name the solution used to test for starch.",
+          "markScheme": [
+            "Iodine solution."
+          ],
+          "id": "w19-62-1a"
+        },
+        {
+          "label": "1(b)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "Describe how the student would test for reducing sugars.",
+          "markScheme": [
+            "Add Benedict’s solution.",
+            "Heat the mixture."
+          ],
+          "id": "w19-62-1b"
+        },
+        {
+          "label": "1(c)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 1,
+          "prompt": "Suggest why the outside of the dialysis tubing bag was rinsed in step 5.",
+          "markScheme": [
+            "Rinsing removes any starch or amylase on the outside that could contaminate the test-tube water."
+          ],
+          "id": "w19-62-1c"
+        },
+        {
+          "label": "1(d)(i)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 3,
+          "prompt": "Prepare a table and use it to record the starch and reducing sugar test results shown in Fig. 1.2.",
+          "markScheme": [
+            "Use at least three columns, with a line separating the headings from the data.",
+            "Suitable headings include Sample, Colour after starch test, and Colour after reducing sugar test.",
+            "Record all eight colours. Bag 1: brown and brick-red. Test-tube 1: brown and orange. Bag 2: blue-black and blue. Test-tube 2: brown and blue."
+          ],
+          "id": "w19-62-1di"
+        },
+        {
+          "label": "1(d)(ii)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 3,
+          "prompt": "State three conclusions based on the results shown in Fig. 1.2.",
+          "markScheme": [
+            "Amylase breaks down starch and produces reducing sugars. Starch remained in the bag without amylase.",
+            "Reducing sugars can pass through the tubing. They were detected in the liquid outside bag 1.",
+            "Starch cannot pass through the tubing. Bag 2 still contained starch but test-tube 2 did not.",
+            "Other correctly stated conclusions from the individual test results may also be credited."
+          ],
+          "id": "w19-62-1dii"
+        },
+        {
+          "label": "1(e)",
+          "sourcePage": 5,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "State two variables kept constant during the investigation.",
+          "markScheme": [
+            "Any two of the following: volume of starch suspension, volume added in step 4, total liquid volume in each bag, volume of water in each test-tube, time in the test-tubes, or temperature."
+          ],
+          "id": "w19-62-1e"
+        },
+        {
+          "label": "1(f)",
+          "sourcePage": 6,
+          "markSchemePage": 5,
+          "marks": 6,
+          "prompt": "Plan an investigation using dialysis tubing to find out how temperature affects amylase activity.",
+          "markScheme": [
+            "Use at least two temperatures. Keep each assigned temperature constant with a water-bath.",
+            "Put a mixture of amylase solution and starch suspension in each dialysis tubing bag. Rinse the outside and place the bags in test-tubes of distilled water.",
+            "Test for starch with iodine or reducing sugars with Benedict’s solution at set time intervals to compare rates.",
+            "Keep the concentrations and volumes of amylase and starch constant. Use the same volume of water in each test-tube.",
+            "Repeat each temperature at least twice more.",
+            "Wear goggles and use a suitable holder for hot test-tubes."
+          ],
+          "id": "w19-62-1f"
+        },
+        {
+          "label": "1(g)",
+          "sourcePage": 6,
+          "markSchemePage": 5,
+          "marks": 2,
+          "prompt": "Amylase is a protein. Describe how the student could find out whether the liquid in a large test-tube contained protein.",
+          "markScheme": [
+            "Add biuret reagent.",
+            "A positive result is a lilac, mauve or purple colour."
+          ],
+          "id": "w19-62-1g"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Leaf width, bar charts and plant cross-sections",
+      "chapterIds": [
+        2,
+        6,
+        8
+      ],
+      "context": "Plants of one species were grown under low, medium or high light intensity. The maximum width of each leaf was recorded in Table 2.1. Fig. 2.1 shows the three missing measurements for high light intensity. The line on each leaf shows its maximum width.\n\nFor 2(c), Fig. 2.2 is a root cross-section and Fig. 2.3 is a stem cross-section. For measurements with a ruler, print question-paper pages 8 and 10 at actual size.",
+      "images": [
+        {
+          "label": "Fig. 2.1. Three leaves grown in high light intensity",
+          "alt": "Three leaf outlines labelled 6, 7 and 8. A horizontal line on each leaf marks its maximum width.",
+          "src": "assets/paper6/w19-62/q2-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=8",
+          "caption": "Fig. 2.1. Three leaves grown in high light intensity · 0610/62/O/N/19, question-paper page 8. © UCLES 2019."
+        },
+        {
+          "label": "Table 2.1. Maximum leaf widths at three light intensities",
+          "alt": "Leaf numbers 1 to 8 are listed with measured widths in millimetres. The low-light column is 15, 12, 13, 13, 15, 14, 12, 15 with mean 14. The medium-light column is 43, 45, 48, 44, 47, 43, 12, 46 with mean 41. The high-light column starts with 27, 32, 26, 28, 27. Leaves 6, 7 and 8 and the high-light mean are blank.",
+          "src": "assets/paper6/w19-62/q2-2.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=8",
+          "caption": "Table 2.1. Maximum leaf widths at three light intensities · 0610/62/O/N/19, question-paper page 8. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 2.2. Root cross-section for 2(c)",
+          "alt": "A photomicrograph of a root cross-section with xylem labelled and a horizontal measurement line AB.",
+          "src": "assets/paper6/w19-62/q2-3.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=10",
+          "caption": "Fig. 2.2. Root cross-section for 2(c) · 0610/62/O/N/19, question-paper page 10. © UCLES 2019.",
+          "collapsed": true
+        },
+        {
+          "label": "Fig. 2.3. Stem cross-section for 2(c)(iii)",
+          "alt": "A photomicrograph of a stem cross-section at times 20 magnification, with one xylem region labelled.",
+          "src": "assets/paper6/w19-62/q2-4.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=11",
+          "caption": "Fig. 2.3. Stem cross-section for 2(c)(iii) · 0610/62/O/N/19, question-paper page 11. © UCLES 2019.",
+          "collapsed": true
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 8,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Measure the maximum widths of leaves 6, 7 and 8 in Fig. 2.1. Record them in Table 2.1.",
+          "markScheme": [
+            "Leaf 6: 26 mm. Leaf 7: 31 mm. Leaf 8: 26 mm. All three values have a tolerance of ±1 mm."
+          ],
+          "id": "w19-62-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "Calculate the mean width of leaves grown in high light intensity. Record it in Table 2.1.",
+          "markScheme": [
+            "(27 + 32 + 26 + 28 + 27 + 26 + 31 + 26) ÷ 8 = 27.875 mm, which is 28 mm to the nearest millimetre.",
+            "A correct mean using your measurements from part 2(a)(i) can also earn the mark."
+          ],
+          "id": "w19-62-2aii"
+        },
+        {
+          "label": "2(a)(iii)",
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "marks": 3,
+          "prompt": "Plot a bar chart of the mean leaf width for low, medium and high light intensity using the data in Table 2.1.",
+          "markScheme": [
+            "Label the axes Average maximum leaf width / mm and Light intensity, with categories low, medium and high.",
+            "Use an even scale and at least half of the grid in each direction.",
+            "Plot three equal-width bars of 14, 41 and 28 mm respectively, with gaps of at least one small square."
+          ],
+          "images": [
+            {
+              "label": "Original bar-chart grid for 2(a)(iii)",
+              "alt": "A blank rectangular graph grid for plotting the mean leaf width for each light intensity.",
+              "src": "assets/paper6/w19-62/2-a-iii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_62.pdf#page=9",
+              "caption": "Original bar-chart grid for 2(a)(iii) · 0610/62/O/N/19, question-paper page 9. © UCLES 2019."
+            }
+          ],
+          "id": "w19-62-2aiii"
+        },
+        {
+          "label": "2(a)(iv)",
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "Circle one anomalous measurement in Table 2.1. Give a reason for your choice.",
+          "markScheme": [
+            "Circle 12 mm for leaf 7 in the medium light intensity column.",
+            "The rest of that group ranges from 43 mm to 48 mm, so 12 mm does not fit the pattern."
+          ],
+          "id": "w19-62-2aiv"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "State the independent variable in the leaf-width investigation.",
+          "markScheme": [
+            "Light intensity."
+          ],
+          "id": "w19-62-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 6,
+          "marks": 1,
+          "prompt": "State the dependent variable in the leaf-width investigation.",
+          "markScheme": [
+            "The maximum width of each leaf."
+          ],
+          "id": "w19-62-2bii"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 6,
+          "marks": 4,
+          "prompt": "Make a large drawing of the root cross-section in Fig. 2.2 to show its different regions. Do not draw individual cells.",
+          "markScheme": [
+            "Use clear, single, continuous lines.",
+            "Make the drawing at least 82 mm wide at the original paper scale.",
+            "Include at least three layers and the central stele.",
+            "Show the indented outline of the central vascular tissue."
+          ],
+          "id": "w19-62-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 11,
+          "markSchemePage": 6,
+          "marks": 2,
+          "prompt": "Measure line AB in Fig. 2.2 in millimetres. The actual diameter of the root is 2 mm. Calculate magnification using length of line AB ÷ actual diameter of the root.",
+          "markScheme": [
+            "AB measures 81 mm, with a tolerance of ±1 mm.",
+            "81 mm ÷ 2 mm = ×40.5. Accept ×40 to ×41."
+          ],
+          "id": "w19-62-2cii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 11,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "State two differences between the root in Fig. 2.2 and the stem in Fig. 2.3.",
+          "markScheme": [
+            "The root has central xylem. The stem has xylem in vascular bundles towards the outside.",
+            "The root xylem is grouped together. The stem xylem occurs in separated bundles.",
+            "Other visible comparisons may be accepted, including the more circular outline of the root or a larger central xylem region in the root. Compare both specimens."
+          ],
+          "id": "w19-62-2ciii"
+        },
+        {
+          "label": "2(d)(i)",
+          "sourcePage": 12,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "Describe how a student could measure the area of a leaf.",
+          "markScheme": [
+            "Trace the leaf on a sheet with a square grid, or place a transparent grid over the leaf.",
+            "Count the squares covered by the leaf. For example, count a square that is at least half covered as one square."
+          ],
+          "id": "w19-62-2di"
+        },
+        {
+          "label": "2(d)(ii)",
+          "sourcePage": 12,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Suggest why measuring leaf area can be better than measuring maximum leaf width.",
+          "markScheme": [
+            "Leaves of the same maximum width can have different lengths or outlines, and therefore different areas."
+          ],
+          "id": "w19-62-2dii"
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "0610-on19-63",
+  "code": "0610/63/O/N/19",
+  "session": "October/November 2019",
+  "minutes": 60,
+  "totalMarks": 40,
+  "questionPaperUrl": "papers/0610_w19_qp_63.pdf",
+  "markSchemeUrl": "papers/0610_w19_ms_63.pdf",
+  "assessmentNote": "Paper 6 Alternative to Practical. Show your working and use appropriate units.",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Light and photosynthesis in a chloroplast suspension",
+      "chapterIds": [
+        2,
+        6
+      ],
+      "context": "A student investigated the effect of light on photosynthesis in a chloroplast suspension. DCPIP is blue. During photosynthesis it loses its blue colour, so the suspension appears green.\n\nStep 1. Crush eight green leaves in ice-cold buffer solution.\nStep 2. Filter the mixture to obtain a chloroplast suspension.\nStep 3. Wrap one test-tube in aluminium foil to exclude light. Leave the other uncovered.\nStep 4. Use a plastic pipette to add 2 cm³ of chloroplast suspension to each tube.\nStep 5. Use a syringe to add 5 cm³ of DCPIP solution to each tube and fit stoppers.\nStep 6. Put both test-tubes in a water bath containing ice-cold water near a bright light.\nStep 7. Leave the tubes in the bright light for five minutes.\nStep 8. Record the colour in the uncovered tube. Remove the foil and record the colour in the covered tube.",
+      "images": [
+        {
+          "label": "Fig. 1.1. Recorded colours in light and dark",
+          "alt": "The student recorded green for the test-tube in light and blue for the covered test-tube in darkness.",
+          "src": "assets/paper6/w19-63/q1-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_63.pdf#page=2",
+          "caption": "Fig. 1.1. Recorded colours in light and dark · 0610/63/O/N/19, question-paper page 2. © UCLES 2019."
+        },
+        {
+          "label": "Fig. 1.2. Water-bath thermometers",
+          "alt": "Two thermometer scales marked 0, 10, 20 and 30, with the first labelled at the start and the second after five minutes.",
+          "src": "assets/paper6/w19-63/q1-2.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_63.pdf#page=4",
+          "caption": "Fig. 1.2. Water-bath thermometers · 0610/63/O/N/19, question-paper page 4. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "1(a)(i)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "Prepare a table and record the results from Fig. 1.1.",
+          "markScheme": [
+            "Use a ruled table with at least two columns. Separate suitable headings from the data.",
+            "Record green for the light condition and blue for the dark condition."
+          ],
+          "id": "w19-63-1ai"
+        },
+        {
+          "label": "1(a)(ii)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "Identify the independent variable and the dependent variable in this investigation.",
+          "markScheme": [
+            "Independent variable: exposure to light, with one light condition and one dark condition.",
+            "Dependent variable: the colour of the mixture in the test-tube."
+          ],
+          "id": "w19-63-1aii"
+        },
+        {
+          "label": "1(a)(iii)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "State two variables that were kept constant in this investigation.",
+          "markScheme": [
+            "Award one mark each for two appropriate controlled variables. Examples include volume or concentration of chloroplast suspension, volume or concentration of DCPIP, time, leaf age or type, temperature, or buffer solution and pH."
+          ],
+          "id": "w19-63-1aiii"
+        },
+        {
+          "label": "1(a)(iv)",
+          "sourcePage": 3,
+          "markSchemePage": 4,
+          "marks": 1,
+          "prompt": "State a conclusion for these results.",
+          "markScheme": [
+            "Light is needed for photosynthesis. The mixture lost its blue colour in the light and remained blue in darkness."
+          ],
+          "id": "w19-63-1aiv"
+        },
+        {
+          "label": "1(b)",
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "marks": 2,
+          "prompt": "In step 6 a thermometer was placed in the water bath. Read Fig. 1.2 to record the temperature at the start and the temperature after five minutes. Include the units.",
+          "markScheme": [
+            "The readings are 2 °C at the start and 8 °C after five minutes. Award one mark for both readings and one for the unit °C."
+          ],
+          "id": "w19-63-1b"
+        },
+        {
+          "label": "1(c)(i)",
+          "sourcePage": 4,
+          "markSchemePage": 4,
+          "marks": 1,
+          "prompt": "The investigation was not repeated. Suggest why it would be advisable to repeat it.",
+          "markScheme": [
+            "Repeats help identify anomalous results or outliers."
+          ],
+          "id": "w19-63-1ci"
+        },
+        {
+          "label": "1(c)(ii)",
+          "sourcePage": 5,
+          "markSchemePage": 5,
+          "marks": 2,
+          "prompt": "Identify one other source of error in this investigation and suggest a matching improvement.",
+          "markScheme": [
+            "The water bath warmed up. Insulate it, shield it from the heat source or add more ice to maintain the intended temperature.",
+            "Alternatively, the chloroplasts may settle. Stir the suspension before measuring it out.",
+            "Alternatively, a plastic pipette gives an inaccurate volume. Use a syringe or burette to measure the suspension.",
+            "Alternatively, judging colour by eye is subjective. Use a colour chart, a white background or a colorimeter.",
+            "Credit one valid error with its matching improvement. See the published scheme for other pairs."
+          ],
+          "id": "w19-63-1cii"
+        },
+        {
+          "label": "1(d)",
+          "sourcePage": 5,
+          "markSchemePage": 6,
+          "marks": 6,
+          "prompt": "Describe how a student could use DCPIP to investigate the effect of temperature on the rate of photosynthesis in a chloroplast suspension.",
+          "markScheme": [
+            "Prepare chloroplast suspension and add DCPIP as in the given method. Use equal volumes and concentrations of both, and keep pH constant. Credit up to two points from the given method.",
+            "Use at least two temperatures and maintain each with a temperature-controlled water bath. Let the solutions reach the set temperature before mixing.",
+            "Record time to the same colour endpoint, or measure the reduction in blue colour after a fixed time. A tube without DCPIP provides a colour comparison.",
+            "Keep light intensity or distance from the lamp constant. Use chloroplasts from the same plant and keep carbon dioxide concentration the same.",
+            "Repeat each treatment at least twice and use appropriate protection, such as goggles or tongs for handling hot equipment.",
+            "The published scheme also accepts a suitable control with no chloroplasts, boiled chloroplasts or glass beads."
+          ],
+          "id": "w19-63-1d"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Stomata, sucrose, and pineapple",
+      "chapterIds": [
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "context": "Fig. 2.1 shows part of the lower epidermis of a leaf.\n\nFor part (b), a student left strips of leaf epidermis in different sucrose concentrations for one hour and measured the width of ten stomatal openings in each solution. The results are in Table 2.1.\n\nFor part (c), scientists investigated how many stomata were open in pineapple plants at different times of day. Pineapple plants are adapted to hot, dry conditions. In Table 2.2, 00:00 is midnight.",
+      "images": [
+        {
+          "label": "Fig. 2.1. Lower epidermis of a leaf",
+          "alt": "Photomicrograph showing the stoma, guard cell and epidermal cell labels. A line MN crosses the guard cells and stoma. The printed magnification is ×400.",
+          "src": "assets/paper6/w19-63/q2-1.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_63.pdf#page=6",
+          "caption": "Fig. 2.1. Lower epidermis of a leaf · 0610/63/O/N/19, question-paper page 6. © UCLES 2019."
+        },
+        {
+          "label": "Table 2.1. Stomatal opening in different sucrose concentrations",
+          "alt": "Widths in micrometres. At 0% sucrose: 5, 6, 7, 5, 5, 6, 7, 5, 7, 6, average 5.9. At 5%: 3, 4, 3, 3, 4, 3, 2, 3, 3, 2, average blank. At 20%: 1, 2, 1, 2, 1, 1, 5, 1, 2, 1, average 1.7.",
+          "src": "assets/paper6/w19-63/q2-2.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_63.pdf#page=7",
+          "caption": "Table 2.1. Stomatal opening in different sucrose concentrations · 0610/63/O/N/19, question-paper page 7. © UCLES 2019."
+        },
+        {
+          "label": "Table 2.2. Average number of open stomata in pineapple",
+          "alt": "Open stomata per square millimetre at 00:00, 04:00, 08:00, 12:00, 16:00 and 20:00 were 77, 61, 22, 4, 10 and 51, respectively.",
+          "src": "assets/paper6/w19-63/q2-3.webp",
+          "sourcePageUrl": "papers/0610_w19_qp_63.pdf#page=8",
+          "caption": "Table 2.2. Average number of open stomata in pineapple · 0610/63/O/N/19, question-paper page 8. © UCLES 2019."
+        }
+      ],
+      "parts": [
+        {
+          "label": "2(a)(i)",
+          "sourcePage": 6,
+          "markSchemePage": 7,
+          "marks": 4,
+          "prompt": "Make a large drawing of Fig. 2.1. Do not label your drawing.",
+          "markScheme": [
+            "Use single clear lines without shading.",
+            "The drawing takes up at least half the available space.",
+            "Show the bottom epidermal cell larger than the top epidermal cell.",
+            "Show the thickened inner walls of the guard cells."
+          ],
+          "id": "w19-63-2ai"
+        },
+        {
+          "label": "2(a)(ii)",
+          "sourcePage": 7,
+          "markSchemePage": 7,
+          "marks": 3,
+          "prompt": "Measure line MN in Fig. 2.1 in millimetres. Using the printed magnification, calculate the actual width of the guard cells and stoma along MN to two decimal places.\n\nMagnification = length MN in Fig. 2.1 ÷ actual width.\n\nFor the ruler reading, print question-paper page 6 at actual size.",
+          "markScheme": [
+            "The line measures 31 ± 1 mm on the printed question paper.",
+            "Divide the measured width by 400. From 31 mm, the actual width is 0.0775 mm, which rounds to 0.08 mm.",
+            "Allow the corresponding result from the student's measurement in accordance with the mark scheme."
+          ],
+          "id": "w19-63-2aii"
+        },
+        {
+          "label": "2(b)(i)",
+          "sourcePage": 7,
+          "markSchemePage": 7,
+          "marks": 1,
+          "prompt": "Circle one measurement in Table 2.1 that could be anomalous.",
+          "markScheme": [
+            "The 5 μm result at 20% sucrose, measurement 7."
+          ],
+          "id": "w19-63-2bi"
+        },
+        {
+          "label": "2(b)(ii)",
+          "sourcePage": 7,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "Calculate the average width of the stomatal openings at 5% sucrose. Include the unit.",
+          "markScheme": [
+            "The ten widths total 30 μm. Dividing by ten gives an average of 3.0 μm."
+          ],
+          "id": "w19-63-2bii"
+        },
+        {
+          "label": "2(c)(i)",
+          "sourcePage": 8,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "Calculate the percentage change in the average number of open stomata per mm² between 16:00 and 20:00.",
+          "markScheme": [
+            "The count increased from 10 to 51. Percentage change = (51 − 10) ÷ 10 × 100 = 410%."
+          ],
+          "id": "w19-63-2ci"
+        },
+        {
+          "label": "2(c)(ii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 3,
+          "prompt": "Plot a bar chart on the grid to show the data in Table 2.2.",
+          "markScheme": [
+            "Label the axes with time of day and average number of open stomata per mm².",
+            "Use an even scale. Occupy at least half the grid in both directions and identify the bars clearly.",
+            "Plot all six values accurately to within half a small square."
+          ],
+          "images": [
+            {
+              "label": "Original bar-chart grid for 2(c)(ii)",
+              "alt": "Blank grid for a bar chart of time of day and average number of open stomata per square millimetre.",
+              "src": "assets/paper6/w19-63/2-c-ii-1.webp",
+              "sourcePageUrl": "papers/0610_w19_qp_63.pdf#page=9",
+              "caption": "Original bar-chart grid for 2(c)(ii) · 0610/63/O/N/19, question-paper page 9. © UCLES 2019."
+            }
+          ],
+          "id": "w19-63-2cii"
+        },
+        {
+          "label": "2(c)(iii)",
+          "sourcePage": 9,
+          "markSchemePage": 7,
+          "marks": 2,
+          "prompt": "Use your graph to describe how the average number of open stomata per mm² changes throughout the day.",
+          "markScheme": [
+            "The average number decreases from midnight to midday and then increases.",
+            "Support the description with data, such as 77 per mm² at 00:00 and the lowest value of 4 per mm² at 12:00."
+          ],
+          "id": "w19-63-2ciii"
+        },
+        {
+          "label": "2(d)(i)",
+          "sourcePage": 10,
+          "markSchemePage": 8,
+          "marks": 1,
+          "prompt": "As fruit ripens, its starch is converted into reducing sugars. Name the substance used to test for starch.",
+          "markScheme": [
+            "Iodine solution."
+          ],
+          "id": "w19-63-2di"
+        },
+        {
+          "label": "2(d)(ii)",
+          "sourcePage": 10,
+          "markSchemePage": 8,
+          "marks": 4,
+          "prompt": "Describe a procedure to show that pineapple juice contains a reducing sugar. Include a safety precaution.",
+          "markScheme": [
+            "Add Benedict’s solution to a sample of pineapple juice and heat it in a hot water bath.",
+            "A change from blue to green, yellow, orange or brick-red indicates a reducing sugar.",
+            "Wear goggles or gloves, or use a test-tube holder or tongs when working with the hot water bath."
+          ],
+          "id": "w19-63-2dii"
+        }
+      ]
+    }
+  ]
+}
+);

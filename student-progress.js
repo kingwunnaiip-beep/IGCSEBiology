@@ -6,6 +6,8 @@
   const profilePrefix = 'igcse0610-student-v1:';
   const activeKey = 'igcse0610-active-student-v1';
   const queuePrefix = 'igcse0610-progress-event-v1:';
+  const recoveryPrefix = 'igcse0610-recovered-progress-v1:';
+  const recoveredAt = '1970-01-01T00:00:00.000Z';
   const ackType = 'igcse0610-progress-ack';
   const uuidPattern = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
   const googleOrigin = /^https:\/\/(?:script\.google\.com|(?:[a-z0-9-]+-)?script\.googleusercontent\.com)$/i;
@@ -73,6 +75,7 @@
           if (!studentClass) continue;
           result.set(profile.id, {
             id: profile.id, name: nameFrom(profile.name), studentClass, useExisting: profile.useExisting === true,
+            recoverLegacy: profile.recoverLegacy === true,
           });
         }
       } catch (_) {}
@@ -95,7 +98,7 @@
 
   const inMemory = new Map();
   const recentFinishes = new Map();
-  let timer, flight, retryDelay = 3000, lastStatus = '';
+  let timer, flight, retryDelay = 3000, lastStatus = '', recoveryWaiting = false, recoveryBlocked = false;
   let status, syncButton;
 
   function progressFields(value) {
@@ -122,7 +125,75 @@
     } catch (_) {
       // Progress that could not be stored can still be sent while this page is open.
     }
-    return [...items.values()].sort((first, second) => first.at.localeCompare(second.at));
+    return [...items.values()];
+  }
+
+  function recoveryRecord(paper, row, saved, owner) {
+    let reference, possible, earned;
+    if (paper === 2) {
+      const [questionId, itemReference, correct, optionCount] = row;
+      const answer = saved.answers?.[questionId];
+      if (answer?.checked !== true || typeof answer.selected !== 'string' ||
+        !/^[A-Z]$/.test(answer.selected) || answer.selected.charCodeAt(0) - 65 >= (optionCount ?? 4)) return null;
+      reference = itemReference;
+      possible = 1;
+      earned = Number(answer.selected === correct);
+    } else {
+      const [paperId, partId, itemReference, marks] = row;
+      earned = saved[paperId]?.[partId]?.score;
+      if (!Number.isInteger(earned) || earned < 0 || earned > marks) return null;
+      reference = itemReference;
+      possible = marks;
+    }
+    return {
+      id: id(), at: recoveredAt, recovered: true, name: owner.name, studentClass: owner.studentClass,
+      paper, action: paper === 2 ? 'checked' : 'self-marked',
+      reference, earned, possible, completed: 1, total: 1,
+    };
+  }
+
+  function recoverSavedProgress(queued) {
+    const catalog = window.StudentProgressCatalog;
+    if (!catalog) return;
+    const owners = profiles();
+    const legacyOwner = owners.find(owner => owner.useExisting) ?? owners.find(owner => owner.recoverLegacy);
+    recoveryWaiting = false;
+    recoveryBlocked = false;
+    let slots = Math.max(0, 40 - queued.filter(event => event.recovered === true).length);
+    for (const owner of owners) {
+      const stores = owner.id === legacyOwner?.id ? ['profile', 'legacy'] : ['profile'];
+      for (const [store, paper] of stores.flatMap(store => [2, 4, 6].map(paper => [store, paper]))) {
+        const base = `igcse0610-paper${paper}-v1`;
+        const source = store === 'legacy' ? base : `${base}:student:${owner.id}`;
+        const progress = read(source);
+        const marker = `${recoveryPrefix}${owner.id}:${paper}:${store}`;
+        const rows = catalog[paper];
+        const savedCursor = read(marker);
+        if (!progress || !Array.isArray(rows) || savedCursor === true) continue;
+        const pendingReferences = new Set(queued.filter(event =>
+          event.paper === paper && event.action !== 'finished' && sameStudent(event, owner)
+        ).map(event => event.reference));
+        const start = Number.isInteger(savedCursor) && savedCursor >= 0 ? savedCursor : 0;
+        for (let index = start; index < rows.length; index++) {
+          const event = recoveryRecord(paper, rows[index], progress, owner);
+          if (!event || pendingReferences.has(event.reference) || !progressFields(event)) continue;
+          if (!slots || !write(queuePrefix + event.id, event)) {
+            recoveryWaiting = true;
+            recoveryBlocked = slots > 0;
+            write(marker, index);
+            return;
+          }
+          queued.push(event);
+          pendingReferences.add(event.reference);
+          slots--;
+        }
+        if (!write(marker, true)) {
+          recoveryWaiting = true;
+          recoveryBlocked = true;
+          return;
+        }
+      }
+    }
   }
 
   function record(value) {
@@ -156,7 +227,7 @@
     if (!status) return;
     const waiting = pending().filter(event => sameStudent(event, student)).length;
     const waitingText = waiting === 1 ? '1 update waiting.' : `${waiting} updates waiting.`;
-    const message = inMemory.size ? 'Browser storage is full or unavailable. Keep this page open until your progress syncs.'
+    const message = inMemory.size || (recoveryBlocked && !waiting) ? 'Browser storage is full or unavailable. Keep this page open until your progress syncs.'
       : !endpoint ? `Google Sheets is not connected.${waiting ? ' ' + waitingText : ''}`
       : flight && waiting ? 'Sending progress…'
       : waiting && !navigator.onLine ? `Offline. ${waitingText}`
@@ -186,7 +257,10 @@
 
   function send() {
     if (flight || !navigator.onLine) return;
-    const batch = pending().slice(0, 20);
+    const queued = pending();
+    if (recoveryWaiting) recoverSavedProgress(queued);
+    const batch = queued.sort((first, second) => Number(first.recovered === true) - Number(second.recovered === true)
+      || first.at.localeCompare(second.at)).slice(0, 20);
     if (!batch.length) return;
     const requestId = id();
     const frame = document.createElement('iframe');
@@ -219,7 +293,7 @@
         }
         lastStatus = 'sent';
         retryDelay = 3000;
-        if (pending().length) schedule(300);
+        if (pending().length || recoveryWaiting) schedule(300);
       } else {
         lastStatus = 'retry';
         schedule(retryDelay);
@@ -264,9 +338,9 @@
         </div>
         <label id="student-progress-legacy-label" hidden>
           <input type="checkbox" id="student-progress-legacy">
-          Keep this browser’s earlier practice for this student
+          Include this browser’s earlier practice in this student’s progress sync
         </label>
-        <p class="student-progress-privacy">Your name, class and scores are shared with your teacher when Google Sheets is connected.</p>
+        <p class="student-progress-privacy">Your name, class and saved scores sync to your teacher’s Google Sheet when connected.</p>
         <p class="student-progress-error" role="alert" hidden></p>
         <div class="student-progress-actions">
           <button id="student-progress-cancel" type="button" hidden>Cancel</button>
@@ -315,16 +389,20 @@
       }
       const known = profiles();
       const identity = {name, studentClass};
-      if (student && sameStudent(student, identity)) {
+      const activeMatch = student && sameStudent(student, identity);
+      const claimLegacy = !legacyLabel.hidden && legacyInput.checked
+        && !known.some(item => item.useExisting || item.recoverLegacy);
+      if (activeMatch && !claimLegacy) {
         dialog.close();
         return;
       }
-      const profile = known.filter(item => sameStudent(item, identity))
-        .sort((first, second) => first.id.localeCompare(second.id))[0] ?? {
+      const profile = (activeMatch ? student : known.filter(item => sameStudent(item, identity))
+        .sort((first, second) => first.id.localeCompare(second.id))[0]) ?? {
           id: id(),
           ...identity,
-          useExisting: !legacyLabel.hidden && legacyInput.checked && !known.some(item => item.useExisting),
+          useExisting: claimLegacy && !known.length,
         };
+      if (claimLegacy && !profile.useExisting) profile.recoverLegacy = true;
       const stored = write(profilePrefix + profile.id, profile);
       const storedForTab = write(profilePrefix + profile.id, profile, 'sessionStorage');
       const activeInTab = write(activeKey, profile.id, 'sessionStorage');
@@ -343,7 +421,7 @@
       updateOtherClass();
       error.hidden = true;
       cancel.hidden = !student;
-      legacyLabel.hidden = profiles().length > 0 || !hasEarlierPractice();
+      legacyLabel.hidden = profiles().some(item => item.useExisting || item.recoverLegacy) || !hasEarlierPractice();
       dialog.showModal();
     }
 
@@ -376,12 +454,16 @@
     updateStatus();
   });
   window.addEventListener('offline', updateStatus);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) schedule(0);
+  });
   window.addEventListener('storage', event => {
     if (event.key?.startsWith(queuePrefix)) {
       updateStatus();
       if (event.newValue) schedule(700);
     }
   });
+  recoverSavedProgress(pending());
   mount();
   schedule(500);
 })();

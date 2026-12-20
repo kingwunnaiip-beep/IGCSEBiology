@@ -1,0 +1,342 @@
+(() => {
+  'use strict';
+
+  const classes = ['Moonstone', 'Diamond', 'Jade', 'Ruby', 'Peridot', 'Sapphire', 'Spinel'];
+  const profilePrefix = 'igcse0610-student-v1:';
+  const activeKey = 'igcse0610-active-student-v1';
+  const queuePrefix = 'igcse0610-progress-event-v1:';
+  const ackType = 'igcse0610-progress-ack';
+  const uuidPattern = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
+  const googleOrigin = /^https:\/\/(?:script\.google\.com|(?:[a-z0-9-]+-)?script\.googleusercontent\.com)$/i;
+  const actions = ['checked', 'self-marked', 'mark-cleared', 'finished'];
+  const configuredUrl = String(window.STUDENT_PROGRESS_CONFIG?.endpoint ?? '').trim();
+  const endpoint = /^https:\/\/script\.google\.com\/(?:a\/macros\/[^/]+\/s|macros\/s)\/[A-Za-z0-9_-]+\/exec\/?$/.test(configuredUrl)
+    ? configuredUrl : '';
+
+  function read(key, store = 'localStorage') {
+    try {
+      return JSON.parse(window[store].getItem(key));
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function write(key, value, store = 'localStorage') {
+    try {
+      window[store].setItem(key, JSON.stringify(value));
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function id() {
+    if (crypto.randomUUID) return crypto.randomUUID();
+    const bytes = crypto.getRandomValues(new Uint8Array(16));
+    bytes[6] = (bytes[6] & 15) | 64;
+    bytes[8] = (bytes[8] & 63) | 128;
+    const hex = Array.from(bytes, byte => byte.toString(16).padStart(2, '0')).join('');
+    return hex.replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, '$1-$2-$3-$4-$5');
+  }
+
+  function nameFrom(value) {
+    return typeof value === 'string' ? value.trim().replace(/\s+/g, ' ').normalize('NFC') : '';
+  }
+
+  function validName(name) {
+    return Boolean(name && name.length <= 80 && !/[\u0000-\u001f\u007f]/u.test(name));
+  }
+
+  function profiles() {
+    const result = new Map();
+    for (const store of ['sessionStorage', 'localStorage']) {
+      try {
+        for (const key of Object.keys(window[store])) {
+          if (!key.startsWith(profilePrefix)) continue;
+          const profile = read(key, store);
+          if (typeof profile?.id === 'string' && uuidPattern.test(profile.id) && key === profilePrefix + profile.id
+            && validName(profile.name) && classes.includes(profile.studentClass)) result.set(profile.id, profile);
+        }
+      } catch (_) {}
+    }
+    return [...result.values()];
+  }
+
+  const activeId = read(activeKey, 'sessionStorage') ?? read(activeKey);
+  const student = profiles().find(profile => profile.id === activeId);
+  function storageKey(base) {
+    return student?.useExisting ? base : `${base}:student:${student?.id ?? 'pending'}`;
+  }
+
+  function hasEarlierPractice() {
+    for (const paper of [2, 4, 6]) {
+      if (read(`igcse0610-paper${paper}-v1`) || read(`igcse0610-paper${paper}-annotations-v1`)) return true;
+    }
+    return false;
+  }
+
+  const inMemory = new Map();
+  const recentFinishes = new Map();
+  let timer, flight, retryDelay = 3000, lastStatus = '';
+  let status, syncButton;
+
+  function progressFields(value) {
+    return [2, 4, 6].includes(value?.paper) && actions.includes(value.action)
+      && typeof value.reference === 'string' && Array.from(value.reference).length <= 90
+      && [value.possible, value.completed, value.total].every(number => Number.isInteger(number) && number >= 0 && number <= 100000)
+      && value.completed <= value.total
+      && (value.action === 'mark-cleared' ? value.earned === null
+        : Number.isInteger(value.earned) && value.earned >= 0 && value.earned <= value.possible);
+  }
+
+  function pending() {
+    const items = new Map(inMemory);
+    try {
+      for (const key of Object.keys(localStorage)) {
+        if (!key.startsWith(queuePrefix)) continue;
+        const event = read(key);
+        if (!event || key !== queuePrefix + event.id || !uuidPattern.test(event.id)
+          || typeof event.at !== 'string' || !Number.isFinite(Date.parse(event.at)) || !validName(event.name)
+          || !classes.includes(event.studentClass) || !progressFields(event)) continue;
+        items.set(event.id, event);
+      }
+    } catch (_) {
+      // Progress that could not be stored can still be sent while this page is open.
+    }
+    return [...items.values()].sort((first, second) => first.at.localeCompare(second.at));
+  }
+
+  function record(value) {
+    if (!student || typeof value?.reference !== 'string') return;
+    const {paper, action, earned, possible, completed, total} = value;
+    const reference = Array.from(value.reference.trim()).slice(0, 90).join('');
+    const score = {paper, action, reference, earned, possible, completed, total};
+    if (!progressFields(score)) return;
+    if (action === 'finished') {
+      const signature = JSON.stringify(score);
+      const prior = recentFinishes.get(paper);
+      const now = Date.now();
+      if (prior?.signature === signature && now - prior.at < 5000) return;
+      recentFinishes.set(paper, {signature, at: now});
+    } else {
+      recentFinishes.delete(paper);
+    }
+    const event = {
+      id: id(),
+      at: new Date().toISOString(),
+      name: student.name,
+      studentClass: student.studentClass,
+      ...score,
+    };
+    if (!write(queuePrefix + event.id, event)) inMemory.set(event.id, event);
+    updateStatus();
+    schedule(350);
+  }
+
+  function updateStatus() {
+    if (!status) return;
+    const waiting = pending().filter(event => event.name === student?.name && event.studentClass === student.studentClass).length;
+    const waitingText = waiting === 1 ? '1 update waiting.' : `${waiting} updates waiting.`;
+    const message = inMemory.size ? 'Browser storage is full or unavailable. Keep this page open until your progress syncs.'
+      : !endpoint ? `Google Sheets is not connected.${waiting ? ' ' + waitingText : ''}`
+      : flight && waiting ? 'Sending progress…'
+      : waiting && !navigator.onLine ? `Offline. ${waitingText}`
+      : waiting && lastStatus === 'retry' ? `Sync unavailable. ${waitingText}`
+      : waiting ? waitingText
+      : lastStatus === 'sent' ? 'Progress sent to Google Sheets.' : 'Progress sync is ready.';
+    if (status.textContent !== message) status.textContent = message;
+    syncButton.hidden = !endpoint || !waiting;
+    syncButton.disabled = Boolean(flight);
+  }
+
+  function schedule(delay) {
+    if (!student || !endpoint || !navigator.onLine || flight) return;
+    clearTimeout(timer);
+    timer = setTimeout(send, delay);
+  }
+
+  function cameFromFrame(source, frame) {
+    for (let ancestor = source; ancestor && ancestor !== window;) {
+      if (ancestor === frame.contentWindow) return true;
+      const parent = ancestor.parent;
+      if (ancestor === parent) break;
+      ancestor = parent;
+    }
+    return false;
+  }
+
+  function send() {
+    if (flight || !navigator.onLine) return;
+    const batch = pending().slice(0, 20);
+    if (!batch.length) return;
+    const requestId = id();
+    const frame = document.createElement('iframe');
+    frame.hidden = true;
+    frame.name = `student-progress-${requestId}`;
+    frame.title = 'Google Sheets progress sync';
+    const form = document.createElement('form');
+    form.hidden = true;
+    form.method = 'POST';
+    form.action = endpoint;
+    form.target = frame.name;
+    for (const [name, value] of Object.entries({requestId, payload: JSON.stringify(batch)})) {
+      const input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = name;
+      input.value = value;
+      form.append(input);
+    }
+    const started = setTimeout(() => finish(false), 15000);
+    function finish(accepted) {
+      clearTimeout(started);
+      window.removeEventListener('message', acknowledge);
+      frame.remove();
+      form.remove();
+      flight = null;
+      if (accepted) {
+        for (const event of batch) {
+          inMemory.delete(event.id);
+          try { localStorage.removeItem(queuePrefix + event.id); } catch (_) {}
+        }
+        lastStatus = 'sent';
+        retryDelay = 3000;
+        if (pending().length) schedule(300);
+      } else {
+        lastStatus = 'retry';
+        schedule(retryDelay);
+        retryDelay = Math.min(60000, retryDelay * 2);
+      }
+      updateStatus();
+    }
+    function acknowledge(event) {
+      if (event.data?.type !== ackType || event.data.requestId !== requestId
+        || typeof event.data.accepted !== 'boolean' || !googleOrigin.test(event.origin)
+        || !cameFromFrame(event.source, frame)) return;
+      finish(event.data.accepted);
+    }
+    flight = requestId;
+    window.addEventListener('message', acknowledge);
+    document.body.append(frame, form);
+    form.submit();
+    updateStatus();
+  }
+
+  window.StudentProgress = {storageKey, record};
+
+  function mount() {
+    const dialog = document.createElement('dialog');
+    dialog.id = 'student-progress-dialog';
+    dialog.className = 'student-progress-dialog';
+    dialog.setAttribute('aria-labelledby', 'student-progress-title');
+    dialog.innerHTML = `
+      <form class="student-progress-form">
+        <h2 id="student-progress-title">Student details</h2>
+        <div class="student-progress-fields">
+          <label for="student-progress-name">Name</label>
+          <input id="student-progress-name" name="studentName" type="text" autocomplete="off" maxlength="80" required autofocus>
+          <label for="student-progress-class">Class</label>
+          <select id="student-progress-class" name="studentClass" required>
+            <option value="">Select your class</option>
+          </select>
+        </div>
+        <label id="student-progress-legacy-label" hidden>
+          <input type="checkbox" id="student-progress-legacy">
+          Keep this browser’s earlier practice for this student
+        </label>
+        <p class="student-progress-privacy">Your name, class, and scores are shared with your teacher when Google Sheets is connected.</p>
+        <p class="student-progress-error" role="alert" hidden></p>
+        <div class="student-progress-actions">
+          <button id="student-progress-cancel" type="button" hidden>Cancel</button>
+          <button id="student-progress-continue" type="submit">Start practice</button>
+        </div>
+      </form>`;
+    const form = dialog.querySelector('form');
+    const nameInput = dialog.querySelector('#student-progress-name');
+    const classInput = dialog.querySelector('#student-progress-class');
+    const legacyInput = dialog.querySelector('#student-progress-legacy');
+    const legacyLabel = dialog.querySelector('#student-progress-legacy-label');
+    const cancel = dialog.querySelector('#student-progress-cancel');
+    const error = dialog.querySelector('.student-progress-error');
+    classInput.append(...classes.map(value => new Option(value, value)));
+    dialog.addEventListener('cancel', event => { if (!student) event.preventDefault(); });
+    cancel.addEventListener('click', () => dialog.close());
+    nameInput.addEventListener('input', () => nameInput.setCustomValidity(''));
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const name = nameFrom(nameInput.value);
+      const studentClass = classInput.value;
+      if (!validName(name)) {
+        nameInput.setCustomValidity('Enter your name.');
+        nameInput.reportValidity();
+        return;
+      }
+      if (!classes.includes(studentClass)) return;
+      const known = profiles();
+      let profile = known.find(item => item.studentClass === studentClass && item.name.toLowerCase() === name.toLowerCase());
+      if (profile?.id === student?.id && profile) {
+        dialog.close();
+        return;
+      }
+      if (!profile) {
+        profile = {id: id(), name, studentClass, useExisting: !legacyLabel.hidden && legacyInput.checked
+          && !known.some(item => item.useExisting)};
+      }
+      const stored = write(profilePrefix + profile.id, profile);
+      const storedForTab = write(profilePrefix + profile.id, profile, 'sessionStorage');
+      const activeInTab = write(activeKey, profile.id, 'sessionStorage');
+      const activeInBrowser = write(activeKey, profile.id);
+      if ((stored || storedForTab) && (activeInTab || activeInBrowser)) location.reload();
+      else {
+        error.hidden = false;
+        error.textContent = 'This browser could not save your student profile. Allow site storage and try again.';
+      }
+    });
+    document.body.append(dialog);
+
+    function openProfile() {
+      form.reset();
+      nameInput.setCustomValidity('');
+      error.hidden = true;
+      cancel.hidden = !student;
+      legacyLabel.hidden = profiles().length > 0 || !hasEarlierPractice();
+      dialog.showModal();
+    }
+
+    const finish = document.getElementById('practice-finish');
+    if (finish && student) {
+      const panel = document.createElement('section');
+      panel.className = 'student-progress-panel';
+      panel.setAttribute('aria-label', 'Student progress');
+      panel.innerHTML = `
+        <div class="student-progress-profile"><strong></strong><span></span></div>
+        <div class="student-progress-actions">
+          <button id="student-progress-switch" type="button">Switch student</button>
+          <button id="student-progress-sync" type="button" hidden>Retry sync</button>
+        </div>
+        <p id="student-progress-status" role="status"></p>`;
+      panel.querySelector('strong').textContent = student.name;
+      panel.querySelector('.student-progress-profile span').textContent = student.studentClass;
+      panel.querySelector('#student-progress-switch').addEventListener('click', openProfile);
+      syncButton = panel.querySelector('#student-progress-sync');
+      status = panel.querySelector('#student-progress-status');
+      syncButton.addEventListener('click', () => schedule(0));
+      finish.closest('aside').prepend(panel);
+      updateStatus();
+    }
+    if (!student) openProfile();
+  }
+
+  window.addEventListener('online', () => {
+    schedule(0);
+    updateStatus();
+  });
+  window.addEventListener('offline', updateStatus);
+  window.addEventListener('storage', event => {
+    if (event.key?.startsWith(queuePrefix)) {
+      updateStatus();
+      if (event.newValue) schedule(700);
+    }
+  });
+  mount();
+  schedule(500);
+})();

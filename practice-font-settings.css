@@ -1,0 +1,176 @@
+.theory-panel-header:is(.has-font-settings, :has(> .practice-font-settings-toggle)) {
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+}
+
+.theory-panel-header .practice-font-settings-toggle {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--line);
+  color: var(--green-dark);
+  background: var(--white);
+  touch-action: manipulation;
+}
+
+.practice-font-settings-toggle svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.theory-panel-header .practice-font-settings-toggle[aria-expanded="true"],
+.theory-panel-header .practice-font-settings-toggle:not(:disabled):hover {
+  color: var(--green-dark);
+  background: var(--green-pale);
+  transform: none;
+}
+
+.practice-font-settings {
+  container: practice-fonts / inline-size;
+  min-width: 0;
+  margin: 0 0 16px;
+  padding: 12px;
+  border: 1px solid #b6c9b8;
+  border-radius: 8px;
+  color: var(--ink);
+  background: var(--white);
+  font: 400 1rem/1.45 "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+.practice-font-settings[hidden],
+.practice-font-individual[hidden] {
+  display: none;
+}
+
+.practice-font-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.practice-font-heading h2 {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.practice-font-fields,
+.practice-font-individual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+}
+
+.practice-font-wide,
+.practice-font-individual {
+  grid-column: 1 / -1;
+}
+
+.theory-panel .practice-font-settings :is(.practice-font-field, .practice-font-field > label) {
+  min-width: 0;
+  margin: 0;
+}
+
+.practice-font-settings .practice-font-field {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+}
+
+.practice-font-field > label,
+.practice-font-field > span {
+  color: var(--green-dark);
+  font-size: .875rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.theory-panel .practice-font-settings :is(input, select) {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #829f8e;
+  border-radius: 6px;
+  color: var(--ink);
+  background: var(--white);
+  font: inherit;
+}
+
+.practice-font-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.practice-font-actions button {
+  flex: 1 1 8rem;
+}
+
+.theory-panel .practice-font-settings button {
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--green-dark);
+  background: var(--white);
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 700;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  touch-action: manipulation;
+}
+
+.theory-panel .practice-font-settings .practice-font-done {
+  background: var(--green-pale);
+}
+
+.theory-panel .practice-font-settings button:not(:disabled):hover {
+  color: var(--green-dark);
+  background: var(--green-pale);
+  transform: none;
+}
+
+.theory-panel-header .practice-font-settings-toggle:focus-visible,
+.theory-panel .practice-font-settings :is(button, select, input):focus-visible {
+  outline: 2px solid var(--green-dark);
+  outline-offset: 2px;
+}
+
+.practice-font-status {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: .875rem;
+  overflow-wrap: anywhere;
+}
+
+.practice-font-status:empty {
+  margin: 0;
+}
+
+.practice-font-preview-target {
+  outline: 2px dashed var(--green-dark);
+  outline-offset: 2px;
+}
+
+@container practice-fonts (max-width: 13rem) {
+  .practice-font-fields,
+  .practice-font-individual {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

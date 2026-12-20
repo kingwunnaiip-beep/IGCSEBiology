@@ -127,6 +127,7 @@
     handle.title = 'Drag or use the arrow keys to move the side panel.';
     header.append(close, handle);
     panel.prepend(header);
+    window.mountPracticeFontSettings?.(panel, header);
     toggle.title = 'Show side panel. Drag or use the arrow keys to move.';
 
     const sizeKey = 'igcse0610-open-drawer-size-v1';

@@ -14,7 +14,8 @@
     const page = location.pathname.split('/').pop() || 'index.html';
     const questionCount = document.querySelector('#question-count');
     const section = questionCount ? 'paper2' : page === 'paper6.html' ? 'paper6' : 'paper4';
-    const storageKey = `igcse0610-${section}-annotations-v1`;
+    const legacyStorageKey = `igcse0610-${section}-annotations-v1`;
+    const storageKey = window.StudentProgress?.storageKey(legacyStorageKey) ?? legacyStorageKey;
     const defaults = {tool: 'pen', color: '#ef4444', width: 3};
     const cursorTips = {
       pen: [3, 21], highlighter: [4, 21], line: [4, 20], arrow: [4, 20],
@@ -760,6 +761,7 @@
     }
     document.addEventListener('keydown',e=>{if(!open||e.target.closest('input,textarea,[contenteditable="true"]'))return;const modifier=e.ctrlKey||e.metaKey;if(modifier&&e.key.toLowerCase()==='z'){e.preventDefault();history(e.shiftKey?1:-1);}else if(modifier&&e.key.toLowerCase()==='y'){e.preventDefault();history(1);}else if((e.key==='Delete'||e.key==='Backspace')&&selected){e.preventDefault();state().marks=state().marks.filter(m=>m.id!==selected);selected=null;commit();}else if(e.key==='Escape'){e.preventDefault();if(selected){selected=null;schedule();}else action('collapse');}});
     document.addEventListener('scroll',schedule,true);window.addEventListener('resize',schedule,{passive:true});
+    document.addEventListener('practice-typography-change', schedule);
     document.addEventListener('load', event => { if (event.target instanceof HTMLImageElement) schedule(); }, true);
     window.visualViewport?.addEventListener('resize', schedule);
     window.visualViewport?.addEventListener('scroll', schedule);

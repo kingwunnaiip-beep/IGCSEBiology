@@ -98,6 +98,26 @@
     onSelect: () => go(questionIndex, part.id),
    }));
   });
+  if (window.StudentProgress) {
+   const marked = parts.filter(part => part.score !== null);
+   if (marked.length && (!completeOnly || marked.length === parts.length)) {
+    const reference = [
+     filters.paperLabel,
+     filters.chapterIds.length === 1 ? `Chapter ${filters.chapterIds[0]}`
+      : filters.chapterIds.length ? filters.chapterLabel : '',
+     search.active ? 'Search results' : '',
+    ].filter(Boolean).join(' · ');
+    window.StudentProgress.record({
+     paper: 4,
+     action: 'finished',
+     reference,
+     earned: marked.reduce((sum, part) => sum + part.score, 0),
+     possible: parts.reduce((sum, part) => sum + part.marks, 0),
+     completed: marked.length,
+     total: parts.length,
+    });
+   }
+  }
   window.showTheoryPracticeReview({scope: scope.join(' · '), parts, completeOnly});
  }
  function updateProgress(){
@@ -131,6 +151,7 @@
    const b = element('button', String(q.number));
    b.type = 'button';
    b.dataset.questionStatus = status;
+   b.dataset.fontQuestion = questionKey(q);
    b.setAttribute('aria-label', `${grouped ? source.code + ' · ' : ''}Question ${q.number}: ${status}${flagged ? ', flagged' : ''}`);
    if (i === index) b.setAttribute('aria-current', 'step');
    if (flagged) {
@@ -147,6 +168,7 @@
  function appendImages(parent,images,sourcePaper){for(const image of images||[]){if(image.collapsed){const details=element('details');details.append(element('summary','View '+(image.label||'original figure')),window.createTheorySourceFigure(image,sourcePaper));parent.append(details);}else parent.append(window.createTheorySourceFigure(image,sourcePaper));}}
  function render(){
   const q = paper.questions[index];
+  questionRoot.dataset.fontQuestion = q ? questionKey(q) : "";
   currentPartUpdates.clear();
   questionRoot.replaceChildren();
   byId('theory-navigation').hidden = !q;

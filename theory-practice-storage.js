@@ -2,7 +2,8 @@
   'use strict';
 
   window.createTheoryPracticeStorage = (paperNumber, status, papers = []) => {
-    const key = `igcse0610-paper${paperNumber}-v1`;
+    const legacyKey = `igcse0610-paper${paperNumber}-v1`;
+    const key = window.StudentProgress?.storageKey(legacyKey) ?? legacyKey;
     const pendingParts = new Map();
     const pendingMarkers = new Map();
     const savedMessage = 'Progress and annotations are saved in this browser.';
@@ -181,12 +182,31 @@
     function patchPart(paperId, partId, update, question, invalidate = false) {
       const id = JSON.stringify([paperId, partId]);
       const previous = pendingParts.get(id);
+      const scoreBefore = memory[paperId]?.[partId]?.score ?? null;
       pendingParts.set(id, {
         paperId, partId, question,
         update: { ...previous?.update, ...update },
         invalidate: invalidate || (!Object.hasOwn(update, 'score') && previous?.invalidate === true),
       });
-      return flush();
+      const saved = flush();
+      const scoreAfter = saved[paperId]?.[partId]?.score ?? null;
+      if (window.StudentProgress && scoreAfter !== scoreBefore &&
+          (invalidate || Object.hasOwn(update, 'score'))) {
+        const part = question?.parts.find(item => item.id === partId);
+        const paperCode = papers.find(paper => paper.id === paperId)?.code;
+        if (part && !part.withdrawn && paperCode) {
+          window.StudentProgress.record({
+            paper: paperNumber,
+            action: scoreAfter === null ? 'mark-cleared' : 'self-marked',
+            reference: `${paperCode} Q${part.label}`,
+            earned: scoreAfter,
+            possible: part.marks,
+            completed: scoreAfter === null ? 0 : 1,
+            total: 1,
+          });
+        }
+      }
+      return saved;
     }
 
     return {

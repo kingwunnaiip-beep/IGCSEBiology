@@ -2,6 +2,7 @@
   'use strict';
 
   const classes = ['Moonstone', 'Diamond', 'Jade', 'Ruby', 'Peridot', 'Sapphire', 'Spinel'];
+  const otherClass = 'other';
   const profilePrefix = 'igcse0610-student-v1:';
   const activeKey = 'igcse0610-active-student-v1';
   const queuePrefix = 'igcse0610-progress-event-v1:';
@@ -47,6 +48,18 @@
     return Boolean(name && name.length <= 80 && !/[\u0000-\u001f\u007f]/u.test(name));
   }
 
+  function classFrom(value) {
+    if (typeof value !== 'string' || /[\u0000-\u001f\u007f-\u009f]/u.test(value)) return '';
+    const name = nameFrom(value);
+    if (!name || Array.from(name).length > 50) return '';
+    return classes.find(preset => preset.toLowerCase() === name.toLowerCase()) ?? name;
+  }
+
+  function sameStudent(first, second) {
+    return nameFrom(first.name).toLowerCase() === nameFrom(second.name).toLowerCase()
+      && classFrom(first.studentClass).toLowerCase() === classFrom(second.studentClass).toLowerCase();
+  }
+
   function profiles() {
     const result = new Map();
     for (const store of ['sessionStorage', 'localStorage']) {
@@ -54,8 +67,13 @@
         for (const key of Object.keys(window[store])) {
           if (!key.startsWith(profilePrefix)) continue;
           const profile = read(key, store);
-          if (typeof profile?.id === 'string' && uuidPattern.test(profile.id) && key === profilePrefix + profile.id
-            && validName(profile.name) && classes.includes(profile.studentClass)) result.set(profile.id, profile);
+          if (typeof profile?.id !== 'string' || !uuidPattern.test(profile.id) || key !== profilePrefix + profile.id
+            || !validName(profile.name)) continue;
+          const studentClass = classFrom(profile.studentClass);
+          if (!studentClass) continue;
+          result.set(profile.id, {
+            id: profile.id, name: nameFrom(profile.name), studentClass, useExisting: profile.useExisting === true,
+          });
         }
       } catch (_) {}
     }
@@ -97,7 +115,8 @@
         const event = read(key);
         if (!event || key !== queuePrefix + event.id || !uuidPattern.test(event.id)
           || typeof event.at !== 'string' || !Number.isFinite(Date.parse(event.at)) || !validName(event.name)
-          || !classes.includes(event.studentClass) || !progressFields(event)) continue;
+          || !classFrom(event.studentClass)
+          || !progressFields(event)) continue;
         items.set(event.id, event);
       }
     } catch (_) {
@@ -135,7 +154,7 @@
 
   function updateStatus() {
     if (!status) return;
-    const waiting = pending().filter(event => event.name === student?.name && event.studentClass === student.studentClass).length;
+    const waiting = pending().filter(event => sameStudent(event, student)).length;
     const waitingText = waiting === 1 ? '1 update waiting.' : `${waiting} updates waiting.`;
     const message = inMemory.size ? 'Browser storage is full or unavailable. Keep this page open until your progress syncs.'
       : !endpoint ? `Google Sheets is not connected.${waiting ? ' ' + waitingText : ''}`
@@ -238,12 +257,16 @@
           <select id="student-progress-class" name="studentClass" required>
             <option value="">Select your class</option>
           </select>
+          <label for="student-progress-other-class" hidden>
+            Class name
+            <input id="student-progress-other-class" name="otherClass" type="text" autocomplete="off">
+          </label>
         </div>
         <label id="student-progress-legacy-label" hidden>
           <input type="checkbox" id="student-progress-legacy">
           Keep this browser’s earlier practice for this student
         </label>
-        <p class="student-progress-privacy">Your name, class, and scores are shared with your teacher when Google Sheets is connected.</p>
+        <p class="student-progress-privacy">Your name, class and scores are shared with your teacher when Google Sheets is connected.</p>
         <p class="student-progress-error" role="alert" hidden></p>
         <div class="student-progress-actions">
           <button id="student-progress-cancel" type="button" hidden>Cancel</button>
@@ -253,34 +276,55 @@
     const form = dialog.querySelector('form');
     const nameInput = dialog.querySelector('#student-progress-name');
     const classInput = dialog.querySelector('#student-progress-class');
+    const otherInput = dialog.querySelector('#student-progress-other-class');
     const legacyInput = dialog.querySelector('#student-progress-legacy');
     const legacyLabel = dialog.querySelector('#student-progress-legacy-label');
     const cancel = dialog.querySelector('#student-progress-cancel');
     const error = dialog.querySelector('.student-progress-error');
-    classInput.append(...classes.map(value => new Option(value, value)));
+    classInput.append(...classes.map(value => new Option(value, value)), new Option('Other', otherClass));
+
+    function updateOtherClass() {
+      const selected = classInput.value === otherClass;
+      otherInput.parentElement.hidden = !selected;
+      otherInput.disabled = !selected;
+      otherInput.required = selected;
+      otherInput.setCustomValidity('');
+    }
+
     dialog.addEventListener('cancel', event => { if (!student) event.preventDefault(); });
     cancel.addEventListener('click', () => dialog.close());
     nameInput.addEventListener('input', () => nameInput.setCustomValidity(''));
+    classInput.addEventListener('change', updateOtherClass);
+    otherInput.addEventListener('input', () => otherInput.setCustomValidity(''));
     form.addEventListener('submit', event => {
       event.preventDefault();
       const name = nameFrom(nameInput.value);
-      const studentClass = classInput.value;
+      const isOther = classInput.value === otherClass;
+      const studentClass = classFrom(isOther ? otherInput.value : classInput.value);
       if (!validName(name)) {
         nameInput.setCustomValidity('Enter your name.');
         nameInput.reportValidity();
         return;
       }
-      if (!classes.includes(studentClass)) return;
+      if (!studentClass) {
+        if (isOther) {
+          otherInput.setCustomValidity('Enter a class name of up to 50 characters.');
+          otherInput.reportValidity();
+        }
+        return;
+      }
       const known = profiles();
-      let profile = known.find(item => item.studentClass === studentClass && item.name.toLowerCase() === name.toLowerCase());
-      if (profile?.id === student?.id && profile) {
+      const identity = {name, studentClass};
+      if (student && sameStudent(student, identity)) {
         dialog.close();
         return;
       }
-      if (!profile) {
-        profile = {id: id(), name, studentClass, useExisting: !legacyLabel.hidden && legacyInput.checked
-          && !known.some(item => item.useExisting)};
-      }
+      const profile = known.filter(item => sameStudent(item, identity))
+        .sort((first, second) => first.id.localeCompare(second.id))[0] ?? {
+          id: id(),
+          ...identity,
+          useExisting: !legacyLabel.hidden && legacyInput.checked && !known.some(item => item.useExisting),
+        };
       const stored = write(profilePrefix + profile.id, profile);
       const storedForTab = write(profilePrefix + profile.id, profile, 'sessionStorage');
       const activeInTab = write(activeKey, profile.id, 'sessionStorage');
@@ -296,6 +340,7 @@
     function openProfile() {
       form.reset();
       nameInput.setCustomValidity('');
+      updateOtherClass();
       error.hidden = true;
       cancel.hidden = !student;
       legacyLabel.hidden = profiles().length > 0 || !hasEarlierPractice();

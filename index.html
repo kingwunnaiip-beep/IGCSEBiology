@@ -4,9 +4,9 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="theme-color" content="#f4f6ef">
-	<title>IGCSE Biology 0610 Paper 2 Practice</title>
+	<title>IGCSE Biology 0610 Practice</title>
 	<link rel="stylesheet" href="styles.css?v=paper2-session-20261210">
-<link rel="stylesheet" href="practice-sections.css?v=paper2-session-20261210">
+<link rel="stylesheet" href="practice-sections.css?v=start-page-v1">
 <link rel="stylesheet" href="practice-review.css?v=audit-repair-20261203">
 <link rel="stylesheet" href="question-search.css?v=audit-repair-20261203">
 <link rel="stylesheet" href="practice-filters.css?v=1">
@@ -14,15 +14,92 @@
 <link rel="stylesheet" href="brand-motion.css?v=blended-background-20261205">
 <link rel="stylesheet" href="practice-font-settings.css?v=1">
 <link rel="stylesheet" href="student-progress.css?v=3">
+<link rel="stylesheet" href="start-page.css?v=1">
+<link rel="stylesheet" href="home-progress.css?v=1">
+<script>
+  if (new URLSearchParams(location.search).get('paper') === '2') {
+    document.documentElement.dataset.practiceView = 'paper2';
+  }
+</script>
 </head>
 <body>
+<div id="practice-home" class="practice-home">
+  <header class="practice-home-header">
+    <div class="practice-home-brand">
+      <span class="practice-home-monogram" aria-hidden="true">KW</span>
+      <span>Dr King Wunna</span>
+    </div>
+    <div id="home-student-progress"></div>
+  </header>
+
+  <main class="practice-home-main">
+    <div class="practice-home-intro">
+      <h1>IGCSE Biology <span>0610</span></h1>
+      <p>Choose a paper to start practising.</p>
+    </div>
+
+    <nav class="practice-home-papers" aria-label="Practice papers">
+      <a class="practice-home-paper" href="index.html?paper=2">
+        <h2>Paper 2</h2>
+        <p>Multiple Choice (Extended)</p>
+        <span class="practice-home-card-end"><span>1,354 questions</span><span aria-hidden="true">→</span></span>
+      </a>
+      <a class="practice-home-paper" href="paper4.html">
+        <h2>Paper 4</h2>
+        <p>Theory (Extended)</p>
+        <span class="practice-home-card-end"><span>53 past papers</span><span aria-hidden="true">→</span></span>
+      </a>
+      <a class="practice-home-paper" href="paper6.html">
+        <h2>Paper 6</h2>
+        <p>Alternative to Practical</p>
+        <span class="practice-home-card-end"><span>53 past papers</span><span aria-hidden="true">→</span></span>
+      </a>
+    </nav>
+
+    <section class="home-progress" id="home-progress" aria-labelledby="home-progress-title">
+      <header class="home-progress-header">
+        <h2 id="home-progress-title">Your progress</h2>
+        <p>Based on practice saved in this browser.</p>
+      </header>
+
+      <div id="home-progress-overview" class="home-progress-overview" hidden></div>
+
+      <div id="home-progress-controls" class="home-progress-controls" hidden>
+        <div id="home-progress-group" class="home-progress-group" role="group" aria-label="Group progress">
+          <button type="button" data-progress-group="chapter" aria-pressed="true">By chapter</button>
+          <button type="button" data-progress-group="paper" aria-pressed="false">By paper</button>
+        </div>
+        <label class="home-progress-field" for="home-progress-mode">
+          <span>Practice paper</span>
+          <select id="home-progress-mode">
+            <option value="all">All papers</option>
+            <option value="2">Paper 2</option>
+            <option value="4">Paper 4</option>
+            <option value="6">Paper 6</option>
+          </select>
+        </label>
+        <label class="home-progress-field" for="home-progress-search">
+          <span>Find a chapter or paper</span>
+          <input type="search" id="home-progress-search" placeholder="e.g. Enzymes or 22/M/J/26" autocomplete="off" maxlength="80">
+        </label>
+      </div>
+
+      <p id="home-progress-empty" class="home-progress-empty">Set up or select your student profile to see your progress.</p>
+      <p id="home-progress-status" class="visually-hidden" role="status"></p>
+      <ul id="home-progress-results" class="home-progress-results" aria-label="Completion results" hidden></ul>
+      <button id="home-progress-more" class="home-progress-more" type="button" hidden>Show more</button>
+    </section>
+  </main>
+</div>
+<p id="practice-start-error" role="alert" hidden>The quiz files could not load. Open the starting page from the complete quiz folder.</p>
+<template id="paper2-practice">
 	<div class="page theory-page">
 		<header class="topbar">
-			<div class="brand">
+			<a class="brand practice-home-link" href="index.html" aria-label="IGCSE Biology start page">
 				<img class="brand-logo" src="images/dr-king-wunna-logo.png" alt="Dr King Wunna logo">
 				<span>IGCSE Biology 0610</span>
-			</div>
-			<select class="practice-section-select" id="practice-section" aria-label="Practice paper"><option value="index.html" selected>Paper 2 Practice</option><option value="paper4.html">Paper 4 Practice</option><option value="paper6.html">Paper 6 Practice</option></select>
+			</a>
+			<select class="practice-section-select" id="practice-section" aria-label="Practice paper"><option value="index.html">Start page</option><option value="index.html?paper=2" selected>Paper 2 Practice</option><option value="paper4.html">Paper 4 Practice</option><option value="paper6.html">Paper 6 Practice</option></select>
 		</header>
 
 		<main class="theory-layout">
@@ -133,20 +210,7 @@
 			<span>Dr King Wunna</span>
 		</div>
 	</footer>
-
-	<script src="student-progress-config.js?v=1"></script>
-<script src="student-progress-catalog.js?v=1"></script>
-<script src="student-progress.js?v=4"></script>
-<script src="local-route-files.js?v=audit-repair-20261203"></script>
-<script src="exam-source-links.js?v=audit-repair-20261203"></script>
-<script src="annotation-ui.js?v=responsive-controls-20261204"></script><script src="annotation.js?v=student-progress-v1"></script>
-	<script src="practice-review.js?v=audit-repair-20261203"></script>
-	<script src="practice-font-settings.js?v=1"></script>
-<script src="theory-panel.js?v=font-settings-v1"></script>
-	<script src="question-search.js?v=audit-repair-20261203"></script>
-	<script src="practice-filters.js?v=1"></script>
-	<script src="theory-part-flag.js?v=responsive-controls-20261204"></script>
-	<script src="paper2-feedback.js?v=quiz-1354"></script>
-<script src="script.js?v=student-progress-v1"></script>
-<script src="practice-navigation.js?v=audit-repair-20261203"></script></body>
+</template>
+<script src="start-page.js?v=2"></script>
+</body>
 </html>

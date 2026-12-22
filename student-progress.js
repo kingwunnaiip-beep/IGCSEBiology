@@ -314,9 +314,22 @@
     updateStatus();
   }
 
-  window.StudentProgress = {storageKey, record};
+  function savedResults() {
+    if (!student) return null;
+    const history = {};
+    for (const paper of [2, 4, 6]) {
+      const base = `igcse0610-paper${paper}-v1`;
+      const keys = new Set([storageKey(base)]);
+      if (student.recoverLegacy) keys.add(base);
+      history[paper] = Array.from(keys, key => read(key)).filter(Boolean);
+    }
+    return {history};
+  }
+
+  window.StudentProgress = {storageKey, record, savedResults};
 
   function mount() {
+    const home = document.getElementById('home-student-progress');
     const dialog = document.createElement('dialog');
     dialog.id = 'student-progress-dialog';
     dialog.className = 'student-progress-dialog';
@@ -365,7 +378,7 @@
       otherInput.setCustomValidity('');
     }
 
-    dialog.addEventListener('cancel', event => { if (!student) event.preventDefault(); });
+    dialog.addEventListener('cancel', event => { if (!student && !home) event.preventDefault(); });
     cancel.addEventListener('click', () => dialog.close());
     nameInput.addEventListener('input', () => nameInput.setCustomValidity(''));
     classInput.addEventListener('change', updateOtherClass);
@@ -420,13 +433,13 @@
       nameInput.setCustomValidity('');
       updateOtherClass();
       error.hidden = true;
-      cancel.hidden = !student;
+      cancel.hidden = !student && !home;
       legacyLabel.hidden = profiles().some(item => item.useExisting || item.recoverLegacy) || !hasEarlierPractice();
       dialog.showModal();
     }
 
-    const finish = document.getElementById('practice-finish');
-    if (finish && student) {
+    const panelHost = home ?? document.getElementById('practice-finish')?.closest('aside');
+    if (panelHost && student) {
       const panel = document.createElement('section');
       panel.className = 'student-progress-panel';
       panel.setAttribute('aria-label', 'Student progress');
@@ -443,10 +456,19 @@
       syncButton = panel.querySelector('#student-progress-sync');
       status = panel.querySelector('#student-progress-status');
       syncButton.addEventListener('click', () => schedule(0));
-      finish.closest('aside').prepend(panel);
+      panelHost.prepend(panel);
       updateStatus();
+    } else if (home) {
+      const setup = document.createElement('button');
+      setup.type = 'button';
+      setup.className = 'home-profile-button';
+      setup.textContent = 'Student profile';
+      setup.setAttribute('aria-haspopup', 'dialog');
+      setup.addEventListener('click', openProfile);
+      home.append(setup);
+    } else if (!student) {
+      openProfile();
     }
-    if (!student) openProfile();
   }
 
   window.addEventListener('online', () => {
@@ -454,6 +476,15 @@
     updateStatus();
   });
   window.addEventListener('offline', updateStatus);
+  window.addEventListener('pageshow', event => {
+    if (!event.persisted) return;
+    if ((read(activeKey, 'sessionStorage') ?? read(activeKey)) !== activeId) {
+      location.reload();
+      return;
+    }
+    updateStatus();
+    schedule(0);
+  });
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) schedule(0);
   });

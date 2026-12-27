@@ -7,6 +7,9 @@
   const activeKey = 'igcse0610-active-student-v1';
   const queuePrefix = 'igcse0610-progress-event-v1:';
   const recoveryPrefix = 'igcse0610-recovered-progress-v1:';
+  const activityPrefix = 'igcse0610-practice-activity-v1:';
+  const activityRetention = 60 * 24 * 60 * 60 * 1000;
+  const maxActivityRecords = 5000;
   const recoveredAt = '1970-01-01T00:00:00.000Z';
   const ackType = 'igcse0610-progress-ack';
   const uuidPattern = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i;
@@ -97,8 +100,10 @@
   }
 
   const inMemory = new Map();
+  const activityMemory = new Map();
   const recentFinishes = new Map();
   let timer, flight, retryDelay = 3000, lastStatus = '', recoveryWaiting = false, recoveryBlocked = false;
+  let activityWrites = 0;
   let status, syncButton;
 
   function progressFields(value) {
@@ -126,6 +131,85 @@
       // Progress that could not be stored can still be sent while this page is open.
     }
     return [...items.values()];
+  }
+
+  function activityRecord(event) {
+    const time = Date.parse(event.at);
+    if (event.recovered === true || event.at === recoveredAt || !uuidPattern.test(event.id)
+      || !Number.isFinite(time) || time < Date.now() - activityRetention || !progressFields(event)) return null;
+    const {id, paper, action, reference, earned, possible, completed, total} = event;
+    return {id, at: new Date(time).toISOString(), paper, action, reference, earned, possible, completed, total};
+  }
+
+  function profileActivityPrefix(profile) {
+    return `${activityPrefix}${profile.id}:`;
+  }
+
+  function activityKey(profile, activity) {
+    return `${profileActivityPrefix(profile)}${activity.at}:${activity.id}`;
+  }
+
+  function pruneActivity() {
+    const cutoff = new Date(Date.now() - activityRetention).toISOString();
+    const timestamp = key => key.slice(key.indexOf(':', activityPrefix.length) + 1, key.lastIndexOf(':'));
+    try {
+      const keys = Object.keys(localStorage).filter(key => key.startsWith(activityPrefix));
+      keys.sort((first, second) => timestamp(second).localeCompare(timestamp(first)));
+      for (const [index, key] of keys.entries()) {
+        if (index >= maxActivityRecords || timestamp(key) < cutoff) localStorage.removeItem(key);
+      }
+    } catch (_) {}
+    for (const [key, activity] of activityMemory) {
+      if (activity.at < cutoff) activityMemory.delete(key);
+    }
+    activityWrites = 0;
+  }
+
+  function rememberActivity(event, owner) {
+    const activity = activityRecord(event);
+    if (!activity || !owner) return true;
+    const key = activityKey(owner, activity);
+    if (read(key)) {
+      activityMemory.delete(key);
+      return true;
+    }
+    const {paper, action, reference, earned, possible, completed, total} = activity;
+    // Date, ID and profile are in the key. Never copy names, answers or other browser data.
+    if (write(key, [paper, actions.indexOf(action), earned, possible, completed, total, reference])) {
+      activityMemory.delete(key);
+      if (++activityWrites >= 50) pruneActivity();
+      return true;
+    }
+    activityMemory.set(key, activity);
+    return false;
+  }
+
+  function activityOwner(event, owners) {
+    const matches = owners.filter(owner => sameStudent(event, owner));
+    return matches.length === 1 ? matches[0] : undefined;
+  }
+
+  function profileActivity(owner) {
+    const prefix = profileActivityPrefix(owner);
+    const results = new Map();
+    for (const [key, activity] of activityMemory) {
+      if (key.startsWith(prefix) && activityRecord(activity)) results.set(activity.id, activity);
+    }
+    try {
+      for (const key of Object.keys(localStorage)) {
+        if (!key.startsWith(prefix)) continue;
+        const value = read(key);
+        if (!Array.isArray(value)) continue;
+        const divide = key.lastIndexOf(':');
+        const [paper, actionIndex, earned, possible, completed, total, reference] = value;
+        const activity = activityRecord({
+          id: key.slice(divide + 1), at: key.slice(prefix.length, divide),
+          paper, action: actions[actionIndex], earned, possible, completed, total, reference,
+        });
+        if (activity) results.set(activity.id, activity);
+      }
+    } catch (_) {}
+    return [...results.values()].sort((first, second) => first.at.localeCompare(second.at));
   }
 
   function recoveryRecord(paper, row, saved, owner) {
@@ -219,6 +303,8 @@
       ...score,
     };
     if (!write(queuePrefix + event.id, event)) inMemory.set(event.id, event);
+    rememberActivity(event, student);
+    document.dispatchEvent(new Event('student-progress-activity'));
     updateStatus();
     schedule(350);
   }
@@ -228,6 +314,7 @@
     const waiting = pending().filter(event => sameStudent(event, student)).length;
     const waitingText = waiting === 1 ? '1 update waiting.' : `${waiting} updates waiting.`;
     const message = inMemory.size || (recoveryBlocked && !waiting) ? 'Browser storage is full or unavailable. Keep this page open until your progress syncs.'
+      : activityMemory.size ? 'Some chart activity could not be saved in this browser.'
       : !endpoint ? `Google Sheets is not connected.${waiting ? ' ' + waitingText : ''}`
       : flight && waiting ? 'Sending progress…'
       : waiting && !navigator.onLine ? `Offline. ${waitingText}`
@@ -287,9 +374,13 @@
       form.remove();
       flight = null;
       if (accepted) {
+        const owners = profiles();
         for (const event of batch) {
+          const owner = activityOwner(event, owners);
+          const saved = rememberActivity(event, owner);
           inMemory.delete(event.id);
           try { localStorage.removeItem(queuePrefix + event.id); } catch (_) {}
+          if (!saved) rememberActivity(event, owner);
         }
         lastStatus = 'sent';
         retryDelay = 3000;
@@ -323,7 +414,7 @@
       if (student.recoverLegacy) keys.add(base);
       history[paper] = Array.from(keys, key => read(key)).filter(Boolean);
     }
-    return {history};
+    return {history, activity: profileActivity(student)};
   }
 
   window.StudentProgress = {storageKey, record, savedResults};
@@ -494,7 +585,11 @@
       if (event.newValue) schedule(700);
     }
   });
-  recoverSavedProgress(pending());
+  const queued = pending();
+  const owners = profiles();
+  pruneActivity();
+  for (const event of queued) rememberActivity(event, activityOwner(event, owners));
+  recoverSavedProgress(queued);
   mount();
   schedule(500);
 })();

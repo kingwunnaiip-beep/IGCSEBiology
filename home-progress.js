@@ -19,6 +19,7 @@
   let view = 'chapter';
   let count = pageSize;
   let snapshot;
+  let refreshFrame = 0;
 
   function element(tag, className, value) {
     const node = document.createElement(tag);
@@ -99,12 +100,21 @@
     }));
     overview.hidden = false;
     controls.hidden = false;
+    window.renderHomeActivity?.(snapshot, saved.activity);
     render();
   }
 
   function resetPage() {
     count = pageSize;
     render();
+  }
+
+  function queueRefresh() {
+    if (refreshFrame) return;
+    refreshFrame = requestAnimationFrame(() => {
+      refreshFrame = 0;
+      refresh();
+    });
   }
 
   for (const button of groups) {
@@ -132,7 +142,9 @@
     if (event.persisted) refresh();
   });
   window.addEventListener('storage', event => {
-    if (event.key === null || /^igcse0610-paper[246]-v1(?::student:|$)/.test(event.key)) refresh();
+    if (event.key === null || /^igcse0610-paper[246]-v1(?::student:|$)/.test(event.key)
+      || event.key.startsWith('igcse0610-practice-activity-v1:')) queueRefresh();
   });
+  document.addEventListener('student-progress-activity', queueRefresh);
   refresh();
 })();

@@ -16,7 +16,7 @@
   const scripts = [
     'student-progress-config.js?v=1',
     'student-progress-catalog.js?v=1',
-    'student-progress.js?v=6',
+    'student-progress.js?v=7',
   ];
   if (paper2) scripts.push(
     'local-route-files.js?v=audit-repair-20261203',
@@ -36,7 +36,8 @@
   else scripts.push(
     'home-progress-topics.js?v=1',
     'home-progress-model.js?v=1',
-    'home-progress.js?v=1',
+    'home-activity-charts.js?v=1',
+    'home-progress.js?v=2',
   );
   for (const src of scripts) {
     const script = document.createElement('script');

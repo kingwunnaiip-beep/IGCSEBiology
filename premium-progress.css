@@ -1,0 +1,177 @@
+.practice-home .home-progress {
+  --progress-rule: #e6dfd1;
+  --progress-wash: #f4f1e7;
+  --progress-track: #e4e3d8;
+  --progress-fill: #2b614b;
+  margin-block-start: clamp(28px, 4vw, 56px);
+  padding: clamp(16px, 3.1vw, 42px);
+  border-color: var(--prem-line);
+  border-radius: 18px;
+  color: var(--prem-ink);
+  background: var(--prem-white);
+  box-shadow: 0 16px 44px rgba(23, 45, 37, .055);
+  scroll-margin-top: 18px;
+}
+
+.home-progress .home-progress-header {
+  align-items: center;
+  gap: 14px 24px;
+  padding-bottom: clamp(14px, 2.2vw, 24px);
+  border-bottom: 1px solid var(--progress-rule);
+}
+
+.home-progress .home-progress-header h2 {
+  color: var(--prem-forest);
+  font: 500 clamp(1.75rem, 3.1vw, 2.75rem)/1.1 var(--prem-serif);
+  letter-spacing: -.035em;
+}
+
+.home-progress :is(.home-progress-header p, .home-progress-empty, .home-progress-count, .home-progress-detail, .activity-chart-total, .activity-chart-empty, .activity-chart-legend, .activity-day-label, .activity-chapter-count) {
+  color: var(--prem-muted);
+}
+
+.practice-home .home-progress .student-progress-panel {
+  border-color: var(--prem-line);
+  border-radius: 10px;
+  color: var(--prem-ink);
+  background: var(--progress-wash);
+}
+
+.practice-home .home-progress :is(.student-progress-profile > span, #student-progress-status) {
+  color: var(--prem-muted);
+}
+
+.practice-home .home-progress #home-student-progress button {
+  border-color: var(--prem-line);
+  color: var(--prem-forest);
+  background: var(--prem-white);
+}
+
+.practice-home .home-progress #home-student-progress button.home-profile-button {
+  border-color: var(--prem-forest);
+  color: var(--prem-white);
+  background: var(--prem-forest);
+}
+
+.practice-home .home-progress #home-student-progress button:not(:disabled):hover {
+  border-color: var(--prem-brass);
+  background: var(--progress-wash);
+}
+
+.practice-home .home-progress #home-student-progress button.home-profile-button:hover {
+  color: var(--prem-white);
+  background: #24493c;
+}
+
+.home-progress .home-progress-overview {
+  gap: clamp(9px, 1.3vw, 16px);
+  margin-top: clamp(14px, 2.2vw, 26px);
+}
+
+.home-progress .home-progress-summary {
+  padding: clamp(11px, 1.6vw, 18px);
+  border-color: var(--progress-rule);
+  border-radius: 10px;
+  background: #f4f5eb;
+}
+
+.home-progress .home-progress-summary .home-progress-name {
+  color: var(--prem-forest);
+  font: 600 clamp(1.02rem, 1.8vw, 1.32rem)/1.25 var(--prem-serif);
+}
+
+.home-progress :is(.home-progress-percent, .activity-chapter-percent, .activity-chart-details summary) {
+  color: var(--prem-forest);
+}
+
+.home-progress :is(.home-progress-track, .activity-chapter-track) {
+  color: var(--progress-fill);
+  background: var(--progress-track);
+}
+
+.home-progress :is(.home-progress-track, .activity-chapter-track)::-webkit-progress-bar {
+  background: var(--progress-track);
+}
+
+.home-progress :is(.home-progress-track, .activity-chapter-track)::-webkit-progress-value {
+  background: var(--progress-fill);
+}
+
+.home-progress :is(.home-progress-track, .activity-chapter-track)::-moz-progress-bar {
+  background: var(--progress-fill);
+}
+
+.home-progress .home-activity-charts {
+  --activity-paper-2: #295e49;
+  --activity-paper-4: #397175;
+  --activity-paper-6: #986331;
+  gap: clamp(10px, 1.6vw, 20px);
+  margin-top: clamp(14px, 2vw, 24px);
+}
+
+.home-progress .activity-chart-card {
+  padding: clamp(12px, 1.8vw, 22px);
+  border-color: var(--progress-rule);
+  border-radius: 10px;
+  background: #f8f5eb;
+}
+
+.home-progress .activity-chart-heading h3 {
+  color: var(--prem-forest);
+  font: 600 clamp(1.08rem, 1.9vw, 1.46rem)/1.25 var(--prem-serif);
+}
+
+.home-progress .activity-chart-plot {
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent calc(25% - 1px),
+    var(--progress-rule) calc(25% - 1px),
+    var(--progress-rule) 25%
+  ) 0 0 / 100% calc(100% - 1.55rem) no-repeat;
+}
+
+.home-progress .activity-chart-table :is(th, td),
+.home-progress .activity-chapter,
+.home-progress .home-progress-row,
+.home-progress .home-progress-controls {
+  border-color: var(--progress-rule);
+}
+
+.home-progress .home-progress-controls {
+  margin-top: clamp(18px, 2.5vw, 30px);
+}
+
+.home-progress .home-progress-group {
+  border-color: var(--prem-line);
+  background: var(--progress-wash);
+}
+
+.home-progress .home-progress-group button {
+  color: var(--prem-forest);
+}
+
+.home-progress .home-progress-group button[aria-pressed="true"] {
+  color: var(--prem-white);
+  background: var(--prem-forest);
+}
+
+.home-progress .home-progress-group button[aria-pressed="false"]:hover,
+.home-progress .home-progress-more:hover {
+  background: #eae4d5;
+}
+
+.home-progress :is(.home-progress-field input, .home-progress-field select, .activity-chart-range select, .home-progress-more) {
+  border-color: var(--prem-line);
+  color: var(--prem-ink);
+  background: var(--prem-white);
+}
+
+.practice-home .home-progress :is(button, select, input, summary, [tabindex]):focus-visible,
+.practice-home .home-progress #home-student-progress button:focus-visible {
+  outline-color: var(--prem-brass);
+}
+
+.home-progress .home-progress-row {
+  padding-block: .78rem;
+}

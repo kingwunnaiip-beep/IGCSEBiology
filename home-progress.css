@@ -12,6 +12,18 @@
   display: none;
 }
 
+.home-progress-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+
+.home-progress-heading {
+  min-width: 0;
+}
+
 .home-progress-header h2 {
   margin: 0;
   font-size: clamp(1.45rem, 3.2vw, 1.9rem);
@@ -234,6 +246,11 @@
 }
 
 @media (max-width: 485px) {
+  .practice-home #home-student-progress {
+    width: 100%;
+    margin-inline-start: 0;
+  }
+
   .home-progress-controls {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -250,4 +267,268 @@
     grid-template-columns: max-content minmax(0, 1fr) 2.7rem;
     grid-template-areas: "name name name" "count track percent";
   }
+}
+
+.home-activity-charts {
+  --activity-paper-2: #3d7d5b;
+  --activity-paper-4: #397789;
+  --activity-paper-6: #a86b34;
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.activity-chart-card {
+  min-width: 0;
+  padding: clamp(12px, 2vw, 18px);
+  border: 1px solid #dde7d8;
+  border-radius: 10px;
+  background: #f6f9f3;
+}
+
+.activity-chart-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px 12px;
+  flex-wrap: wrap;
+}
+
+.activity-chart-heading h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.activity-chart-total {
+  margin: .48rem 0 0;
+  color: var(--muted, #586d63);
+  font-size: .82rem;
+}
+
+.activity-chart-range select {
+  max-width: 100%;
+  min-height: 44px;
+  padding: .38rem .5rem;
+  border: 1px solid #c8d7c3;
+  border-radius: 7px;
+  color: var(--ink, #193b34);
+  background: var(--white, #fffefa);
+  font: inherit;
+  font-size: .84rem;
+}
+
+.activity-chart-legend,
+.activity-chapters {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .9rem;
+  margin: .6rem 0 .7rem;
+  color: var(--muted, #586d63);
+  font-size: .79rem;
+}
+
+.activity-chart-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.activity-chart-legend li::before {
+  content: "";
+  width: .62rem;
+  height: .62rem;
+  border-radius: 2px;
+  background: var(--activity-paper);
+}
+
+.home-activity-charts [data-paper="2"] { --activity-paper: var(--activity-paper-2); }
+.home-activity-charts [data-paper="4"] { --activity-paper: var(--activity-paper-4); }
+.home-activity-charts [data-paper="6"] { --activity-paper: var(--activity-paper-6); }
+
+.activity-chart-scroll,
+.activity-chart-table-scroll {
+  max-width: 100%;
+  overflow: auto;
+}
+
+.activity-chart-plot {
+  display: flex;
+  gap: clamp(3px, 1vw, 8px);
+  min-width: 0;
+  min-height: 6rem;
+  padding: 5px 4px 0;
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent calc(25% - 1px),
+    #e0e9dc calc(25% - 1px),
+    #e0e9dc 25%
+  ) 0 0 / 100% calc(100% - 1.55rem) no-repeat;
+}
+
+.activity-chart-plot:has(> .activity-day:nth-child(8)) {
+  gap: clamp(2px, .55vw, 5px);
+}
+
+.activity-day {
+  display: grid;
+  flex: 1 1 0;
+  min-width: 0;
+  grid-template-rows: minmax(0, 1fr) 1.55rem;
+  min-height: clamp(6rem, 16vw, 9rem);
+}
+
+.activity-day-bars {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-start;
+  width: min(100%, 2.05rem);
+  min-width: 1px;
+  height: 100%;
+  align-self: end;
+  justify-self: center;
+  overflow: hidden;
+  border-radius: 4px 4px 0 0;
+}
+
+.activity-bar {
+  flex: 0 0 var(--height, 0%);
+  min-height: 0;
+  background: var(--activity-paper);
+}
+
+.activity-day-label {
+  align-self: center;
+  justify-self: center;
+  color: var(--muted, #586d63);
+  font-size: .72rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.activity-chart-plot:has(> .activity-day:nth-child(8)) .activity-day-label {
+  font-size: .67rem;
+}
+
+.activity-chart-empty {
+  margin: .68rem 0;
+  color: var(--muted, #586d63);
+  font-size: .85rem;
+  line-height: 1.45;
+}
+
+.activity-chart-details {
+  margin-top: .4rem;
+}
+
+.activity-chart-details summary {
+  min-height: 44px;
+  width: fit-content;
+  padding-block: .68rem;
+  border-radius: 4px;
+  color: var(--green-dark, #174a3b);
+  font-size: .8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.activity-chart-card :is(summary, [tabindex]):focus-visible {
+  outline: 2px solid #286549;
+  outline-offset: 2px;
+}
+
+.activity-chart-table {
+  width: 100%;
+  min-width: 14rem;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: .77rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.activity-chart-table :is(th, td) {
+  padding: .37rem .28rem;
+  border-bottom: 1px solid #e0e9dc;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.activity-chart-table th:first-child,
+.activity-chart-table td:first-child {
+  text-align: left;
+}
+
+.activity-chapters {
+  display: grid;
+  gap: .54rem;
+  margin-top: .65rem;
+}
+
+.activity-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "label count" "track percent";
+  align-items: center;
+  gap: .25rem .5rem;
+  padding-bottom: .42rem;
+  border-bottom: 1px solid #e0e9dc;
+}
+
+.activity-chapter:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.activity-chapter-label {
+  grid-area: label;
+  min-width: 0;
+  font-size: .82rem;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.activity-chapter-count {
+  grid-area: count;
+  color: var(--muted, #586d63);
+  font-size: .74rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.activity-chapter-percent {
+  grid-area: percent;
+  color: var(--green-dark, #174a3b);
+  font-size: .76rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  text-align: right;
+}
+
+.activity-chapter-track {
+  grid-area: track;
+  width: 100%;
+  height: .45rem;
+  appearance: none;
+  overflow: hidden;
+  border: 0;
+  border-radius: 99px;
+  color: var(--activity-paper-2);
+  background: #e0e9dc;
+}
+
+.activity-chapter-track::-webkit-progress-bar { background: #e0e9dc; }
+.activity-chapter-track::-webkit-progress-value { border-radius: 99px; background: var(--activity-paper-2); }
+.activity-chapter-track::-moz-progress-bar { border-radius: 99px; background: var(--activity-paper-2); }
+
+@media (max-width: 760px) {
+  .home-activity-charts { grid-template-columns: minmax(0, 1fr); }
 }

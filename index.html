@@ -14,8 +14,10 @@
 <link rel="stylesheet" href="brand-motion.css?v=blended-background-20261205">
 <link rel="stylesheet" href="practice-font-settings.css?v=1">
 <link rel="stylesheet" href="student-progress.css?v=3">
-<link rel="stylesheet" href="start-page.css?v=1">
-<link rel="stylesheet" href="home-progress.css?v=1">
+<link rel="stylesheet" href="start-page.css?v=3">
+<link rel="stylesheet" href="home-progress.css?v=3">
+<link rel="stylesheet" href="premium-home.css?v=1">
+<link rel="stylesheet" href="premium-progress.css?v=1">
 <script>
   if (new URLSearchParams(location.search).get('paper') === '2') {
     document.documentElement.dataset.practiceView = 'paper2';
@@ -26,16 +28,19 @@
 <div id="practice-home" class="practice-home">
   <header class="practice-home-header">
     <div class="practice-home-brand">
-      <span class="practice-home-monogram" aria-hidden="true">KW</span>
-      <span>Dr King Wunna</span>
+      <img class="practice-home-logo" src="images/dr-king-wunna-home-logo.png" alt="Dr King Wunna logo" width="1254" height="1254" decoding="async">
     </div>
-    <div id="home-student-progress"></div>
+    <a class="practice-home-progress-link" href="#home-progress">Your progress <span aria-hidden="true">↓</span></a>
   </header>
 
   <main class="practice-home-main">
     <div class="practice-home-intro">
-      <h1>IGCSE Biology <span>0610</span></h1>
-      <p>Choose a paper to start practising.</p>
+      <img class="practice-home-hero-art" src="images/biology-fern-macro.webp" width="1440" height="960" alt="" loading="lazy" fetchpriority="high">
+      <div class="practice-home-intro-copy">
+        <p class="practice-home-syllabus">Cambridge <span>0610</span></p>
+        <h1>IGCSE Biology</h1>
+        <p class="practice-home-intro-lead">Past-paper practice</p>
+      </div>
     </div>
 
     <nav class="practice-home-papers" aria-label="Practice papers">
@@ -56,13 +61,58 @@
       </a>
     </nav>
 
-    <section class="home-progress" id="home-progress" aria-labelledby="home-progress-title">
+    <section class="home-progress" id="home-progress" aria-labelledby="home-progress-title" tabindex="-1">
       <header class="home-progress-header">
-        <h2 id="home-progress-title">Your progress</h2>
-        <p>Based on practice saved in this browser.</p>
+        <div class="home-progress-heading">
+          <h2 id="home-progress-title">Your progress</h2>
+          <p>Based on practice saved in this browser.</p>
+        </div>
+        <div id="home-student-progress"></div>
       </header>
 
       <div id="home-progress-overview" class="home-progress-overview" hidden></div>
+
+      <div class="home-activity-charts" id="home-activity-charts" hidden>
+        <section class="activity-chart-card" aria-labelledby="home-activity-daily-title">
+          <header class="activity-chart-heading">
+            <h3 id="home-activity-daily-title">Daily activity</h3>
+            <label class="activity-chart-range" for="home-activity-range">
+              <span class="visually-hidden">Activity period</span>
+              <select id="home-activity-range">
+                <option value="7">Last 7 days</option>
+                <option value="30">Last 30 days</option>
+              </select>
+            </label>
+          </header>
+          <p id="home-activity-total" class="activity-chart-total" hidden></p>
+          <ul class="activity-chart-legend" aria-label="Practice paper">
+            <li data-paper="2">Paper 2</li>
+            <li data-paper="4">Paper 4</li>
+            <li data-paper="6">Paper 6</li>
+          </ul>
+          <p id="home-activity-empty" class="activity-chart-empty" hidden>No dated practice in this period.</p>
+          <div class="activity-chart-scroll" tabindex="0" role="region" aria-label="Daily activity chart">
+            <div id="home-activity-daily" class="activity-chart-plot" aria-hidden="true"></div>
+          </div>
+          <details class="activity-chart-details">
+            <summary>View daily counts</summary>
+            <div class="activity-chart-table-scroll" tabindex="0" role="region" aria-label="Daily counts by paper">
+              <table class="activity-chart-table">
+                <caption class="visually-hidden">Checked questions and marked parts by day</caption>
+                <thead><tr><th scope="col">Date</th><th scope="col">Paper 2</th><th scope="col">Paper 4</th><th scope="col">Paper 6</th><th scope="col">Total</th></tr></thead>
+                <tbody id="home-activity-days"></tbody>
+              </table>
+            </div>
+          </details>
+        </section>
+        <section class="activity-chart-card" aria-labelledby="home-activity-chapters-title">
+          <header class="activity-chart-heading">
+            <h3 id="home-activity-chapters-title">Most-practised chapters</h3>
+          </header>
+          <p id="home-activity-chapters-empty" class="activity-chart-empty" hidden>Complete a question or part to see chapter progress here.</p>
+          <ol class="activity-chapters" id="home-activity-chapters" aria-label="Chapter completion"></ol>
+        </section>
+      </div>
 
       <div id="home-progress-controls" class="home-progress-controls" hidden>
         <div id="home-progress-group" class="home-progress-group" role="group" aria-label="Group progress">
@@ -90,6 +140,10 @@
       <button id="home-progress-more" class="home-progress-more" type="button" hidden>Show more</button>
     </section>
   </main>
+  <div class="practice-home-badge">
+    <span class="practice-home-badge-light" aria-hidden="true"></span>
+    <span>Dr King Wunna</span>
+  </div>
 </div>
 <p id="practice-start-error" role="alert" hidden>The quiz files could not load. Open the starting page from the complete quiz folder.</p>
 <template id="paper2-practice">
@@ -211,6 +265,6 @@
 		</div>
 	</footer>
 </template>
-<script src="start-page.js?v=2"></script>
+<script src="start-page.js?v=3"></script>
 </body>
 </html>

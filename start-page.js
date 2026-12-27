@@ -36,8 +36,8 @@
   else scripts.push(
     'home-progress-topics.js?v=1',
     'home-progress-model.js?v=1',
-    'home-activity-charts.js?v=1',
-    'home-progress.js?v=2',
+    'home-activity-charts.js?v=2',
+    'home-progress.js?v=3',
   );
   for (const src of scripts) {
     const script = document.createElement('script');

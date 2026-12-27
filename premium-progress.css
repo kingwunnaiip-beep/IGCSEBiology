@@ -6,10 +6,12 @@
   margin-block-start: clamp(28px, 4vw, 56px);
   padding: clamp(16px, 3.1vw, 42px);
   border-color: var(--prem-line);
-  border-radius: 18px;
+  border-radius: 24px;
   color: var(--prem-ink);
-  background: var(--prem-white);
-  box-shadow: 0 16px 44px rgba(23, 45, 37, .055);
+  background: #fffcf5d9;
+  box-shadow: 0 18px 48px rgba(23, 45, 37, .085), inset 0 1px #ffffffd9;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
   scroll-margin-top: 18px;
 }
 
@@ -32,9 +34,10 @@
 
 .practice-home .home-progress .student-progress-panel {
   border-color: var(--prem-line);
-  border-radius: 10px;
+  border-radius: 16px;
   color: var(--prem-ink);
-  background: var(--progress-wash);
+  background: #f4f1e7d9;
+  box-shadow: inset 0 1px #ffffffc9, 0 6px 16px #342b190b;
 }
 
 .practice-home .home-progress :is(.student-progress-profile > span, #student-progress-status) {
@@ -71,9 +74,16 @@
 .home-progress .home-progress-summary {
   padding: clamp(11px, 1.6vw, 18px);
   border-color: var(--progress-rule);
-  border-radius: 10px;
-  background: #f4f5eb;
+  border-radius: 17px;
+  background: linear-gradient(145deg, #fffefaed, #f4f1e7dc);
+  box-shadow: inset 0 1px #ffffffd9, 0 8px 18px #342b190c;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  animation: home-card-reveal 560ms cubic-bezier(.2, .8, .25, 1) backwards;
 }
+
+.home-progress-overview > :nth-child(2) { animation-delay: 80ms; }
+.home-progress-overview > :nth-child(3) { animation-delay: 160ms; }
 
 .home-progress .home-progress-summary .home-progress-name {
   color: var(--prem-forest);
@@ -112,8 +122,11 @@
 .home-progress .activity-chart-card {
   padding: clamp(12px, 1.8vw, 22px);
   border-color: var(--progress-rule);
-  border-radius: 10px;
-  background: #f8f5eb;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fffefaed, #f8f5ebd9);
+  box-shadow: inset 0 1px #ffffffcf, 0 8px 18px #342b190b;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
 }
 
 .home-progress .activity-chart-heading h3 {
@@ -174,4 +187,40 @@
 
 .home-progress .home-progress-row {
   padding-block: .78rem;
+  animation: home-card-reveal 500ms cubic-bezier(.2, .8, .25, 1) backwards;
+}
+
+.home-progress .home-progress-row:nth-child(2n) { animation-delay: 45ms; }
+.home-progress .home-progress-row:nth-child(3n) { animation-delay: 90ms; }
+
+.home-progress .home-progress-track::-webkit-progress-value,
+.home-progress .activity-chapter-track::-webkit-progress-value {
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: home-progress-fill 1100ms cubic-bezier(.2, .8, .25, 1) both;
+}
+
+.home-progress .home-progress-track::-moz-progress-bar,
+.home-progress .activity-chapter-track::-moz-progress-bar {
+  transform: scaleX(0);
+  transform-origin: left center;
+  animation: home-progress-fill 1100ms cubic-bezier(.2, .8, .25, 1) both;
+}
+
+.home-progress .activity-bar {
+  animation: home-activity-grow 700ms cubic-bezier(.2, .8, .25, 1) both;
+  animation-delay: calc(var(--day-index, 0) * 18ms);
+}
+
+.practice-home .home-progress button:not(:disabled):hover {
+  transform: translateY(-2px) scale(1.015);
+}
+
+.practice-home .home-progress button:not(:disabled):active {
+  transform: translateY(1px) scale(.97);
+}
+
+@keyframes home-activity-grow {
+  from { flex-basis: 0; }
+  to { flex-basis: var(--height, 0%); }
 }

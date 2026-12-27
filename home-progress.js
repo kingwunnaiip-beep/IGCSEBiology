@@ -16,6 +16,30 @@
   const pageSize = 20;
   const formatNumber = new Intl.NumberFormat();
   const formatPercent = new Intl.NumberFormat(undefined, {style: 'percent', maximumFractionDigits: 1});
+  const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+  const progressNumberObserver = !reduceMotion && 'IntersectionObserver' in window
+    ? new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        progressNumberObserver.unobserve(entry.target);
+        for (const counter of entry.target.querySelectorAll('[data-count-target]')) {
+          const target = Number(counter.dataset.countTarget);
+          const format = counter.dataset.countFormat === 'percent'
+            ? value => formatPercent.format(value)
+            : value => formatNumber.format(Math.round(value));
+          const startedAt = performance.now();
+          const duration = 1100;
+          counter.textContent = format(0);
+          const update = now => {
+            const progress = Math.min(1, (now - startedAt) / duration);
+            counter.textContent = format(target * (1 - (1 - progress) ** 3));
+            if (progress < 1) requestAnimationFrame(update);
+          };
+          requestAnimationFrame(update);
+        }
+      }
+    }, {threshold: .2})
+    : null;
   let view = 'chapter';
   let count = pageSize;
   let snapshot;
@@ -32,15 +56,27 @@
     const item = element(tag, className);
     const name = element('span', 'home-progress-name', title);
     if (detail) name.append(element('small', 'home-progress-detail', detail));
-    const amount = element('span', 'home-progress-count',
+    const amount = element('span', 'home-progress-count');
+    amount.setAttribute('aria-label',
       `${formatNumber.format(completed)} of ${formatNumber.format(total)} completed`);
+    const completedCounter = element('span', 'home-progress-counter', formatNumber.format(completed));
+    completedCounter.dataset.countTarget = String(completed);
+    completedCounter.setAttribute('aria-hidden', 'true');
+    amount.append(completedCounter, document.createTextNode(` of ${formatNumber.format(total)} completed`));
     const progress = element('progress', 'home-progress-track');
     progress.value = completed;
     progress.max = total;
     progress.setAttribute('aria-label', `${title} completion`);
     const fraction = completed < total ? Math.min(completed / total, .999) : 1;
-    const percentage = element('span', 'home-progress-percent', formatPercent.format(fraction));
+    const percentage = element('span', 'home-progress-percent');
+    percentage.setAttribute('aria-label', formatPercent.format(fraction));
+    const percentageCounter = element('span', 'home-progress-counter', formatPercent.format(fraction));
+    percentageCounter.dataset.countTarget = String(fraction);
+    percentageCounter.dataset.countFormat = 'percent';
+    percentageCounter.setAttribute('aria-hidden', 'true');
+    percentage.append(percentageCounter);
     item.append(name, amount, progress, percentage);
+    progressNumberObserver?.observe(item);
     return item;
   }
 

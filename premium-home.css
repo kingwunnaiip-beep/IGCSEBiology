@@ -1,5 +1,8 @@
 html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
-  background: radial-gradient(ellipse at top, #f6f0e3, #eee8da 72%);
+  background:
+    radial-gradient(ellipse at 10% 4%, #e9eee2 0, transparent 34%),
+    radial-gradient(ellipse at 90% 12%, #f5ead8 0, transparent 30%),
+    linear-gradient(145deg, #f7f4e9, #eee9dc 72%);
 }
 
 .practice-home {
@@ -65,10 +68,10 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   align-items: center;
   overflow: hidden;
   padding: clamp(34px, 5vw, 68px);
-  border: 1px solid #37564a;
-  border-radius: 18px;
-  background: #0e2d23;
-  box-shadow: 0 14px 38px #203d2d29;
+  border: 1px solid #dfc78f70;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #193d30, #0e2d23 65%);
+  box-shadow: 0 18px 48px #203d2d2e, inset 0 1px #fffefa16;
 }
 
 .practice-home-hero-art {
@@ -79,6 +82,21 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   height: 100%;
   object-fit: cover;
   object-position: 70% 52%;
+}
+
+.practice-home .practice-home-intro-copy {
+  justify-self: start;
+  text-align: left;
+}
+
+.practice-home .practice-home-intro-logo {
+  display: block;
+  width: clamp(96px, 11vw, 126px);
+  height: auto;
+  margin: 0 0 20px;
+  border-radius: 50%;
+  box-shadow: 0 6px 18px #050f0b4a;
+  animation: home-intro-reveal 700ms cubic-bezier(.2, .8, .25, 1) both;
 }
 
 .practice-home .practice-home-intro::before,
@@ -113,6 +131,7 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   font-weight: 750;
   letter-spacing: .12em;
   text-transform: uppercase;
+  animation: home-intro-reveal 650ms cubic-bezier(.2, .8, .25, 1) 90ms both;
 }
 
 .practice-home .practice-home-syllabus span {
@@ -128,6 +147,7 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   font: 400 clamp(3rem, 7vw, 7.15rem)/.98 var(--prem-serif);
   letter-spacing: -.05em;
   text-wrap: balance;
+  animation: home-intro-reveal 650ms cubic-bezier(.2, .8, .25, 1) 180ms both;
 }
 
 .practice-home .practice-home-intro-lead {
@@ -135,6 +155,7 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   color: #f0e7d4;
   font-size: clamp(.98rem, 2vw, 1.26rem);
   font-weight: 500;
+  animation: home-intro-reveal 650ms cubic-bezier(.2, .8, .25, 1) 270ms both;
 }
 
 .practice-home .practice-home-papers {
@@ -148,14 +169,22 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   min-height: 180px;
   padding: clamp(18px, 2.25vw, 31px);
   border-color: var(--prem-line);
-  border-radius: 12px;
+  border-radius: 22px;
   color: var(--prem-ink);
-  background: linear-gradient(155deg, var(--prem-white), #f8f2e5);
-  box-shadow: 0 7px 18px #342b1910;
+  background: linear-gradient(145deg, #fffefaed, #f8f2e5d9);
+  box-shadow: 0 10px 24px #342b1914, inset 0 1px #ffffffd9;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  transform: translateZ(0);
+  transition: transform 220ms cubic-bezier(.2, .8, .25, 1), box-shadow 220ms ease, border-color 180ms ease, background-color 180ms ease;
+  animation: home-card-reveal 620ms cubic-bezier(.2, .8, .25, 1) backwards;
 }
 
+.practice-home .practice-home-paper:nth-child(1) { animation-delay: 360ms; }
 .practice-home .practice-home-paper:nth-child(2) { --prem-accent: #799080; }
 .practice-home .practice-home-paper:nth-child(3) { --prem-accent: #92916c; }
+.practice-home .practice-home-paper:nth-child(2) { animation-delay: 450ms; }
+.practice-home .practice-home-paper:nth-child(3) { animation-delay: 540ms; }
 
 .practice-home .practice-home-paper::before {
   position: absolute;
@@ -170,6 +199,13 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
 .practice-home .practice-home-paper:hover {
   border-color: #b79e69;
   background: var(--prem-white);
+  box-shadow: 0 18px 34px #342b1922, inset 0 1px #ffffff;
+  transform: translateY(-4px) scale(1.015);
+}
+
+.practice-home .practice-home-paper:active {
+  box-shadow: 0 4px 10px #342b1918, inset 0 2px 6px #342b1915;
+  transform: translateY(1px) scale(.985);
 }
 
 .practice-home .practice-home-paper h2 {
@@ -206,10 +242,39 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
   outline-offset: 3px;
 }
 
+.practice-home button:not(:disabled) {
+  transition: transform 180ms cubic-bezier(.2, .8, .25, 1), box-shadow 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.practice-home button:not(:disabled):hover {
+  box-shadow: 0 7px 18px #342b1918, inset 0 1px #ffffffa8;
+  transform: translateY(-2px) scale(1.015);
+}
+
+.practice-home button:not(:disabled):active {
+  box-shadow: inset 0 2px 6px #342b1922;
+  transform: translateY(1px) scale(.97);
+}
+
 .practice-home .practice-home-badge {
   border-color: #cebd94;
   color: var(--prem-ink);
   background-color: var(--prem-white);
+}
+
+@keyframes home-intro-reveal {
+  from { opacity: 0; filter: blur(10px); transform: translateY(18px) scale(.97); }
+  to { opacity: 1; filter: blur(0); transform: translateY(0) scale(1); }
+}
+
+@keyframes home-card-reveal {
+  from { opacity: 0; filter: blur(12px); transform: translateY(24px) scale(.94); }
+  to { opacity: 1; filter: blur(0); transform: translateY(0) scale(1); }
+}
+
+@keyframes home-progress-fill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
 }
 
 @media (max-width: 900px) {
@@ -248,5 +313,16 @@ html:not([data-practice-view="paper2"]) body:has(> .practice-home) {
 
   .practice-home .practice-home-paper p {
     margin-bottom: .7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .practice-home *,
+  .practice-home *::before,
+  .practice-home *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
   }
 }

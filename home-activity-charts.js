@@ -66,6 +66,7 @@
     plot.append(...days.map((day, index) => {
       const label = dateLabel.format(day.date);
       const column = make('div', 'activity-day');
+      column.style.setProperty('--day-index', String(index));
       column.dataset.day = dayKey(day.date);
       column.title = `${label} · ${countLabel.format(day.total)} results`;
       const bars = make('div', 'activity-day-bars');
